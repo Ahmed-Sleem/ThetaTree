@@ -1,85 +1,70 @@
-# ThetaTree Phase 2 — Idea Document (working design draft)
+# ThetaTree — Idea Document (living doc; updated as the idea changes)
 
-> Source: `theta tree 2.pdf` — *"ThetaTree Phase 2: One Origin, One Space, Many Views — Unified polar memory for LLM agents (θ = topic, r = abstraction)"* (design draft built from brainstorming; self-contained).
-> Role in repo: the project idea this research builds on. Companion to `BACKGROUND_RESEARCH.md` and `SOURCE_PAPER_NOTES.md`.
+> **Status:** v2 — rewritten from the original Phase-2 draft (`theta tree 2.pdf`) to match the refined spec from the author. This file is the **single source of truth for "the idea."** Edit it whenever the idea changes.
+> Companions: `BACKGROUND_RESEARCH.md` (Q1-filtered literature), `SOURCE_PAPER_NOTES.md` (our stable-sphere paper), `IDEA_ASSESSMENT.md` (honest novelty/quality review).
+> Prior draft preserved at `workspace/attachments/theta tree 2.pdf`.
 
-## 0. Summary
-An LLM agent's context fills up and it forgets *why* it is doing what it is doing. Fix: **one memory space, one origin.** Every memory item is a point with an angle θ (its topic = direction of its text embedding on the unit sphere) and a radius r (its abstraction: small r = raw detail, large r = overview/rule/purpose). No fixed agents or levels; at each turn the model gets a *view* built for the current task — sharp (raw detail) near the task angle, blurry (overview only) far from it, and the biggest-r points (purpose, design language, key decisions) visible at every angle. **A role is just a view.** Worker = narrow sharp view; leader = wide blurry view. One model plays every role; geometry decides what each sees.
+## 0. One-paragraph idea
+We store an LLM agent's **working context as points in a sphere**, not as a flat sequential transcript. Each message is embedded by an **embedding model trained for the task only**, placed at an **angle θ = what the message is about** and a **continuous radius r = how abstract / important / recent it is** (no fixed hierarchy, no discrete levels). When the agent starts a task, instead of feeding the raw transcript, we **build a context window from the sphere** — choosing points by their angle and radius. This is **not RAG**: we are not retrieving external documents; we are managing the agent's *own* lived context as a geometric memory that can be searched by similarity. The headline question we measure is the **"forget distance"** — how far back (turns / tokens / angle) a fact can sit and still be recalled — and we show the sphere representation improves that distance vs a normal sequential context and vs rival memory systems.
 
-This generalizes Phase 1 (the "tower of nested spheres"): Phase 1 had agents 1,2,3 as balls of radius 1,2,3 with a cascade. Phase 2 makes radius **continuous**, removes fixed levels, and builds the window directly from geometry. Summarization/compaction are commodity parts (standard methods); the contribution is the **structure**: the unified (θ, r) space, how points get radii, how views are built, and the proofs/failure analysis.
+## 1. Core design (fixed so far)
+- **Unit = message → point.** Each incoming message (or a 3–5-message window for chat noise) is embedded → a unit vector `u` (its **direction = θ**, the topic) and assigned a **continuous radius r**.
+- **θ = topic / what-it-is-about**; **r = abstraction / importance / recency** (continuous, NOT discrete levels). Detail sits near the origin (small r); summaries / rules / purpose sit far out (large r).
+- **No hierarchy.** Unlike RAPTOR / MemTree (trees, levels, splits), every point lives in one shared (θ, r) space; "level" is just where r happens to land.
+- **Embedder is task-trained.** We train (or fine-tune) the embedding model **for the task only** (not a generic off-the-shelf encoder). Link to our stable-sphere paper: set its contrastive temperature via the exchange-rate method so θ is **seed-stable**, and train on (message, message) co-reference pairs mined from the dataset (two messages about the same entity/fact = same angle).
+- **Raw archive kept (lossless).** Points are never deleted; only r may change. Provenance / pointers preserved so any claim traces to source.
+- **Not RAG.** The sphere holds the agent's own context. Similarity search is the *mechanism* for reading it back, but the contribution is the **representation + the start-task window builder**, not document retrieval.
 
-## 1. Core principle
-- **One origin.** Every item is a point `(θ, r)`. A role is a view. One model plays every role; geometry decides what each role sees.
-- `θ = topic` (direction); `r = abstraction` (distance from origin). Detail near origin; overview/rules far out. (Convention fixed in §3.3: inner = detail, outer = overview.)
-- Window for a turn = points passing the view rule for `(θ_task, sharpness)` within a token budget.
-- **Raw records never deleted**: append-only archive with provenance IDs.
-- **Organic principle (kept)**: the model never sees the geometry. It sees ordinary text, ordered overview-first, details-next, recent-last.
+## 2. Hardware & engineering plan
+- **Hardware:** Kaggle **T4 × 2** (fixed budget). Everything must fit: small embedder (MiniLM-scale, ≤0.5B), small LLM for any generation (Qwen2.5-0.5B–3B), runs ≤30–60 min.
+- **Repo as a framework.** The method lives in this repo as an **importable package** (e.g. `thetatree/`) with a clean API:
+  - `MemorySphere.add(message)` → embeds, assigns (θ, r), appends to archive.
+  - `MemorySphere.build_window(task)` → returns the context window via the chosen start strategy (§4).
+  - `MemorySphere.recall(query)` → similarity lookup over the sphere.
+  So anyone can import it from a Kaggle notebook.
+- **Kaggle import.** Provide a notebook that clones/imports the package, loads the dataset, trains the embedder, runs the eval, and logs the forget-distance curve.
 
-## 2. The space
-- **Point**: `x = r · u`, where `u` = text embedding (e.g. MiniLM), L2-normalized; no training of the embedder. Windows of 3–5 messages used for chat (short messages are noisy).
-- **Angular distance**: `d = arccos(⟨u_p, u_q⟩) / π ∈ [0,1]`; cosine computed **after centering** (§3.5).
-- **Radius convention**: normalized `r̂ = r / r_max`; when a new outer band appears, `r_max` increases and `r̂` recomputed (Phase-2 form of "sprout a new root").
-- **Unification with Phase 1**: quantize r to L integers + view "everything at/above my band" → recover the tower. Worker = tiny angular width + all radii; Leader = wide width + outer radii only. Cascade = optional baseline T0.
+## 3. Dataset & the "forget distance" metric
+- **Why a dataset:** we need a multi-turn / multi-session corpus where **old facts must be recalled later**, so we can measure at what distance the model forgets.
+- **Proposed primary — LongMemEval** (ICLR 2025; HuggingFace; ~500 Q; ~115K-token histories; has *knowledge-update* + *temporal* subsets — ideal for "forget distance" of changed/old facts). Subsample to a T4×2-friendly size.
+- **Proposed secondary:** **LoCoMo** (ACL 2024; multi-session dialogue, temporal/multi-hop) for cross-check; **AgentMemBench** (2608.00009) harness for the "summaries collapse at long range" angle; optionally **Memora** (2026) + its **FAMA** forgetting-aware metric for explicit forget-measurement.
+- **Forget-distance definition (proposed):** for a target old fact at "distance" `d` from the current task (`d` = turns-ago, or tokens-ago, or angular distance in the sphere), measure recall / FAMA as a function of `d`. Plot the **forgetting curve**; "forget distance" = the `d` at which recall drops below a threshold (e.g. 50%, or the rival's level). **Hypothesis:** sphere context raises this distance vs flat context.
 
-## 3. View (what the model sees at a turn)
-Parameters: `θ_q` (task angle, 1 or 2–3 angles), `σ` (sharpness), `budget` (split: anchor ~10–15%, view ~55–65%, recent ~20%, ticket 1-line, task).
-- **Layout (outside-in, like the old cascade order)**: `[ANCHORS] [VIEW] [RECENT] [TICKET] [TASK]`. Overview first, details near the new message.
-- **Builder B-F (formula)**: eligible if `r̂_p ≥ f(d_p)`, `f` increasing with distance (near = everything, far = only high r). Shapes: F1 linear, F2 exponential, F3 fovea/parafovea/periphery bands. Anchors = any `r̂ ≥ r_anchor` eligible at every distance.
-- **Builder B-M (model asks)**: show TASK + INDEX (anchors + TOC per angular cluster) → model writes NEEDS → code fetches near each need with `r ≥ r_min`.
-- **Builder B-X (mix)**: B-F base (~70%) + one model correction round (~30%).
-- **Task angle source A1–A4**: task message embed / moving average of last k / model-written phrase / multiple angles (min over centers).
-- **Rebuild policy W1–W3**: every turn (clean, costly) / at task boundaries / hysteresis on angle shift (cache cost).
+## 4. THE GAP — how the model starts a task (open; resolve empirically)
+The unfilled choice: **when the agent begins a task, how do we build the context window from the sphere?** The context is no longer sequential, so we must choose which points to load. We will try several and pick the best on the forget-distance metric:
 
-## 4. Radius: who gives a point its radius? (Decision: test all)
-- **R1 Count**: `r = log(1+count)`. Measured, no model. Weakness: a rule stated once has r=0 → disappears far from its angle.
-- **R2 Model rating**: LLM rates abstraction 0–4. Handles lone-rule case; costs a call (batched), noisy.
-- **R3 Promotion count**: r grows by 1 per promotion. Same lone-rule weakness.
-- **R4 Trained radius model**: small regressor `r = g(text, u, features)` on frozen MiniLM + cheap features. Cheap at inference.
-- **R5 Hybrid**: `max(R1, R4/R2)`. Summaries from count, raw rules from scope.
-- **R6 Two-axis**: store `r_count` (compression) and `r_scope` (globality); view uses either or sum. Diagnostic.
-- **Trained model training data**: (1) synthetic compression ladder labeled by log(count)/level; (2) LLM-judged scope labels 0–4 (item 2 essential — otherwise it learns "summary style" not importance); (3) hard cases (planted rules, jokes, corrections). Loss MSE/ordinal; calibrate to [0,1]. Eval: Spearman vs LLM scope, rule recall, noise leakage, downstream rule adherence.
+- **G1 — Overview-first (greatest r → smallest r).** Load highest-radius points (purpose/rules/overview) first, then progressively finer detail until budget fills. Mirrors a human briefing and the *attention-sink* finding (models park residual attention on structural anchors). Simple, robust **default**.
+- **G2 — Similarity / angular-nearest.** Embed the task (user message) → task angle θ_q; load points nearest θ_q first, regardless of r. Best when the task is about a specific past topic. Simplest "search the sphere" **baseline**.
+- **G3 — Hybrid foveated (recommended default).** Anchors = top-r points (always included); then angular-nearest points within budget, with a radius floor that *rises* as angular distance grows (near θ_q show all r; far away show only high r). The polar "view": sharp near the task, blurry far away, anchors everywhere.
+- **G4 — Recency-weighted.** Load most-recent first, then sphere. **Control** — the whole point is to escape pure recency, but include it.
+- **G5 — Multi-angle (G3 + several θ_q).** Cluster recent context into 2–3 task angles, load near each; handles multi-topic tasks.
+- **G6 — Model-asks (learned).** Show anchors + a table-of-contents (one line per angular region); the model requests the regions it needs; we fetch them. Most expressive, costs one extra call.
+- **G7 — Forgetting-aware (couples to our metric).** Use the measured forget-distance curve to set, per task, an angular+temporal "still-remembered" radius; load only points inside it.
 
-## 5. Window build & dedup
-- At summary time: `count = Σ children counts`; `r = max(r_children)+δ` or R1/R2/R4 on summary text; children pointers stored, children not deleted.
-- **Dedup (D0–D4)**: hide a summary when its details are already shown; `γ = 1.0 / 0.5 / >0`, plus reverse mode (show summary → drop low-priority children). Subtle: a summary of 50 with 3 shown loses the gist of 47 — test the thresholds.
-- `superseded_by` points excluded from every view.
+**Recommendation:** implement **G3** as the proposed method, **G2 + G4** as baselines; add G1/G5/G6/G7 as ablations. Decide by the numbers, not by debate.
 
-## 6. Promotion algorithms (raise radius / create higher-r version)
-All candidates; any combination. **V0–V8** pipelines to compare (no-selection → Tags → Recurrence → Coverage → Centrality → Tags+Recurrence → full pipeline → +Centrality → +R4).
-- **Recurrence**: a direction returning across tasks = a rule (not detail). Cost: one matmul. Misses lone rules.
-- **Coverage**: farthest-point sampling spreads points over directions (protects small topics). Loves outliers.
-- **Gap-filling**: promote only points far from what the outer band already holds. Needs Supersession first (a contradiction is "near").
-- **Centrality**: closest to a region's mean direction (the headline "what is this about"). Misses rare rules.
-- **Supersession**: a new point near an old promoted one on the same ray replaces it (Stripe→PayPal). Needs confirm (yes/no call or cue words).
-- **Tags (not geometry)**: agent marks DECIDED/RULE/DONE; always candidates, high radius. Model-dependent (accepted, organic).
-- Open: how selected points relate to the written summary — (a) algo picks, model writes from those; (b) model writes freely, algo adds missed; (c) algo decides alone (mechanical list). Test all three.
+## 5. Evaluation & rivals
+- **Vs normal models:** same LLM with (a) full/truncated sequential context, (b) recency-window (StreamingLLM-style sinks+window). Measure the forget-distance curve + accuracy.
+- **Vs rival memory systems:** flat dense RAG over the raw archive (the "fatal experiment"), RAPTOR-style collapsed retrieval, MemGPT/Letta paging; cite ByteRover / MIRIX numbers from literature as external rivals. **Our geometry must beat or match these at equal token budget.**
+- **Vs our own ablations:** angle-only (r ignored), radius-only (θ ignored) — to prove each axis earns its place.
+- **Metrics:** forget-distance curve, recall@distance, FAMA-style forgetting penalty, token cost, latency.
 
-## 7. Growth (store grows, window never does)
-- **Episode summaries** at task end (raw → one/few r1 summary points, pointers, tagged lines verbatim).
-- **Regional compaction**: when a (region, band) exceeds `cap_k`, group points in time order within region, summarize to next band.
-- **Outer overflow = new "root"**: anchor set must fit its budget (~10–15%); on overflow, summarize into new highest-r band; repeated overflow → unbounded capacity.
+## 6. Cutting-edge landscape we must differentiate from (2025–2026)
+- **KV-cache eviction** (StreamingLLM/sinks ICLR'24, H2O NeurIPS'23, SnapKV, PyramidKV, CAKE 2025, Quest ICML'24): token-level efficiency *inside* the model — a different layer; cite as related, not competitor.
+- **Context compression** (LLMLingua-2, ATACompressor SIGIR-AP'25, LCLM 2026, Context Codec 2026, **Context Bookmarking** Dec'26 recoverable compression via pointers): rivals on the "shrink context" axis; CB's deterministic pointers ≈ our lossless archive.
+- **Forgetting-aware memory** (Memora 2026 + **FAMA**, FadeMem, STALE, PersistBench): the field is moving to *forgetting* as the metric — exactly our forget-distance thesis; adopt FAMA and beat shallow-recall baselines.
+- **Test-Time Training** (TTT-E2E 2026, In-Place TTT ICLR'26): alternative "compress context into weights" route — a philosophical cousin; we contrast geometric memory vs weight update.
+- **Memory often doesn't help** (DejaVuBench, Supersede, AMA-Bench): we must prove *where* the sphere wins (old-fact recall at distance), not assume it.
+- **Our anchor differentiators:** (1) the sphere makes "forget distance" and "abstraction" first-class geometric quantities; (2) task-trained embedder (stable-sphere method) → seed-stable θ; (3) continuous radius as a decay/importance axis none of the above treats geometrically.
 
-## 8. Invariants to prove
-1. Bounded window (≤ budget by construction). 2. Bounded anchors. 3. Unbounded capacity (disk grows, window doesn't). 4. Height O(log n) ≈ log_ρ(N/W). 5. Lossless archive (content loss = 0 by construction; failures are radius/angle/assembly/use only). 6. Pointer integrity (every non-raw point traces to raw).
+## 7. Open questions / next steps
+1. Lock dataset + subsample size for T4×2.
+2. Lock embedder (MiniLM fine-tune vs small trained) + training pairs (co-reference mining from dataset).
+3. Implement `thetatree/` package + Kaggle notebook.
+4. Resolve the GAP (§4) by running G1–G7 on the forget-distance metric; pick best.
+5. Run vs normal models + rivals at equal budget.
 
-## 9. Evaluation plan
-- **Axes (everything tested)**: radius rule R1–R6; builder B-F/B-M/B-X (F1/F2/F3); dedup D0–D4; angle A1–A4; rebuild W1–W3; Fix A (keep direction) vs Fix B (re-embed+pointer); promotion V0–V8; anchor share 5/10/15/20%; fill 70/85/95%; hygiene on/off; geometry centering/whitening on/off. Method: screen one axis at a time (fast, small), keep top 1–2, then combine winners at larger scale. Compute 2× Kaggle T4; ≤30–60 min/test; small local models (Qwen2.5 0.5B–3B, MiniLM).
-- **Main test**: plant ~5 rules early, ~5 jokes, a decision change at turn ~200 (Stripe→PayPal); run 300–1000 turns forcing compactions + new outer bands; measure rule adherence/survival, noise leakage, supersession accuracy, first-10-turns quality after an outer-band growth event.
-- **Standard benchmarks (secondary)**: LongMemEval, LoCoMo, BEAM.
-- **Baselines (same token budget)**: (1) plain context + compaction; (2) one combined summary window; (3) flat dense RAG over raw (the "fatal experiment"); (4) RAPTOR-style collapsed tree; (5) MemGPT/Letta paging; (6) T0 = Phase-1 tower; (7) Phase-2 with radius ignored (angle-only retrieval — proves the radius axis matters).
-- **Failure decomposition (claimed contribution)**: for us + every baseline, report which stage lost the fact — Content loss (zero for us) / Radius error / Angle-routing error / Assembly error / Use failure.
-
-## 10. Claims & gaps
-- **Claims**: (1) role–memory unification (role = view over one space, one model); (2) unified polar memory (θ=topic, r=abstraction, view rule sharp-near/blurry-far/anchors-everywhere); (3) radius assignment (measured/model/trained, compared); (4) promotion algorithms + failure-mode analysis + pointer-linked radial promotion; (5) upward unbounded growth with proven invariant; (6) failure decomposition across systems.
-- **Not claimed**: summarizer, compaction method, the 85% threshold.
-- **Cuttable**: geometry details (claims 2–4); paper should survive on claims 1, 5, 6 + Phase-1 tower if geometry doesn't beat non-geometric baselines.
-- **Top gaps/risks**: looks like RAG ("RAPTOR plus search") → must beat baselines 3,4,7 and articulate what's ours; count-radius hides lone rules; cache-breaking from per-turn windows; wrong angle = wrong details; trained radius learns summary style not importance; dedup can lose info; direction drift (Fix A vs B); narrow cone/noisy short messages (centering/windowing/ranks); "geometry is only a drawing" → must show ≥1 job where (θ,r) wins.
-
-## 11. Key open decisions (for the user)
-1. Does Phase 2 replace the tower, or is the tower the baseline/special case? (assumed: special case)
-2. Which radius rule(s) survive fast screening?
-3. Which builder + `f` shape?
-4. Dedup `γ`, and whether summary or details win.
-5. Rebuild policy given cache cost.
-6. Labels/size for the trained radius model.
-7. The exact experiment showing the radius axis beats angle-only and RAPTOR-style retrieval at equal tokens.
+## 8. Honest watch-items (from `IDEA_ASSESSMENT.md`)
+- The polar representation's *parts* are not novel (cosine retrieval is standard; Poincaré already did radius=hierarchy). The defensible novel core is the **view operator + lossless invariant + cross-system failure decomposition + the forget-distance metric**.
+- The central risk remains: if the sphere window ≈ RAPTOR ≈ flat RAG at equal tokens, the geometry is decoration. **The forget-distance experiment is the existence proof** — run it before writing.
+- Confront Poincaré head-on in Related Work.
