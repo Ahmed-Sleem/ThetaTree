@@ -35,3 +35,12 @@ rubric reread: yes — 2026-12-27T23:35:00Z
 - A columns from the worksheet print (121 1674/0.5231, 123 2780/0.8688, 125 1108/0.3463, 132 1641/0.5128, 137 1626/0.5081, 138 1623/0.5072, 140 1617/0.5053, 152 1054/0.3294, 159 1560/0.4875). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none. One row (142) was first written with the empty notes field omitted; the checker's field-count error caught it and the row was repaired before committing.
 - Judgment calls: 121/123 at **4** (the whole basketball life story; championship goal plus giving back); 125/132/137/148/152/159 at 3; the signed ball exchange (138/140/142) stays at 2 — sentimental but small
+
+## conv-43_b05 — msg_index 160–199 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:35:15Z
+
+- Rows written: 40. Level distribution: L1 26, L2 9, L3 5, L4 0, L5 0
+- A columns from the worksheet print (161 1036/0.3237, 163 2580/0.8063, 165 514/0.1606, 169 1020/0.3187, 171 1016/0.3175, 188 1473/0.4603, 190 978/0.3056, 192 974/0.3044, 194 485/0.1516). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 163/185/186/188/190 at 3 (the Harry Potter family memory, exam stress, the hometown visit, four years of high-school teammates, the NYC trip); the holiday-movie litany held at 2
