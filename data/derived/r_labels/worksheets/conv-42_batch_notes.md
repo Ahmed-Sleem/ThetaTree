@@ -62,3 +62,12 @@ rubric reread: yes — 2026-12-27T23:32:05Z
 - A columns from the worksheet print (245 1149/0.3805, 247 381/0.1262, 260 1104/0.3656, 267 1444/0.4781, 275 353/0.1169, 278 350/0.1159, 279 698/0.2311). Reconciliation clean after a correction: D14:8's A (1444/0.4781) was first pasted onto row 264 (D14:5, uncited); the checker flagged it and the values were moved to row 267.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 260/267 at **4** (the rejection letter; the regional tournament win); 245/264/273/275/278/279 at 3; 241/243/247/254/262/269 at 2
+
+## conv-42_b08 — msg_index 280–319 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:32:19Z
+
+- Rows written: 40. Level distribution: L1 26, L2 9, L3 3, L4 1, L5 1
+- A columns from the worksheet print (280 348/0.1152, 281 694/0.2298, 283 690/0.2285, 287 682/0.2258, 289 678/0.2245, 290 676/0.2238, 293 335/0.1109, 295 333/0.1103, 297 331/0.1096, 300 328/0.1086, 301 327/0.1083, 304 324/0.1073, 305 323/0.1070, 309 638/0.2113, 311 951/0.3149, 313 315/0.1043, 314 628/0.2079). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 287 at **5** — her words reaching the big screen is the headline of the conversation so far; 304 at 4 (submitting to the film contest); 283/305/311 at 3; 300/301 at 1 (musing about starting a cork board is not a stated plan)
