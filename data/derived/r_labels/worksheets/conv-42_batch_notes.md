@@ -89,3 +89,12 @@ rubric reread: yes — 2026-12-27T23:32:43Z
 - A columns from the worksheet print (362 798/0.2642, 364 792/0.2623, 365 789/0.2613, 370 258/0.0854, 371 257/0.0851, 372 512/0.1695, 373 255/0.0844, 379 498/0.1649, 380 496/0.1642, 388 480/0.1589, 393 470/0.1556, 398 460/0.1523). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 362/379/398 at **4** (writers-group feedback on the book; the tournament letdown; the laptop crash); 388 the only 3; recipe tinkering and reading preferences held at 2
+
+## conv-42_b11 — msg_index 400–439 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:32:56Z
+
+- Rows written: 40. Level distribution: L1 20, L2 16, L3 1, L4 3, L5 0
+- A columns from the worksheet print (400 228/0.0755, 401 908/0.3007, 403 450/0.1490, 406 222/0.0735, 407 442/0.1464, 408 660/0.2185, 410 218/0.0722, 414 642/0.2126, 418 420/0.1391, 419 836/0.2768, 425 609/0.2017, 426 404/0.1338, 436 384/0.1272). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 401 at **4** (teaching vegan ice cream on his own cooking show — public recognition, one notch below her screen credit); 419/426 at 4; 400 at 3 (buying the backup drive is a concrete consequence); recipe listings kept at 2
