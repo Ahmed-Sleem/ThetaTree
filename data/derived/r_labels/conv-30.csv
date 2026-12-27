@@ -39,3 +39,43 @@ conv-30,36,Gina,2,D2:9,0,0.0000,2,0.25,agreement plus detail,,conv-30_b01,R1
 conv-30,37,Jon,2,D2:10,0,0.0000,3,0.50,mix of excited determined,,conv-30_b01,R1
 conv-30,38,Gina,2,D2:11,0,0.0000,1,0.00,encouragement platitude,,conv-30_b01,R1
 conv-30,39,Jon,2,D2:12,0,0.0000,1,0.00,thanks plus platitude,,conv-30_b01,R1
+conv-30,40,Gina,2,D2:13,0,0.0000,1,0.00,thanks only,,conv-30_b02,R1
+conv-30,41,Jon,2,D2:14,0,0.0000,1,0.00,platitude only,,conv-30_b02,R1
+conv-30,42,Gina,2,D2:15,0,0.0000,1,0.00,platitude and goals talk,,conv-30_b02,R1
+conv-30,43,Jon,2,D2:16,0,0.0000,1,0.00,platitude only,,conv-30_b02,R1
+conv-30,44,Jon,3,D3:1,0,0.0000,3,0.50,still searching studio determined,,conv-30_b02,R1
+conv-30,45,Gina,3,D3:2,646,0.4401,3,0.50,wholesaler said yes expand store,,conv-30_b02,R1
+conv-30,46,Jon,3,D3:3,322,0.2193,1,0.00,praise only,,conv-30_b02,R1
+conv-30,47,Gina,3,D3:4,642,0.4373,3,0.50,describes store space she designed,,conv-30_b02,R1
+conv-30,48,Jon,3,D3:5,0,0.0000,1,0.00,reaction plus question,,conv-30_b02,R1
+conv-30,49,Gina,3,D3:6,1276,0.8692,3,0.50,furniture and chandelier choices,,conv-30_b02,R1
+conv-30,50,Jon,3,D3:7,0,0.0000,1,0.00,reaction only,,conv-30_b02,R1
+conv-30,51,Gina,3,D3:8,951,0.6478,3,0.50,customer experience is her aim,,conv-30_b02,R1
+conv-30,52,Jon,3,D3:9,316,0.2153,1,0.00,praise plus platitude,,conv-30_b02,R1
+conv-30,53,Gina,3,D3:10,0,0.0000,3,0.50,commitment to hard work resolved,,conv-30_b02,R1
+conv-30,54,Jon,3,D3:11,0,0.0000,1,0.00,encouragement only,,conv-30_b02,R1
+conv-30,55,Gina,3,D3:12,0,0.0000,1,0.00,thanks plus encouragement,,conv-30_b02,R1
+conv-30,56,Jon,3,D3:13,0,0.0000,1,0.00,platitude plus resolve,,conv-30_b02,R1
+conv-30,57,Gina,3,D3:14,0,0.0000,1,0.00,platitude only,,conv-30_b02,R1
+conv-30,58,Jon,4,D4:1,0,0.0000,1,0.00,greeting plus teaser,,conv-30_b02,R1
+conv-30,59,Gina,4,D4:2,618,0.4210,1,0.00,status plus question,,conv-30_b02,R1
+conv-30,60,Jon,4,D4:3,0,0.0000,3,0.50,working hard on business,,conv-30_b02,R1
+conv-30,61,Gina,4,D4:4,0,0.0000,1,0.00,praise only,,conv-30_b02,R1
+conv-30,62,Jon,4,D4:5,0,0.0000,2,0.25,motivational self statement,,conv-30_b02,R1
+conv-30,63,Gina,4,D4:6,0,0.0000,1,0.00,encouragement platitude,,conv-30_b02,R1
+conv-30,64,Jon,4,D4:7,0,0.0000,1,0.00,thanks plus platitude,,conv-30_b02,R1
+conv-30,65,Gina,4,D4:8,0,0.0000,1,0.00,support plus question,,conv-30_b02,R1
+conv-30,66,Jon,4,D4:9,0,0.0000,3,0.50,studio search tricky determined,,conv-30_b02,R1
+conv-30,67,Gina,4,D4:10,0,0.0000,1,0.00,encouragement only,,conv-30_b02,R1
+conv-30,68,Jon,4,D4:11,0,0.0000,3,0.50,business routines show passion,,conv-30_b02,R1
+conv-30,69,Gina,4,D4:12,0,0.0000,1,0.00,praise plus question,,conv-30_b02,R1
+conv-30,70,Jon,4,D4:13,0,0.0000,3,0.50,dance comp next month,,conv-30_b02,R1
+conv-30,71,Gina,4,D4:14,0,0.0000,1,0.00,praise and good luck,,conv-30_b02,R1
+conv-30,72,Jon,4,D4:15,0,0.0000,1,0.00,thanks only,,conv-30_b02,R1
+conv-30,73,Gina,4,D4:16,0,0.0000,1,0.00,praise only,,conv-30_b02,R1
+conv-30,74,Jon,4,D4:17,0,0.0000,1,0.00,platitude only,,conv-30_b02,R1
+conv-30,75,Gina,4,D4:18,0,0.0000,1,0.00,encouragement only,,conv-30_b02,R1
+conv-30,76,Jon,4,D4:19,0,0.0000,1,0.00,thanks plus platitude,,conv-30_b02,R1
+conv-30,77,Gina,5,D5:1,0,0.0000,2,0.25,greeting plus new stock detail,,conv-30_b02,R1
+conv-30,78,Jon,5,D5:2,0,0.0000,3,0.50,festival performance went well,,conv-30_b02,R1
+conv-30,79,Gina,5,D5:3,0,0.0000,1,0.00,praise plus question,,conv-30_b02,R1
