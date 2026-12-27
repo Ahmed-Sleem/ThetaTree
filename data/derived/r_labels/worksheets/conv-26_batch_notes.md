@@ -126,3 +126,13 @@ rubric reread: yes — 2026-12-27T16:08:57Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 360) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: rows 354 and 356 = 5 (adoption decision restated as the message's own content); 324/326 at 3 (specific guitar facts, not a life-shaping fact); 346/348 at 4 (identity and durable relationship changes)
+
+## conv-26_b10 — msg_index 360–399 (40 rows)
+
+rubric reread: yes — 2026-12-27T16:09:14Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 400 rows.
+- Level distribution: L1 13, L2 10, L3 15, L4 2, L5 0
+- UNSURE count: 0
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 400) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: row 360 at 3 (substantive practical advice, no personal fact); row 384 at 4 ("family means the world", explicit durable pattern) while 398 stays 3 (activity preference); row 376 at 4 (identity meaning of her drawing)
