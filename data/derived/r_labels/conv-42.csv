@@ -1,0 +1,41 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-42,0,Nate,1,D1:1,0,0.0000,1,0.00,greeting only,,conv-42_b01,R1
+conv-42,1,Joanna,1,D1:2,0,0.0000,2,0.25,vague project mention,,conv-42_b01,R1
+conv-42,2,Nate,1,D1:3,1878,0.6219,4,0.75,won first video game tournament,,conv-42_b01,R1
+conv-42,3,Joanna,1,D1:4,0,0.0000,1,0.00,congrats plus question,,conv-42_b01,R1
+conv-42,4,Nate,1,D1:5,0,0.0000,2,0.25,game genre detail,,conv-42_b01,R1
+conv-42,5,Joanna,1,D1:6,0,0.0000,1,0.00,praise plus question,,conv-42_b01,R1
+conv-42,6,Nate,1,D1:7,1244,0.4119,3,0.50,names the game and team,,conv-42_b01,R1
+conv-42,7,Joanna,1,D1:8,0,0.0000,1,0.00,reaction only,,conv-42_b01,R1
+conv-42,8,Nate,1,D1:9,0,0.0000,1,0.00,reaction plus question,,conv-42_b01,R1
+conv-42,9,Joanna,1,D1:10,1238,0.4099,4,0.75,writing reading movies nature,,conv-42_b01,R1
+conv-42,10,Nate,1,D1:11,618,0.2046,3,0.50,gaming and movies as hobbies,,conv-42_b01,R1
+conv-42,11,Joanna,1,D1:12,617,0.2043,1,0.00,pleasantry plus question,,conv-42_b01,R1
+conv-42,12,Nate,1,D1:13,1232,0.4079,2,0.25,loves action and sci-fi,,conv-42_b01,R1
+conv-42,13,Joanna,1,D1:14,0,0.0000,2,0.25,prefers dramas and romcoms,,conv-42_b01,R1
+conv-42,14,Nate,1,D1:15,0,0.0000,1,0.00,reaction plus question,,conv-42_b01,R1
+conv-42,15,Joanna,1,D1:16,613,0.2030,1,0.00,recommendation only,,conv-42_b01,R1
+conv-42,16,Nate,1,D1:17,0,0.0000,1,0.00,reaction only,,conv-42_b01,R1
+conv-42,17,Joanna,1,D1:18,1222,0.4046,3,0.50,watched it 3 years ago owns copy,,conv-42_b01,R1
+conv-42,18,Nate,1,D1:19,0,0.0000,1,0.00,question only,,conv-42_b01,R1
+conv-42,19,Joanna,1,D1:20,609,0.2017,2,0.25,one of her favorite movies,,conv-42_b01,R1
+conv-42,20,Nate,1,D1:21,0,0.0000,1,0.00,thanks only,,conv-42_b01,R1
+conv-42,21,Joanna,1,D1:22,0,0.0000,1,0.00,pleasantry only,,conv-42_b01,R1
+conv-42,22,Joanna,2,D2:1,0,0.0000,1,0.00,tease only,,conv-42_b01,R1
+conv-42,23,Nate,2,D2:2,0,0.0000,1,0.00,greeting plus question,,conv-42_b01,R1
+conv-42,24,Joanna,2,D2:3,3020,1.0000,5,1.00,finished first screenplay last Friday,,conv-42_b01,R1
+conv-42,25,Nate,2,D2:4,0,0.0000,1,0.00,reaction plus question,,conv-42_b01,R1
+conv-42,26,Joanna,2,D2:5,1204,0.3987,2,0.25,drama and romance mix,,conv-42_b01,R1
+conv-42,27,Nate,2,D2:6,0,0.0000,1,0.00,reaction plus question,,conv-42_b01,R1
+conv-42,28,Joanna,2,D2:7,3000,0.9934,4,0.75,feelings plus film festival plan,,conv-42_b01,R1
+conv-42,29,Nate,2,D2:8,0,0.0000,1,0.00,congrats only,,conv-42_b01,R1
+conv-42,30,Joanna,2,D2:9,0,0.0000,1,0.00,thanks only,,conv-42_b01,R1
+conv-42,31,Nate,2,D2:10,0,0.0000,2,0.25,pets keep him calm,,conv-42_b01,R1
+conv-42,32,Joanna,2,D2:11,0,0.0000,1,0.00,question only,,conv-42_b01,R1
+conv-42,33,Nate,2,D2:12,2380,0.7881,3,0.50,had pets 3 years brings joy,,conv-42_b01,R1
+conv-42,34,Joanna,2,D2:13,0,0.0000,1,0.00,reaction only,,conv-42_b01,R1
+conv-42,35,Nate,2,D2:14,593,0.1964,3,0.50,turtles with big personalities,,conv-42_b01,R1
+conv-42,36,Joanna,2,D2:15,0,0.0000,3,0.50,allergic so no pets yet,,conv-42_b01,R1
+conv-42,37,Nate,2,D2:16,0,0.0000,3,0.50,new friends outside his circle,,conv-42_b01,R1
+conv-42,38,Joanna,2,D2:17,0,0.0000,1,0.00,reaction plus question,,conv-42_b01,R1
+conv-42,39,Nate,2,D2:18,0,0.0000,2,0.25,prefers the chill people,,conv-42_b01,R1
