@@ -109,3 +109,12 @@ rubric reread: yes — 2026-12-27T23:48:33Z
 - A columns from the worksheet print (446 242/0.0462, 454 468/0.0893, 471 217/0.0414, 473 215/0.0410, 474 428/0.0817, 475 213/0.0407, 476 212/0.0405, 477 211/0.0403). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 479 at **4** (his Unity strategy game finally finished — a multi-month milestone); 440/442/445/446/448/449/450/454/461/465/468 at 2; 471–477 left at 1 as pure meetup logistics (all cited)
+
+## conv-47_b13 — msg_index 480–519 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:48:49Z
+
+- Rows written: 40. Level distribution: L1 29, L2 7, L3 3, L4 1, L5 0
+- A columns from the worksheet print (485 203/0.0388, 488 400/0.0764, 490 198/0.0378, 498 190/0.0363, 500 376/0.0718, 502 372/0.0710, 503 370/0.0706, 505 183/0.0349, 507 362/0.0691, 510 1068/0.2039, 512 704/0.1344, 519 169/0.0323). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 498 at **4** (asking Samantha to be his girlfriend at the theater, and she agreed); 488/499/510 at 3 — note 499 is uncited but still L3, since teaching his parents to code is a concrete new fact; 503 left at 1 though cited
