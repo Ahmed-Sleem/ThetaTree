@@ -17,3 +17,12 @@ rubric reread: yes — 2026-12-27T23:38:22Z
 - A columns from the worksheet print (41 1266/0.2941, 50 1248/0.2900, 56 618/0.1436, 60 614/0.1427, 66 608/0.1413, 67 1214/0.2821, 75 1797/0.4175). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 50/67/75 at 3 (the cafe outing, the treats and pastry-party idea, the dog tattoos); 66 left at 1 as a pastry list despite being cited
+
+## conv-44_b03 — msg_index 80–119 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:38:35Z
+
+- Rows written: 40. Level distribution: L1 26, L2 9, L3 5, L4 0, L5 0
+- A columns from the worksheet print (81 593/0.1378, 82 592/0.1375, 101 1146/0.2663, 103 571/0.1327, 105 1138/0.2644, 113 1683/0.3910, 115 1118/0.2598, 117 1671/0.3882, 118 556/0.1292). Reconciliation clean after a correction: five rows (111/113/115/117/118) were written shifted one row, so D5:3/D5:5/D5:7/D5:8 values sat on the wrong rows; the checker flagged the whole chain and all five rows were realigned.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 81/82/111/113/118 at 3 (hummingbird hike, the new open space, the shelter search, breed-fit reasoning, the national-park road trip)
