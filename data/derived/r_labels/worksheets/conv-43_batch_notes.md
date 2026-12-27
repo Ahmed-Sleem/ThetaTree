@@ -98,3 +98,12 @@ rubric reread: yes — 2026-12-27T23:36:32Z
 - A columns from the worksheet print (400 279/0.0872, 401 278/0.0869, 404 275/0.0859, 412 534/0.1669, 415 792/0.2475, 418 522/0.1631, 419 520/0.1625, 425 254/0.0794, 429 1000/0.3125, 434 1225/0.3828). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 415/433 at **4** (the ankle injury and rehab; the exam setback turned into growth); 412/419/434 at 3; reading-preference talk at 2
+
+## conv-43_b12 — msg_index 440–479 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:36:44Z
+
+- Rows written: 40. Level distribution: L1 32, L2 4, L3 4, L4 0, L5 0
+- A columns from the worksheet print (442 237/0.0741, 453 452/0.1412, 460 219/0.0684, 472 207/0.0647, 479 200/0.0625). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 460/472/476/479 at 3 (the hometown forest, the Rockies trip, the travel club, just under a year as a pro); 476 held at 3 rather than conv-42's writers-group 4 — the travel club is not tied to his core pursuit; long platitude stretches at 1

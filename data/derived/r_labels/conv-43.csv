@@ -439,3 +439,43 @@ conv-43,436,John,20,D20:4,0,0.0000,2,0.25,yoga improved strength and focus,,conv
 conv-43,437,Tim,20,D20:5,0,0.0000,1,0.00,comment plus question,,conv-43_b11,R1
 conv-43,438,John,20,D20:6,0,0.0000,2,0.25,Warrior II favorite pose,,conv-43_b11,R1
 conv-43,439,Tim,20,D20:7,0,0.0000,1,0.00,praise plus request,,conv-43_b11,R1
+conv-43,440,John,20,D20:8,0,0.0000,2,0.25,photo of yoga pose,,conv-43_b12,R1
+conv-43,441,Tim,20,D20:9,0,0.0000,1,0.00,comment plus question,,conv-43_b12,R1
+conv-43,442,John,20,D20:10,237,0.0741,1,0.00,hold time answer,,conv-43_b12,R1
+conv-43,443,Tim,20,D20:11,0,0.0000,1,0.00,intent only,,conv-43_b12,R1
+conv-43,444,John,20,D20:12,0,0.0000,1,0.00,offer only,,conv-43_b12,R1
+conv-43,445,Tim,20,D20:13,0,0.0000,1,0.00,thanks only,,conv-43_b12,R1
+conv-43,446,John,20,D20:14,0,0.0000,1,0.00,support only,,conv-43_b12,R1
+conv-43,447,Tim,20,D20:15,0,0.0000,1,0.00,thanks only,,conv-43_b12,R1
+conv-43,448,John,20,D20:16,0,0.0000,1,0.00,thanks only,,conv-43_b12,R1
+conv-43,449,Tim,20,D20:17,0,0.0000,1,0.00,bookshelf remark,,conv-43_b12,R1
+conv-43,450,John,20,D20:18,0,0.0000,1,0.00,question only,,conv-43_b12,R1
+conv-43,451,Tim,20,D20:19,0,0.0000,2,0.25,shares reorganized bookshelf,,conv-43_b12,R1
+conv-43,452,John,20,D20:20,0,0.0000,1,0.00,comment only,,conv-43_b12,R1
+conv-43,453,Tim,20,D20:21,452,0.1412,1,0.00,recommendation question,,conv-43_b12,R1
+conv-43,454,John,20,D20:22,0,0.0000,1,0.00,agreement only,,conv-43_b12,R1
+conv-43,455,Tim,20,D20:23,0,0.0000,1,0.00,comment only,,conv-43_b12,R1
+conv-43,456,John,20,D20:24,0,0.0000,1,0.00,comment only,,conv-43_b12,R1
+conv-43,457,Tim,20,D20:25,0,0.0000,1,0.00,comment only,,conv-43_b12,R1
+conv-43,458,John,20,D20:26,0,0.0000,1,0.00,comment only,,conv-43_b12,R1
+conv-43,459,Tim,20,D20:27,0,0.0000,1,0.00,reaction plus question,,conv-43_b12,R1
+conv-43,460,John,20,D20:28,219,0.0684,3,0.50,forest photo near hometown,,conv-43_b12,R1
+conv-43,461,Tim,20,D20:29,0,0.0000,1,0.00,comment only,,conv-43_b12,R1
+conv-43,462,John,20,D20:30,0,0.0000,1,0.00,platitude only,,conv-43_b12,R1
+conv-43,463,Tim,20,D20:31,0,0.0000,1,0.00,comment only,,conv-43_b12,R1
+conv-43,464,John,20,D20:32,0,0.0000,1,0.00,platitude only,,conv-43_b12,R1
+conv-43,465,Tim,20,D20:33,0,0.0000,1,0.00,mention only,,conv-43_b12,R1
+conv-43,466,John,20,D20:34,0,0.0000,2,0.25,camping and disconnecting,,conv-43_b12,R1
+conv-43,467,Tim,20,D20:35,0,0.0000,1,0.00,question only,,conv-43_b12,R1
+conv-43,468,John,20,D20:36,0,0.0000,2,0.25,camped in the mountains,,conv-43_b12,R1
+conv-43,469,Tim,20,D20:37,0,0.0000,1,0.00,comment plus question,,conv-43_b12,R1
+conv-43,470,John,20,D20:38,0,0.0000,1,0.00,feeling only,,conv-43_b12,R1
+conv-43,471,Tim,20,D20:39,0,0.0000,1,0.00,comment only,,conv-43_b12,R1
+conv-43,472,John,20,D20:40,207,0.0647,3,0.50,Rocky Mountains trip last year,,conv-43_b12,R1
+conv-43,473,Tim,20,D20:41,0,0.0000,1,0.00,comment only,,conv-43_b12,R1
+conv-43,474,John,20,D20:42,0,0.0000,1,0.00,platitude only,,conv-43_b12,R1
+conv-43,475,Tim,20,D20:43,0,0.0000,1,0.00,comment plus farewell,,conv-43_b12,R1
+conv-43,476,Tim,21,D21:1,0,0.0000,3,0.50,joined a travel club,,conv-43_b12,R1
+conv-43,477,John,21,D21:2,0,0.0000,1,0.00,comment only,,conv-43_b12,R1
+conv-43,478,Tim,21,D21:3,0,0.0000,1,0.00,question only,,conv-43_b12,R1
+conv-43,479,John,21,D21:4,200,0.0625,3,0.50,pro for just under a year,,conv-43_b12,R1
