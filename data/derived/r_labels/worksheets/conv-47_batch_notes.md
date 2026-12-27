@@ -91,3 +91,12 @@ rubric reread: yes — 2026-12-27T23:48:10Z
 - A columns from the worksheet print (360 984/0.1879, 364 648/0.1237, 376 312/0.0596, 379 309/0.0590, 385 909/0.1735, 387 301/0.0575, 391 594/0.1134). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 378/379/385 at 3 (the elementary-school skateboarding story, James remembering it, the Nuuk side trip); 360/364/368/373/387/391/395 at 2; 376 left at 1 though cited
+
+## conv-47_b11 — msg_index 400–439 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:48:22Z
+
+- Rows written: 40. Level distribution: L1 29, L2 5, L3 4, L4 2, L5 0
+- A columns from the worksheet print (401 574/0.1096, 403 570/0.1088, 407 281/0.0536, 409 558/0.1065, 416 544/0.1039, 423 265/0.0506, 427 1044/0.1993, 432 512/0.0977, 434 1016/0.1940). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 401 at **4** (quitting his IT job of three years); 434 at **4** (meeting Samantha at the beach outing and planning to call); 407/409/432/438 at 3; 403/414/416/423/427 at 2
