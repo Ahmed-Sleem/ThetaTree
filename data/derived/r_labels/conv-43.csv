@@ -199,3 +199,43 @@ conv-43,196,John,9,D9:12,0,0.0000,1,0.00,offer only,,conv-43_b05,R1
 conv-43,197,Tim,9,D9:13,0,0.0000,1,0.00,thanks only,,conv-43_b05,R1
 conv-43,198,John,9,D9:14,0,0.0000,1,0.00,offer only,,conv-43_b05,R1
 conv-43,199,Tim,9,D9:15,0,0.0000,1,0.00,thanks and farewell,,conv-43_b05,R1
+conv-43,200,Tim,10,D10:1,0,0.0000,3,0.50,rejected for summer job,,conv-43_b06,R1
+conv-43,201,John,10,D10:2,0,0.0000,2,0.25,trouble with NYC subway,,conv-43_b06,R1
+conv-43,202,Tim,10,D10:3,0,0.0000,3,0.50,gave class presentation despite nerves,,conv-43_b06,R1
+conv-43,203,John,10,D10:4,952,0.2975,2,0.25,trying cooking recipes made soup,,conv-43_b06,R1
+conv-43,204,Tim,10,D10:5,0,0.0000,1,0.00,question only,,conv-43_b06,R1
+conv-43,205,John,10,D10:6,0,0.0000,1,0.00,answer only,,conv-43_b06,R1
+conv-43,206,Tim,10,D10:7,0,0.0000,1,0.00,question only,,conv-43_b06,R1
+conv-43,207,John,10,D10:8,1416,0.4425,1,0.00,spice answer only,,conv-43_b06,R1
+conv-43,208,Tim,10,D10:9,942,0.2944,3,0.50,planning Universal Studios trip,,conv-43_b06,R1
+conv-43,209,John,10,D10:10,0,0.0000,1,0.00,comment only,,conv-43_b06,R1
+conv-43,210,Tim,10,D10:11,938,0.2931,3,0.50,first trip for Harry Potter stuff,,conv-43_b06,R1
+conv-43,211,John,10,D10:12,0,0.0000,1,0.00,well wishes only,,conv-43_b06,R1
+conv-43,212,Tim,10,D10:13,0,0.0000,1,0.00,thanks only,,conv-43_b06,R1
+conv-43,213,John,10,D10:14,0,0.0000,1,0.00,well wishes only,,conv-43_b06,R1
+conv-43,214,Tim,10,D10:15,0,0.0000,1,0.00,thanks only,,conv-43_b06,R1
+conv-43,215,John,10,D10:16,0,0.0000,1,0.00,farewell only,,conv-43_b06,R1
+conv-43,216,Tim,10,D10:17,0,0.0000,1,0.00,farewell only,,conv-43_b06,R1
+conv-43,217,John,11,D11:1,0,0.0000,1,0.00,greeting only,,conv-43_b06,R1
+conv-43,218,Tim,11,D11:2,0,0.0000,1,0.00,busy comment only,,conv-43_b06,R1
+conv-43,219,John,11,D11:3,0,0.0000,3,0.50,dinner with new teammates,,conv-43_b06,R1
+conv-43,220,Tim,11,D11:4,0,0.0000,1,0.00,comment plus question,,conv-43_b06,R1
+conv-43,221,John,11,D11:5,0,0.0000,2,0.25,connected over basketball,,conv-43_b06,R1
+conv-43,222,Tim,11,D11:6,0,0.0000,1,0.00,comment plus question,,conv-43_b06,R1
+conv-43,223,John,11,D11:7,1368,0.4275,3,0.50,team trip next month,,conv-43_b06,R1
+conv-43,224,Tim,11,D11:8,0,0.0000,1,0.00,comment plus question,,conv-43_b06,R1
+conv-43,225,John,11,D11:9,0,0.0000,1,0.00,destination undecided,,conv-43_b06,R1
+conv-43,226,Tim,11,D11:10,453,0.1416,2,0.25,suggests Edinburgh for the vibe,,conv-43_b06,R1
+conv-43,227,John,11,D11:11,0,0.0000,1,0.00,reaction only,,conv-43_b06,R1
+conv-43,228,Tim,11,D11:12,0,0.0000,1,0.00,offer only,,conv-43_b06,R1
+conv-43,229,John,11,D11:13,0,0.0000,2,0.25,grateful for basketball career,,conv-43_b06,R1
+conv-43,230,Tim,11,D11:14,0,0.0000,1,0.00,question only,,conv-43_b06,R1
+conv-43,231,John,11,D11:15,0,0.0000,2,0.25,loves pro ball and purpose,,conv-43_b06,R1
+conv-43,232,Tim,11,D11:16,0,0.0000,1,0.00,comment plus question,,conv-43_b06,R1
+conv-43,233,John,11,D11:17,892,0.2787,4,0.75,shooting goals and building brand,,conv-43_b06,R1
+conv-43,234,Tim,11,D11:18,0,0.0000,1,0.00,comment plus question,,conv-43_b06,R1
+conv-43,235,John,11,D11:19,1332,0.4163,4,0.75,wants foundation and legacy,,conv-43_b06,R1
+conv-43,236,Tim,11,D11:20,0,0.0000,1,0.00,praise plus question,,conv-43_b06,R1
+conv-43,237,John,11,D11:21,0,0.0000,1,0.00,question only,,conv-43_b06,R1
+conv-43,238,Tim,11,D11:22,441,0.1378,1,0.00,advice only,,conv-43_b06,R1
+conv-43,239,John,11,D11:23,0,0.0000,1,0.00,question only,,conv-43_b06,R1

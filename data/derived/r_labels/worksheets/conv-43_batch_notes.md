@@ -44,3 +44,12 @@ rubric reread: yes — 2026-12-27T23:35:15Z
 - A columns from the worksheet print (161 1036/0.3237, 163 2580/0.8063, 165 514/0.1606, 169 1020/0.3187, 171 1016/0.3175, 188 1473/0.4603, 190 978/0.3056, 192 974/0.3044, 194 485/0.1516). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 163/185/186/188/190 at 3 (the Harry Potter family memory, exam stress, the hometown visit, four years of high-school teammates, the NYC trip); the holiday-movie litany held at 2
+
+## conv-43_b06 — msg_index 200–239 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:35:27Z
+
+- Rows written: 40. Level distribution: L1 26, L2 6, L3 6, L4 2, L5 0
+- A columns from the worksheet print (203 952/0.2975, 207 1416/0.4425, 208 942/0.2944, 210 938/0.2931, 223 1368/0.4275, 226 453/0.1416, 233 892/0.2787, 235 1332/0.4163, 238 441/0.1378). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 233/235 at **4** (dual on/off-court goals; foundation and legacy plan); 200/202/208/210/219/223 at 3; 207 and 238 are one-line answers/advice and stay at 1
