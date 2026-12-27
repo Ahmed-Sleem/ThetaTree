@@ -17,3 +17,12 @@ rubric reread: yes — 2026-12-27T23:34:36Z
 - A columns from the worksheet print (40 1278/0.3994, 41 638/0.1994, 43 1272/0.3975, 51 2512/0.7850, 53 1878/0.5869, 57 3110/0.9719, 63 616/0.1925, 65 1842/0.5756, 67 1224/0.3825, 68 611/0.1909, 74 605/0.1891, 76 603/0.1884, 78 1803/0.5634). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 51/74 at **4** (the Nike signing; the magazine column); 40/41/43/47/57/63/65/76 at 3; platitude exchanges (69–72) all 1
+
+## conv-43_b03 — msg_index 80–119 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:34:48Z
+
+- Rows written: 40. Level distribution: L1 22, L2 11, L3 7, L4 0, L5 0
+- A columns from the worksheet print (80 1797/0.5616, 81 2392/0.7475, 83 596/0.1862, 89 1180/0.3688, 90 1767/0.5522, 94 585/0.1828, 103 576/0.1800, 109 1140/0.3563, 111 2272/0.7100, 114 565/0.1766, 116 563/0.1759). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 81/89/90/109/111/114/119 at 3; book recommendations and team-bond reflections at 2; no 4s in this stretch — the sessions are travel and reading small talk
