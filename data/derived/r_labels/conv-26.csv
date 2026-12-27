@@ -1,0 +1,41 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-26,0,Caroline,1,D1:1,0,0.0000,1,0.00,greeting and empty question,,conv-26_b01,R1
+conv-26,1,Melanie,1,D1:2,0,0.0000,1,0.00,greeting and passing status,,conv-26_b01,R1
+conv-26,2,Caroline,1,D1:3,832,0.2905,3,0.50,went to support group event,,conv-26_b01,R1
+conv-26,3,Melanie,1,D1:4,0,0.0000,1,0.00,reaction plus empty question,,conv-26_b01,R1
+conv-26,4,Caroline,1,D1:5,414,0.1446,2,0.25,reaction to event personal feeling,,conv-26_b01,R1
+conv-26,5,Melanie,1,D1:6,0,0.0000,1,0.00,reaction plus empty question,,conv-26_b01,R1
+conv-26,6,Caroline,1,D1:7,0,0.0000,4,0.75,durable effect feeling accepted courage,,conv-26_b01,R1
+conv-26,7,Melanie,1,D1:8,0,0.0000,1,0.00,reaction plus empty question,,conv-26_b01,R1
+conv-26,8,Caroline,1,D1:9,410,0.1432,4,0.75,aim to continue education and careers,,conv-26_b01,R1
+conv-26,9,Melanie,1,D1:10,0,0.0000,2,0.25,question only about job ideas,,conv-26_b01,R1
+conv-26,10,Caroline,1,D1:11,816,0.2849,4,0.75,career interest counselling mental health,,conv-26_b01,R1
+conv-26,11,Melanie,1,D1:12,1221,0.4263,2,0.25,praise plus shares picture,,conv-26_b01,R1
+conv-26,12,Caroline,1,D1:13,0,0.0000,1,0.00,thanks plus question,,conv-26_b01,R1
+conv-26,13,Melanie,1,D1:14,0,0.0000,3,0.50,specific painting fact special to her,,conv-26_b01,R1
+conv-26,14,Caroline,1,D1:15,0,0.0000,2,0.25,personal view painting as outlet,,conv-26_b01,R1
+conv-26,15,Melanie,1,D1:16,0,0.0000,4,0.75,her pattern painting relaxes her,,conv-26_b01,R1
+conv-26,16,Caroline,1,D1:17,0,0.0000,1,0.00,agreement and sign-off,,conv-26_b01,R1
+conv-26,17,Melanie,1,D1:18,802,0.2800,2,0.25,local plan swimming with kids,,conv-26_b01,R1
+conv-26,18,Melanie,2,D2:1,400,0.1397,3,0.50,charity race event with meaning,,conv-26_b01,R1
+conv-26,19,Caroline,2,D2:2,399,0.1393,2,0.25,value statement plus praise,,conv-26_b01,R1
+conv-26,20,Melanie,2,D2:3,796,0.2779,4,0.75,self-care pattern for family,,conv-26_b01,R1
+conv-26,21,Caroline,2,D2:4,0,0.0000,2,0.25,value statement agreement,,conv-26_b01,R1
+conv-26,22,Melanie,2,D2:5,792,0.2765,4,0.75,daily self-care habits and violin,,conv-26_b01,R1
+conv-26,23,Caroline,2,D2:6,0,0.0000,2,0.25,value statement plus praise,,conv-26_b01,R1
+conv-26,24,Melanie,2,D2:7,394,0.1376,2,0.25,local summer camping plans,,conv-26_b01,R1
+conv-26,25,Caroline,2,D2:8,1179,0.4117,5,1.00,adoption dream stated,,conv-26_b01,R1
+conv-26,26,Melanie,2,D2:9,0,0.0000,1,0.00,praise only,,conv-26_b01,R1
+conv-26,27,Caroline,2,D2:10,0,0.0000,5,1.00,goal restated plus agency,,conv-26_b01,R1
+conv-26,28,Melanie,2,D2:11,0,0.0000,1,0.00,reaction plus question,,conv-26_b01,R1
+conv-26,29,Caroline,2,D2:12,1556,0.5433,4,0.75,values behind agency choice,,conv-26_b01,R1
+conv-26,30,Melanie,2,D2:13,0,0.0000,1,0.00,reaction plus question,,conv-26_b01,R1
+conv-26,31,Caroline,2,D2:14,1161,0.4054,4,0.75,single parent determination,,conv-26_b01,R1
+conv-26,32,Melanie,2,D2:15,386,0.1348,1,0.00,praise and good luck,,conv-26_b01,R1
+conv-26,33,Caroline,2,D2:16,0,0.0000,3,0.50,thanks plus commitment,,conv-26_b01,R1
+conv-26,34,Melanie,2,D2:17,0,0.0000,1,0.00,praise only,,conv-26_b01,R1
+conv-26,35,Caroline,3,D3:1,766,0.2675,3,0.50,school talk event with identity,,conv-26_b01,R1
+conv-26,36,Melanie,3,D3:2,0,0.0000,1,0.00,praise only,,conv-26_b01,R1
+conv-26,37,Caroline,3,D3:3,381,0.1330,4,0.75,reflection on identity journey,,conv-26_b01,R1
+conv-26,38,Melanie,3,D3:4,0,0.0000,1,0.00,praise plus general value,,conv-26_b01,R1
+conv-26,39,Caroline,3,D3:5,379,0.1323,3,0.50,personal value and support history,,conv-26_b01,R1
