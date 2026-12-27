@@ -144,3 +144,70 @@ Message counts re-verified on the same run: 419/369/663/629/680/675/689/681/509/
 Referenced by the auditor but **not yet present in the repo**: `research/DATASET_ISSUES.md` and
 `research/calibration/CALIBRATION_R2_ITEMS.md`. The per-conversation drop log above is kept here until
 `DATASET_ISSUES.md` exists.
+
+---
+
+# STOP — scoring authorisation conflicts with the rubric file (2026-12-27)
+
+Triggered by PROMPT §9 "A rule in this prompt seems wrong" and the rubric's own instruction.
+**Nothing has been scored. `CALIBRATION_R2_RESULTS_agent.csv` is unchanged.** conv-26 not started.
+
+## I5 · The instruction says the rubric is APPROVED; the rubric says it is a DRAFT and "no scoring"
+
+The authorisation to score arrived, copied verbatim:
+
+> RUBRIC: research/RUBRIC_R1.md … is APPROVED [version R1, approved by the user on DATE].
+> Copy that file onto your session branch with a file-level checkout. … Use this file as the only rubric.
+
+The file was copied as instructed (commit `3cd95f1`) and it says, in its own words:
+
+```
+STATUS: DRAFT. Not in force until the auditor (user) approves it and marks it APPROVED here.
+Until then, no scoring. When approved, this file is the ONLY rubric text.
+...
+## Boundary rule (PROPOSED — needs approval)
+...
+## Approval record
+- Approved by: ______ (user)   Date: ______   Version: R1
+```
+
+Independent checks, all negative:
+- `research/RUBRIC_R1.md` on `arena/f5d0ac58-thetatree`: status **DRAFT**, approval record **blank**.
+- Last commit on that branch: `3f0da22 Add canonical rubric R1 as DRAFT (single source; platitude boundary proposed; pending approval)`.
+- `DECISIONS.md`: no entry approving the rubric (D8 still points B at `SCORING_INSTRUCTIONS.md`, rubric R1).
+- Grep of every `.md` on that branch for `approved|waiv|draft`: no approval, no R2 waiver anywhere.
+- The literal token `DATE` is unfilled in the authorisation.
+
+**Why this is a hard stop and not a detail.** The one thing the rubric was written to settle — the
+generic-platitude boundary — is marked *PROPOSED*. R2 already showed my reading diverging from the
+auditor's at 9/30. Scoring 5,882 rows on a text that declares itself "not in force" would produce a
+deliverable that has to be thrown away, and the per-batch commits would bake the error into the history.
+Applying a draft is exactly the failure mode the rubric's own header forbids.
+
+## I6 · The calibration instruction contains both options at once
+
+The authorisation contains, unedited:
+
+```
+CALIBRATION: [Option A] Gate R2 was waived by the user on DATE. Record "R2 waived, 21/30 agreement" in REPORT.md.
+[Option B] Before any scoring, write research/calibration/R2_DISCREPANCY_<your_name>.md for the 9 items
+the auditor sends you, commit, push, then continue.
+```
+
+Both are present; no choice is marked; `DATE` is again unfilled. Option B is **not executable** — the
+9-item disagreement list was never sent. Option A requires me to write "R2 waived by the user" into
+`REPORT.md`, i.e. to record an auditor decision I cannot verify, on a gate the auditor publicly recorded
+as **FAILED** (21/30, limit 4). I will not assert a waiver on my own authority.
+
+## What unblocks this (two edits, then I run continuously to the end)
+
+1. **Approve the rubric in the file itself** — set the status line to `STATUS: APPROVED`, fill
+   `Approved by: <name>  Date: <date>  Version: R1`, and say explicitly whether the platitude boundary
+   rule is approved, rejected, or left open. Until the file says it, I treat §4 / §8 as the text on
+   record and will not touch either.
+2. **Pick one calibration line** — either "Option A approved: record R2 waived, 21/30" (I will write it
+   with the exact wording you give me), or send the list of 9 items so I can write
+   `R2_DISCREPANCY_agent.md` first.
+
+After those two, no further stops from me except genuine §9 conditions; I will proceed
+conv-26 → conv-50, worksheet then batches of 40, rubric reread before every batch with timestamp.
