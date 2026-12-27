@@ -125,3 +125,12 @@ rubric reread: yes — 2026-12-27T23:41:00Z
 - A columns from the worksheet print (521 153/0.0355, 526 296/0.0688, 527 294/0.0683, 528 146/0.0339, 535 139/0.0323, 537 548/0.1273, 539 405/0.0941, 543 262/0.0609, 545 129/0.0300, 549 250/0.0581, 554 120/0.0279, 555 595/0.1382, 559 115/0.0267). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 555 at **4** (adopting a second shelter pup, Buddy); 526/527/537/543/554 at 3; 535/545 left at 1 though cited
+
+## conv-44_b15 — msg_index 560–599 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:41:13Z
+
+- Rows written: 40. Level distribution: L1 34, L2 2, L3 4, L4 0, L5 0
+- A columns from the worksheet print (561 339/0.0788, 563 111/0.0258, 566 108/0.0251, 576 294/0.0683, 577 97/0.0225, 578 192/0.0446, 581 93/0.0216, 583 182/0.0423, 589 85/0.0197, 596 78/0.0181). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 576/577/592/596 at 3 (the wine tasting, the one-armed park accident, the behaviorist booking, the routine changes); 578/583 at 2; 561/563/566/581/589 left at 1 though cited. Note 592 is uncited despite opening a session — the session's cited rows are later inside the thread.
