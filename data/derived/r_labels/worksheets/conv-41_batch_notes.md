@@ -130,3 +130,12 @@ rubric reread: yes — 2026-12-27T23:28:50Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (522 140/0.0361, 523 139/0.0359, 526 272/0.0702, 528 134/0.0346, 530 264/0.0681, 533 129/0.0333, 535 127/0.0328, 550 336/0.0867, 554 216/0.0557, 555 107/0.0276, 557 210/0.0542, 558 208/0.0537, 559 103/0.0266). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 530/531/533/535/539/547/550/555 at 4 (the shelter drop-off, joining the fire brigade, the first call-out, the rescue, the military bond, recruiting advocates, her start a year ago, the memorial visit); 520/522/526/529/542/554 at 3 (his studio and class details, her baking plan, the volunteering photo, Cindy's note); 528/537/541/548/552/557/558 at 2
+
+## conv-41_b15 — msg_index 560–599 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:29:03Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 600 rows. Level distribution: L1 27, L2 2, L3 4, L4 6, L5 1
+- A columns from the worksheet print (563 198/0.0511, 567 95/0.0245, 570 184/0.0475, 573 178/0.0459, 582 240/0.0619, 583 79/0.0204, 585 385/0.0993, 591 213/0.0550). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 563 at **5** (losing his job is the headline of the session, scored like the promotion in b10); 567/570/573/582/583/585 at 4 (the tech job lead, her community work yesterday, the community-centre renovation last year, the shelter medal, the fundraiser, the 5K run); 565/587/589/591 at 3; 572/575 at 2
