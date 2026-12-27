@@ -28,3 +28,12 @@ rubric reread: yes — 2026-12-27T23:22:46Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 120) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: rows 80/86/105/107 at 4 (durable life facts — running his studio, leaving his banking job, the store opening, her stated passions); 110 at 3 (restated job loss plus resolve, no new fact); 101 at 2 (vague disclosure with no content)
+
+## conv-30_b04 — msg_index 120–159 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:23:06Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 160 rows. Level distribution: L1 24, L2 4, L3 7, L4 5, L5 0
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 160) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: 136 at 4 (closed his bank account for the business — specific life event); 141 at 4 (stress relief and creativity plus her own photo); 147/148 at 4 (concrete near-term plans — influencers and ads; workshops and a competition); 150 at 3 (event invitation); 123/124 at 2–3 (generic advice vs. an stated ongoing practice)
