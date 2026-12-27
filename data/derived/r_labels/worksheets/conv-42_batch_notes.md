@@ -116,3 +116,12 @@ rubric reread: yes — 2026-12-27T23:33:20Z
 - A columns from the worksheet print (482 292/0.0967, 483 290/0.0960, 484 288/0.0954, 485 143/0.0474, 490 138/0.0457, 491 274/0.0907, 495 133/0.0440, 497 262/0.0868, 499 258/0.0854, 504 124/0.0411, 508 360/0.1192, 510 118/0.0391, 512 116/0.0384). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 491/519 at **5** (a contributed script on the big screen for the third time; producer meetings booked); 482 at 4 (the production-company rejection); 483/485/490/510/512 at 1 despite citations — all question or comment forms
+
+## conv-42_b14 — msg_index 520–559 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:33:31Z
+
+- Rows written: 40. Level distribution: L1 21, L2 12, L3 5, L4 2, L5 0
+- A columns from the worksheet print (521 107/0.0354, 523 210/0.0695, 525 103/0.0341, 527 101/0.0334, 530 98/0.0325, 536 92/0.0305, 537 91/0.0301, 543 425/0.1407, 557 71/0.0235). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 521/543 at **4** (the producer meetings landing well; the Valorant final win); 544/548/554 at 3; 536 kept at 1 as a bare answer even though cited twice
