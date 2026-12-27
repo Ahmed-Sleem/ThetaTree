@@ -439,3 +439,43 @@ conv-41,436,John,21,D21:8,0,0.0000,1,0.00,wish only,,conv-41_b11,R1
 conv-41,437,Maria,21,D21:9,0,0.0000,1,0.00,platitude only,,conv-41_b11,R1
 conv-41,438,John,21,D21:10,0,0.0000,1,0.00,platitude plus offer,,conv-41_b11,R1
 conv-41,439,Maria,21,D21:11,0,0.0000,1,0.00,question only,,conv-41_b11,R1
+conv-41,440,John,21,D21:12,0,0.0000,1,0.00,offer only,,conv-41_b12,R1
+conv-41,441,Maria,21,D21:13,0,0.0000,1,0.00,thanks only,,conv-41_b12,R1
+conv-41,442,John,21,D21:14,0,0.0000,1,0.00,promise only,,conv-41_b12,R1
+conv-41,443,Maria,21,D21:15,0,0.0000,1,0.00,appreciation only,,conv-41_b12,R1
+conv-41,444,John,21,D21:16,0,0.0000,1,0.00,thanks only,,conv-41_b12,R1
+conv-41,445,Maria,21,D21:17,0,0.0000,1,0.00,platitude only,,conv-41_b12,R1
+conv-41,446,John,21,D21:18,0,0.0000,1,0.00,reaction plus question,,conv-41_b12,R1
+conv-41,447,Maria,21,D21:19,430,0.1109,4,0.75,Laura wrote a thank you letter,,conv-41_b12,R1
+conv-41,448,John,21,D21:20,0,0.0000,1,0.00,reaction only,,conv-41_b12,R1
+conv-41,449,Maria,21,D21:21,0,0.0000,2,0.25,why she loves volunteering,,conv-41_b12,R1
+conv-41,450,John,21,D21:22,636,0.1641,4,0.75,veterans rights march event,,conv-41_b12,R1
+conv-41,451,Maria,21,D21:23,0,0.0000,1,0.00,question only,,conv-41_b12,R1
+conv-41,452,John,21,D21:24,210,0.0542,3,0.50,long standing respect for military,,conv-41_b12,R1
+conv-41,453,Maria,21,D21:25,0,0.0000,1,0.00,praise only,,conv-41_b12,R1
+conv-41,454,John,21,D21:26,0,0.0000,2,0.25,his view on shared values,,conv-41_b12,R1
+conv-41,455,Maria,21,D21:27,0,0.0000,1,0.00,platitude only,,conv-41_b12,R1
+conv-41,456,John,21,D21:28,0,0.0000,1,0.00,platitude only,,conv-41_b12,R1
+conv-41,457,Maria,21,D21:29,0,0.0000,1,0.00,platitude plus sign off,,conv-41_b12,R1
+conv-41,458,John,22,D22:1,0,0.0000,2,0.25,reflecting on education and infra,,conv-41_b12,R1
+conv-41,459,Maria,22,D22:2,0,0.0000,1,0.00,agreement only,,conv-41_b12,R1
+conv-41,460,John,22,D22:3,0,0.0000,2,0.25,uphill battle feeling,,conv-41_b12,R1
+conv-41,461,Maria,22,D22:4,0,0.0000,1,0.00,support only,,conv-41_b12,R1
+conv-41,462,John,22,D22:5,0,0.0000,3,0.50,family picture as motivation,,conv-41_b12,R1
+conv-41,463,Maria,22,D22:6,0,0.0000,1,0.00,reaction only,,conv-41_b12,R1
+conv-41,464,John,22,D22:7,198,0.0511,4,0.75,trip for daughter Sara birthday,,conv-41_b12,R1
+conv-41,465,Maria,22,D22:8,0,0.0000,1,0.00,platitude only,,conv-41_b12,R1
+conv-41,466,John,22,D22:9,0,0.0000,2,0.25,family keeps him motivated,,conv-41_b12,R1
+conv-41,467,Maria,22,D22:10,0,0.0000,3,0.50,inspired by people music volunteering,,conv-41_b12,R1
+conv-41,468,John,22,D22:11,0,0.0000,3,0.50,family exercise and friends,,conv-41_b12,R1
+conv-41,469,Maria,22,D22:12,0,0.0000,1,0.00,platitude only,,conv-41_b12,R1
+conv-41,470,John,22,D22:13,0,0.0000,1,0.00,platitude only,,conv-41_b12,R1
+conv-41,471,Maria,22,D22:14,0,0.0000,1,0.00,platitude only,,conv-41_b12,R1
+conv-41,472,John,22,D22:15,190,0.0490,4,0.75,photo from his walk last week,,conv-41_b12,R1
+conv-41,473,Maria,22,D22:16,0,0.0000,1,0.00,reaction plus question,,conv-41_b12,R1
+conv-41,474,John,22,D22:17,188,0.0485,3,0.50,sees sunsets once a week,,conv-41_b12,R1
+conv-41,475,Maria,22,D22:18,0,0.0000,3,0.50,regular me-time walks at park,,conv-41_b12,R1
+conv-41,476,John,22,D22:19,0,0.0000,1,0.00,sign off,,conv-41_b12,R1
+conv-41,477,Maria,22,D22:20,0,0.0000,1,0.00,sign off,,conv-41_b12,R1
+conv-41,478,John,22,D22:21,0,0.0000,1,0.00,sign off,,conv-41_b12,R1
+conv-41,479,John,23,D23:1,1098,0.2833,4,0.75,flood hit his old area last week,,conv-41_b12,R1

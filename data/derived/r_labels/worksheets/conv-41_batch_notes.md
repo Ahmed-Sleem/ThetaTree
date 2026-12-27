@@ -103,3 +103,12 @@ rubric reread: yes — 2026-12-27T23:28:16Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (407 255/0.0658, 414 496/0.1280, 431 462/0.1192, 433 458/0.1182). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 406/407/414/419/433 at 4 (the California vacation, her Florida photo, the live music event, the shelter memory, the car accident and her cousin); 402/408/411/429/435 at 3 (his working hours, a family vacation photo, her current struggle, the shelter kids' photo, the cousin's housing trouble); 431 at 2 (a tease with no content)
+
+## conv-41_b12 — msg_index 440–479 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:28:28Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 480 rows. Level distribution: L1 24, L2 5, L3 6, L4 5, L5 0
+- A columns from the worksheet print (447 430/0.1109, 450 636/0.1641, 452 210/0.0542, 464 198/0.0511, 472 190/0.0490, 474 188/0.0485, 479 1098/0.2833). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 447/450/464/472/479 at 4 (Laura's letter, the veterans march, Sara's birthday trip, his walk photo, the flood in his old area); 452/462/467/468/474/475 at 3 (long-standing respect for the military, family photo, their sources of inspiration, weekly sunsets, her park walks); 449/454/458/460/466 at 2
