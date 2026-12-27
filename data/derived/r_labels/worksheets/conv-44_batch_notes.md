@@ -53,3 +53,12 @@ rubric reread: yes — 2026-12-27T23:39:15Z
 - A columns from the worksheet print (209 465/0.1080, 212 462/0.1073, 217 914/0.2124, 221 453/0.1053, 223 451/0.1048, 228 446/0.1036, 229 1335/0.3102, 232 884/0.2054, 239 1305/0.3032). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 212/217/223/228 at 3 (mountain-lake hike, the training course, the four dogs' breeds, cooking as a new hobby); 221 kept at 1 despite being cited
+
+## conv-44_b07 — msg_index 240–279 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:39:40Z
+
+- Rows written: 40. Level distribution: L1 32, L2 6, L3 2, L4 0, L5 0
+- A columns from the worksheet print (249 425/0.0987, 252 844/0.1961, 254 840/0.1952). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 246/252 at 3 (the picnic with his girlfriend; the next-month hike with a trail shared); 249/250/251/254/277 at 2; long stretches of photo reactions and anticipation left at 1
