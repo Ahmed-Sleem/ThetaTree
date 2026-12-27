@@ -96,3 +96,31 @@ rubric reread: yes — 2026-12-27T23:24:45Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 360) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: 333/334/337/338/340/342 at 4 (the store website she built last week, his temp job and shaky studio, her sourcing hurdle, the networking-event photo, meeting investors, the pitch and platform plans); 345/346/355 at 3 (her offer to manage his social media, his acceptance, his rehearsal and planning routine); 336/347 at 2; 350/358 at 1 despite citations (enthusiasm only; a trivia answer with no personal fact)
+
+## conv-30_b10 — msg_index 360–368 (9 rows, final batch)
+
+rubric reread: yes — 2026-12-27T23:25:00Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 9 (369 = 9 × 40 + 9). CSV now 369 rows, msg_index 0–368. Level distribution: L1 8, L2 0, L3 1, L4 0, L5 0
+- A columns: 360 `D19:6` 8/0.0054 (the conversation minimum); all other rows 0. Reconciliation clean.
+- UNSURE count: 0 (0.0%)
+- Judgment calls: 360 at 3 (a general opinion anchored in a named recent occasion — last Friday's dance class)
+
+## conv-30 — conversation-level checks (all rows)
+
+| Check | Result |
+|---|---|
+| rows = 369, msg_index 0–368 | PASS |
+| unique dia_id | PASS |
+| dataset match (dia_id / speaker / session vs locomo10.json) | PASS (369/369) |
+| B_level in 1–5, B_score = (level−1)/4, reasons non-empty | PASS |
+| rubric_version = R1, sample_id = conv-30 | PASS |
+| no commas in B_reason / notes | PASS |
+| rows with A_raw > 0 == worksheet cited messages | PASS (75 = 75) |
+| worksheet citation count total | PASS (131 = expected 131) |
+| A_norm == A_raw / 1468 (max = D1:2) for every row | PASS |
+| A_norm in [0, 1] | PASS |
+| UNSURE rows | 0 |
+
+Final level distribution: L1 217, L2 41, L3 71, L4 38, L5 2 (total 369).
+A-column corrections made during the conversation: 23 rows (b04–b05 reconciliation) plus row 286's `A_norm`; no B level was changed by any correction.
