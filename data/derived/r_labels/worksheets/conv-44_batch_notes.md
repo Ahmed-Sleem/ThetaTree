@@ -143,3 +143,33 @@ rubric reread: yes — 2026-12-27T23:41:26Z
 - A columns from the worksheet print (604 70/0.0163, 611 189/0.0439, 627 47/0.0109, 639 35/0.0081). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 604 at 3 (the named breed composition — new detail distinguishing Lab mixes from Chihuahua mixes); 639 at 3 (the bike ride and discovering the park); 611 at 2 as a date mention; 627 left at 1 despite citation
+
+## conv-44_b17 — msg_index 640–674 (35 rows, final batch)
+
+rubric reread: yes — 2026-12-27T23:41:36Z
+
+- Rows written: 35. Level distribution: L1 24, L2 7, L3 3, L4 1, L5 0
+- A columns from the worksheet print (640 68/0.0158, 642 64/0.0149, 648 26/0.0060, 650 24/0.0056, 652 22/0.0051, 662 48/0.0112, 664 10/0.0023, 666 8/0.0019, 668 18/0.0042, 674 0/0.0000). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 662 at **4** (adopting a third dog, Scout); 640/668 at 3; 642/643/648/650/652/664/666 at 2. Row 674 (the final message) is cited but scores A_raw = 0 because d(674) = 675−1−674 = 0 — the only cited row in the conversation with zero weight, which is why A_raw > 0 rows (125) is one fewer than distinct cited ids (126).
+
+## conv-44 — completion checks
+
+| Check | Expected | Observed | Result |
+|---|---|---|---|
+| Rows | 675 | 675 | PASS |
+| msg_index coverage 0..674, no gaps | 675 | 675 | PASS |
+| Unique dia_id | 675 | 675 | PASS |
+| A_raw = count x d per row (vs worksheet) | all | all | PASS |
+| Sum A_raw vs Σ_q Σ_{i∈ev(q)} d(i) | 79639 | 79639 | PASS |
+| Rows with A_raw > 0 | 125 | 125 | PASS |
+| Distinct cited dia_id | 126 | 126 | PASS |
+| Max A_raw (argmax) | 4304 (D6:4, idx 136) | 4304 (D6:4, idx 136) | PASS |
+| Cleaned evidence refs (no drops needed) | 238 | 238 | PASS |
+| UNSURE rows | 0 | 0 | PASS |
+| Batches | b01–b17 | b01–b17 | PASS |
+| Level distribution | — | 513 / 92 / 61 / 9 / 0 | recorded |
+
+Batch distribution check: b01 24/12/2/2/0, b02 29/8/3/0/0, b03 26/9/5/0/0, b04 32/2/5/1/0, b05 31/4/3/2/0, b06 23/13/4/0/0, b07 32/6/2/0/0, b08 29/4/6/1/0, b09 32/5/3/0/0, b10 32/2/6/0/0, b11 31/5/3/1/0, b12 37/2/1/0/0, b13 33/3/4/0/0, b14 27/7/5/1/0, b15 34/2/4/0/0, b16 37/1/2/0/0, b17 24/7/3/1/0 — columns sum to the total distribution above.
+
+Level-4 rows: 1 (new analyst job), 24 (adopted Pixie), 134 (pet-bonding workshop), 162 (rock climbing class), 190 (moved to a bigger backyard), 284 (adopted Toby), 426 (leash snapped), 555 (adopted Buddy), 662 (adopted Scout). No L5: the conversation has no session-headline news; all adoptions are reported as friendly catch-ups rather than headline announcements.
