@@ -1,0 +1,41 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-47,0,John,1,D1:1,0,0.0000,1,0.00,greeting plus question,,conv-47_b01,R1
+conv-47,1,James,1,D1:2,0,0.0000,1,0.00,vague motivation statement,,conv-47_b01,R1
+conv-47,2,John,1,D1:3,0,0.0000,1,0.00,comment plus question,,conv-47_b01,R1
+conv-47,3,James,1,D1:4,685,0.1308,2,0.25,playing Witcher 3 right now,,conv-47_b01,R1
+conv-47,4,John,1,D1:5,0,0.0000,2,0.25,signed up for a programming class,,conv-47_b01,R1
+conv-47,5,James,1,D1:6,0,0.0000,2,0.25,tried programming in college,,conv-47_b01,R1
+conv-47,6,John,1,D1:7,0,0.0000,2,0.25,some HTML and CSS years ago,,conv-47_b01,R1
+conv-47,7,James,1,D1:8,681,0.1300,3,0.50,works in Python and C++,,conv-47_b01,R1
+conv-47,8,John,1,D1:9,0,0.0000,1,0.00,comment plus question,,conv-47_b01,R1
+conv-47,9,James,1,D1:10,0,0.0000,1,0.00,no other languages yet,,conv-47_b01,R1
+conv-47,10,John,1,D1:11,0,0.0000,1,0.00,question only,,conv-47_b01,R1
+conv-47,11,James,1,D1:12,1354,0.2585,2,0.25,dog app idea and his dogs,,conv-47_b01,R1
+conv-47,12,John,1,D1:13,0,0.0000,1,0.00,comment plus questions,,conv-47_b01,R1
+conv-47,13,James,1,D1:14,2025,0.3866,3,0.50,dogs Max and Daisy plus app plan,,conv-47_b01,R1
+conv-47,14,John,1,D1:15,0,0.0000,1,0.00,comment plus question,,conv-47_b01,R1
+conv-47,15,James,1,D1:16,673,0.1285,1,0.00,personal touch claim,,conv-47_b01,R1
+conv-47,16,John,1,D1:17,0,0.0000,1,0.00,question only,,conv-47_b01,R1
+conv-47,17,James,1,D1:18,0,0.0000,2,0.25,goal notebook habit,,conv-47_b01,R1
+conv-47,18,John,1,D1:19,0,0.0000,1,0.00,question only,,conv-47_b01,R1
+conv-47,19,James,1,D1:20,0,0.0000,3,0.50,childhood game project backstory,,conv-47_b01,R1
+conv-47,20,John,1,D1:21,0,0.0000,1,0.00,question only,,conv-47_b01,R1
+conv-47,21,James,1,D1:22,0,0.0000,1,0.00,opinion only,,conv-47_b01,R1
+conv-47,22,John,1,D1:23,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,23,James,1,D1:24,0,0.0000,1,0.00,promise only,,conv-47_b01,R1
+conv-47,24,John,1,D1:25,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,25,James,1,D1:26,663,0.1266,2,0.25,bowling two strikes yesterday,,conv-47_b01,R1
+conv-47,26,John,1,D1:27,662,0.1264,2,0.25,fingers too big for bowling,,conv-47_b01,R1
+conv-47,27,James,1,D1:28,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,28,John,1,D1:29,0,0.0000,1,0.00,suggestion only,,conv-47_b01,R1
+conv-47,29,James,1,D1:30,0,0.0000,2,0.25,wallet stolen at slot machines,,conv-47_b01,R1
+conv-47,30,John,1,D1:31,0,0.0000,1,0.00,sympathy only,,conv-47_b01,R1
+conv-47,31,James,1,D1:32,0,0.0000,1,0.00,question only,,conv-47_b01,R1
+conv-47,32,John,1,D1:33,0,0.0000,1,0.00,suggestion only,,conv-47_b01,R1
+conv-47,33,James,1,D1:34,0,0.0000,1,0.00,comment plus question,,conv-47_b01,R1
+conv-47,34,John,1,D1:35,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,35,James,1,D1:36,653,0.1247,1,0.00,next Saturday agreement,,conv-47_b01,R1
+conv-47,36,John,1,D1:37,0,0.0000,1,0.00,agreement only,,conv-47_b01,R1
+conv-47,37,James,2,D2:1,0,0.0000,3,0.50,made avatar joined new platform,,conv-47_b01,R1
+conv-47,38,John,2,D2:2,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,39,James,2,D2:3,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
