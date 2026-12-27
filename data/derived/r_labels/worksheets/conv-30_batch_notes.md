@@ -19,3 +19,12 @@ rubric reread: yes — 2026-12-27T23:22:30Z (approved research/RUBRIC_R1.md)
 - Evidence problems: none
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 80) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: this batch is dominated by mutual encouragement, which the boundary rule sends to 1; row 62 at 2 (motivational self-statement, no fact); rows 44/60/66/68 at 3 (ongoing project status with content)
+
+## conv-30_b03 — msg_index 80–119 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:22:46Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 120 rows. Level distribution: L1 23, L2 5, L3 8, L4 4, L5 0
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 120) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: rows 80/86/105/107 at 4 (durable life facts — running his studio, leaving his banking job, the store opening, her stated passions); 110 at 3 (restated job loss plus resolve, no new fact); 101 at 2 (vague disclosure with no content)
