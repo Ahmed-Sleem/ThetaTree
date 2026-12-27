@@ -71,3 +71,12 @@ rubric reread: yes — 2026-12-27T23:35:51Z
 - A columns from the worksheet print (281 1194/0.3731, 283 396/0.1237, 300 379/0.1184, 302 754/0.2356, 304 750/0.2344, 308 371/0.1159, 313 1830/0.5719). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 283/300/313 at 3 (the trophy, the mentoring role, the Smoky Mountains trip); 308 left at 1 despite four citations — it is a pure feeling statement; most of this stretch is encouragement ping-pong
+
+## conv-43_b09 — msg_index 320–359 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:36:03Z
+
+- Rows written: 40. Level distribution: L1 25, L2 13, L3 2, L4 0, L5 0
+- A columns from the worksheet print (323 1780/0.5563, 327 704/0.2200, 331 348/0.1087, 334 690/0.2156, 350 987/0.3084, 351 328/0.1025, 352 981/0.3066, 353 652/0.2037, 354 650/0.2031, 359 640/0.2000). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 323/359 at 3 (novel in progress; the plot-twist block); inspiration sources, quotes, and recipe talk at 2; 351/353/354 are one-liners despite being cited
