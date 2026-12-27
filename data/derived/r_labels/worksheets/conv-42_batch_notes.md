@@ -71,3 +71,12 @@ rubric reread: yes — 2026-12-27T23:32:19Z
 - A columns from the worksheet print (280 348/0.1152, 281 694/0.2298, 283 690/0.2285, 287 682/0.2258, 289 678/0.2245, 290 676/0.2238, 293 335/0.1109, 295 333/0.1103, 297 331/0.1096, 300 328/0.1086, 301 327/0.1083, 304 324/0.1073, 305 323/0.1070, 309 638/0.2113, 311 951/0.3149, 313 315/0.1043, 314 628/0.2079). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 287 at **5** — her words reaching the big screen is the headline of the conversation so far; 304 at 4 (submitting to the film contest); 283/305/311 at 3; 300/301 at 1 (musing about starting a cork board is not a stated plan)
+
+## conv-42_b09 — msg_index 320–359 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:32:31Z
+
+- Rows written: 40. Level distribution: L1 23, L2 6, L3 7, L4 3, L5 1
+- A columns from the worksheet print (320 1540/0.5099, 321 307/0.1017, 323 1525/0.5050, 327 301/0.0997, 333 590/0.1954, 335 586/0.1940, 341 287/0.0950, 345 1698/0.5623, 347 843/0.2791, 348 560/0.1854, 349 279/0.0924, 352 276/0.0914, 357 813/0.2692, 359 269/0.0891). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 357 at **5** (international title plus making a living from it); 320/333/345 at 4 (fourth tournament win; starting the book; the reader's letter); 321/323/335/337/341/348/359 at 3
