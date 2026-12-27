@@ -80,3 +80,12 @@ rubric reread: yes — 2026-12-27T23:40:02Z
 - A columns from the worksheet print (320 354/0.0822, 324 350/0.0813, 343 331/0.0769, 344 330/0.0767, 357 317/0.0737, 358 316/0.0734). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 344 kept at 3 (the new dog tattoo) for consistency with the tattoo call in b02; 346/348 at 3 (the vet trip, the four dogs' names and spots); 343/357/358 left at 1 though cited
+
+## conv-44_b10 — msg_index 360–399 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:40:14Z
+
+- Rows written: 40. Level distribution: L1 32, L2 2, L3 6, L4 0, L5 0
+- A columns from the worksheet print (363 622/0.1445, 364 310/0.0720, 368 306/0.0711, 370 304/0.0706, 382 584/0.1357, 385 867/0.2014). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 363/364/368/375/382/383 at 3 (the new cafe, learning to groom, the grooming course, the nature-reserve weekend, the fishing trip, the remembered mountain lake); 370/385 at 2 as advice
