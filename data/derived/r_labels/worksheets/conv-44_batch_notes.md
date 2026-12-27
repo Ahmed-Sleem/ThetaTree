@@ -35,3 +35,12 @@ rubric reread: yes — 2026-12-27T23:38:50Z
 - A columns from the worksheet print (133 541/0.1257, 134 2160/0.5019, 136 4304/1.0000, 144 530/0.1231, 156 2072/0.4814). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 134 at **4** (signing up for the pet-bonding workshop); 136 the conversation's **max-A row (8 citations, 4304)** but held at 3 — the flyer anecdote is a single concrete event; 133/149/151/156 at 3
+
+## conv-44_b05 — msg_index 160–199 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:39:02Z
+
+- Rows written: 40. Level distribution: L1 31, L2 4, L3 3, L4 2, L5 0
+- A columns from the worksheet print (162 1024/0.2379, 168 1012/0.2351, 175 499/0.1159, 188 486/0.1129, 190 484/0.1125, 194 1440/0.3346). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 162/190 at **4** (the rock-climbing class and reaching the top; moving to a place with a big backyard); 168/169/194 at 3; 175/188 kept at 1 despite citations

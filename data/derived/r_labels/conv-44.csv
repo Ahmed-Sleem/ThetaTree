@@ -159,3 +159,43 @@ conv-44,156,Andrew,7,D7:8,2072,0.4814,3,0.50,still hunting pet-friendly spot,,co
 conv-44,157,Audrey,7,D7:9,0,0.0000,1,0.00,encouragement only,,conv-44_b04,R1
 conv-44,158,Andrew,7,D7:10,0,0.0000,1,0.00,resolve only,,conv-44_b04,R1
 conv-44,159,Audrey,7,D7:11,0,0.0000,1,0.00,offer only,,conv-44_b04,R1
+conv-44,160,Andrew,7,D7:12,0,0.0000,1,0.00,thanks only,,conv-44_b05,R1
+conv-44,161,Audrey,7,D7:13,0,0.0000,1,0.00,support only,,conv-44_b05,R1
+conv-44,162,Andrew,8,D8:1,1024,0.2379,4,0.75,rock climbing class reached the top,,conv-44_b05,R1
+conv-44,163,Audrey,8,D8:2,0,0.0000,1,0.00,praise plus request,,conv-44_b05,R1
+conv-44,164,Andrew,8,D8:3,0,0.0000,2,0.25,climb was challenging and satisfying,,conv-44_b05,R1
+conv-44,165,Audrey,8,D8:4,0,0.0000,1,0.00,comment plus question,,conv-44_b05,R1
+conv-44,166,Andrew,8,D8:5,0,0.0000,2,0.25,newbie climbed with friend support,,conv-44_b05,R1
+conv-44,167,Audrey,8,D8:6,0,0.0000,1,0.00,comment plus question,,conv-44_b05,R1
+conv-44,168,Andrew,8,D8:7,1012,0.2351,3,0.50,wants kayaking and bungee jumping,,conv-44_b05,R1
+conv-44,169,Audrey,8,D8:8,0,0.0000,3,0.50,found new dog walking spot,,conv-44_b05,R1
+conv-44,170,Andrew,8,D8:9,0,0.0000,1,0.00,acceptance only,,conv-44_b05,R1
+conv-44,171,Audrey,8,D8:10,0,0.0000,1,0.00,anticipation only,,conv-44_b05,R1
+conv-44,172,Andrew,8,D8:11,0,0.0000,1,0.00,anticipation only,,conv-44_b05,R1
+conv-44,173,Audrey,8,D8:12,0,0.0000,1,0.00,photo only,,conv-44_b05,R1
+conv-44,174,Andrew,8,D8:13,0,0.0000,1,0.00,comment plus question,,conv-44_b05,R1
+conv-44,175,Audrey,8,D8:14,499,0.1159,1,0.00,walk duration answer,,conv-44_b05,R1
+conv-44,176,Andrew,8,D8:15,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,177,Audrey,8,D8:16,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,178,Andrew,8,D8:17,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,179,Audrey,8,D8:18,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,180,Andrew,8,D8:19,0,0.0000,1,0.00,platitude only,,conv-44_b05,R1
+conv-44,181,Audrey,8,D8:20,0,0.0000,1,0.00,platitude only,,conv-44_b05,R1
+conv-44,182,Andrew,8,D8:21,0,0.0000,1,0.00,agreement only,,conv-44_b05,R1
+conv-44,183,Audrey,8,D8:22,0,0.0000,1,0.00,photo comment,,conv-44_b05,R1
+conv-44,184,Andrew,8,D8:23,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,185,Audrey,8,D8:24,0,0.0000,1,0.00,feeling only,,conv-44_b05,R1
+conv-44,186,Andrew,8,D8:25,0,0.0000,1,0.00,platitude only,,conv-44_b05,R1
+conv-44,187,Audrey,8,D8:26,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,188,Andrew,8,D8:27,486,0.1129,1,0.00,nature reset comment,,conv-44_b05,R1
+conv-44,189,Audrey,8,D8:28,0,0.0000,1,0.00,platitude only,,conv-44_b05,R1
+conv-44,190,Audrey,9,D9:1,484,0.1125,4,0.75,moved to place with big backyard,,conv-44_b05,R1
+conv-44,191,Andrew,9,D9:2,0,0.0000,1,0.00,comment plus question,,conv-44_b05,R1
+conv-44,192,Audrey,9,D9:3,0,0.0000,2,0.25,dogs love the new space,,conv-44_b05,R1
+conv-44,193,Andrew,9,D9:4,0,0.0000,1,0.00,comment plus question,,conv-44_b05,R1
+conv-44,194,Audrey,9,D9:5,1440,0.3346,3,0.50,set up doggy agility area,,conv-44_b05,R1
+conv-44,195,Andrew,9,D9:6,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,196,Audrey,9,D9:7,0,0.0000,1,0.00,question only,,conv-44_b05,R1
+conv-44,197,Andrew,9,D9:8,0,0.0000,2,0.25,mentions doggy daycare nearby,,conv-44_b05,R1
+conv-44,198,Audrey,9,D9:9,0,0.0000,1,0.00,thanks only,,conv-44_b05,R1
+conv-44,199,Andrew,9,D9:10,0,0.0000,1,0.00,offer only,,conv-44_b05,R1
