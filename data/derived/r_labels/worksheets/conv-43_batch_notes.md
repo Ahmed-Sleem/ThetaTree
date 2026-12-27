@@ -62,3 +62,12 @@ rubric reread: yes — 2026-12-27T23:35:39Z
 - A columns from the worksheet print (240 439/0.1372, 242 1311/0.4097, 248 431/0.1347, 250 858/0.2681, 252 427/0.1334, 256 423/0.1322, 264 415/0.1297, 266 826/0.2581, 267 412/0.1288, 268 411/0.1284, 276 1612/0.5038, 279 400/0.1250). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 248 at **5** (the wedding — clearly the conversation's headline event); 276 at 4 (the UK Harry Potter conference); 250/252/254/270 at 3
+
+## conv-43_b08 — msg_index 280–319 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:35:51Z
+
+- Rows written: 40. Level distribution: L1 31, L2 6, L3 3, L4 0, L5 0
+- A columns from the worksheet print (281 1194/0.3731, 283 396/0.1237, 300 379/0.1184, 302 754/0.2356, 304 750/0.2344, 308 371/0.1159, 313 1830/0.5719). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 283/300/313 at 3 (the trophy, the mentoring role, the Smoky Mountains trip); 308 left at 1 despite four citations — it is a pure feeling statement; most of this stretch is encouragement ping-pong
