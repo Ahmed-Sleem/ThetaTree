@@ -143,3 +143,30 @@ rubric reread: yes — 2026-12-27T23:37:37Z
 - A columns from the worksheet print (601 390/0.1219, 605 74/0.0231, 607 72/0.0225, 608 142/0.0444, 609 70/0.0219, 622 114/0.0356, 623 56/0.0175, 624 165/0.0516, 627 104/0.0325, 629 50/0.0156, 631 192/0.0600, 633 92/0.0288, 636 43/0.0134, 639 40/0.0125). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 604/605/607/608 at 3 (globetrotter group, Italy trip and its cookbook, learning German); fandom and language chat at 2
+
+## conv-43_b17 — msg_index 640–679 (40 rows, final)
+
+rubric reread: yes — 2026-12-27T23:37:50Z
+
+- Rows written: 40. Level distribution: L1 29, L2 5, L3 4, L4 1, L5 1
+- A columns from the worksheet print (640 39/0.0122, 644 140/0.0437, 646 66/0.0206, 653 52/0.0163, 668 22/0.0069, 670 18/0.0056, 676 3/0.0009). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 644 at **5** (the study-abroad placement in Ireland — the conversation's closing headline); 668 at 4 (the beverage-company endorsement); 646/653/655/667 at 3; 676 kept at 1 as a city recommendation despite being cited
+
+## conv-43 — completion checks
+
+| Check | Expected | Observed | Result |
+|---|---|---|---|
+| Rows | 680 | 680 | PASS |
+| msg_index coverage 0..679, no gaps | 680 | 680 | PASS |
+| Unique dia_id | 680 | 680 | PASS |
+| A_raw = count x d per row (vs worksheet) | all | all | PASS |
+| Sum A_raw vs Σ_q Σ_{i∈ev(q)} d(i) | 129999 | 129999 | PASS |
+| Rows with A_raw > 0 | 168 | 168 | PASS |
+| Max A_raw (argmax) | 3200 (D3:1) | 3200 (D3:1) | PASS |
+| Cleaned evidence refs (no drops needed) | 343 | 343 | PASS |
+| UNSURE rows | 0 | 0 | PASS |
+| Batches | b01–b17 | b01–b17 | PASS |
+| Level distribution | — | 434 / 140 / 84 / 20 / 2 | recorded |
+
+Batch distribution check: b01 20/7/11/2/0, b02 23/7/8/2/0, b03 22/11/7/0/0, b04 24/8/6/2/0, b05 26/9/5/0/0, b06 26/6/6/2/0, b07 26/8/4/1/1, b08 31/6/3/0/0, b09 25/13/2/0/0, b10 26/9/3/2/0, b11 21/14/3/2/0, b12 32/4/4/0/0, b13 22/10/7/1/0, b14 29/4/5/2/0, b15 29/6/2/3/0, b16 23/13/4/0/0, b17 29/5/4/1/1 — columns sum to the total distribution above.
