@@ -519,3 +519,43 @@ conv-41,516,John,25,D25:7,0,0.0000,1,0.00,reaction plus question,,conv-41_b13,R1
 conv-41,517,Maria,25,D25:8,0,0.0000,3,0.50,plans exploring and shelter work,,conv-41_b13,R1
 conv-41,518,John,25,D25:9,0,0.0000,1,0.00,praise only,,conv-41_b13,R1
 conv-41,519,Maria,25,D25:10,0,0.0000,1,0.00,question only,,conv-41_b13,R1
+conv-41,520,John,25,D25:11,0,0.0000,3,0.50,yoga studio he goes to often,,conv-41_b14,R1
+conv-41,521,Maria,25,D25:12,0,0.0000,1,0.00,reaction plus question,,conv-41_b14,R1
+conv-41,522,John,25,D25:13,140,0.0361,3,0.50,studio offers yoga kickboxing circuit,,conv-41_b14,R1
+conv-41,523,Maria,25,D25:14,139,0.0359,1,0.00,reaction plus musing,,conv-41_b14,R1
+conv-41,524,John,25,D25:15,0,0.0000,1,0.00,platitude plus offer,,conv-41_b14,R1
+conv-41,525,Maria,25,D25:16,0,0.0000,1,0.00,reaction plus question,,conv-41_b14,R1
+conv-41,526,John,25,D25:17,272,0.0702,3,0.50,has done weight training too,,conv-41_b14,R1
+conv-41,527,Maria,25,D25:18,0,0.0000,1,0.00,platitude only,,conv-41_b14,R1
+conv-41,528,John,25,D25:19,134,0.0346,2,0.25,his evaluation plus offer,,conv-41_b14,R1
+conv-41,529,Maria,25,D25:20,0,0.0000,3,0.50,off to bake some cakes,,conv-41_b14,R1
+conv-41,530,Maria,26,D26:1,264,0.0681,4,0.75,baked goods dropped at shelter,,conv-41_b14,R1
+conv-41,531,John,26,D26:2,0,0.0000,4,0.75,joined a fire-fighting brigade,,conv-41_b14,R1
+conv-41,532,Maria,26,D26:3,0,0.0000,1,0.00,reaction plus question,,conv-41_b14,R1
+conv-41,533,John,26,D26:4,129,0.0333,4,0.75,first call-out last Sunday,,conv-41_b14,R1
+conv-41,534,Maria,26,D26:5,0,0.0000,1,0.00,question only,,conv-41_b14,R1
+conv-41,535,John,26,D26:6,127,0.0328,4,0.75,saved family from burning building,,conv-41_b14,R1
+conv-41,536,Maria,26,D26:7,0,0.0000,1,0.00,reaction only,,conv-41_b14,R1
+conv-41,537,John,26,D26:8,0,0.0000,2,0.25,team like family to him,,conv-41_b14,R1
+conv-41,538,Maria,26,D26:9,0,0.0000,1,0.00,reaction only,,conv-41_b14,R1
+conv-41,539,John,26,D26:10,0,0.0000,4,0.75,bond like his military time,,conv-41_b14,R1
+conv-41,540,Maria,26,D26:11,0,0.0000,1,0.00,platitude only,,conv-41_b14,R1
+conv-41,541,John,26,D26:12,0,0.0000,2,0.25,finds it fulfilling and meaningful,,conv-41_b14,R1
+conv-41,542,Maria,26,D26:13,0,0.0000,3,0.50,volunteering shot shared,,conv-41_b14,R1
+conv-41,543,John,26,D26:14,0,0.0000,1,0.00,reaction only,,conv-41_b14,R1
+conv-41,544,Maria,26,D26:15,0,0.0000,1,0.00,thanks only,,conv-41_b14,R1
+conv-41,545,John,26,D26:16,0,0.0000,1,0.00,praise only,,conv-41_b14,R1
+conv-41,546,Maria,26,D26:17,0,0.0000,1,0.00,thanks plus sign off,,conv-41_b14,R1
+conv-41,547,John,27,D27:1,0,0.0000,4,0.75,recruited advocates for military,,conv-41_b14,R1
+conv-41,548,Maria,27,D27:2,0,0.0000,2,0.25,praise plus her volunteering,,conv-41_b14,R1
+conv-41,549,John,27,D27:3,0,0.0000,1,0.00,reaction plus question,,conv-41_b14,R1
+conv-41,550,Maria,27,D27:4,336,0.0867,4,0.75,started volunteering a year ago,,conv-41_b14,R1
+conv-41,551,John,27,D27:5,0,0.0000,1,0.00,praise only,,conv-41_b14,R1
+conv-41,552,Maria,27,D27:6,0,0.0000,2,0.25,tough but motivated to help,,conv-41_b14,R1
+conv-41,553,John,27,D27:7,0,0.0000,1,0.00,question only,,conv-41_b14,R1
+conv-41,554,Maria,27,D27:8,216,0.0557,3,0.50,resident Cindy wrote the note,,conv-41_b14,R1
+conv-41,555,John,27,D27:9,107,0.0276,4,0.75,military memorial last week,,conv-41_b14,R1
+conv-41,556,Maria,27,D27:10,0,0.0000,1,0.00,reaction plus question,,conv-41_b14,R1
+conv-41,557,John,27,D27:11,210,0.0542,2,0.25,kids were awestruck and humbled,,conv-41_b14,R1
+conv-41,558,Maria,27,D27:12,208,0.0537,2,0.25,her view on remembering service,,conv-41_b14,R1
+conv-41,559,John,27,D27:13,103,0.0266,1,0.00,platitude only,,conv-41_b14,R1

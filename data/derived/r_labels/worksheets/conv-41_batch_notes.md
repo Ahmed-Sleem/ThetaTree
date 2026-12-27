@@ -121,3 +121,12 @@ rubric reread: yes — 2026-12-27T23:28:39Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (492 170/0.0439, 493 507/0.1308, 495 835/0.2154, 498 164/0.0423, 500 162/0.0418, 511 453/0.1169). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 493/495/498/503/510/511 at 4 (the veterans hospital visit, Samuel's stories, the church picnic, the community arts and crafts, his new job, her church hike); 481/492/500/501/517 at 3 (organising the discussion, dinner with gym friends, the picnic games, the kids' activity plan, her next-month plans); 482/497/513/515 at 2
+
+## conv-41_b14 — msg_index 520–559 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:28:50Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 560 rows. Level distribution: L1 19, L2 7, L3 6, L4 8, L5 0
+- A columns from the worksheet print (522 140/0.0361, 523 139/0.0359, 526 272/0.0702, 528 134/0.0346, 530 264/0.0681, 533 129/0.0333, 535 127/0.0328, 550 336/0.0867, 554 216/0.0557, 555 107/0.0276, 557 210/0.0542, 558 208/0.0537, 559 103/0.0266). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 530/531/533/535/539/547/550/555 at 4 (the shelter drop-off, joining the fire brigade, the first call-out, the rescue, the military bond, recruiting advocates, her start a year ago, the memorial visit); 520/522/526/529/542/554 at 3 (his studio and class details, her baking plan, the volunteering photo, Cindy's note); 528/537/541/548/552/557/558 at 2
