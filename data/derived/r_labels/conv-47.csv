@@ -239,3 +239,43 @@ conv-47,236,John,10,D10:10,1356,0.2589,3,0.50,raised money for a dog shelter,,co
 conv-47,237,James,10,D10:11,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
 conv-47,238,John,10,D10:12,1350,0.2577,3,0.50,bought groceries for the homeless,,conv-47_b06,R1
 conv-47,239,James,10,D10:13,0,0.0000,1,0.00,praise only,,conv-47_b06,R1
+conv-47,240,John,10,D10:14,0,0.0000,1,0.00,intention only,,conv-47_b07,R1
+conv-47,241,James,10,D10:15,0,0.0000,1,0.00,praise only,,conv-47_b07,R1
+conv-47,242,John,11,D11:1,0,0.0000,4,0.75,built software for a charity,,conv-47_b07,R1
+conv-47,243,James,11,D11:2,0,0.0000,1,0.00,comment only,,conv-47_b07,R1
+conv-47,244,John,11,D11:3,888,0.1695,3,0.50,replaced paper inventory with app,,conv-47_b07,R1
+conv-47,245,James,11,D11:4,0,0.0000,1,0.00,comment plus request,,conv-47_b07,R1
+conv-47,246,John,11,D11:5,884,0.1688,2,0.25,inventory tracking and reports,,conv-47_b07,R1
+conv-47,247,James,11,D11:6,0,0.0000,1,0.00,question only,,conv-47_b07,R1
+conv-47,248,John,11,D11:7,0,0.0000,1,0.00,motivation comment,,conv-47_b07,R1
+conv-47,249,James,11,D11:8,0,0.0000,1,0.00,question only,,conv-47_b07,R1
+conv-47,250,John,11,D11:9,0,0.0000,1,0.00,feeling comment,,conv-47_b07,R1
+conv-47,251,James,11,D11:10,0,0.0000,1,0.00,question only,,conv-47_b07,R1
+conv-47,252,John,11,D11:11,0,0.0000,2,0.25,considering non-profit career,,conv-47_b07,R1
+conv-47,253,James,11,D11:12,0,0.0000,1,0.00,question only,,conv-47_b07,R1
+conv-47,254,John,11,D11:13,0,0.0000,1,0.00,status answer,,conv-47_b07,R1
+conv-47,255,James,11,D11:14,0,0.0000,1,0.00,encouragement only,,conv-47_b07,R1
+conv-47,256,John,11,D11:15,0,0.0000,1,0.00,hope only,,conv-47_b07,R1
+conv-47,257,James,11,D11:16,0,0.0000,1,0.00,encouragement only,,conv-47_b07,R1
+conv-47,258,John,11,D11:17,0,0.0000,1,0.00,thanks only,,conv-47_b07,R1
+conv-47,259,James,11,D11:18,0,0.0000,1,0.00,comment only,,conv-47_b07,R1
+conv-47,260,John,11,D11:19,0,0.0000,1,0.00,farewell only,,conv-47_b07,R1
+conv-47,261,James,12,D12:1,0,0.0000,3,0.50,amusement park weekend outing,,conv-47_b07,R1
+conv-47,262,John,12,D12:2,0,0.0000,1,0.00,comment plus question,,conv-47_b07,R1
+conv-47,263,James,12,D12:3,0,0.0000,2,0.25,rode ferris wheel and buggies,,conv-47_b07,R1
+conv-47,264,John,12,D12:4,0,0.0000,3,0.50,second place at local tournament,,conv-47_b07,R1
+conv-47,265,James,12,D12:5,423,0.0808,1,0.00,congrats plus question,,conv-47_b07,R1
+conv-47,266,John,12,D12:6,422,0.0806,2,0.25,got prize money for second,,conv-47_b07,R1
+conv-47,267,James,12,D12:7,0,0.0000,1,0.00,comment only,,conv-47_b07,R1
+conv-47,268,John,12,D12:8,0,0.0000,2,0.25,got a trophy for second place,,conv-47_b07,R1
+conv-47,269,James,12,D12:9,0,0.0000,2,0.25,personal milestone last month,,conv-47_b07,R1
+conv-47,270,John,12,D12:10,0,0.0000,1,0.00,questions only,,conv-47_b07,R1
+conv-47,271,James,12,D12:11,0,0.0000,3,0.50,finished months-long project,,conv-47_b07,R1
+conv-47,272,John,12,D12:12,0,0.0000,1,0.00,praise only,,conv-47_b07,R1
+conv-47,273,James,12,D12:13,0,0.0000,1,0.00,thanks only,,conv-47_b07,R1
+conv-47,274,John,12,D12:14,0,0.0000,1,0.00,comment only,,conv-47_b07,R1
+conv-47,275,John,13,D13:1,0,0.0000,1,0.00,tease only,,conv-47_b07,R1
+conv-47,276,James,13,D13:2,0,0.0000,1,0.00,comment only,,conv-47_b07,R1
+conv-47,277,John,13,D13:3,0,0.0000,4,0.75,landed his dream job,,conv-47_b07,R1
+conv-47,278,James,13,D13:4,0,0.0000,1,0.00,congrats plus question,,conv-47_b07,R1
+conv-47,279,John,13,D13:5,409,0.0781,2,0.25,starts the job next month,,conv-47_b07,R1

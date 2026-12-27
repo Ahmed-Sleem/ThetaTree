@@ -55,3 +55,12 @@ rubric reread: yes — 2026-12-27T23:47:17Z
 - A columns from the worksheet print (213 475/0.0907, 217 471/0.0899, 219 469/0.0895, 220 468/0.0893, 228 920/0.1756, 230 916/0.1749, 236 1356/0.2589, 238 1350/0.2577). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 230 at **4** (organizing the CS:GO charity tournament — a multi-clause event with an outcome); 203/213/236/238 at 3; 205/207/210/228 at 2; 217–221 the pizza exchange left at 1 throughout
+
+## conv-47_b07 — msg_index 240–279 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:47:29Z
+
+- Rows written: 40. Level distribution: L1 27, L2 7, L3 4, L4 2, L5 0
+- A columns from the worksheet print (244 888/0.1695, 246 884/0.1688, 265 423/0.0808, 266 422/0.0806, 279 409/0.0781). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 242/277 at **4** (volunteering his programming for a charity's inventory system; landing his dream job after interviews); 244/261/264/271 at 3; 246/252/263/266/268/269/279 at 2
