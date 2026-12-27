@@ -49,3 +49,12 @@ rubric reread: yes — 2026-12-27T23:26:56Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (161 501/0.1293, 168 494/0.1275, 169 1479/0.3816, 173 489/0.1262, 175 1461/0.3769, 186 952/0.2456, 195 467/0.1205, 198 464/0.1197). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 171/173/186/195/198 at 4 (graduating last week, the policymaking plan, the weekend yoga class, the 5K charity run, the career fair); 161/168/175/184/188/190/194/197 at 3; 162/164/166/169/177/179/192 at 2 (personal views; a contentless tease at 169)
+
+## conv-41_b06 — msg_index 200–239 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:27:13Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 240 rows. Level distribution: L1 23, L2 5, L3 5, L4 7, L5 0
+- A columns from the worksheet print (204 916/0.2363, 206 456/0.1176, 208 1362/0.3514, 213 1347/0.3475, 225 437/0.1127, 227 870/0.2245, 229 1299/0.3351, 233 858/0.2214). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 204/206/208/213/225/229/233 at 4 (the car breakdown, the road-trip photo, the Pacific Northwest trip, her shelter talks and cross necklace, his blog, the reform focus, the tech convention); 215/217/219/227/231 at 3; 200/202/221/237/239 at 2
