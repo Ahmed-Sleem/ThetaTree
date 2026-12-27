@@ -55,6 +55,15 @@ This score is about how much later questions depend on the message, and how far 
   - If no question cites it, `A_raw(i) = 0`.
 - `A_norm(i)` = `A_raw(i) / max_j A_raw(j)` within the same conversation. If the max is 0, every `A_norm` is 0.
 
+**Evidence normalization (fixed rule R1-E, read before tallying)**
+Some evidence entries in the raw data are malformed. Apply exactly this, and log every change in your worksheet:
+1. Split each evidence string on `;` and on spaces. Example: `"D8:6; D9:17"` becomes `D8:6` and `D9:17`.
+2. Fix the one known typo: `D:11:26` becomes `D11:26`. Log it.
+3. Drop the bare token `D` (no number). Log it. Do **not** guess a replacement.
+4. If an id does not exist in the conversation (for example `D10:19` in conv-42, `D4:36` in conv-47, `D30:05` in conv-50), drop it, log it, and do **not** guess a near match such as `D30:5`.
+5. Count each id at most once per question.
+The **evidence total** = the number of ids that remain after steps 1–5, summed over all questions. Expected total: **2,819** (see `research/DATASET_ISSUES.md`). If your total differs, recount before going further.
+
 **How to do it by hand**
 1. Go through the `qa` list question by question. For each `evidence` dia_id, add the question to that message's tally.
 2. Count the total of all evidence references. It must equal the number of evidence dia_ids in that conversation's `qa` list. Write this total in your batch notes. If it does not match, stop and recount.
