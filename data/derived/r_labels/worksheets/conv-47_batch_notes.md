@@ -37,3 +37,12 @@ rubric reread: yes — 2026-12-27T23:46:52Z
 - A columns from the worksheet print (122 566/0.1081, 127 2244/0.4284, 128 560/0.1069, 133 2220/0.4238, 135 553/0.1056, 136 552/0.1054, 153 1070/0.2043). Reconciliation clean after a correction: row 122 was written with 0/0.0000 and the checker flagged it; the realigned value is 566/0.1081.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 127 at **4** (the walk with the dogs, the stranger he fell for at first sight, and how he turned her into a game character); 122/123/133/136/142 at 3; 125/128/135/151/153/158 at 2
+
+## conv-47_b05 — msg_index 160–199 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:47:05Z
+
+- Rows written: 40. Level distribution: L1 34, L2 4, L3 2, L4 0, L5 0
+- A columns from the worksheet print (172 516/0.0985, 175 513/0.0979, 181 507/0.0968, 190 498/0.0951, 195 493/0.0941, 197 491/0.0937). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 163/165 at 3 (freelance programming; the first paid small-business website); 171/172/191/195 at 2; 175/181/190/197 cited but left at 1 — game-chat content
