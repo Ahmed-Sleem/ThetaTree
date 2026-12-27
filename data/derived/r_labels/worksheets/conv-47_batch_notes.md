@@ -100,3 +100,12 @@ rubric reread: yes — 2026-12-27T23:48:22Z
 - A columns from the worksheet print (401 574/0.1096, 403 570/0.1088, 407 281/0.0536, 409 558/0.1065, 416 544/0.1039, 423 265/0.0506, 427 1044/0.1993, 432 512/0.0977, 434 1016/0.1940). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 401 at **4** (quitting his IT job of three years); 434 at **4** (meeting Samantha at the beach outing and planning to call); 407/409/432/438 at 3; 403/414/416/423/427 at 2
+
+## conv-47_b12 — msg_index 440–479 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:48:33Z
+
+- Rows written: 40. Level distribution: L1 28, L2 11, L3 0, L4 1, L5 0
+- A columns from the worksheet print (446 242/0.0462, 454 468/0.0893, 471 217/0.0414, 473 215/0.0410, 474 428/0.0817, 475 213/0.0407, 476 212/0.0405, 477 211/0.0403). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 479 at **4** (his Unity strategy game finally finished — a multi-month milestone); 440/442/445/446/448/449/450/454/461/465/468 at 2; 471–477 left at 1 as pure meetup logistics (all cited)
