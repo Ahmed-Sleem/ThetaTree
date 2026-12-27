@@ -43,6 +43,15 @@ The unfilled choice: **when the agent begins a task, how do we build the context
 
 **Recommendation:** implement **G3** as the proposed method, **G2 + G4** as baselines; add G1/G5/G6/G7 as ablations. Decide by the numbers, not by debate.
 
+### 4b. Retrieval pipeline (D4 in `DECISIONS.md`) — each stage swappable
+1. **Embed task → θ_q.** The trained embedder gives the task's direction.
+2. **Anchors:** always load the top-r items, so the overview is never lost. (Cheap, fixed budget share.)
+3. **Angular fill:** with the remaining budget, load items whose θ is nearest θ_q by cosine.
+4. **Distance floor (foveated):** for older turns, keep only items with r ≥ floor(age); the floor rises with age. Near = detail, far = overview only.
+5. **Order + pack:** sort the chosen items back into time order and pack to the token budget.
+
+Variants to try: anchor share (0%, 20%, 50%), fill metric (cosine vs. cosine×r), floor shape (linear vs. step). Each variant is a config, not a new method.
+
 ## 5. Evaluation & rivals
 - **Vs normal models:** same LLM with (a) full/truncated sequential context, (b) recency-window (StreamingLLM-style sinks+window). Measure the forget-distance curve + accuracy.
 - **Vs rival memory systems:** flat dense RAG over the raw archive (the "fatal experiment"), RAPTOR-style collapsed retrieval, MemGPT/Letta paging; cite ByteRover / MIRIX numbers from literature as external rivals. **Our geometry must beat or match these at equal token budget.**
