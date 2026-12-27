@@ -19,3 +19,12 @@ rubric reread: yes — 2026-12-27T23:26:04Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (40 622/0.1605, 43 619/0.1597, 44 1236/0.3189, 48 2456/0.6336, 54 608/0.1569, 58 1208/0.3117, 61 601/0.1551, 62 600/0.1548, 66 596/0.1538). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 44/48/50/54/57/61/62/76 at 4 (last week's service group, the shelter and toy drive, the project plans, the failed aptitude test, her beach photo, the new friendship, the incident on the way home, next week's meeting); 40/43/58/66/70/72/73 at 3 (small recent facts and ongoing routines); 46/52/55/68/74 at 2 (personal views and feelings)
+
+## conv-41_b03 — msg_index 80–119 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:26:20Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 120 rows. Level distribution: L1 21, L2 5, L3 5, L4 9, L5 0
+- A columns from the worksheet print (91 571/0.1473, 94 2272/0.5862, 96 566/0.1460, 99 563/0.1453, 107 555/0.1432, 111 551/0.1422, 114 548/0.1414). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 87/92/94/96/103/107/111/112/118 at 4 (the community meeting, the kids' shelter event, her aunt's history, the girl at the shelter, last Friday's charity event, David's story, her childhood money troubles, the food drive with photo, the volunteers' photo); 91/99/106/109/114 at 3 (he has kids, his childhood doll, his drive to serve, linking David to help, the motivation behind the drive); 88/89/105/116/119 at 2 (stances and feelings)
