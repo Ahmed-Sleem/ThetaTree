@@ -37,3 +37,12 @@ rubric reread: yes — 2026-12-27T23:23:06Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 160) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: 136 at 4 (closed his bank account for the business — specific life event); 141 at 4 (stress relief and creativity plus her own photo); 147/148 at 4 (concrete near-term plans — influencers and ads; workshops and a competition); 150 at 3 (event invitation); 123/124 at 2–3 (generic advice vs. an stated ongoing practice)
+
+## conv-30_b05 — msg_index 160–199 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:23:21Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 200 rows. Level distribution: L1 19, L2 4, L3 13, L4 4, L5 0
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 200) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: 162/168/171/176 at 4 (durable facts about the studio and students, his past fear of judgement, her competition trophy, the trade fair with leads); 177 at 3 (praise plus a restated fact); 195–197 at 2 (personal views on dance with no new fact); 199 at 1 despite citation (praise only)
