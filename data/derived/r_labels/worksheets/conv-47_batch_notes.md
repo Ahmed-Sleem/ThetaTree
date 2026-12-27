@@ -145,3 +145,32 @@ rubric reread: yes — 2026-12-27T23:49:27Z
 - A columns from the worksheet print (612 152/0.0290, 618 70/0.0134, 620 68/0.0130, 629 472/0.0901, 631 285/0.0544, 636 208/0.0397, 638 300/0.0573). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 629 at **4** (the Fortnite tourney that raised money for a children's hospital); 636 at **4** (deciding to move in with Samantha); 631/638 at 3; 612/614/618 at 2; 620 left at 1 despite citation
+
+## conv-47_b17 — msg_index 640–688 (49 rows, final batch)
+
+rubric reread: yes — 2026-12-27T23:49:39Z
+
+- Rows written: 49. Level distribution: L1 41, L2 4, L3 4, L4 0, L5 0
+- A columns from the worksheet print (640 96/0.0183, 645 43/0.0082, 646 42/0.0080, 648 40/0.0076, 658 90/0.0172, 662 26/0.0050, 664 24/0.0046, 665 23/0.0044, 667 42/0.0080, 685 6/0.0011). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 645/648/664/665 at 3 (the family road trip, winning the regional chess tournament, the trip reaching Josh and Mark, the game-developer collaboration); 646/667/674/676 at 2
+
+## conv-47 — completion checks
+
+| Check | Expected | Observed | Result |
+|---|---|---|---|
+| Rows | 689 | 689 | PASS |
+| msg_index coverage 0..688, no gaps | 689 | 689 | PASS |
+| Unique dia_id | 689 | 689 | PASS |
+| Sum A_raw vs Σ_q Σ_{i∈ev(q)} d(i) | 75254 | 75254 | PASS |
+| Distinct cited dia_id | 132 | 132 | PASS |
+| Rows with A_raw > 0 | 132 | 132 | PASS |
+| Max A_raw (argmax) | 5238 (D5:1, idx 106) | 5238 (D5:1, idx 106) | PASS |
+| Cleaned evidence refs (one drop: D4:36) | 245 | 245 | PASS |
+| UNSURE rows | 0 | 0 | PASS |
+| Batches | b01–b17 | b01–b17 | PASS |
+| Level distribution | — | 519 / 109 / 47 / 14 / 0 | recorded |
+
+Batch distribution check: b01 27/9/4/0/0, b02 31/8/1/0/0, b03 32/7/0/1/0, b04 28/6/5/1/0, b05 34/4/2/0/0, b06 31/4/4/1/0, b07 27/7/4/2/0, b08 29/9/2/0/0, b09 29/7/3/1/0, b10 30/7/3/0/0, b11 29/5/4/2/0, b12 28/11/0/1/0, b13 29/7/3/1/0, b14 29/8/2/1/0, b15 32/3/4/1/0, b16 33/3/2/2/0, b17 41/4/4/0/0 — columns sum to the total distribution above.
+
+Level-4 rows (14): 106 (adopted Ned), 127 (the stranger he fell for at first sight), 230 (the CS:GO charity tournament), 242 (volunteered programming for a charity), 277 (dream job), 356 (Toronto tickets), 401 (quit his IT job), 434 (met Samantha), 479 (his Unity game finished), 498 (Samantha became his girlfriend), 546 (first mobile game), 581 (released his first game), 629 (charity tourney for a children's hospital), 636 (moving in with Samantha). No L5 — even the biggest items are mid-thread catch-ups, not session-headline news.
