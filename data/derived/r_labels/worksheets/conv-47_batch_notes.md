@@ -64,3 +64,12 @@ rubric reread: yes — 2026-12-27T23:47:29Z
 - A columns from the worksheet print (244 888/0.1695, 246 884/0.1688, 265 423/0.0808, 266 422/0.0806, 279 409/0.0781). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 242/277 at **4** (volunteering his programming for a charity's inventory system; landing his dream job after interviews); 244/261/264/271 at 3; 246/252/263/266/268/269/279 at 2
+
+## conv-47_b08 — msg_index 280–319 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:47:42Z
+
+- Rows written: 40. Level distribution: L1 29, L2 9, L3 2, L4 0, L5 0
+- A columns from the worksheet print (280 408/0.0779, 281 407/0.0777, 282 406/0.0775, 286 1206/0.2302, 289 1197/0.2285, 304 384/0.0733, 311 377/0.0720, 317 1113/0.2125). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 280/296 at 3 (the gaming-plus-programming course; starting the coding blog); 286/289 at 2 as fan affiliation (Liverpool vs Manchester City banter); the rest of the rivalry kept at 1
