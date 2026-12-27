@@ -80,3 +80,12 @@ rubric reread: yes — 2026-12-27T23:36:03Z
 - A columns from the worksheet print (323 1780/0.5563, 327 704/0.2200, 331 348/0.1087, 334 690/0.2156, 350 987/0.3084, 351 328/0.1025, 352 981/0.3066, 353 652/0.2037, 354 650/0.2031, 359 640/0.2000). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 323/359 at 3 (novel in progress; the plot-twist block); inspiration sources, quotes, and recipe talk at 2; 351/353/354 are one-liners despite being cited
+
+## conv-43_b10 — msg_index 360–399 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:36:15Z
+
+- Rows written: 40. Level distribution: L1 26, L2 9, L3 3, L4 2, L5 0
+- A columns from the worksheet print (365 628/0.1963, 367 936/0.2925, 368 311/0.0972, 370 309/0.0966, 372 307/0.0959, 376 303/0.0947, 378 301/0.0941, 384 295/0.0922, 385 588/0.1837, 386 293/0.0916, 395 852/0.2662, 396 849/0.2653, 397 282/0.0881). Reconciliation clean after a correction: A values were first shifted one row (377 got D17:3's 301); the checker flagged it and 377 was reset to 0 while 378 took 301/0.0941.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 378/396 at **4** (the European coastline road trip; the injury setback); 364/372/395 at 3; LeBron trivia and book/show exchanges at 2
