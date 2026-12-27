@@ -64,3 +64,13 @@ rubric reread: yes — 2026-12-27T23:23:59Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 240) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: 203/212/214 at 4 (specific events and durable details — internship interview, acceptance, part-time role in an international company); 223/235/237 at 4 (business plan and investors, working with young dancers and the studio's purpose, mentoring offer); 234 at 3 (her own video presentation, business activity like the promotions at 139); 238 at 3 (she had a mentor as a learner); 204/216/233 at 2 (own view, own mixed feelings, continuity)
+
+## conv-30_b07 — msg_index 240–279 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:24:09Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 280 rows. Level distribution: L1 24, L2 5, L3 7, L4 4, L5 0
+- A columns: copied from the worksheet citation print for this range (241 254/0.1730, 254 114/0.0777, 267 101/0.0688, 270 98/0.0668, 274 470/0.3202, 276 92/0.0627, 278 90/0.0613, 279 89/0.0606). Full A reconciliation re-run: no discrepancies.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 280) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: 254/267/274/278 at 4 (mentoring session yesterday, her own dancing photo and past, the Rome trip, tomorrow's official opening); 255/256/258 at 3 (store growth, promotion and marketing question, videos posted); 257/263 at 2 (generic advice); 247/268/276 at 2 (his own view of the system, his love of performing, studio continuity); 270 at 1 despite citation (thanks only)
