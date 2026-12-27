@@ -112,3 +112,12 @@ rubric reread: yes — 2026-12-27T23:28:28Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (447 430/0.1109, 450 636/0.1641, 452 210/0.0542, 464 198/0.0511, 472 190/0.0490, 474 188/0.0485, 479 1098/0.2833). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 447/450/464/472/479 at 4 (Laura's letter, the veterans march, Sara's birthday trip, his walk photo, the flood in his old area); 452/462/467/468/474/475 at 3 (long-standing respect for the military, family photo, their sources of inspiration, weekly sunsets, her park walks); 449/454/458/460/466 at 2
+
+## conv-41_b13 — msg_index 480–519 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:28:39Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 520 rows. Level distribution: L1 25, L2 4, L3 5, L4 6, L5 0
+- A columns from the worksheet print (492 170/0.0439, 493 507/0.1308, 495 835/0.2154, 498 164/0.0423, 500 162/0.0418, 511 453/0.1169). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 493/495/498/503/510/511 at 4 (the veterans hospital visit, Samuel's stories, the church picnic, the community arts and crafts, his new job, her church hike); 481/492/500/501/517 at 3 (organising the discussion, dinner with gym friends, the picnic games, the kids' activity plan, her next-month plans); 482/497/513/515 at 2
