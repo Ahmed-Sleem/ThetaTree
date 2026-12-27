@@ -134,3 +134,30 @@ rubric reread: yes — 2026-12-27T23:33:43Z
 - A columns from the worksheet print (563 65/0.0215, 564 64/0.0212, 565 504/0.1669, 571 114/0.0377, 576 52/0.0172, 581 47/0.0156, 592 72/0.0238, 593 140/0.0464, 595 66/0.0219, 598 30/0.0099). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 585/588 at **4** (team offers on the table; the producer pitch that landed); 570/572/575/581/583/592/593 at 3. Note row 566 (D27:24) and row 588 (D28:8) sit next to cited rows but are themselves uncited — A left at 0
+
+## conv-42_b16 — msg_index 600–628 (29 rows, final)
+
+rubric reread: yes — 2026-12-27T23:33:55Z
+
+- Rows written: 29. Level distribution: L1 20, L2 3, L3 5, L4 0, L5 1
+- A columns from the worksheet print (602 130/0.0430, 603 75/0.0248, 605 69/0.0228, 609 19/0.0063, 611 17/0.0056, 612 16/0.0053, 614 14/0.0046, 619 36/0.0119, 621 14/0.0046, 623 5/0.0017). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 614 at **5** (her own movie going into production from the road-trip script — the arc's payoff); 602/603/605/618/619 at 3; the closing logistics (609/611/612) stay at 1
+
+## conv-42 — completion checks
+
+| Check | Expected | Observed | Result |
+|---|---|---|---|
+| Rows | 629 | 629 | PASS |
+| msg_index coverage 0..628, no gaps | 629 | 629 | PASS |
+| Unique dia_id | 629 | 629 | PASS |
+| A_raw = count x d per row (vs worksheet) | all | all | PASS |
+| Sum A_raw vs Σ_q Σ_{i∈ev(q)} d(i) | 117551 | 117551 | PASS |
+| Rows with A_raw > 0 | 180 | 180 | PASS |
+| Max A_raw (argmax) | 3020 (D2:3) | 3020 (D2:3) | PASS |
+| Cleaned evidence refs | 373 | 373 | PASS |
+| UNSURE rows | 0 | 0 | PASS |
+| Batches | b01–b16 | b01–b16 | PASS |
+| Level distribution | — | 360 / 154 / 79 / 30 / 6 | recorded |
+
+Batch distribution check: b01 21/8/7/3/1, b02 21/9/9/1/0, b03 22/9/7/2/0, b04 19/14/7/0/0, b05 21/11/6/2/0, b06 22/10/5/3/0, b07 26/6/6/2/0, b08 26/9/3/1/1, b09 23/6/7/3/1, b10 22/14/1/3/0, b11 20/16/1/3/0, b12 24/11/3/2/0, b13 27/10/0/1/2, b14 21/12/5/2/0, b15 25/6/7/2/0, b16 20/3/5/0/1 — columns sum to the total distribution above.
