@@ -72,7 +72,7 @@ rubric reread: yes — 2026-12-27T23:27:25Z (approved research/RUBRIC_R1.md)
 
 rubric reread: yes — 2026-12-27T23:27:37Z (approved research/RUBRIC_R1.md)
 
-- Rows written: 40. CSV now 320 rows. Level distribution: L1 21, L2 9, L3 2, L4 8, L5 0
+- Rows written: 40. CSV now 320 rows. Level distribution: L1 20, L2 10, L3 2, L4 8, L5 0 (corrected against the check output — row 290 was scored 2, not 1)
 - A columns from the worksheet print (294 2208/0.5697, 305 357/0.0921, 308 354/0.0913, 310 352/0.0908, 318 688/0.1775). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 285/294/297/301/305/308/310/318 at 4 (running again, joining the church yesterday, the power cut with photo, the infrastructure project plan, his old West County, the veterans petition, his veterans passion, the photo with veterans); 292/299 at 3; 283/289/290/296/303/304/312/314/316/317 at 2 (views, feelings, commitments)
