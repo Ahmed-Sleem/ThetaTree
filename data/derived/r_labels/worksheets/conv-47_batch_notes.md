@@ -118,3 +118,12 @@ rubric reread: yes — 2026-12-27T23:48:49Z
 - A columns from the worksheet print (485 203/0.0388, 488 400/0.0764, 490 198/0.0378, 498 190/0.0363, 500 376/0.0718, 502 372/0.0710, 503 370/0.0706, 505 183/0.0349, 507 362/0.0691, 510 1068/0.2039, 512 704/0.1344, 519 169/0.0323). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 498 at **4** (asking Samantha to be his girlfriend at the theater, and she agreed); 488/499/510 at 3 — note 499 is uncited but still L3, since teaching his parents to code is a concrete new fact; 503 left at 1 though cited
+
+## conv-47_b14 — msg_index 520–559 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:49:03Z
+
+- Rows written: 40. Level distribution: L1 29, L2 8, L3 2, L4 1, L5 0
+- A columns from the worksheet print (521 501/0.0956, 522 332/0.0634, 526 162/0.0309, 531 157/0.0300, 532 156/0.0298, 533 310/0.0592, 546 142/0.0271, 548 280/0.0535, 552 272/0.0519). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 546 at **4** (his first mobile game finished, launching next month); 542/548 at 3 (the portable-smoker startup; the 2D puzzle adventure details); 552 left at 1 though cited
