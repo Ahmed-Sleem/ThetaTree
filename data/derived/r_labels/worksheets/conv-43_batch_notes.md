@@ -116,3 +116,12 @@ rubric reread: yes — 2026-12-27T23:36:56Z
 - A columns from the worksheet print (484 390/0.1219, 486 579/0.1809, 488 573/0.1791, 496 183/0.0572, 498 181/0.0566, 506 173/0.0541, 507 688/0.2150, 513 166/0.0519, 514 495/0.1547, 515 492/0.1537, 517 162/0.0506, 519 160/0.0500). Reconciliation clean after a correction: D22:2's A (183/0.0572) was first pasted on the uncited row 495; the checker flagged it and the values were moved to row 496.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 515 at **4** (career-high assists against the rival); 483/484/486/495/498/514/519 at 3; 513 kept at 1 as a bare question
+
+## conv-43_b14 — msg_index 520–559 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:37:11Z
+
+- Rows written: 40. Level distribution: L1 29, L2 4, L3 5, L4 2, L5 0
+- A columns from the worksheet print (521 316/0.0988, 530 149/0.0466, 544 135/0.0422, 550 387/0.1209, 552 254/0.0794). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 542 at **4** (first pain-free jog after the injury — the recovery milestone) and 550 at 4 (the outdoor-gear deal); 521/530/538/544/552 at 3; the winning-game celebration chatter stays low
