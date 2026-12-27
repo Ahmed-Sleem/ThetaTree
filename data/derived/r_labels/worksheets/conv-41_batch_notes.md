@@ -58,3 +58,12 @@ rubric reread: yes — 2026-12-27T23:27:13Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (204 916/0.2363, 206 456/0.1176, 208 1362/0.3514, 213 1347/0.3475, 225 437/0.1127, 227 870/0.2245, 229 1299/0.3351, 233 858/0.2214). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 204/206/208/213/225/229/233 at 4 (the car breakdown, the road-trip photo, the Pacific Northwest trip, her shelter talks and cross necklace, his blog, the reform focus, the tech convention); 215/217/219/227/231 at 3; 200/202/221/237/239 at 2
+
+## conv-41_b07 — msg_index 240–279 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:27:25Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 280 rows. Level distribution: L1 22, L2 7, L3 9, L4 2, L5 0
+- A columns from the worksheet print (241 421/0.1086, 250 412/0.1063, 252 820/0.2116, 254 816/0.2105, 263 798/0.2059, 265 1191/0.3073, 271 391/0.1009). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 250 at 4 (started family boot camps last month) and 271 at 4 (her solo trip to Spain and the photo); 241/252/254/259/263/264/265/267/277 at 3 (the East Coast trip plan, fitness gains, the three-times-weekly routine, her small family, dinner with her mom, his apple pie, the meal spread, her self-care routine, first surfing attempt); 242/244/260/262/269/273/275 at 2
