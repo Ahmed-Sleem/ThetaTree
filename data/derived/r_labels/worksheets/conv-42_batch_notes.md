@@ -26,3 +26,12 @@ rubric reread: yes — 2026-12-27T23:31:13Z
 - A columns from the worksheet print (81 547/0.1811, 84 544/0.1801, 85 543/0.1798, 91 537/0.1778, 95 533/0.1765, 98 530/0.1755, 100 1056/0.3497, 102 1052/0.3483, 105 1046/0.3464, 117 1533/0.5076). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 95/117 at **4** (wrapping the second script; the audition — both are the session's forwards-moving news); 85/87/89/91/100/105/109 at 3; 104 read as platitude (1) rather than a fact about Nate
+
+## conv-42_b04 — msg_index 120–159 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:31:25Z
+
+- Rows written: 40. Level distribution: L1 19, L2 14, L3 7, L4 0, L5 0
+- A columns from the worksheet print (122 506/0.1675, 129 2495/0.8262, 131 1491/0.4937, 133 990/0.3278, 134 988/0.3272, 144 968/0.3205, 145 483/0.1599). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 129 held at **3** despite being cited five times — the dye job is a single concrete change, not the headline event the citations might imply; 122/134/136/145/159 at 3; 123/124/125/131/133/143/144/146/148/149/151/152/156/158 at 2
