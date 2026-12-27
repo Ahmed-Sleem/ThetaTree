@@ -73,3 +73,12 @@ rubric reread: yes — 2026-12-27T23:47:42Z
 - A columns from the worksheet print (280 408/0.0779, 281 407/0.0777, 282 406/0.0775, 286 1206/0.2302, 289 1197/0.2285, 304 384/0.0733, 311 377/0.0720, 317 1113/0.2125). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 280/296 at 3 (the gaming-plus-programming course; starting the coding blog); 286/289 at 2 as fan affiliation (Liverpool vs Manchester City banter); the rest of the rivalry kept at 1
+
+## conv-47_b09 — msg_index 320–359 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:47:55Z
+
+- Rows written: 40. Level distribution: L1 29, L2 7, L3 3, L4 1, L5 0
+- A columns from the worksheet print (337 351/0.0670, 339 349/0.0666, 343 690/0.1317, 352 672/0.1283, 355 666/0.1271, 356 2324/0.4437, 358 660/0.1260). Reconciliation clean after a correction: rows 354–358 were written shifted one row (666/2324/660 landed on 354/355/356); the checker flagged the chain and all four were realigned.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 356 at **4** (air tickets to Toronto booked, leaving in two days); 329/348/352 at 3; 321/336/337/339/351/354/358 at 2; 343/355 left at 1 though cited
