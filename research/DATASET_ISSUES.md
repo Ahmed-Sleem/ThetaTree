@@ -1,0 +1,18 @@
+# LoCoMo data issues found during scoring prep (rule R1-E)
+
+Checked on `data/locomo/data/locomo10.json`, 2026-12-27. The raw file is not changed; these rules are applied when tallying evidence.
+
+| Conv | Raw value | Issue | Rule |
+|---|---|---|---|
+| conv-26 | `"D8:6; D9:17"` | Two ids in one string | Split on `;` → 2 ids |
+| conv-43 | `"D:11:26"` | Typo | Fix to `D11:26` (logged) |
+| conv-49 | three space-separated groups (11 ids) | Space-separated | Split on spaces |
+| conv-42 | `"D"` | Bare token, no number | Drop (do not guess `D1:16`) |
+| conv-42 | `D10:19` | Not in the conversation (session 10 ends at D10:16) | Drop, log |
+| conv-47 | `D4:36` | Not in the conversation (session 4 ends at D4:25) | Drop, log |
+| conv-50 | `D30:05` | Not in the conversation (zero-padded; D30:5 is not guessed) | Drop, log |
+
+Counts:
+- List elements as stored: **2,815**
+- After split, typo fix, bare-token drop, and per-question dedup: **2,822**
+- After dropping the 3 unresolved ids: **2,819** (this is the expected evidence total)

@@ -1,5 +1,6 @@
 # Downloaded datasets and generated artifacts (keep out of Git)
-data/
+data/*
+!data/derived/
 outputs/
 runs/
 __pycache__/
