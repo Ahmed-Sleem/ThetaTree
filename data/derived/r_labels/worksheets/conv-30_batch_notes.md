@@ -1,0 +1,11 @@
+# conv-30 — batch notes
+
+## conv-30_b01 — msg_index 0–39 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:22:13Z (approved research/RUBRIC_R1.md, read in full before scoring)
+
+- Rows written: 40. Level distribution: L1 16, L2 9, L3 9, L4 4, L5 2
+- UNSURE count: 0 (0.0%)
+- Evidence problems: none — R1-E changes for conv-30: none (0 dropped, 0 repaired, 0 duplicates)
+- Checks: 40 rows ✓, levels 1–5 ✓, B_score = (level−1)/4 ✓, reasons non-empty ✓, dia_id/speaker/session match dataset ✓, no duplicate dia_id ✓, A in [0,1] ✓
+- Judgment calls: row 1 and 3 = 5 (job loss with the decision to start a business; the studio decision); row 2 = 4 (job loss stated without a decision, matching the level-4 treatment of a life change on its own); row 5 = 4 (durable passion, goal as motive rather than a new decision)
