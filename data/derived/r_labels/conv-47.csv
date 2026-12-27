@@ -199,3 +199,43 @@ conv-47,196,James,8,D8:35,0,0.0000,1,0.00,question only,,conv-47_b05,R1
 conv-47,197,John,8,D8:36,491,0.0937,1,0.00,impostor game mention,,conv-47_b05,R1
 conv-47,198,James,8,D8:37,0,0.0000,1,0.00,comment only,,conv-47_b05,R1
 conv-47,199,John,8,D8:38,0,0.0000,1,0.00,advice only,,conv-47_b05,R1
+conv-47,200,James,8,D8:39,0,0.0000,1,0.00,agreement only,,conv-47_b06,R1
+conv-47,201,John,8,D8:40,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,202,John,9,D9:1,0,0.0000,1,0.00,greeting only,,conv-47_b06,R1
+conv-47,203,James,9,D9:2,0,0.0000,3,0.50,project snag last Friday,,conv-47_b06,R1
+conv-47,204,John,9,D9:3,0,0.0000,1,0.00,sympathy plus question,,conv-47_b06,R1
+conv-47,205,James,9,D9:4,0,0.0000,2,0.25,code bug broke game mechanics,,conv-47_b06,R1
+conv-47,206,John,9,D9:5,0,0.0000,1,0.00,question only,,conv-47_b06,R1
+conv-47,207,James,9,D9:6,0,0.0000,2,0.25,friends helped fix the bug,,conv-47_b06,R1
+conv-47,208,John,9,D9:7,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,209,James,9,D9:8,0,0.0000,1,0.00,comment plus question,,conv-47_b06,R1
+conv-47,210,John,9,D9:9,0,0.0000,2,0.25,hosted movie night with friends,,conv-47_b06,R1
+conv-47,211,James,9,D9:10,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,212,John,9,D9:11,0,0.0000,1,0.00,comment plus question,,conv-47_b06,R1
+conv-47,213,James,9,D9:12,475,0.0907,3,0.50,Daisy is a Labrador who loves food,,conv-47_b06,R1
+conv-47,214,John,9,D9:13,0,0.0000,1,0.00,question only,,conv-47_b06,R1
+conv-47,215,James,9,D9:14,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,216,John,9,D9:15,0,0.0000,1,0.00,comment plus question,,conv-47_b06,R1
+conv-47,217,James,9,D9:16,471,0.0899,1,0.00,happiness list,,conv-47_b06,R1
+conv-47,218,John,9,D9:17,0,0.0000,1,0.00,question only,,conv-47_b06,R1
+conv-47,219,James,9,D9:18,469,0.0895,1,0.00,pepperoni answer,,conv-47_b06,R1
+conv-47,220,John,9,D9:19,468,0.0893,1,0.00,Hawaiian pizza preference,,conv-47_b06,R1
+conv-47,221,James,9,D9:20,0,0.0000,1,0.00,pizza list,,conv-47_b06,R1
+conv-47,222,John,9,D9:21,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,223,James,9,D9:22,0,0.0000,1,0.00,recommendation only,,conv-47_b06,R1
+conv-47,224,John,9,D9:23,0,0.0000,1,0.00,thanks only,,conv-47_b06,R1
+conv-47,225,James,9,D9:24,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,226,John,9,D9:25,0,0.0000,1,0.00,farewell only,,conv-47_b06,R1
+conv-47,227,James,10,D10:1,0,0.0000,1,0.00,greeting plus question,,conv-47_b06,R1
+conv-47,228,John,10,D10:2,920,0.1756,2,0.25,organized something with friends,,conv-47_b06,R1
+conv-47,229,James,10,D10:3,0,0.0000,1,0.00,guess only,,conv-47_b06,R1
+conv-47,230,John,10,D10:4,916,0.1749,4,0.75,ran a CS:GO charity tournament,,conv-47_b06,R1
+conv-47,231,James,10,D10:5,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,232,John,10,D10:6,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,233,James,10,D10:7,0,0.0000,1,0.00,question only,,conv-47_b06,R1
+conv-47,234,John,10,D10:8,0,0.0000,1,0.00,intention only,,conv-47_b06,R1
+conv-47,235,James,10,D10:9,0,0.0000,1,0.00,question only,,conv-47_b06,R1
+conv-47,236,John,10,D10:10,1356,0.2589,3,0.50,raised money for a dog shelter,,conv-47_b06,R1
+conv-47,237,James,10,D10:11,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,238,John,10,D10:12,1350,0.2577,3,0.50,bought groceries for the homeless,,conv-47_b06,R1
+conv-47,239,James,10,D10:13,0,0.0000,1,0.00,praise only,,conv-47_b06,R1

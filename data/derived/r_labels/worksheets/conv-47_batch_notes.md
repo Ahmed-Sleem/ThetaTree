@@ -46,3 +46,12 @@ rubric reread: yes — 2026-12-27T23:47:05Z
 - A columns from the worksheet print (172 516/0.0985, 175 513/0.0979, 181 507/0.0968, 190 498/0.0951, 195 493/0.0941, 197 491/0.0937). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 163/165 at 3 (freelance programming; the first paid small-business website); 171/172/191/195 at 2; 175/181/190/197 cited but left at 1 — game-chat content
+
+## conv-47_b06 — msg_index 200–239 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:47:17Z
+
+- Rows written: 40. Level distribution: L1 31, L2 4, L3 4, L4 1, L5 0
+- A columns from the worksheet print (213 475/0.0907, 217 471/0.0899, 219 469/0.0895, 220 468/0.0893, 228 920/0.1756, 230 916/0.1749, 236 1356/0.2589, 238 1350/0.2577). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 230 at **4** (organizing the CS:GO charity tournament — a multi-clause event with an outcome); 203/213/236/238 at 3; 205/207/210/228 at 2; 217–221 the pizza exchange left at 1 throughout
