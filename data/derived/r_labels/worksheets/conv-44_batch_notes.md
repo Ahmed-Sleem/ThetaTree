@@ -116,3 +116,12 @@ rubric reread: yes — 2026-12-27T23:40:48Z
 - A columns from the worksheet print (487 187/0.0434, 489 185/0.0430, 496 178/0.0414, 499 175/0.0407, 513 322/0.0748, 517 628/0.1459, 519 155/0.0360). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 496/513/517/519 at 3 (the beach outing, the knee injury that stopped dog walks, the recycled-jewelry craft, selling with donated profits); 487/499/501 at 2; 489 left at 1 though cited
+
+## conv-44_b14 — msg_index 520–559 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:41:00Z
+
+- Rows written: 40. Level distribution: L1 27, L2 7, L3 5, L4 1, L5 0
+- A columns from the worksheet print (521 153/0.0355, 526 296/0.0688, 527 294/0.0683, 528 146/0.0339, 535 139/0.0323, 537 548/0.1273, 539 405/0.0941, 543 262/0.0609, 545 129/0.0300, 549 250/0.0581, 554 120/0.0279, 555 595/0.1382, 559 115/0.0267). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 555 at **4** (adopting a second shelter pup, Buddy); 526/527/537/543/554 at 3; 535/545 left at 1 though cited
