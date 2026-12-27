@@ -122,9 +122,9 @@ conv-30,119,Jon,7,D7:1,0,0.0000,1,0.00,greeting only,,conv-30_b03,R1
 conv-30,120,Gina,7,D7:2,0,0.0000,2,0.25,store a roller coaster platitude,,conv-30_b04,R1
 conv-30,121,Jon,7,D7:3,0,0.0000,1,0.00,thanks plus praise plus question,,conv-30_b04,R1
 conv-30,122,Gina,7,D7:4,0,0.0000,3,0.50,keeps up with fashion trends,,conv-30_b04,R1
-conv-30,123,Jon,7,D7:5,741,0.5048,2,0.25,business advice from experience,,conv-30_b04,R1
+conv-30,123,Jon,7,D7:5,245,0.1669,2,0.25,business advice from experience,,conv-30_b04,R1
 conv-30,124,Gina,7,D7:6,0,0.0000,3,0.50,always working on brand image,,conv-30_b04,R1
-conv-30,125,Jon,7,D7:7,591,0.4026,4,0.75,students success motivates him photo,,conv-30_b04,R1
+conv-30,125,Jon,7,D7:7,0,0.0000,4,0.75,students success motivates him photo,,conv-30_b04,R1
 conv-30,126,Gina,7,D7:8,0,0.0000,1,0.00,reaction only,,conv-30_b04,R1
 conv-30,127,Jon,7,D7:9,0,0.0000,1,0.00,thanks only,,conv-30_b04,R1
 conv-30,128,Gina,7,D7:10,0,0.0000,1,0.00,platitude only,,conv-30_b04,R1
@@ -135,21 +135,21 @@ conv-30,132,Gina,7,D7:14,0,0.0000,1,0.00,platitude only,,conv-30_b04,R1
 conv-30,133,Jon,7,D7:15,0,0.0000,1,0.00,thanks only,,conv-30_b04,R1
 conv-30,134,Gina,7,D7:16,0,0.0000,1,0.00,platitude only,,conv-30_b04,R1
 conv-30,135,Jon,7,D7:17,0,0.0000,1,0.00,thanks only,,conv-30_b04,R1
-conv-30,136,Jon,8,D8:1,540,0.3678,4,0.75,shut down bank account for biz,,conv-30_b04,R1
+conv-30,136,Jon,8,D8:1,464,0.3161,4,0.75,shut down bank account for biz,,conv-30_b04,R1
 conv-30,137,Gina,8,D8:2,0,0.0000,1,0.00,sympathy plus questions,,conv-30_b04,R1
 conv-30,138,Jon,8,D8:3,0,0.0000,2,0.25,tough call plus staying positive,,conv-30_b04,R1
-conv-30,139,Gina,8,D8:4,550,0.3747,3,0.50,new offers and promotions store,,conv-30_b04,R1
+conv-30,139,Gina,8,D8:4,458,0.3120,3,0.50,new offers and promotions store,,conv-30_b04,R1
 conv-30,140,Jon,8,D8:5,0,0.0000,1,0.00,praise plus question,,conv-30_b04,R1
-conv-30,141,Gina,8,D8:6,479,0.3263,4,0.75,dance stress relief fashion creativity,,conv-30_b04,R1
+conv-30,141,Gina,8,D8:6,0,0.0000,4,0.75,dance stress relief fashion creativity,,conv-30_b04,R1
 conv-30,142,Jon,8,D8:7,0,0.0000,1,0.00,question only,,conv-30_b04,R1
-conv-30,143,Gina,8,D8:8,0,0.0000,3,0.50,passions combined into store items,,conv-30_b04,R1
+conv-30,143,Gina,8,D8:8,450,0.3065,3,0.50,passions combined into store items,,conv-30_b04,R1
 conv-30,144,Jon,8,D8:9,0,0.0000,1,0.00,platitude plus question,,conv-30_b04,R1
 conv-30,145,Gina,8,D8:10,0,0.0000,3,0.50,more sales growing customer base,,conv-30_b04,R1
 conv-30,146,Jon,8,D8:11,0,0.0000,1,0.00,reaction plus question,,conv-30_b04,R1
-conv-30,147,Gina,8,D8:12,496,0.3379,4,0.75,plans bloggers influencers and ads,,conv-30_b04,R1
-conv-30,148,Jon,8,D8:13,0,0.0000,4,0.75,workshops schools dance competition,,conv-30_b04,R1
-conv-30,149,Gina,8,D8:14,451,0.3072,1,0.00,praise only,,conv-30_b04,R1
-conv-30,150,Jon,8,D8:15,405,0.2759,3,0.50,invites her to event next month,,conv-30_b04,R1
+conv-30,147,Gina,8,D8:12,0,0.0000,4,0.75,plans bloggers influencers and ads,,conv-30_b04,R1
+conv-30,148,Jon,8,D8:13,660,0.4496,4,0.75,workshops schools dance competition,,conv-30_b04,R1
+conv-30,149,Gina,8,D8:14,0,0.0000,1,0.00,praise only,,conv-30_b04,R1
+conv-30,150,Jon,8,D8:15,0,0.0000,3,0.50,invites her to event next month,,conv-30_b04,R1
 conv-30,151,Gina,8,D8:16,0,0.0000,2,0.25,question plus keen to join,,conv-30_b04,R1
 conv-30,152,Jon,8,D8:17,0,0.0000,3,0.50,event details schools performances,,conv-30_b04,R1
 conv-30,153,Gina,8,D8:18,0,0.0000,1,0.00,confirms attendance,,conv-30_b04,R1
@@ -161,28 +161,28 @@ conv-30,158,Jon,8,D8:23,0,0.0000,1,0.00,support only,,conv-30_b04,R1
 conv-30,159,Gina,8,D8:24,0,0.0000,1,0.00,thanks plus platitude,,conv-30_b04,R1
 conv-30,160,Jon,8,D8:25,0,0.0000,1,0.00,thanks and farewell,,conv-30_b05,R1
 conv-30,161,Gina,8,D8:26,0,0.0000,1,0.00,cheerful farewell,,conv-30_b05,R1
-conv-30,162,Jon,9,D9:1,462,0.3147,4,0.75,time at studio students killing it,,conv-30_b05,R1
+conv-30,162,Jon,9,D9:1,0,0.0000,4,0.75,time at studio students killing it,,conv-30_b05,R1
 conv-30,163,Gina,9,D9:2,0,0.0000,1,0.00,praise only,,conv-30_b05,R1
 conv-30,164,Jon,9,D9:3,0,0.0000,3,0.50,determined to make studio work,,conv-30_b05,R1
-conv-30,165,Gina,9,D9:4,461,0.3140,1,0.00,platitude only,,conv-30_b05,R1
-conv-30,166,Jon,9,D9:5,706,0.4809,3,0.50,living true self through dance,,conv-30_b05,R1
+conv-30,165,Gina,9,D9:4,0,0.0000,1,0.00,platitude only,,conv-30_b05,R1
+conv-30,166,Jon,9,D9:5,202,0.1376,3,0.50,living true self through dance,,conv-30_b05,R1
 conv-30,167,Gina,9,D9:6,0,0.0000,1,0.00,reaction plus platitude,,conv-30_b05,R1
-conv-30,168,Jon,9,D9:7,460,0.3134,4,0.75,used to fear judgement dance happy,,conv-30_b05,R1
-conv-30,169,Gina,9,D9:8,461,0.3140,3,0.50,her old dance classes memories,,conv-30_b05,R1
+conv-30,168,Jon,9,D9:7,0,0.0000,4,0.75,used to fear judgement dance happy,,conv-30_b05,R1
+conv-30,169,Gina,9,D9:8,0,0.0000,3,0.50,her old dance classes memories,,conv-30_b05,R1
 conv-30,170,Jon,9,D9:9,0,0.0000,3,0.50,childhood lessons with friends,,conv-30_b05,R1
-conv-30,171,Gina,9,D9:10,460,0.3134,4,0.75,trophy from dance contest,,conv-30_b05,R1
+conv-30,171,Gina,9,D9:10,591,0.4026,4,0.75,trophy from dance contest,,conv-30_b05,R1
 conv-30,172,Jon,9,D9:11,0,0.0000,1,0.00,reaction and thanks,,conv-30_b05,R1
 conv-30,173,Gina,9,D9:12,0,0.0000,1,0.00,praise only,,conv-30_b05,R1
 conv-30,174,Jon,9,D9:13,0,0.0000,1,0.00,resolve only,,conv-30_b05,R1
 conv-30,175,Gina,9,D9:14,0,0.0000,1,0.00,cheer only,,conv-30_b05,R1
-conv-30,176,Jon,10,D10:1,583,0.3971,4,0.75,went to fair got leads,,conv-30_b05,R1
+conv-30,176,Jon,10,D10:1,384,0.2616,4,0.75,went to fair got leads,,conv-30_b05,R1
 conv-30,177,Gina,10,D10:2,0,0.0000,3,0.50,praise plus store mention,,conv-30_b05,R1
 conv-30,178,Jon,10,D10:3,0,0.0000,1,0.00,compliment only,,conv-30_b05,R1
 conv-30,179,Gina,10,D10:4,0,0.0000,3,0.50,took control of destiny after job loss,,conv-30_b05,R1
-conv-30,180,Jon,10,D10:5,455,0.3100,3,0.50,low confidence asks for advice,,conv-30_b05,R1
+conv-30,180,Jon,10,D10:5,0,0.0000,3,0.50,low confidence asks for advice,,conv-30_b05,R1
 conv-30,181,Gina,10,D10:6,0,0.0000,3,0.50,her motivation coping practices,,conv-30_b05,R1
-conv-30,182,Jon,10,D10:7,386,0.2630,3,0.50,lately low confidence in business,,conv-30_b05,R1
-conv-30,183,Gina,10,D10:8,0,0.0000,3,0.50,reminds herself of successes,,conv-30_b05,R1
+conv-30,182,Jon,10,D10:7,0,0.0000,3,0.50,lately low confidence in business,,conv-30_b05,R1
+conv-30,183,Gina,10,D10:8,185,0.1260,3,0.50,reminds herself of successes,,conv-30_b05,R1
 conv-30,184,Jon,10,D10:9,0,0.0000,1,0.00,thanks only,,conv-30_b05,R1
 conv-30,185,Gina,10,D10:10,0,0.0000,1,0.00,praise plus platitude,,conv-30_b05,R1
 conv-30,186,Jon,10,D10:11,0,0.0000,1,0.00,thanks only,,conv-30_b05,R1
@@ -193,9 +193,9 @@ conv-30,190,Jon,11,D11:1,0,0.0000,2,0.25,studio still going looks up,,conv-30_b0
 conv-30,191,Gina,11,D11:2,0,0.0000,1,0.00,praise only,,conv-30_b05,R1
 conv-30,192,Jon,11,D11:3,0,0.0000,3,0.50,job loss pushed dream business,,conv-30_b05,R1
 conv-30,193,Gina,11,D11:4,0,0.0000,1,0.00,encouragement only,,conv-30_b05,R1
-conv-30,194,Jon,11,D11:5,588,0.4005,3,0.50,dance stress buster since childhood,,conv-30_b05,R1
+conv-30,194,Jon,11,D11:5,0,0.0000,3,0.50,dance stress buster since childhood,,conv-30_b05,R1
 conv-30,195,Gina,11,D11:6,0,0.0000,2,0.25,dance her stress fix too,,conv-30_b05,R1
-conv-30,196,Jon,11,D11:7,587,0.3999,2,0.25,dance where he feels alive,,conv-30_b05,R1
+conv-30,196,Jon,11,D11:7,0,0.0000,2,0.25,dance where he feels alive,,conv-30_b05,R1
 conv-30,197,Gina,11,D11:8,0,0.0000,2,0.25,dance like air to her,,conv-30_b05,R1
 conv-30,198,Jon,11,D11:9,0,0.0000,3,0.50,own studio teaching living dream,,conv-30_b05,R1
-conv-30,199,Gina,11,D11:10,522,0.3556,1,0.00,praise only,,conv-30_b05,R1
+conv-30,199,Gina,11,D11:10,0,0.0000,1,0.00,praise only,,conv-30_b05,R1

@@ -46,3 +46,11 @@ rubric reread: yes — 2026-12-27T23:23:21Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 200) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: 162/168/171/176 at 4 (durable facts about the studio and students, his past fear of judgement, her competition trophy, the trade fair with leads); 177 at 3 (praise plus a restated fact); 195–197 at 2 (personal views on dance with no new fact); 199 at 1 despite citation (praise only)
+
+## Correction log — A column transcription in b04 and b05
+
+While preparing b06 I compared the A columns of rows 120–199 against the verified tally table in `conv-30_A.md` instead of relying on recall, and found **23 mismatched rows**: 13 cited messages had been given wrong `A_raw`/`A_norm` values, and 10 uncited messages had inherited a non-zero value from a neighbouring id. Cause: the A columns for b04–b05 were transcribed from memory rather than read off the worksheet.
+
+Fix: every A cell for msg_index < 200 was reset from the worksheet tally (rows 123, 125, 136, 139, 141, 143, 147, 148, 149, 150, 162, 165, 166, 168, 169, 171, 176, 180, 182, 183, 194, 196, 199). No B level changed. After the fix: rows with `A_raw > 0` = 43 = cited messages with msg_index < 200; max `A_raw` 1468; `A_norm` = `A_raw`/1468 for every row.
+
+Procedure change from b06 onward: each batch's cited rows are printed straight from `conv-30_A.md` alongside the messages, and the A columns are copied from that print — never from recall. The same reconciliation is re-run after every batch, not only at the end of the conversation.
