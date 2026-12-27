@@ -86,3 +86,13 @@ rubric reread: yes — 2026-12-27T23:24:22Z (approved research/RUBRIC_R1.md)
 - Judgment calls: 298/301/312/313/315 at 4 (limited-edition line last week, networking events yesterday, fashion editors noticing her, the decision to go full-time, learning marketing and analytics tools today); 296/303/305/317 at 3 (new pieces, restated job loss plus commitment, writing plans down, mentoring ambition); 280/282/289/300/307/309/319 at 2 (feelings, his own views); 286 at 1 despite citation (anticipation only)
 
 Correction (same batch, follow-up commit): row 286 `D15:13` had `A_norm` copied from the neighbouring `D15:9` row (`0.0586` instead of `0.0559`; `A_raw` 82 was already right). Fixed; the reconciliation now compares `dia_id`, `A_raw` and `A_norm` together and reports no discrepancies.
+
+## conv-30_b09 — msg_index 320–359 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:24:45Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 360 rows. Level distribution: L1 29, L2 2, L3 3, L4 6, L5 0
+- A columns: copied from the worksheet citation print for this range (334 68/0.0463, 342 52/0.0354, 345 23/0.0157, 350 18/0.0123, 358 10/0.0068). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 360) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: 333/334/337/338/340/342 at 4 (the store website she built last week, his temp job and shaky studio, her sourcing hurdle, the networking-event photo, meeting investors, the pitch and platform plans); 345/346/355 at 3 (her offer to manage his social media, his acceptance, his rehearsal and planning routine); 336/347 at 2; 350/358 at 1 despite citations (enthusiasm only; a trivia answer with no personal fact)
