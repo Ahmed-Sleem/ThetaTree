@@ -35,3 +35,12 @@ rubric reread: yes — 2026-12-27T23:31:25Z
 - A columns from the worksheet print (122 506/0.1675, 129 2495/0.8262, 131 1491/0.4937, 133 990/0.3278, 134 988/0.3272, 144 968/0.3205, 145 483/0.1599). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 129 held at **3** despite being cited five times — the dye job is a single concrete change, not the headline event the citations might imply; 122/134/136/145/159 at 3; 123/124/125/131/133/143/144/146/148/149/151/152/156/158 at 2
+
+## conv-42_b05 — msg_index 160–199 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:31:38Z
+
+- Rows written: 40. Level distribution: L1 21, L2 11, L3 6, L4 2, L5 0
+- A columns from the worksheet print (160 936/0.3099, 166 924/0.3060, 172 456/0.1510, 173 1365/0.4520, 175 1359/0.4500, 177 1804/0.5974, 182 892/0.2954, 183 890/0.2947, 185 2215/0.7334, 187 1323/0.4381, 190 876/0.2901, 192 2180/0.7219). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 164/185 at **4** (joining the writers group; winning the second tournament); 166/167/168/170/187/190 at 3; 160/161/172/173/175/177/182/183/189/192/194 at 2 (preferences and procedural recipe detail stay at 2)
