@@ -1,0 +1,41 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-44,0,Audrey,1,D1:1,0,0.0000,1,0.00,greeting only,,conv-44_b01,R1
+conv-44,1,Andrew,1,D1:2,1346,0.3127,4,0.75,new job as financial analyst,,conv-44_b01,R1
+conv-44,2,Audrey,1,D1:3,0,0.0000,2,0.25,new collars and tags,,conv-44_b01,R1
+conv-44,3,Andrew,1,D1:4,0,0.0000,1,0.00,request only,,conv-44_b01,R1
+conv-44,4,Audrey,1,D1:5,0,0.0000,2,0.25,shows the dogs in collars,,conv-44_b01,R1
+conv-44,5,Andrew,1,D1:6,0,0.0000,1,0.00,question only,,conv-44_b01,R1
+conv-44,6,Audrey,1,D1:7,2004,0.4656,3,0.50,dog names and three years,,conv-44_b01,R1
+conv-44,7,Andrew,1,D1:8,0,0.0000,1,0.00,question only,,conv-44_b01,R1
+conv-44,8,Audrey,1,D1:9,0,0.0000,2,0.25,city dogs explore parks,,conv-44_b01,R1
+conv-44,9,Andrew,1,D1:10,0,0.0000,1,0.00,comment only,,conv-44_b01,R1
+conv-44,10,Audrey,1,D1:11,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,11,Andrew,1,D1:12,0,0.0000,2,0.25,no pets but loves animals,,conv-44_b01,R1
+conv-44,12,Audrey,1,D1:13,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,13,Andrew,1,D1:14,661,0.1536,2,0.25,awed by birds,,conv-44_b01,R1
+conv-44,14,Audrey,1,D1:15,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,15,Andrew,1,D1:16,1318,0.3062,2,0.25,eagles mesmerize him,,conv-44_b01,R1
+conv-44,16,Audrey,1,D1:17,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,17,Andrew,1,D1:18,0,0.0000,1,0.00,comment only,,conv-44_b01,R1
+conv-44,18,Audrey,1,D1:19,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,19,Andrew,1,D1:20,0,0.0000,2,0.25,Fox Hollow trail recommendation,,conv-44_b01,R1
+conv-44,20,Audrey,1,D1:21,0,0.0000,1,0.00,thanks only,,conv-44_b01,R1
+conv-44,21,Andrew,1,D1:22,0,0.0000,1,0.00,comment only,,conv-44_b01,R1
+conv-44,22,Audrey,1,D1:23,0,0.0000,1,0.00,farewell only,,conv-44_b01,R1
+conv-44,23,Andrew,1,D1:24,0,0.0000,1,0.00,farewell only,,conv-44_b01,R1
+conv-44,24,Audrey,2,D2:1,2600,0.6041,4,0.75,adopted another puppy Pixie,,conv-44_b01,R1
+conv-44,25,Andrew,2,D2:2,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,26,Audrey,2,D2:3,0,0.0000,2,0.25,puppy kept her busy,,conv-44_b01,R1
+conv-44,27,Andrew,2,D2:4,0,0.0000,1,0.00,comment plus questions,,conv-44_b01,R1
+conv-44,28,Audrey,2,D2:5,0,0.0000,2,0.25,Pixie settled with the dogs,,conv-44_b01,R1
+conv-44,29,Andrew,2,D2:6,0,0.0000,1,0.00,question only,,conv-44_b01,R1
+conv-44,30,Audrey,2,D2:7,0,0.0000,2,0.25,Pepper now always with Pixie,,conv-44_b01,R1
+conv-44,31,Andrew,2,D2:8,643,0.1494,3,0.50,considering a dog in the city,,conv-44_b01,R1
+conv-44,32,Audrey,2,D2:9,0,0.0000,2,0.25,used pet-friendly websites,,conv-44_b01,R1
+conv-44,33,Andrew,2,D2:10,0,0.0000,1,0.00,thanks only,,conv-44_b01,R1
+conv-44,34,Audrey,2,D2:11,0,0.0000,1,0.00,good wishes only,,conv-44_b01,R1
+conv-44,35,Andrew,2,D2:12,639,0.1485,1,0.00,hope statement only,,conv-44_b01,R1
+conv-44,36,Audrey,2,D2:13,0,0.0000,1,0.00,hope statement only,,conv-44_b01,R1
+conv-44,37,Andrew,2,D2:14,0,0.0000,1,0.00,hope statement only,,conv-44_b01,R1
+conv-44,38,Audrey,2,D2:15,636,0.1478,1,0.00,platitude only,,conv-44_b01,R1
+conv-44,39,Andrew,2,D2:16,635,0.1475,2,0.25,family dog photo,,conv-44_b01,R1

@@ -1,0 +1,10 @@
+# conv-44 — batch notes
+
+## conv-44_b01 — msg_index 0–39 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:38Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40 (CSV created). Level distribution: L1 24, L2 12, L3 2, L4 2, L5 0
+- A columns from the worksheet print (1 1346/0.3127, 6 2004/0.4656, 13 661/0.1536, 15 1318/0.3062, 24 2600/0.6041, 31 643/0.1494, 35 639/0.1485, 38 636/0.1478, 39 635/0.1475). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 1/24 at **4** (the new analyst job; adopting Pixie); 6/31 at 3; 35/38 kept at 1 — hope statements and platitudes despite citations
