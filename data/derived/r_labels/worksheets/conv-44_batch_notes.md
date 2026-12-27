@@ -98,3 +98,12 @@ rubric reread: yes — 2026-12-27T23:40:25Z
 - A columns from the worksheet print (403 813/0.1889, 408 532/0.1236, 412 786/0.1826, 414 520/0.1208, 428 492/0.1143, 430 244/0.0567, 434 480/0.1115, 436 476/0.1106, 439 235/0.0546). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 426 at **4** (the leash snapping and chasing after Precious — a multi-clause incident); 436 kept at 3 as the breed disclosure (same content as 223); 414/434/439 left at 1 though cited
+
+## conv-44_b12 — msg_index 440–479 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:40:37Z
+
+- Rows written: 40. Level distribution: L1 37, L2 2, L3 1, L4 0, L5 0
+- A columns from the worksheet print (444 460/0.1069, 455 219/0.0509, 459 215/0.0500, 475 199/0.0462, 479 390/0.0906). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 455 at 3 only (the beach trip next month); 440/460 at 2; 444/459/475/479 left at 1 though cited. This batch is the flattest in the conversation — mostly birdwatching logistics and photo reactions.
