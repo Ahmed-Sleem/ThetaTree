@@ -53,3 +53,12 @@ rubric reread: yes — 2026-12-27T23:35:27Z
 - A columns from the worksheet print (203 952/0.2975, 207 1416/0.4425, 208 942/0.2944, 210 938/0.2931, 223 1368/0.4275, 226 453/0.1416, 233 892/0.2787, 235 1332/0.4163, 238 441/0.1378). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 233/235 at **4** (dual on/off-court goals; foundation and legacy plan); 200/202/208/210/219/223 at 3; 207 and 238 are one-line answers/advice and stay at 1
+
+## conv-43_b07 — msg_index 240–279 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:35:39Z
+
+- Rows written: 40. Level distribution: L1 26, L2 8, L3 4, L4 1, L5 1
+- A columns from the worksheet print (240 439/0.1372, 242 1311/0.4097, 248 431/0.1347, 250 858/0.2681, 252 427/0.1334, 256 423/0.1322, 264 415/0.1297, 266 826/0.2581, 267 412/0.1288, 268 411/0.1284, 276 1612/0.5038, 279 400/0.1250). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 248 at **5** (the wedding — clearly the conversation's headline event); 276 at 4 (the UK Harry Potter conference); 250/252/254/270 at 3

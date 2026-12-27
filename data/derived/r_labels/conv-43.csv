@@ -239,3 +239,43 @@ conv-43,236,Tim,11,D11:20,0,0.0000,1,0.00,praise plus question,,conv-43_b06,R1
 conv-43,237,John,11,D11:21,0,0.0000,1,0.00,question only,,conv-43_b06,R1
 conv-43,238,Tim,11,D11:22,441,0.1378,1,0.00,advice only,,conv-43_b06,R1
 conv-43,239,John,11,D11:23,0,0.0000,1,0.00,question only,,conv-43_b06,R1
+conv-43,240,Tim,11,D11:24,439,0.1372,2,0.25,recommends Rothfuss for travel,,conv-43_b07,R1
+conv-43,241,John,11,D11:25,0,0.0000,1,0.00,promise plus photo,,conv-43_b07,R1
+conv-43,242,Tim,11,D11:26,1311,0.4097,1,0.00,spotting The Alchemist,,conv-43_b07,R1
+conv-43,243,John,11,D11:27,0,0.0000,2,0.25,loved The Alchemist message,,conv-43_b07,R1
+conv-43,244,Tim,11,D11:28,0,0.0000,1,0.00,comment only,,conv-43_b07,R1
+conv-43,245,John,11,D11:29,0,0.0000,1,0.00,farewell only,,conv-43_b07,R1
+conv-43,246,Tim,11,D11:30,0,0.0000,1,0.00,farewell only,,conv-43_b07,R1
+conv-43,247,Tim,12,D12:1,0,0.0000,1,0.00,tease only,,conv-43_b07,R1
+conv-43,248,John,12,D12:2,431,0.1347,5,1.00,wedding ceremony last week,,conv-43_b07,R1
+conv-43,249,Tim,12,D12:3,0,0.0000,1,0.00,congrats plus question,,conv-43_b07,R1
+conv-43,250,John,12,D12:4,858,0.2681,3,0.50,greenhouse venue intimate wedding,,conv-43_b07,R1
+conv-43,251,Tim,12,D12:5,0,0.0000,1,0.00,comment only,,conv-43_b07,R1
+conv-43,252,John,12,D12:6,427,0.1334,3,0.50,hiking club friends at wedding,,conv-43_b07,R1
+conv-43,253,Tim,12,D12:7,0,0.0000,1,0.00,comment plus question,,conv-43_b07,R1
+conv-43,254,John,12,D12:8,0,0.0000,3,0.50,her walk down the aisle,,conv-43_b07,R1
+conv-43,255,Tim,12,D12:9,0,0.0000,1,0.00,comment plus question,,conv-43_b07,R1
+conv-43,256,John,12,D12:10,423,0.1322,2,0.25,first dance at a restaurant,,conv-43_b07,R1
+conv-43,257,Tim,12,D12:11,0,0.0000,1,0.00,comment only,,conv-43_b07,R1
+conv-43,258,John,12,D12:12,0,0.0000,1,0.00,comment only,,conv-43_b07,R1
+conv-43,259,Tim,12,D12:13,0,0.0000,1,0.00,congrats only,,conv-43_b07,R1
+conv-43,260,John,12,D12:14,0,0.0000,1,0.00,thanks only,,conv-43_b07,R1
+conv-43,261,Tim,12,D12:15,0,0.0000,1,0.00,friendship comment plus photo,,conv-43_b07,R1
+conv-43,262,John,12,D12:16,0,0.0000,1,0.00,question only,,conv-43_b07,R1
+conv-43,263,Tim,12,D12:17,0,0.0000,2,0.25,novels are his escape,,conv-43_b07,R1
+conv-43,264,John,12,D12:18,415,0.1297,2,0.25,collects basketball jerseys,,conv-43_b07,R1
+conv-43,265,Tim,12,D12:19,0,0.0000,1,0.00,question only,,conv-43_b07,R1
+conv-43,266,John,12,D12:20,826,0.2581,2,0.25,Wolves fan and LeBron admirer,,conv-43_b07,R1
+conv-43,267,Tim,12,D12:21,412,0.1288,1,0.00,agreement only,,conv-43_b07,R1
+conv-43,268,John,12,D12:22,411,0.1284,1,0.00,admiration only,,conv-43_b07,R1
+conv-43,269,Tim,12,D12:23,0,0.0000,1,0.00,question only,,conv-43_b07,R1
+conv-43,270,John,12,D12:24,0,0.0000,3,0.50,met LeBron and saw him play,,conv-43_b07,R1
+conv-43,271,Tim,12,D12:25,0,0.0000,1,0.00,comment only,,conv-43_b07,R1
+conv-43,272,John,12,D12:26,0,0.0000,2,0.25,crowd energy motivating,,conv-43_b07,R1
+conv-43,273,Tim,12,D12:27,0,0.0000,1,0.00,comment only,,conv-43_b07,R1
+conv-43,274,John,12,D12:28,0,0.0000,1,0.00,comment only,,conv-43_b07,R1
+conv-43,275,Tim,12,D12:29,0,0.0000,1,0.00,comment plus farewell,,conv-43_b07,R1
+conv-43,276,Tim,13,D13:1,1612,0.5038,4,0.75,went to Harry Potter conference UK,,conv-43_b07,R1
+conv-43,277,John,13,D13:2,0,0.0000,1,0.00,reaction only,,conv-43_b07,R1
+conv-43,278,Tim,13,D13:3,0,0.0000,1,0.00,question only,,conv-43_b07,R1
+conv-43,279,John,13,D13:4,400,0.1250,2,0.25,intense season losses wins,,conv-43_b07,R1
