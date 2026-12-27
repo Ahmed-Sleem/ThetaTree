@@ -1,5 +1,7 @@
 # Downloaded datasets and generated artifacts (keep out of Git)
-data/
+# data/ is ignored EXCEPT data/derived/, which holds the derived r-labels (the deliverable).
+data/*
+!data/derived/
 outputs/
 runs/
 __pycache__/

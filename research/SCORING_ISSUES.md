@@ -109,3 +109,38 @@ The job is 5,882 messages by hand: **148 B-batches of 40** plus 10 A-worksheets,
 and a commit/push per batch. That is a multi-session job, not a single reply. Suggested slice order
 (the one in the prompt) is respected either way; the auditor may prefer an early checkpoint after
 conv-26 (11 batches) to catch rubric drift before 5,000 more rows are written.
+
+---
+
+# Resolutions (auditor decisions, 2026-12-27) — supersedes the proposals above
+
+| Item | Ruling | Status |
+|---|---|---|
+| **I1** calibration | R1 is **void** (non-blind). The gate is **R2**, published by the auditor as `research/calibration/CALIBRATION_R2_ITEMS.md` with a privately held key. No conversation scoring until R2 is passed (≤4 misses of 30). R1 results file kept for the record only, first line marked `VOID - non-blind`. `CALIBRATION_R1_KEY.md` is not to be opened and is being removed from main. | closed — awaiting R2 |
+| **I2** evidence | **Rule R1-E** (fixed, do not change): split on `;` and spaces; repair `D:11:26`→`D11:26`; drop bare `D`; drop any id that does not exist in its conversation (conv-42 `D10:19`, conv-47 `D4:36`, conv-50 `D30:05`); count each id at most once per question. Expected total **2,819**. | closed — **verified: 2,819** |
+| **I3** commit path | `data/` is ignored except `data/derived/`; derived CSVs are committed normally; **no `git add -f`**. | closed — `.gitignore` now `data/*` + `!data/derived/` (raw data still ignored, verified with `git check-ignore`) |
+| **I4** branch | Work only on the session branch. No create/rename/switch, no history rewrite, no force-push. | closed — `arena/b37e16bf-thetatree` |
+
+## R1-E independent verification (agent, 2026-12-27)
+
+Applied R1-E to `data/locomo/data/locomo10.json` and reproduced the auditor's total exactly:
+
+| Conversation | Refs | Logged changes |
+|---|---|---|
+| conv-26 | 251 | split `D8:6; D9:17` → both kept |
+| conv-30 | 131 | — |
+| conv-41 | 251 | — (test conversation, never tuned on) |
+| conv-42 | 373 | dropped bare `D` (qa #88, "one of Joanna's favorite movies"); dropped `D10:19` (not in conversation) |
+| conv-43 | 343 | repaired `D:11:26` → `D11:26` |
+| conv-44 | 238 | — |
+| conv-47 | 245 | dropped `D4:36` (not in conversation) — test conversation |
+| conv-48 | 344 | — |
+| conv-49 | 376 | split 3 space-separated groups (11 ids) |
+| conv-50 | 267 | dropped `D30:05` (not in conversation, not repaired to `D30:5`); 1 id repeated within one question, counted once |
+| **Total** | **2,819** | matches expectation |
+
+Message counts re-verified on the same run: 419/369/663/629/680/675/689/681/509/568 = **5,882**.
+
+Referenced by the auditor but **not yet present in the repo**: `research/DATASET_ISSUES.md` and
+`research/calibration/CALIBRATION_R2_ITEMS.md`. The per-conversation drop log above is kept here until
+`DATASET_ISSUES.md` exists.
