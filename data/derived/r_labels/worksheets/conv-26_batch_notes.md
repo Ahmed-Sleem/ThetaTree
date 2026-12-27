@@ -96,3 +96,13 @@ rubric reread: yes — 2026-12-27T16:08:05Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 240) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: 202 and 168 both 3 (family activity/tradition described, not a life fact); 214 at 3 (thanks + generic family sentiment) vs 48 at 4 (explicit husband and kids composition); 222/224/228/237/239 all 4 — art as a standing part of her life
+
+## conv-26_b07 — msg_index 240–279 (40 rows)
+
+rubric reread: yes — 2026-12-27T16:08:24Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 280 rows.
+- Level distribution: L1 17, L2 10, L3 9, L4 3, L5 1
+- UNSURE count: 0
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 280) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: row 253 = 5 (first concrete step in a stated life decision: applied to agencies — level 5 wording "decision"); row 258 at 2 (pet anecdote); rows 259/265/267 at 4 (durable personal history, practice, values)
