@@ -106,3 +106,13 @@ rubric reread: yes — 2026-12-27T16:08:24Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 280) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: row 253 = 5 (first concrete step in a stated life decision: applied to agencies — level 5 wording "decision"); row 258 at 2 (pet anecdote); rows 259/265/267 at 4 (durable personal history, practice, values)
+
+## conv-26_b08 — msg_index 280–319 (40 rows)
+
+rubric reread: yes — 2026-12-27T16:08:40Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 320 rows.
+- Level distribution: L1 14, L2 10, L3 14, L4 2, L5 0
+- UNSURE count: 0
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 320) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: row 297 at 2 (art-as-joy value with no personal fact, boundary rule) although earlier art messages were 4 — those carried specifics (trans experience, each stroke); row 314 at 4 (standing commitment to volunteering); 316/303/305 at 3 (specific upcoming events)
