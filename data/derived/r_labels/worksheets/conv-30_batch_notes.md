@@ -84,3 +84,5 @@ rubric reread: yes — 2026-12-27T23:24:22Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 320) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: 298/301/312/313/315 at 4 (limited-edition line last week, networking events yesterday, fashion editors noticing her, the decision to go full-time, learning marketing and analytics tools today); 296/303/305/317 at 3 (new pieces, restated job loss plus commitment, writing plans down, mentoring ambition); 280/282/289/300/307/309/319 at 2 (feelings, his own views); 286 at 1 despite citation (anticipation only)
+
+Correction (same batch, follow-up commit): row 286 `D15:13` had `A_norm` copied from the neighbouring `D15:9` row (`0.0586` instead of `0.0559`; `A_raw` 82 was already right). Fixed; the reconciliation now compares `dia_id`, `A_raw` and `A_norm` together and reports no discrepancies.
