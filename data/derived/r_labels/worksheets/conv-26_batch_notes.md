@@ -75,3 +75,14 @@ rubric reread: yes — 2026-12-27T16:05:31Z (approved research/RUBRIC_R1.md)
   - rows 127, 129, 131 all 4: ongoing running habit described as a durable practice, not a one-off
   - row 143 kept at 4 (adoption determination restated inside an event report), not 5
   - rows 145 and 157 at 2: personal preference / personal feeling with no fact, event, or plan (boundary rule)
+
+## conv-26_b05 — msg_index 160–199 (40 rows)
+
+rubric reread: yes — 2026-12-27T16:07:47Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40 (msg_index 160–199). CSV now 200 rows.
+- Level distribution: L1 19, L2 6, L3 10, L4 5, L5 0
+- UNSURE count: 0 (0.0% of batch)
+- Evidence problems: none new
+- Checks: row count 40 ✓, levels 1–5 ✓, B_score matches ✓, reasons non-empty ✓, dia_id/speaker/session match dataset for all 200 rows ✓, no duplicate dia_id ✓, A_norm in [0,1] ✓
+- Judgment calls: row 179 (4) is a durable role — she mentors a specific teen; row 181 (2) is feeling about an event only; row 198 (2) is a low-detail local outing
