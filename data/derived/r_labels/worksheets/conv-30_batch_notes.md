@@ -54,3 +54,13 @@ While preparing b06 I compared the A columns of rows 120–199 against the verif
 Fix: every A cell for msg_index < 200 was reset from the worksheet tally (rows 123, 125, 136, 139, 141, 143, 147, 148, 149, 150, 162, 165, 166, 168, 169, 171, 176, 180, 182, 183, 194, 196, 199). No B level changed. After the fix: rows with `A_raw > 0` = 43 = cited messages with msg_index < 200; max `A_raw` 1468; `A_norm` = `A_raw`/1468 for every row.
 
 Procedure change from b06 onward: each batch's cited rows are printed straight from `conv-30_A.md` alongside the messages, and the A columns are copied from that print — never from recall. The same reconciliation is re-run after every batch, not only at the end of the conversation.
+
+## conv-30_b06 — msg_index 200–239 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:23:59Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 240 rows. Level distribution: L1 23, L2 3, L3 8, L4 6, L5 0
+- A columns: copied from the worksheet citation print for this range (203 165/0.1124, 212 468/0.3188, 214 462/0.3147, 217 453/0.3086, 234 268/0.1826, 237 262/0.1785); all other rows 0. Full A reconciliation re-run: no discrepancies.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 240) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: 203/212/214 at 4 (specific events and durable details — internship interview, acceptance, part-time role in an international company); 223/235/237 at 4 (business plan and investors, working with young dancers and the studio's purpose, mentoring offer); 234 at 3 (her own video presentation, business activity like the promotions at 139); 238 at 3 (she had a mentor as a learner); 204/216/233 at 2 (own view, own mixed feelings, continuity)
