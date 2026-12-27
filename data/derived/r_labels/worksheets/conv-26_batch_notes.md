@@ -20,3 +20,22 @@ rubric reread: yes — 2026-12-27T16:04Z (approved research/RUBRIC_R1.md, read i
   - platitude boundary applied as approved: a bare value statement with no personal fact → 2 (rows 14, 21, 23); praise/thanks only → 1 (rows 26, 32, 34)
   - a question that is the whole message and carries no information → 2 (row 9)
   - row 35 kept at 3 (specific event, identity as context) rather than 4
+
+## conv-26_b02 — msg_index 40–79 (40 rows)
+
+rubric reread: yes — 2026-12-27T16:04:26Z (approved research/RUBRIC_R1.md: levels, tie-breaks, platitude boundary, read immediately before scoring)
+
+- Rows written: 40 (msg_index 40–79)
+- Level distribution: L1 19, L2 5, L3 6, L4 10, L5 0
+- UNSURE count: 0 (0.0% of batch)
+- Evidence problems in this batch: none new; R1-E log in `worksheets/conv-26_A.md`
+- Checks run by hand, all pass:
+  - [x] Row count = 40 (CSV now 80 rows, msg_index 0–79)
+  - [x] Every B_level integer 1–5; every B_score = (B_level − 1) / 4
+  - [x] Every row has a non-empty B_reason
+  - [x] dia_id / speaker / session match the dataset for all 80 rows
+  - [x] No duplicate dia_id; A_norm in [0, 1] (31 of 80 rows carry evidence)
+- Judgment calls recorded:
+  - boundary rule applied strictly: bare personal value with no personal fact → 2 (rows 40, 56, 57); thanks/congratulation-dominant → 1 (rows 42, 43, 52, 67)
+  - row 41 kept at 4 (aim, not a firm decision, per the level-4 example)
+  - rows 70 and 72 kept at 4: they state a plan/pattern about her own life, not just a sentiment
