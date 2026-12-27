@@ -12,3 +12,12 @@ rubric reread: yes — 2026-12-27T23:50:03Z
 - A columns from the worksheet print (1 2037/0.3985, 4 1352/0.2645, 5 675/0.1320, 7 3365/0.6583, 8 672/0.1315, 14 666/0.1303, 18 1986/0.3885, 20 1320/0.2582, 22 658/0.1287, 24 1312/0.2567, 26 654/0.1279, 28 652/0.1275, 30 1300/0.2543, 34 646/0.1264, 36 644/0.1260, 37 2572/0.5031, 39 2564/0.5016). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 4/18 at **4** (the mother's death a few years ago with the last photo; the father's death two days ago); 1/2/5/7/20/37/39 at 3; 8/14/28/36 left at 1 though cited
+
+## conv-48_b02 — msg_index 40–79 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:50:19Z
+
+- Rows written: 40. Level distribution: L1 33, L2 5, L3 2, L4 0, L5 0
+- A columns from the worksheet print (41 5112/1.0000, 43 637/0.1246, 45 1905/0.3727, 47 1899/0.3715, 50 1890/0.3697, 53 627/0.1227, 55 1875/0.3668, 60 1240/0.2426, 67 613/0.1199, 69 611/0.1195, 76 1208/0.2363, 78 602/0.1178). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 50/69 at 3 (the robotics project; the rural water purifier); 43/53/67/73/76 at 2. Row 41 is the conversation's max-A row (8 citations, 5112) but the content is a one-line "bought it a year ago" answer — kept at 1.
