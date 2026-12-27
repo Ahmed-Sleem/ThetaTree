@@ -127,3 +127,12 @@ rubric reread: yes — 2026-12-27T23:49:03Z
 - A columns from the worksheet print (521 501/0.0956, 522 332/0.0634, 526 162/0.0309, 531 157/0.0300, 532 156/0.0298, 533 310/0.0592, 546 142/0.0271, 548 280/0.0535, 552 272/0.0519). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 546 at **4** (his first mobile game finished, launching next month); 542/548 at 3 (the portable-smoker startup; the 2D puzzle adventure details); 552 left at 1 though cited
+
+## conv-47_b15 — msg_index 560–599 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:49:15Z
+
+- Rows written: 40. Level distribution: L1 32, L2 3, L3 4, L4 1, L5 0
+- A columns from the worksheet print (567 242/0.0462, 569 238/0.0454, 574 114/0.0218, 580 216/0.0412, 581 214/0.0409, 585 206/0.0393, 596 92/0.0176, 599 89/0.0170). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 581 at **4** (releasing his first game to the community); 565/567/580/599 at 3 (the non-profit gig, the mentor role, the online coding comp, the seminar); 572/585/596 at 2; 569/574 left at 1 though cited

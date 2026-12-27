@@ -559,3 +559,43 @@ conv-47,556,John,25,D25:17,0,0.0000,1,0.00,question only,,conv-47_b14,R1
 conv-47,557,James,25,D25:18,0,0.0000,1,0.00,comment only,,conv-47_b14,R1
 conv-47,558,John,25,D25:19,0,0.0000,1,0.00,comment plus question,,conv-47_b14,R1
 conv-47,559,James,25,D25:20,0,0.0000,1,0.00,status comment,,conv-47_b14,R1
+conv-47,560,John,25,D25:21,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,561,James,25,D25:22,0,0.0000,1,0.00,support only,,conv-47_b15,R1
+conv-47,562,John,25,D25:23,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,563,James,25,D25:24,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,564,John,25,D25:25,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,565,John,26,D26:1,0,0.0000,3,0.50,volunteer gig at game dev non-profit,,conv-47_b15,R1
+conv-47,566,James,26,D26:2,0,0.0000,1,0.00,comment plus question,,conv-47_b15,R1
+conv-47,567,John,26,D26:3,242,0.0462,3,0.50,mentor for game developers,,conv-47_b15,R1
+conv-47,568,James,26,D26:4,0,0.0000,1,0.00,comment plus question,,conv-47_b15,R1
+conv-47,569,John,26,D26:5,238,0.0454,1,0.00,feeling comment,,conv-47_b15,R1
+conv-47,570,James,26,D26:6,0,0.0000,1,0.00,encouragement only,,conv-47_b15,R1
+conv-47,571,John,26,D26:7,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,572,James,26,D26:8,0,0.0000,2,0.25,bought a new video card,,conv-47_b15,R1
+conv-47,573,John,26,D26:9,0,0.0000,1,0.00,question only,,conv-47_b15,R1
+conv-47,574,James,26,D26:10,114,0.0218,1,0.00,asks about Cyberpunk 2077,,conv-47_b15,R1
+conv-47,575,John,26,D26:11,0,0.0000,1,0.00,opinion only,,conv-47_b15,R1
+conv-47,576,James,26,D26:12,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,577,John,26,D26:13,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,578,James,26,D26:14,0,0.0000,1,0.00,farewell only,,conv-47_b15,R1
+conv-47,579,John,26,D26:15,0,0.0000,1,0.00,farewell only,,conv-47_b15,R1
+conv-47,580,John,27,D27:1,216,0.0412,3,0.50,organized an online coding comp,,conv-47_b15,R1
+conv-47,581,James,27,D27:2,214,0.0409,4,0.75,released his first game,,conv-47_b15,R1
+conv-47,582,John,27,D27:3,0,0.0000,1,0.00,congrats plus question,,conv-47_b15,R1
+conv-47,583,James,27,D27:4,0,0.0000,1,0.00,feeling comment,,conv-47_b15,R1
+conv-47,584,John,27,D27:5,0,0.0000,1,0.00,question only,,conv-47_b15,R1
+conv-47,585,James,27,D27:6,206,0.0393,2,0.25,Witcher 3 inspired his game,,conv-47_b15,R1
+conv-47,586,John,27,D27:7,0,0.0000,1,0.00,comment plus question,,conv-47_b15,R1
+conv-47,587,James,27,D27:8,0,0.0000,1,0.00,intention only,,conv-47_b15,R1
+conv-47,588,John,27,D27:9,0,0.0000,1,0.00,encouragement only,,conv-47_b15,R1
+conv-47,589,James,27,D27:10,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,590,John,27,D27:11,0,0.0000,1,0.00,offer only,,conv-47_b15,R1
+conv-47,591,James,27,D27:12,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,592,John,27,D27:13,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,593,James,27,D27:14,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,594,James,28,D28:1,0,0.0000,1,0.00,tease only,,conv-47_b15,R1
+conv-47,595,John,28,D28:2,0,0.0000,1,0.00,question only,,conv-47_b15,R1
+conv-47,596,James,28,D28:3,92,0.0176,2,0.25,power outage during a game,,conv-47_b15,R1
+conv-47,597,John,28,D28:4,0,0.0000,1,0.00,comment plus question,,conv-47_b15,R1
+conv-47,598,James,28,D28:5,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,599,John,28,D28:6,89,0.0170,3,0.50,organized the programming seminar,,conv-47_b15,R1
