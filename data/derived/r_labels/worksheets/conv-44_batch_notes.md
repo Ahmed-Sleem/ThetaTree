@@ -44,3 +44,12 @@ rubric reread: yes — 2026-12-27T23:39:02Z
 - A columns from the worksheet print (162 1024/0.2379, 168 1012/0.2351, 175 499/0.1159, 188 486/0.1129, 190 484/0.1125, 194 1440/0.3346). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 162/190 at **4** (the rock-climbing class and reaching the top; moving to a place with a big backyard); 168/169/194 at 3; 175/188 kept at 1 despite citations
+
+## conv-44_b06 — msg_index 200–239 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:39:15Z
+
+- Rows written: 40. Level distribution: L1 23, L2 13, L3 4, L4 0, L5 0
+- A columns from the worksheet print (209 465/0.1080, 212 462/0.1073, 217 914/0.2124, 221 453/0.1053, 223 451/0.1048, 228 446/0.1036, 229 1335/0.3102, 232 884/0.2054, 239 1305/0.3032). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 212/217/223/228 at 3 (mountain-lake hike, the training course, the four dogs' breeds, cooking as a new hobby); 221 kept at 1 despite being cited
