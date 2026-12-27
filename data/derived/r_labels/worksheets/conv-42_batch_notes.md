@@ -107,3 +107,12 @@ rubric reread: yes — 2026-12-27T23:33:08Z
 - A columns from the worksheet print (441 374/0.1238, 447 362/0.1199, 455 173/0.0573, 457 684/0.2265, 458 340/0.1126, 466 486/0.1609, 472 312/0.1033, 473 310/0.1026, 474 308/0.1020, 476 456/0.1510, 478 300/0.0993). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 441/476 at **4** (the game convention; the childhood dog lost to allergies — the most personal disclosure of the session); 443/473/474 at 3; movie and living-room chit-chat at 2
+
+## conv-42_b13 — msg_index 480–519 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:33:20Z
+
+- Rows written: 40. Level distribution: L1 27, L2 10, L3 0, L4 1, L5 2
+- A columns from the worksheet print (482 292/0.0967, 483 290/0.0960, 484 288/0.0954, 485 143/0.0474, 490 138/0.0457, 491 274/0.0907, 495 133/0.0440, 497 262/0.0868, 499 258/0.0854, 504 124/0.0411, 508 360/0.1192, 510 118/0.0391, 512 116/0.0384). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 491/519 at **5** (a contributed script on the big screen for the third time; producer meetings booked); 482 at 4 (the production-company rejection); 483/485/490/510/512 at 1 despite citations — all question or comment forms
