@@ -39,3 +39,13 @@ rubric reread: yes — 2026-12-27T23:26:43Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (125 1074/0.2771, 126 536/0.1383, 128 1068/0.2755, 129 533/0.1375, 131 531/0.1370, 140 1566/0.4040, 142 520/0.1342, 145 1551/0.4002, 149 1026/0.2647, 153 509/0.1313, 156 2530/0.6527, 159 1006/0.2595). Reconciliation clean; the field-count guard ran before the commit.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 142 at **5** (his grandmother's death last week is central life information); 125/126/129/143/145/149/153/156/159 at 4 (the writing class, running for office again, meeting Jean, the picnic with wife and kids, his son Kyle, the park routine, the violin concert, her England trip and painting, the retaken aptitude test); 127/128/131/140/154/158 at 3; 124/147/151 at 2
+
+## conv-41_b05 — msg_index 160–199 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:26:56Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 200 rows. Level distribution: L1 20, L2 7, L3 8, L4 5, L5 0
+- Pre-commit guard caught a dia_id slip: row 162 had `D8:22` (duplicating row 163) and was corrected to `D8:21` before the commit.
+- A columns from the worksheet print (161 501/0.1293, 168 494/0.1275, 169 1479/0.3816, 173 489/0.1262, 175 1461/0.3769, 186 952/0.2456, 195 467/0.1205, 198 464/0.1197). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 171/173/186/195/198 at 4 (graduating last week, the policymaking plan, the weekend yoga class, the 5K charity run, the career fair); 161/168/175/184/188/190/194/197 at 3; 162/164/166/169/177/179/192 at 2 (personal views; a contentless tease at 169)
