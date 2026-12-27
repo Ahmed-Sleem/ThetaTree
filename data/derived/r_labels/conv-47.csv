@@ -79,3 +79,43 @@ conv-47,76,John,3,D3:19,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
 conv-47,77,James,3,D3:20,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
 conv-47,78,John,3,D3:21,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
 conv-47,79,James,3,D3:22,0,0.0000,1,0.00,farewell only,,conv-47_b02,R1
+conv-47,80,John,3,D3:23,0,0.0000,1,0.00,farewell only,,conv-47_b03,R1
+conv-47,81,John,4,D4:1,0,0.0000,1,0.00,greeting plus question,,conv-47_b03,R1
+conv-47,82,James,4,D4:2,0,0.0000,2,0.25,joined an online tournament,,conv-47_b03,R1
+conv-47,83,John,4,D4:3,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,84,James,4,D4:4,0,0.0000,2,0.25,made semis and won rounds,,conv-47_b03,R1
+conv-47,85,John,4,D4:5,0,0.0000,1,0.00,congrats plus question,,conv-47_b03,R1
+conv-47,86,James,4,D4:6,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,87,John,4,D4:7,0,0.0000,1,0.00,question only,,conv-47_b03,R1
+conv-47,88,James,4,D4:8,0,0.0000,2,0.25,met the team got tips,,conv-47_b03,R1
+conv-47,89,John,4,D4:9,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,90,James,4,D4:10,0,0.0000,1,0.00,autographs comment,,conv-47_b03,R1
+conv-47,91,John,4,D4:11,0,0.0000,1,0.00,question only,,conv-47_b03,R1
+conv-47,92,James,4,D4:12,596,0.1138,2,0.25,team communication advice,,conv-47_b03,R1
+conv-47,93,John,4,D4:13,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,94,James,4,D4:14,594,0.1134,1,0.00,voice chat answer,,conv-47_b03,R1
+conv-47,95,John,4,D4:15,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,96,James,4,D4:16,1184,0.2260,2,0.25,plays Apex Legends with team,,conv-47_b03,R1
+conv-47,97,John,4,D4:17,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,98,James,4,D4:18,0,0.0000,1,0.00,opinion only,,conv-47_b03,R1
+conv-47,99,John,4,D4:19,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,100,James,4,D4:20,0,0.0000,1,0.00,vague genre interest,,conv-47_b03,R1
+conv-47,101,John,4,D4:21,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,102,James,4,D4:22,0,0.0000,1,0.00,promise only,,conv-47_b03,R1
+conv-47,103,John,4,D4:23,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,104,James,4,D4:24,0,0.0000,1,0.00,farewell only,,conv-47_b03,R1
+conv-47,105,John,4,D4:25,0,0.0000,1,0.00,farewell only,,conv-47_b03,R1
+conv-47,106,James,5,D5:1,5238,1.0000,4,0.75,adopted shelter pup named Ned,,conv-47_b03,R1
+conv-47,107,John,5,D5:2,0,0.0000,2,0.25,busy with work no gaming,,conv-47_b03,R1
+conv-47,108,James,5,D5:3,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,109,John,5,D5:4,579,0.1105,2,0.25,playing a story driven RPG,,conv-47_b03,R1
+conv-47,110,James,5,D5:5,0,0.0000,1,0.00,question only,,conv-47_b03,R1
+conv-47,111,John,5,D5:6,0,0.0000,1,0.00,comment about bugs,,conv-47_b03,R1
+conv-47,112,James,5,D5:7,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,113,John,5,D5:8,0,0.0000,1,0.00,recommendation only,,conv-47_b03,R1
+conv-47,114,James,5,D5:9,0,0.0000,1,0.00,agreement only,,conv-47_b03,R1
+conv-47,115,John,5,D5:10,0,0.0000,1,0.00,promise only,,conv-47_b03,R1
+conv-47,116,James,5,D5:11,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,117,John,5,D5:12,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,118,James,5,D5:13,0,0.0000,1,0.00,farewell only,,conv-47_b03,R1
+conv-47,119,John,5,D5:14,0,0.0000,1,0.00,farewell only,,conv-47_b03,R1

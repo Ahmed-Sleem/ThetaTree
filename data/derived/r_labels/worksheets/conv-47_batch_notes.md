@@ -19,3 +19,12 @@ rubric reread: yes — 2026-12-27T23:46:29Z
 - A columns from the worksheet print (48 640/0.1222, 53 635/0.1212, 54 634/0.1210, 55 633/0.1208, 59 629/0.1201, 60 628/0.1199, 62 1252/0.2390, 68 1240/0.2367). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 66 at 3 only (the gaming convention with the CS:GO tournament); 46/48/53/58/59/60/65/68 at 2; 54/55/62 left at 1 though cited
+
+## conv-47_b03 — msg_index 80–119 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:46:41Z
+
+- Rows written: 40. Level distribution: L1 32, L2 7, L3 0, L4 1, L5 0
+- A columns from the worksheet print (92 596/0.1138, 94 594/0.1134, 96 1184/0.2260, 106 5238/1.0000, 109 579/0.1105). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 106 at **4** (adopting the shelter pup Ned from Stamford — also the conversation's max-A row, 9 citations); 82/84/88/92/96/107/109 at 2; 94 cited but left at 1 (a one-line voice-chat answer)
