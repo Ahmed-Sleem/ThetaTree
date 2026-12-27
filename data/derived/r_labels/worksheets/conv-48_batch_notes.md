@@ -21,3 +21,5 @@ rubric reread: yes — 2026-12-27T23:50:19Z
 - A columns from the worksheet print (41 5112/1.0000, 43 637/0.1246, 45 1905/0.3727, 47 1899/0.3715, 50 1890/0.3697, 53 627/0.1227, 55 1875/0.3668, 60 1240/0.2426, 67 613/0.1199, 69 611/0.1195, 76 1208/0.2363, 78 602/0.1178). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 50/69 at 3 (the robotics project; the rural water purifier); 43/53/67/73/76 at 2. Row 41 is the conversation's max-A row (8 citations, 5112) but the content is a one-line "bought it a year ago" answer — kept at 1.
+
+**Correction (b03):** row 80 was committed with A_raw 0/0.0000; the checker flagged it (`('A', [(80, 'D4:16', '0', ...`). It is now 600/0.1174. Note for the record: in this run `check.py` printed the problem but still exited 0, so the batch commit went through before the fix; the follow-up commit carries the correction.
