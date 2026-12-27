@@ -28,3 +28,5 @@ rubric reread: yes — 2026-12-27T23:26:20Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (91 571/0.1473, 94 2272/0.5862, 96 566/0.1460, 99 563/0.1453, 107 555/0.1432, 111 551/0.1422, 114 548/0.1414). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 87/92/94/96/103/107/111/112/118 at 4 (the community meeting, the kids' shelter event, her aunt's history, the girl at the shelter, last Friday's charity event, David's story, her childhood money troubles, the food drive with photo, the volunteers' photo); 91/99/106/109/114 at 3 (he has kids, his childhood doll, his drive to serve, linking David to help, the motivation behind the drive); 88/89/105/116/119 at 2 (stances and feelings)
+
+Correction (follow-up commit): rows 94 and 96 were appended without their level/score fields and were fixed to L4 / 0.75 each (both were scored 4 — her aunt's influence and the girl at the shelter). A field-count guard now runs before every commit.
