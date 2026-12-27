@@ -57,3 +57,21 @@ rubric reread: yes — 2026-12-27T16:04:53Z (approved research/RUBRIC_R1.md)
   - rows 81 and 85 split deliberately: 81 = a comment about liking pottery (3), 85 = "pottery is a huge part of my life" (4, durable pattern)
   - rows 102, 104, 106 all 4: repeated statements that her support network enabled her transition — durable pattern, not local detail
   - row 110 kept at 4 (stated personal aim), row 115 at 3 (book + a dream remark inside praise)
+
+## conv-26_b04 — msg_index 120–159 (40 rows)
+
+rubric reread: yes — 2026-12-27T16:05:31Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40 (msg_index 120–159)
+- Level distribution: L1 17, L2 6, L3 11, L4 6, L5 0
+- UNSURE count: 0 (0.0% of batch)
+- Evidence problems: none new
+- Checks run by hand, all pass:
+  - [x] Row count = 40 (CSV 160 rows, msg_index 0–159)
+  - [x] Levels 1–5, B_score matches, B_reason non-empty
+  - [x] dia_id / speaker / session match the dataset for all 160 rows
+  - [x] No duplicate dia_id; A_norm in [0, 1]
+- Judgment calls recorded:
+  - rows 127, 129, 131 all 4: ongoing running habit described as a durable practice, not a one-off
+  - row 143 kept at 4 (adoption determination restated inside an event report), not 5
+  - rows 145 and 157 at 2: personal preference / personal feeling with no fact, event, or plan (boundary rule)
