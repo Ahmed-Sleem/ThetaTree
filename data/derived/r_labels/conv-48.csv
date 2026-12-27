@@ -1,0 +1,41 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-48,0,Deborah,1,D1:1,0,0.0000,1,0.00,greeting plus question,,conv-48_b01,R1
+conv-48,1,Jolene,1,D1:2,2037,0.3985,3,0.50,finished an engineering project,,conv-48_b01,R1
+conv-48,2,Deborah,1,D1:3,0,0.0000,3,0.50,visited her late mothers house,,conv-48_b01,R1
+conv-48,3,Jolene,1,D1:4,0,0.0000,1,0.00,question only,,conv-48_b01,R1
+conv-48,4,Deborah,1,D1:5,1352,0.2645,4,0.75,mother died a few years ago,,conv-48_b01,R1
+conv-48,5,Jolene,1,D1:6,675,0.1320,3,0.50,her mother also passed last year,,conv-48_b01,R1
+conv-48,6,Deborah,1,D1:7,0,0.0000,2,0.25,bench by the window memory,,conv-48_b01,R1
+conv-48,7,Jolene,1,D1:8,3365,0.6583,3,0.50,pendant given by her mother in 2010,,conv-48_b01,R1
+conv-48,8,Deborah,1,D1:9,672,0.1315,1,0.00,pendant comment plus question,,conv-48_b01,R1
+conv-48,9,Jolene,1,D1:10,0,0.0000,1,0.00,symbol meaning comment,,conv-48_b01,R1
+conv-48,10,Deborah,1,D1:11,0,0.0000,1,0.00,comment only,,conv-48_b01,R1
+conv-48,11,Jolene,1,D1:12,0,0.0000,1,0.00,question only,,conv-48_b01,R1
+conv-48,12,Deborah,1,D1:13,0,0.0000,2,0.25,goal to keep teaching yoga,,conv-48_b01,R1
+conv-48,13,Jolene,1,D1:14,0,0.0000,1,0.00,question only,,conv-48_b01,R1
+conv-48,14,Deborah,1,D1:15,666,0.1303,1,0.00,yoga helped in a rough time,,conv-48_b01,R1
+conv-48,15,Jolene,1,D1:16,0,0.0000,1,0.00,comment only,,conv-48_b01,R1
+conv-48,16,Deborah,1,D1:17,0,0.0000,1,0.00,farewell only,,conv-48_b01,R1
+conv-48,17,Jolene,1,D1:18,0,0.0000,1,0.00,comment only,,conv-48_b01,R1
+conv-48,18,Deborah,2,D2:1,1986,0.3885,4,0.75,her dad died two days ago,,conv-48_b01,R1
+conv-48,19,Jolene,2,D2:2,0,0.0000,1,0.00,sympathy plus question,,conv-48_b01,R1
+conv-48,20,Deborah,2,D2:3,1320,0.2582,3,0.50,family album and 1993 wedding,,conv-48_b01,R1
+conv-48,21,Jolene,2,D2:4,0,0.0000,1,0.00,comment only,,conv-48_b01,R1
+conv-48,22,Deborah,2,D2:5,658,0.1287,2,0.25,husband and family aspiration,,conv-48_b01,R1
+conv-48,23,Jolene,2,D2:6,0,0.0000,1,0.00,question only,,conv-48_b01,R1
+conv-48,24,Deborah,2,D2:7,1312,0.2567,2,0.25,love and openness in marriage,,conv-48_b01,R1
+conv-48,25,Jolene,2,D2:8,0,0.0000,1,0.00,comment plus question,,conv-48_b01,R1
+conv-48,26,Deborah,2,D2:9,654,0.1279,2,0.25,group sent her a thank you letter,,conv-48_b01,R1
+conv-48,27,Jolene,2,D2:10,0,0.0000,1,0.00,question only,,conv-48_b01,R1
+conv-48,28,Deborah,2,D2:11,652,0.1275,1,0.00,photo only,,conv-48_b01,R1
+conv-48,29,Jolene,2,D2:12,0,0.0000,1,0.00,question only,,conv-48_b01,R1
+conv-48,30,Deborah,2,D2:13,1300,0.2543,2,0.25,old home where she does yoga,,conv-48_b01,R1
+conv-48,31,Jolene,2,D2:14,0,0.0000,1,0.00,comment only,,conv-48_b01,R1
+conv-48,32,Deborah,2,D2:15,0,0.0000,1,0.00,feeling comment,,conv-48_b01,R1
+conv-48,33,Jolene,2,D2:16,0,0.0000,1,0.00,comment plus question,,conv-48_b01,R1
+conv-48,34,Deborah,2,D2:17,646,0.1264,2,0.25,mother reading by the window,,conv-48_b01,R1
+conv-48,35,Jolene,2,D2:18,0,0.0000,1,0.00,question only,,conv-48_b01,R1
+conv-48,36,Deborah,2,D2:19,644,0.1260,1,0.00,travel passion mention,,conv-48_b01,R1
+conv-48,37,Jolene,2,D2:20,2572,0.5031,3,0.50,shows her snake Susie,,conv-48_b01,R1
+conv-48,38,Deborah,2,D2:21,0,0.0000,1,0.00,comment plus question,,conv-48_b01,R1
+conv-48,39,Jolene,2,D2:22,2564,0.5016,3,0.50,second snake Seraphim anecdote,,conv-48_b01,R1
