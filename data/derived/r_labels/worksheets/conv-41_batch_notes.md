@@ -67,3 +67,12 @@ rubric reread: yes — 2026-12-27T23:27:25Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (241 421/0.1086, 250 412/0.1063, 252 820/0.2116, 254 816/0.2105, 263 798/0.2059, 265 1191/0.3073, 271 391/0.1009). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 250 at 4 (started family boot camps last month) and 271 at 4 (her solo trip to Spain and the photo); 241/252/254/259/263/264/265/267/277 at 3 (the East Coast trip plan, fitness gains, the three-times-weekly routine, her small family, dinner with her mom, his apple pie, the meal spread, her self-care routine, first surfing attempt); 242/244/260/262/269/273/275 at 2
+
+## conv-41_b08 — msg_index 280–319 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:27:37Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 320 rows. Level distribution: L1 21, L2 9, L3 2, L4 8, L5 0
+- A columns from the worksheet print (294 2208/0.5697, 305 357/0.0921, 308 354/0.0913, 310 352/0.0908, 318 688/0.1775). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 285/294/297/301/305/308/310/318 at 4 (running again, joining the church yesterday, the power cut with photo, the infrastructure project plan, his old West County, the veterans petition, his veterans passion, the photo with veterans); 292/299 at 3; 283/289/290/296/303/304/312/314/316/317 at 2 (views, feelings, commitments)

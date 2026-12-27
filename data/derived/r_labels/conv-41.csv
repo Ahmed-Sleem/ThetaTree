@@ -279,3 +279,43 @@ conv-41,276,John,13,D13:29,0,0.0000,1,0.00,question only,,conv-41_b07,R1
 conv-41,277,Maria,13,D13:30,0,0.0000,3,0.50,tried surfing first time,,conv-41_b07,R1
 conv-41,278,John,13,D13:31,0,0.0000,1,0.00,praise only,,conv-41_b07,R1
 conv-41,279,Maria,13,D13:32,0,0.0000,1,0.00,platitude only,,conv-41_b07,R1
+conv-41,280,John,13,D13:33,0,0.0000,1,0.00,platitude only,,conv-41_b08,R1
+conv-41,281,Maria,13,D13:34,0,0.0000,1,0.00,agreement only,,conv-41_b08,R1
+conv-41,282,John,13,D13:35,0,0.0000,1,0.00,platitude only,,conv-41_b08,R1
+conv-41,283,Maria,13,D13:36,0,0.0000,2,0.25,her view on pushing boundaries,,conv-41_b08,R1
+conv-41,284,John,13,D13:37,0,0.0000,1,0.00,platitude only,,conv-41_b08,R1
+conv-41,285,John,14,D14:1,0,0.0000,4,0.75,decided to run for office again,,conv-41_b08,R1
+conv-41,286,Maria,14,D14:2,0,0.0000,1,0.00,praise plus support,,conv-41_b08,R1
+conv-41,287,John,14,D14:3,0,0.0000,1,0.00,thanks only,,conv-41_b08,R1
+conv-41,288,Maria,14,D14:4,0,0.0000,1,0.00,encouragement only,,conv-41_b08,R1
+conv-41,289,John,14,D14:5,0,0.0000,2,0.25,sometimes feels like too much,,conv-41_b08,R1
+conv-41,290,Maria,14,D14:6,0,0.0000,2,0.25,advice to pause and reflect,,conv-41_b08,R1
+conv-41,291,John,14,D14:7,0,0.0000,1,0.00,thanks plus question,,conv-41_b08,R1
+conv-41,292,Maria,14,D14:8,0,0.0000,3,0.50,involved in charity work lately,,conv-41_b08,R1
+conv-41,293,John,14,D14:9,0,0.0000,1,0.00,reaction plus question,,conv-41_b08,R1
+conv-41,294,Maria,14,D14:10,2208,0.5697,4,0.75,joined a church yesterday,,conv-41_b08,R1
+conv-41,295,John,14,D14:11,0,0.0000,1,0.00,reaction plus question,,conv-41_b08,R1
+conv-41,296,Maria,14,D14:12,0,0.0000,2,0.25,life rough lately but alright,,conv-41_b08,R1
+conv-41,297,John,14,D14:13,0,0.0000,4,0.75,power cut plus dark photo,,conv-41_b08,R1
+conv-41,298,Maria,14,D14:14,0,0.0000,1,0.00,reaction plus question,,conv-41_b08,R1
+conv-41,299,John,14,D14:15,0,0.0000,3,0.50,roadways full of potholes,,conv-41_b08,R1
+conv-41,300,Maria,14,D14:16,0,0.0000,1,0.00,recall plus question,,conv-41_b08,R1
+conv-41,301,John,14,D14:17,0,0.0000,4,0.75,planning infrastructure project,,conv-41_b08,R1
+conv-41,302,Maria,14,D14:18,0,0.0000,1,0.00,agreement only,,conv-41_b08,R1
+conv-41,303,John,14,D14:19,0,0.0000,2,0.25,his view on housing conditions,,conv-41_b08,R1
+conv-41,304,Maria,14,D14:20,0,0.0000,2,0.25,her view affordable housing,,conv-41_b08,R1
+conv-41,305,John,14,D14:21,357,0.0921,4,0.75,from his old area West County,,conv-41_b08,R1
+conv-41,306,Maria,14,D14:22,0,0.0000,1,0.00,platitude only,,conv-41_b08,R1
+conv-41,307,John,14,D14:23,0,0.0000,1,0.00,platitude only,,conv-41_b08,R1
+conv-41,308,John,15,D15:1,354,0.0913,4,0.75,veterans petition project,,conv-41_b08,R1
+conv-41,309,Maria,15,D15:2,0,0.0000,1,0.00,greeting plus question,,conv-41_b08,R1
+conv-41,310,John,15,D15:3,352,0.0908,4,0.75,passionate about veterans rights,,conv-41_b08,R1
+conv-41,311,Maria,15,D15:4,0,0.0000,1,0.00,praise only,,conv-41_b08,R1
+conv-41,312,John,15,D15:5,0,0.0000,2,0.25,work worth it view,,conv-41_b08,R1
+conv-41,313,Maria,15,D15:6,0,0.0000,1,0.00,praise only,,conv-41_b08,R1
+conv-41,314,John,15,D15:7,0,0.0000,2,0.25,wants to improve veterans lives,,conv-41_b08,R1
+conv-41,315,Maria,15,D15:8,0,0.0000,1,0.00,praise only,,conv-41_b08,R1
+conv-41,316,John,15,D15:9,0,0.0000,2,0.25,passionate about veterans support,,conv-41_b08,R1
+conv-41,317,Maria,15,D15:10,0,0.0000,2,0.25,she commits to help,,conv-41_b08,R1
+conv-41,318,John,15,D15:11,688,0.1775,4,0.75,photo with veterans last Friday,,conv-41_b08,R1
+conv-41,319,Maria,15,D15:12,0,0.0000,1,0.00,reaction plus question,,conv-41_b08,R1
