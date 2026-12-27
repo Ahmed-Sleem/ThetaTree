@@ -89,3 +89,12 @@ rubric reread: yes — 2026-12-27T23:40:14Z
 - A columns from the worksheet print (363 622/0.1445, 364 310/0.0720, 368 306/0.0711, 370 304/0.0706, 382 584/0.1357, 385 867/0.2014). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 363/364/368/375/382/383 at 3 (the new cafe, learning to groom, the grooming course, the nature-reserve weekend, the fishing trip, the remembered mountain lake); 370/385 at 2 as advice
+
+## conv-44_b11 — msg_index 400–439 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:40:25Z
+
+- Rows written: 40. Level distribution: L1 31, L2 5, L3 3, L4 1, L5 0
+- A columns from the worksheet print (403 813/0.1889, 408 532/0.1236, 412 786/0.1826, 414 520/0.1208, 428 492/0.1143, 430 244/0.0567, 434 480/0.1115, 436 476/0.1106, 439 235/0.0546). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 426 at **4** (the leash snapping and chasing after Precious — a multi-clause incident); 436 kept at 3 as the breed disclosure (same content as 223); 414/434/439 left at 1 though cited
