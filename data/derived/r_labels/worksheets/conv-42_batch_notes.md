@@ -44,3 +44,12 @@ rubric reread: yes — 2026-12-27T23:31:38Z
 - A columns from the worksheet print (160 936/0.3099, 166 924/0.3060, 172 456/0.1510, 173 1365/0.4520, 175 1359/0.4500, 177 1804/0.5974, 182 892/0.2954, 183 890/0.2947, 185 2215/0.7334, 187 1323/0.4381, 190 876/0.2901, 192 2180/0.7219). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 164/185 at **4** (joining the writers group; winning the second tournament); 166/167/168/170/187/190 at 3; 160/161/172/173/175/177/182/183/189/192/194 at 2 (preferences and procedural recipe detail stay at 2)
+
+## conv-42_b06 — msg_index 200–239 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:31:52Z
+
+- Rows written: 40. Level distribution: L1 22, L2 10, L3 5, L4 3, L5 0
+- A columns from the worksheet print (200 428/0.1417, 202 426/0.1411, 204 424/0.1404, 206 422/0.1397, 208 420/0.1391, 210 418/0.1384, 213 415/0.1374, 214 414/0.1371, 220 1224/0.4053, 230 1592/0.5272, 231 1588/0.5258). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 220/231/237 at **4** (Max's adoption; the third script's personal loss-identity subject; the dog-playdate encounter); 230 stays at **1** as a bare question despite four citations; 225 scored **2** — the allergy fact is a repeat of 42/44/105
