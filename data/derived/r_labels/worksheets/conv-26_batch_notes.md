@@ -86,3 +86,13 @@ rubric reread: yes — 2026-12-27T16:07:47Z (approved research/RUBRIC_R1.md)
 - Evidence problems: none new
 - Checks: row count 40 ✓, levels 1–5 ✓, B_score matches ✓, reasons non-empty ✓, dia_id/speaker/session match dataset for all 200 rows ✓, no duplicate dia_id ✓, A_norm in [0,1] ✓
 - Judgment calls: row 179 (4) is a durable role — she mentors a specific teen; row 181 (2) is feeling about an event only; row 198 (2) is a low-detail local outing
+
+## conv-26_b06 — msg_index 200–239 (40 rows)
+
+rubric reread: yes — 2026-12-27T16:08:05Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 240 rows.
+- Level distribution: L1 16, L2 8, L3 11, L4 5, L5 0
+- UNSURE count: 0
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 240) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: 202 and 168 both 3 (family activity/tradition described, not a life fact); 214 at 3 (thanks + generic family sentiment) vs 48 at 4 (explicit husband and kids composition); 222/224/228/237/239 all 4 — art as a standing part of her life
