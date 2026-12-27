@@ -85,3 +85,12 @@ rubric reread: yes — 2026-12-27T23:27:51Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (320 1026/0.2647, 325 337/0.0869, 328 668/0.1723, 330 664/0.1713, 346 1264/0.3261, 356 1224/0.3158, 357 610/0.1574). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 346 at **5** (the death of the family dog Max after 10 years — central personal information); 320/325/327/328/330/356/357 at 4 (the veterans' party, her ring-toss plan, the petition and hiking photo, the fundraiser prep, the chili cook-off poster, the rescue-dog plan, her monthly dog-shelter volunteering); 337/350 at 3 (photos with little text); 322/336/340/348/352/354 at 2
+
+## conv-41_b10 — msg_index 360–399 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:28:04Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 400 rows. Level distribution: L1 20, L2 5, L3 8, L4 6, L5 1
+- A columns from the worksheet print (363 299/0.0771, 364 298/0.0769, 368 588/0.1517, 376 286/0.0738, 378 568/0.1465, 385 831/0.2144, 387 550/0.1419, 392 540/0.1393, 396 798/0.2059). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 390 at **5** (his promotion — a life event he raises as the headline news); 362/363/385/387/392/396 at 4 (the camping trip, the mountaineering trip, joining the gym, her fitness goals and kundalini yoga, assistant manager, the hurdles and self-doubt); 364/365/366/372/373/376/383/388 at 3; 368/378/380/394/398 at 2
