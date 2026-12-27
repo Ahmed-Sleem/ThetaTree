@@ -139,3 +139,12 @@ rubric reread: yes — 2026-12-27T23:29:03Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (563 198/0.0511, 567 95/0.0245, 570 184/0.0475, 573 178/0.0459, 582 240/0.0619, 583 79/0.0204, 585 385/0.0993, 591 213/0.0550). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 563 at **5** (losing his job is the headline of the session, scored like the promotion in b10); 567/570/573/582/583/585 at 4 (the tech job lead, her community work yesterday, the community-centre renovation last year, the shelter medal, the fundraiser, the 5K run); 565/587/589/591 at 3; 572/575 at 2
+
+## conv-41_b16 — msg_index 600–662 (63 rows, final batch)
+
+rubric reread: yes — 2026-12-27T23:29:15Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 63 (663 = 16 × 40 + 23). CSV now 663 rows, msg_index 0–662. Level distribution: L1 35, L2 11, L3 8, L4 9, L5 0
+- A columns from the worksheet print (600 372/0.0960, 605 228/0.0588, 613 49/0.0126, 623 39/0.0101, 624 114/0.0294, 626 108/0.0279, 632 60/0.0155, 641 21/0.0054, 656 6/0.0015, 659 3/0.0008 — the conversation minimum). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 600/605/623/624/626/631/639/646/659 at 4 (the puppy Coco, the camping trip with Max, the school mentoring, adopting Shadow, Shadow's details, the student's essay, his wife and kids, the fire brigade, her front-desk shift); 602/603/613/617/632/641/652/656 at 3; 607/609/611/615/619/628/629/634/648/650/654 at 2

@@ -599,3 +599,66 @@ conv-41,596,Maria,29,D29:15,0,0.0000,1,0.00,platitude only,,conv-41_b15,R1
 conv-41,597,John,29,D29:16,0,0.0000,1,0.00,thanks only,,conv-41_b15,R1
 conv-41,598,Maria,29,D29:17,0,0.0000,1,0.00,praise only,,conv-41_b15,R1
 conv-41,599,John,29,D29:18,0,0.0000,1,0.00,platitude only,,conv-41_b15,R1
+conv-41,600,Maria,30,D30:1,372,0.0960,4,0.75,got puppy Coco two weeks ago,,conv-41_b16,R1
+conv-41,601,John,30,D30:2,0,0.0000,1,0.00,reaction plus question,,conv-41_b16,R1
+conv-41,602,Maria,30,D30:3,0,0.0000,3,0.50,daily life with puppy Coco,,conv-41_b16,R1
+conv-41,603,John,30,D30:4,0,0.0000,3,0.50,shares pic of Max,,conv-41_b16,R1
+conv-41,604,Maria,30,D30:5,0,0.0000,1,0.00,reaction plus question,,conv-41_b16,R1
+conv-41,605,John,30,D30:6,228,0.0588,4,0.75,camping trip with Max last summer,,conv-41_b16,R1
+conv-41,606,Maria,30,D30:7,0,0.0000,1,0.00,reaction plus question,,conv-41_b16,R1
+conv-41,607,John,30,D30:8,0,0.0000,2,0.25,his view on the nature break,,conv-41_b16,R1
+conv-41,608,Maria,30,D30:9,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
+conv-41,609,John,30,D30:10,0,0.0000,2,0.25,his reflection on the trip,,conv-41_b16,R1
+conv-41,610,Maria,30,D30:11,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
+conv-41,611,John,30,D30:12,0,0.0000,2,0.25,hints at recent tough times,,conv-41_b16,R1
+conv-41,612,Maria,30,D30:13,0,0.0000,1,0.00,sympathy plus question,,conv-41_b16,R1
+conv-41,613,John,30,D30:14,49,0.0126,3,0.50,feels stuck questioning his goals,,conv-41_b16,R1
+conv-41,614,Maria,30,D30:15,0,0.0000,1,0.00,understanding plus question,,conv-41_b16,R1
+conv-41,615,John,30,D30:16,0,0.0000,2,0.25,his view on being stuck,,conv-41_b16,R1
+conv-41,616,Maria,30,D30:17,0,0.0000,1,0.00,advice plus question,,conv-41_b16,R1
+conv-41,617,John,30,D30:18,0,0.0000,3,0.50,idea to join local organisations,,conv-41_b16,R1
+conv-41,618,Maria,30,D30:19,0,0.0000,1,0.00,advice only,,conv-41_b16,R1
+conv-41,619,John,30,D30:20,0,0.0000,2,0.25,intends to make a list,,conv-41_b16,R1
+conv-41,620,Maria,30,D30:21,0,0.0000,1,0.00,support only,,conv-41_b16,R1
+conv-41,621,John,30,D30:22,0,0.0000,1,0.00,thanks plus praise,,conv-41_b16,R1
+conv-41,622,Maria,30,D30:23,0,0.0000,1,0.00,thanks plus sign off,,conv-41_b16,R1
+conv-41,623,John,31,D31:1,39,0.0101,4,0.75,mentoring at a local school,,conv-41_b16,R1
+conv-41,624,Maria,31,D31:2,114,0.0294,4,0.75,adopted a shelter pup last week,,conv-41_b16,R1
+conv-41,625,John,31,D31:3,0,0.0000,1,0.00,reaction plus questions,,conv-41_b16,R1
+conv-41,626,Maria,31,D31:4,108,0.0279,4,0.75,pup named Shadow gets along,,conv-41_b16,R1
+conv-41,627,John,31,D31:5,0,0.0000,1,0.00,platitude plus question,,conv-41_b16,R1
+conv-41,628,Maria,31,D31:6,0,0.0000,2,0.25,no childhood pets,,conv-41_b16,R1
+conv-41,629,John,31,D31:7,0,0.0000,2,0.25,may look into shelters,,conv-41_b16,R1
+conv-41,630,Maria,31,D31:8,0,0.0000,1,0.00,platitude plus questions,,conv-41_b16,R1
+conv-41,631,John,31,D31:9,0,0.0000,4,0.75,student showed off essay last week,,conv-41_b16,R1
+conv-41,632,Maria,31,D31:10,60,0.0155,3,0.50,pup learning commands and training,,conv-41_b16,R1
+conv-41,633,John,31,D31:11,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
+conv-41,634,Maria,31,D31:12,0,0.0000,2,0.25,her joy watching her grow,,conv-41_b16,R1
+conv-41,635,John,31,D31:13,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
+conv-41,636,Maria,31,D31:14,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
+conv-41,637,John,31,D31:15,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
+conv-41,638,Maria,31,D31:16,0,0.0000,1,0.00,agreement only,,conv-41_b16,R1
+conv-41,639,John,31,D31:17,0,0.0000,4,0.75,wife and kids family support,,conv-41_b16,R1
+conv-41,640,Maria,31,D31:18,0,0.0000,1,0.00,reaction plus question,,conv-41_b16,R1
+conv-41,641,John,31,D31:19,21,0.0054,3,0.50,hikes park picnics board games,,conv-41_b16,R1
+conv-41,642,Maria,31,D31:20,0,0.0000,1,0.00,praise only,,conv-41_b16,R1
+conv-41,643,John,31,D31:21,0,0.0000,1,0.00,sign off,,conv-41_b16,R1
+conv-41,644,Maria,31,D31:22,0,0.0000,1,0.00,wish only,,conv-41_b16,R1
+conv-41,645,John,31,D31:23,0,0.0000,1,0.00,thanks only,,conv-41_b16,R1
+conv-41,646,John,32,D32:1,0,0.0000,4,0.75,now in the fire-fighting brigade,,conv-41_b16,R1
+conv-41,647,Maria,32,D32:2,0,0.0000,1,0.00,praise plus question,,conv-41_b16,R1
+conv-41,648,John,32,D32:3,0,0.0000,2,0.25,impressed by their dedication,,conv-41_b16,R1
+conv-41,649,Maria,32,D32:4,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
+conv-41,650,John,32,D32:5,0,0.0000,2,0.25,event took two hours,,conv-41_b16,R1
+conv-41,651,Maria,32,D32:6,0,0.0000,1,0.00,reaction plus question,,conv-41_b16,R1
+conv-41,652,John,32,D32:7,0,0.0000,3,0.50,raised food toiletries clothes,,conv-41_b16,R1
+conv-41,653,Maria,32,D32:8,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
+conv-41,654,John,32,D32:9,0,0.0000,2,0.25,feels this is his true calling,,conv-41_b16,R1
+conv-41,655,Maria,32,D32:10,0,0.0000,1,0.00,praise only,,conv-41_b16,R1
+conv-41,656,John,32,D32:11,6,0.0015,3,0.50,donations bought a fire truck,,conv-41_b16,R1
+conv-41,657,Maria,32,D32:12,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
+conv-41,658,John,32,D32:13,0,0.0000,1,0.00,thanks only,,conv-41_b16,R1
+conv-41,659,Maria,32,D32:14,3,0.0008,4,0.75,front desk shelter shift last Friday,,conv-41_b16,R1
+conv-41,660,John,32,D32:15,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
+conv-41,661,Maria,32,D32:16,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
+conv-41,662,John,32,D32:17,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
