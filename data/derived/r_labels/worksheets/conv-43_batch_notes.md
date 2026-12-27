@@ -8,3 +8,12 @@ rubric reread: yes — 2026-12-27T23:34Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (2 677/0.2116, 4 1350/0.4219, 6 2019/0.6309, 8 671/0.2097, 10 1338/0.4181, 13 1998/0.6244, 14 665/0.2078, 15 1328/0.4150, 17 2648/0.8275, 20 1977/0.6178, 26 1306/0.4081, 28 1302/0.4069, 30 649/0.2028, 33 646/0.2019, 39 3200/1.0000). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 2/39 at **4** (signing with the Wolves; the 40-point career high); 1/4/6/8/10/13/17/20/21/23/28 at 3; 33 kept at 1 — it is encouragement plus a photo, not a disclosure
+
+## conv-43_b02 — msg_index 40–79 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:34:36Z
+
+- Rows written: 40. Level distribution: L1 23, L2 7, L3 8, L4 2, L5 0
+- A columns from the worksheet print (40 1278/0.3994, 41 638/0.1994, 43 1272/0.3975, 51 2512/0.7850, 53 1878/0.5869, 57 3110/0.9719, 63 616/0.1925, 65 1842/0.5756, 67 1224/0.3825, 68 611/0.1909, 74 605/0.1891, 76 603/0.1884, 78 1803/0.5634). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 51/74 at **4** (the Nike signing; the magazine column); 40/41/43/47/57/63/65/76 at 3; platitude exchanges (69–72) all 1
