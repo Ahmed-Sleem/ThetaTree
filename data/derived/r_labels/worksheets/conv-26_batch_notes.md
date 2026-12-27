@@ -136,3 +136,38 @@ rubric reread: yes — 2026-12-27T16:09:14Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 400) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: row 360 at 3 (substantive practical advice, no personal fact); row 384 at 4 ("family means the world", explicit durable pattern) while 398 stays 3 (activity preference); row 376 at 4 (identity meaning of her drawing)
+
+## conv-26_b11 — msg_index 400–418 (19 rows, final batch)
+
+rubric reread: yes — 2026-12-27T16:09:14Z (same reread as b10, applied to this final partial batch)
+
+- Rows written: 19 (msg_index 400–418; last batch is partial: 419 = 10 x 40 + 19)
+- Level distribution: L1 9, L2 3, L3 2, L4 3, L5 2
+- UNSURE count: 0
+- Checks: 19 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match ✓
+- Judgment calls: rows 406 and 408 = 5 (adoption goal stated as the message's own content); row 404 at 4 (milestone event, not itself a decision)
+
+## Correction logged (found by the conversation-level check, not by eye)
+
+- **msg_index 102 (`D6:11`)**: batch 3 wrote `A_raw 0 / A_norm 0.0000`. The worksheet tally gives
+  `A_raw 316 / A_norm 0.1103` (1 citation x d=316). Corrected in the CSV.
+  Caught because the check "rows with A>0 must equal the number of cited messages" gave 133 vs 134.
+  After the fix: 134 = 134. This is the only row corrected; no B_level was changed.
+
+## conv-26 — conversation-level checks (§5)
+
+| Check | Result |
+|---|---|
+| Row count = 419 (msg_total in dataset) | **PASS** (419) |
+| msg_index 0–418 exactly once | **PASS** |
+| dia_id / speaker / session match dataset for every row | **PASS** (419/419) |
+| Every B_level integer 1–5 | **PASS** |
+| Every B_score = (B_level − 1) / 4 | **PASS** |
+| Every B_reason non-empty | **PASS** |
+| Evidence reference total = 251 | **PASS** (worksheet tally) |
+| Every evidence dia_id appears in the CSV | **PASS** (134/134) |
+| Rows with A > 0 = number of cited messages | **PASS** (134 = 134) after the D6:11 fix |
+| A_norm in [0, 1]; max exactly 1 | **PASS** (max = 1.0000 at D4:3) |
+| A_norm = A_raw / 2864 for every cited row | **PASS** |
+| UNSURE rows ≤ 10% | **PASS** (0 of 419 = 0.0%) |
+| Level distribution (whole conversation) | L1 169, L2 75, L3 107, L4 61, L5 7 |

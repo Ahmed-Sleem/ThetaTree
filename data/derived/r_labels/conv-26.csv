@@ -101,7 +101,7 @@ conv-26,98,Caroline,6,D6:7,0,0.0000,4,0.75,building library for future kids,,con
 conv-26,99,Melanie,6,D6:8,0,0.0000,2,0.25,question only about books,,conv-26_b03,R1
 conv-26,100,Caroline,6,D6:9,636,0.2221,3,0.50,contents of her kids library,,conv-26_b03,R1
 conv-26,101,Melanie,6,D6:10,634,0.2214,3,0.50,charlottes web childhood memory,,conv-26_b03,R1
-conv-26,102,Caroline,6,D6:11,0,0.0000,4,0.75,support network aids transition,,conv-26_b03,R1
+conv-26,102,Caroline,6,D6:11,316,0.1103,4,0.75,support network aids transition,,conv-26_b03,R1
 conv-26,103,Melanie,6,D6:12,0,0.0000,1,0.00,reaction plus question,,conv-26_b03,R1
 conv-26,104,Caroline,6,D6:13,0,0.0000,4,0.75,support network helped her,,conv-26_b03,R1
 conv-26,105,Melanie,6,D6:14,0,0.0000,1,0.00,reaction only,,conv-26_b03,R1
@@ -399,3 +399,22 @@ conv-26,396,Melanie,18,D18:17,66,0.0230,3,0.50,outing yesterday after roadtrip,,
 conv-26,397,Caroline,18,D18:18,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b10,R1
 conv-26,398,Melanie,18,D18:19,0,0.0000,3,0.50,nature resets and recharges her,,conv-26_b10,R1
 conv-26,399,Caroline,18,D18:20,0,0.0000,2,0.25,question only about camping,,conv-26_b10,R1
+conv-26,400,Melanie,18,D18:21,18,0.0063,3,0.50,camping presence and bonding,,conv-26_b11,R1
+conv-26,401,Caroline,18,D18:22,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b11,R1
+conv-26,402,Melanie,18,D18:23,0,0.0000,1,0.00,thanks plus platitude,,conv-26_b11,R1
+conv-26,403,Caroline,18,D18:24,0,0.0000,1,0.00,reaction only,,conv-26_b11,R1
+conv-26,404,Caroline,19,D19:1,28,0.0098,4,0.75,passed adoption agency interviews,,conv-26_b11,R1
+conv-26,405,Melanie,19,D19:2,26,0.0091,2,0.25,praise figurines plus question,,conv-26_b11,R1
+conv-26,406,Caroline,19,D19:3,12,0.0042,5,1.00,goal build family giving back,,conv-26_b11,R1
+conv-26,407,Melanie,19,D19:4,0,0.0000,1,0.00,praise plus platitude,,conv-26_b11,R1
+conv-26,408,Caroline,19,D19:5,0,0.0000,5,1.00,dream safe loving home,,conv-26_b11,R1
+conv-26,409,Melanie,19,D19:6,0,0.0000,1,0.00,agreement plus praise,,conv-26_b11,R1
+conv-26,410,Caroline,19,D19:7,0,0.0000,4,0.75,self-acceptance long process,,conv-26_b11,R1
+conv-26,411,Melanie,19,D19:8,0,0.0000,1,0.00,praise only,,conv-26_b11,R1
+conv-26,412,Caroline,19,D19:9,0,0.0000,4,0.75,transition help history and aim,,conv-26_b11,R1
+conv-26,413,Melanie,19,D19:10,0,0.0000,1,0.00,praise only,,conv-26_b11,R1
+conv-26,414,Caroline,19,D19:11,0,0.0000,2,0.25,thanks plus reflection,,conv-26_b11,R1
+conv-26,415,Melanie,19,D19:12,0,0.0000,1,0.00,pleasantry only,,conv-26_b11,R1
+conv-26,416,Caroline,19,D19:13,0,0.0000,3,0.50,support made her who she is,,conv-26_b11,R1
+conv-26,417,Melanie,19,D19:14,0,0.0000,1,0.00,pleasantry plus platitude,,conv-26_b11,R1
+conv-26,418,Caroline,19,D19:15,0,0.0000,2,0.25,platitude about being yourself,,conv-26_b11,R1
