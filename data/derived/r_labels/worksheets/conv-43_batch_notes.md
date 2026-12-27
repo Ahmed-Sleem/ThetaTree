@@ -134,3 +134,12 @@ rubric reread: yes — 2026-12-27T23:37:24Z
 - A columns from the worksheet print (562 234/0.0731, 566 452/0.1412, 577 102/0.0319, 586 186/0.0581, 588 91/0.0284, 593 86/0.0269, 597 82/0.0256). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 566/586/588 at **4** (starting the seminars; the youth-sports advocacy; the hometown camp); 577/584 at 3; 593 left at 1 as a bare answer
+
+## conv-43_b16 — msg_index 600–639 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:37:37Z
+
+- Rows written: 40. Level distribution: L1 23, L2 13, L3 4, L4 0, L5 0
+- A columns from the worksheet print (601 390/0.1219, 605 74/0.0231, 607 72/0.0225, 608 142/0.0444, 609 70/0.0219, 622 114/0.0356, 623 56/0.0175, 624 165/0.0516, 627 104/0.0325, 629 50/0.0156, 631 192/0.0600, 633 92/0.0288, 636 43/0.0134, 639 40/0.0125). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 604/605/607/608 at 3 (globetrotter group, Italy trip and its cookbook, learning German); fandom and language chat at 2
