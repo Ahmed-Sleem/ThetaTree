@@ -28,3 +28,12 @@ rubric reread: yes — 2026-12-27T23:46:41Z
 - A columns from the worksheet print (92 596/0.1138, 94 594/0.1134, 96 1184/0.2260, 106 5238/1.0000, 109 579/0.1105). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 106 at **4** (adopting the shelter pup Ned from Stamford — also the conversation's max-A row, 9 citations); 82/84/88/92/96/107/109 at 2; 94 cited but left at 1 (a one-line voice-chat answer)
+
+## conv-47_b04 — msg_index 120–159 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:46:52Z
+
+- Rows written: 40. Level distribution: L1 28, L2 6, L3 5, L4 1, L5 0
+- A columns from the worksheet print (122 566/0.1081, 127 2244/0.4284, 128 560/0.1069, 133 2220/0.4238, 135 553/0.1056, 136 552/0.1054, 153 1070/0.2043). Reconciliation clean after a correction: row 122 was written with 0/0.0000 and the checker flagged it; the realigned value is 566/0.1081.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 127 at **4** (the walk with the dogs, the stranger he fell for at first sight, and how he turned her into a game character); 122/123/133/136/142 at 3; 125/128/135/151/153/158 at 2
