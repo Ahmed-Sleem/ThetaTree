@@ -92,7 +92,9 @@ Judge the message alone. **Do not look at the questions or the evidence lists wh
 - [ ] Count of `UNSURE` rows is written in your batch notes. If it is above 10% of the conversation, stop and report it.
 
 ## 6. Calibration set
-Location: `research/calibration/CALIBRATION_R1.md` (30 messages with the expected levels and reasons). Score them first. Do not look at the expected answers until you have written your own.
+- Items (for you): `research/calibration/CALIBRATION_R1_ITEMS.md` (30 messages, no answers).
+- Write your answers to `research/calibration/CALIBRATION_R1_RESULTS_<your_name>.csv`.
+- Key (auditor only): `research/calibration/CALIBRATION_R1_KEY.md`. Do not open it until your results file is committed.
 
 ## 7. Git rules
 - Work only on the branch named in the session. Never create or switch branches.
