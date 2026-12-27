@@ -76,3 +76,12 @@ rubric reread: yes — 2026-12-27T23:27:37Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (294 2208/0.5697, 305 357/0.0921, 308 354/0.0913, 310 352/0.0908, 318 688/0.1775). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 285/294/297/301/305/308/310/318 at 4 (running again, joining the church yesterday, the power cut with photo, the infrastructure project plan, his old West County, the veterans petition, his veterans passion, the photo with veterans); 292/299 at 3; 283/289/290/296/303/304/312/314/316/317 at 2 (views, feelings, commitments)
+
+## conv-41_b09 — msg_index 320–359 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:27:51Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 360 rows. Level distribution: L1 24, L2 6, L3 2, L4 7, L5 1
+- A columns from the worksheet print (320 1026/0.2647, 325 337/0.0869, 328 668/0.1723, 330 664/0.1713, 346 1264/0.3261, 356 1224/0.3158, 357 610/0.1574). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 346 at **5** (the death of the family dog Max after 10 years — central personal information); 320/325/327/328/330/356/357 at 4 (the veterans' party, her ring-toss plan, the petition and hiking photo, the fundraiser prep, the chili cook-off poster, the rescue-dog plan, her monthly dog-shelter volunteering); 337/350 at 3 (photos with little text); 322/336/340/348/352/354 at 2
