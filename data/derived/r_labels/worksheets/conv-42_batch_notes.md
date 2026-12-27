@@ -80,3 +80,12 @@ rubric reread: yes — 2026-12-27T23:32:31Z
 - A columns from the worksheet print (320 1540/0.5099, 321 307/0.1017, 323 1525/0.5050, 327 301/0.0997, 333 590/0.1954, 335 586/0.1940, 341 287/0.0950, 345 1698/0.5623, 347 843/0.2791, 348 560/0.1854, 349 279/0.0924, 352 276/0.0914, 357 813/0.2692, 359 269/0.0891). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 357 at **5** (international title plus making a living from it); 320/333/345 at 4 (fourth tournament win; starting the book; the reader's letter); 321/323/335/337/341/348/359 at 3
+
+## conv-42_b10 — msg_index 360–399 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:32:43Z
+
+- Rows written: 40. Level distribution: L1 22, L2 14, L3 1, L4 3, L5 0
+- A columns from the worksheet print (362 798/0.2642, 364 792/0.2623, 365 789/0.2613, 370 258/0.0854, 371 257/0.0851, 372 512/0.1695, 373 255/0.0844, 379 498/0.1649, 380 496/0.1642, 388 480/0.1589, 393 470/0.1556, 398 460/0.1523). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 362/379/398 at **4** (writers-group feedback on the book; the tournament letdown; the laptop crash); 388 the only 3; recipe tinkering and reading preferences held at 2
