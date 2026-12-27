@@ -125,3 +125,12 @@ rubric reread: yes — 2026-12-27T23:37:11Z
 - A columns from the worksheet print (521 316/0.0988, 530 149/0.0466, 544 135/0.0422, 550 387/0.1209, 552 254/0.0794). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 542 at **4** (first pain-free jog after the injury — the recovery milestone) and 550 at 4 (the outdoor-gear deal); 521/530/538/544/552 at 3; the winning-game celebration chatter stays low
+
+## conv-43_b15 — msg_index 560–599 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:37:24Z
+
+- Rows written: 40. Level distribution: L1 29, L2 6, L3 2, L4 3, L5 0
+- A columns from the worksheet print (562 234/0.0731, 566 452/0.1412, 577 102/0.0319, 586 186/0.0581, 588 91/0.0284, 593 86/0.0269, 597 82/0.0256). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 566/586/588 at **4** (starting the seminars; the youth-sports advocacy; the hometown camp); 577/584 at 3; 593 left at 1 as a bare answer
