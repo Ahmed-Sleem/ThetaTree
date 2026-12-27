@@ -9,3 +9,13 @@ rubric reread: yes — 2026-12-27T23:25:49Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: 1/2/5/7/9/13/16/25/32 at 4 (specific events, durable goals and commitments, her own routines and values); 3/11/17/19/31/35/39 at 3 (ongoing activity or continuity); 21/27/29/37 at 2 (his own view of family); 29 at 2 despite citation (a personal value, not a fact)
+
+## conv-41_b02 — msg_index 40–79 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:26:04Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 80 rows. Level distribution: L1 20, L2 5, L3 7, L4 8, L5 0
+- Malformed line fixed during the batch: row 48 was appended without its level/score fields (10 fields instead of 12); corrected to L4 / 0.75 before the check ran.
+- A columns from the worksheet print (40 622/0.1605, 43 619/0.1597, 44 1236/0.3189, 48 2456/0.6336, 54 608/0.1569, 58 1208/0.3117, 61 601/0.1551, 62 600/0.1548, 66 596/0.1538). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 44/48/50/54/57/61/62/76 at 4 (last week's service group, the shelter and toy drive, the project plans, the failed aptitude test, her beach photo, the new friendship, the incident on the way home, next week's meeting); 40/43/58/66/70/72/73 at 3 (small recent facts and ongoing routines); 46/52/55/68/74 at 2 (personal views and feelings)
