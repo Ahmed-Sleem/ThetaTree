@@ -359,3 +359,43 @@ conv-47,356,James,16,D16:9,2324,0.4437,4,0.75,flights booked to Toronto in two d
 conv-47,357,John,16,D16:10,0,0.0000,1,0.00,comment plus question,,conv-47_b09,R1
 conv-47,358,James,16,D16:11,660,0.1260,2,0.25,plans to visit Vancouver too,,conv-47_b09,R1
 conv-47,359,John,16,D16:12,0,0.0000,1,0.00,question only,,conv-47_b09,R1
+conv-47,360,James,16,D16:13,984,0.1879,2,0.25,returns July 20 with a souvenir,,conv-47_b10,R1
+conv-47,361,John,16,D16:14,0,0.0000,1,0.00,farewell only,,conv-47_b10,R1
+conv-47,362,James,16,D16:15,0,0.0000,1,0.00,thanks only,,conv-47_b10,R1
+conv-47,363,John,16,D16:16,0,0.0000,1,0.00,farewell only,,conv-47_b10,R1
+conv-47,364,John,17,D17:1,648,0.1237,2,0.25,started playing chess for strategy,,conv-47_b10,R1
+conv-47,365,James,17,D17:2,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,366,John,17,D17:3,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,367,James,17,D17:4,0,0.0000,1,0.00,question only,,conv-47_b10,R1
+conv-47,368,John,17,D17:5,0,0.0000,2,0.25,joined a chess club,,conv-47_b10,R1
+conv-47,369,James,17,D17:6,0,0.0000,1,0.00,question only,,conv-47_b10,R1
+conv-47,370,John,17,D17:7,0,0.0000,1,0.00,reason comment,,conv-47_b10,R1
+conv-47,371,James,17,D17:8,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,372,John,17,D17:9,0,0.0000,1,0.00,thanks plus question,,conv-47_b10,R1
+conv-47,373,James,17,D17:10,0,0.0000,2,0.25,chess opening study advice,,conv-47_b10,R1
+conv-47,374,John,17,D17:11,0,0.0000,1,0.00,thanks only,,conv-47_b10,R1
+conv-47,375,James,17,D17:12,0,0.0000,1,0.00,offer only,,conv-47_b10,R1
+conv-47,376,John,17,D17:13,312,0.0596,1,0.00,thanks plus photo,,conv-47_b10,R1
+conv-47,377,James,17,D17:14,0,0.0000,1,0.00,question only,,conv-47_b10,R1
+conv-47,378,John,17,D17:15,0,0.0000,3,0.50,childhood skateboarding group memory,,conv-47_b10,R1
+conv-47,379,James,17,D17:16,309,0.0590,3,0.50,remembered skateboarding and class,,conv-47_b10,R1
+conv-47,380,John,17,D17:17,0,0.0000,1,0.00,question only,,conv-47_b10,R1
+conv-47,381,James,17,D17:18,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,382,John,17,D17:19,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,383,James,17,D17:20,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,384,John,17,D17:21,0,0.0000,1,0.00,comment plus question,,conv-47_b10,R1
+conv-47,385,James,17,D17:22,909,0.1735,3,0.50,added Nuuk and another country,,conv-47_b10,R1
+conv-47,386,John,17,D17:23,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,387,James,17,D17:24,301,0.0575,2,0.25,brought souvenirs for John and Jill,,conv-47_b10,R1
+conv-47,388,John,17,D17:25,0,0.0000,1,0.00,thanks only,,conv-47_b10,R1
+conv-47,389,James,17,D17:26,0,0.0000,1,0.00,photo only,,conv-47_b10,R1
+conv-47,390,John,17,D17:27,0,0.0000,1,0.00,question only,,conv-47_b10,R1
+conv-47,391,James,17,D17:28,594,0.1134,2,0.25,sister and dogs visited yesterday,,conv-47_b10,R1
+conv-47,392,John,17,D17:29,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,393,James,17,D17:30,0,0.0000,1,0.00,feeling comment,,conv-47_b10,R1
+conv-47,394,John,17,D17:31,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,395,James,17,D17:32,0,0.0000,2,0.25,ocean sunset with his sister,,conv-47_b10,R1
+conv-47,396,John,17,D17:33,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,397,James,17,D17:34,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,398,John,17,D17:35,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,399,James,17,D17:36,0,0.0000,1,0.00,farewell only,,conv-47_b10,R1

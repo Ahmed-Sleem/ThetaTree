@@ -82,3 +82,12 @@ rubric reread: yes — 2026-12-27T23:47:55Z
 - A columns from the worksheet print (337 351/0.0670, 339 349/0.0666, 343 690/0.1317, 352 672/0.1283, 355 666/0.1271, 356 2324/0.4437, 358 660/0.1260). Reconciliation clean after a correction: rows 354–358 were written shifted one row (666/2324/660 landed on 354/355/356); the checker flagged the chain and all four were realigned.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 356 at **4** (air tickets to Toronto booked, leaving in two days); 329/348/352 at 3; 321/336/337/339/351/354/358 at 2; 343/355 left at 1 though cited
+
+## conv-47_b10 — msg_index 360–399 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:48:10Z
+
+- Rows written: 40. Level distribution: L1 30, L2 7, L3 3, L4 0, L5 0
+- A columns from the worksheet print (360 984/0.1879, 364 648/0.1237, 376 312/0.0596, 379 309/0.0590, 385 909/0.1735, 387 301/0.0575, 391 594/0.1134). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 378/379/385 at 3 (the elementary-school skateboarding story, James remembering it, the Nuuk side trip); 360/364/368/373/387/391/395 at 2; 376 left at 1 though cited
