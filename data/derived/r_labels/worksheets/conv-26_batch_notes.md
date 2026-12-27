@@ -116,3 +116,13 @@ rubric reread: yes — 2026-12-27T16:08:40Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 320) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: row 297 at 2 (art-as-joy value with no personal fact, boundary rule) although earlier art messages were 4 — those carried specifics (trans experience, each stroke); row 314 at 4 (standing commitment to volunteering); 316/303/305 at 3 (specific upcoming events)
+
+## conv-26_b09 — msg_index 320–359 (40 rows)
+
+rubric reread: yes — 2026-12-27T16:08:57Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 360 rows.
+- Level distribution: L1 14, L2 7, L3 10, L4 7, L5 2
+- UNSURE count: 0
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 360) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: rows 354 and 356 = 5 (adoption decision restated as the message's own content); 324/326 at 3 (specific guitar facts, not a life-shaping fact); 346/348 at 4 (identity and durable relationship changes)
