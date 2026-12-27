@@ -71,3 +71,12 @@ rubric reread: yes — 2026-12-27T23:39:51Z
 - A columns from the worksheet print (284 2730/0.6343, 286 1164/0.2704, 301 1492/0.3467, 306 736/0.1710, 308 1098/0.2551, 310 1092/0.2537, 317 714/0.1659, 318 1780/0.4136). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 284 at **4** (adopting the puppy Toby — a major life change, not a routine disclosure); 301/306/308/310/317/318 at 3; 286–289 at 2
+
+## conv-44_b09 — msg_index 320–359 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:40:02Z
+
+- Rows written: 40. Level distribution: L1 32, L2 5, L3 3, L4 0, L5 0
+- A columns from the worksheet print (320 354/0.0822, 324 350/0.0813, 343 331/0.0769, 344 330/0.0767, 357 317/0.0737, 358 316/0.0734). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 344 kept at 3 (the new dog tattoo) for consistency with the tattoo call in b02; 346/348 at 3 (the vet trip, the four dogs' names and spots); 343/357/358 left at 1 though cited
