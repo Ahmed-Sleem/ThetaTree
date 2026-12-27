@@ -39,3 +39,21 @@ rubric reread: yes — 2026-12-27T16:04:26Z (approved research/RUBRIC_R1.md: lev
   - boundary rule applied strictly: bare personal value with no personal fact → 2 (rows 40, 56, 57); thanks/congratulation-dominant → 1 (rows 42, 43, 52, 67)
   - row 41 kept at 4 (aim, not a firm decision, per the level-4 example)
   - rows 70 and 72 kept at 4: they state a plan/pattern about her own life, not just a sentiment
+
+## conv-26_b03 — msg_index 80–119 (40 rows)
+
+rubric reread: yes — 2026-12-27T16:04:53Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40 (msg_index 80–119)
+- Level distribution: L1 17, L2 1, L3 12, L4 10, L5 0
+- UNSURE count: 0 (0.0% of batch)
+- Evidence problems: none new
+- Checks run by hand, all pass:
+  - [x] Row count = 40 (CSV 120 rows, msg_index 0–119)
+  - [x] Levels 1–5, B_score matches, B_reason non-empty
+  - [x] dia_id / speaker / session match the dataset for all 120 rows
+  - [x] No duplicate dia_id; A_norm in [0, 1]
+- Judgment calls recorded:
+  - rows 81 and 85 split deliberately: 81 = a comment about liking pottery (3), 85 = "pottery is a huge part of my life" (4, durable pattern)
+  - rows 102, 104, 106 all 4: repeated statements that her support network enabled her transition — durable pattern, not local detail
+  - row 110 kept at 4 (stated personal aim), row 115 at 3 (book + a dream remark inside praise)
