@@ -1,0 +1,41 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-41,0,Maria,1,D1:1,0,0.0000,1,0.00,greeting only,,conv-41_b01,R1
+conv-41,1,John,1,D1:2,0,0.0000,4,0.75,family road trip yesterday,,conv-41_b01,R1
+conv-41,2,Maria,1,D1:3,1320,0.3406,4,0.75,shelter volunteering and aerial yoga,,conv-41_b01,R1
+conv-41,3,John,1,D1:4,1318,0.3400,3,0.50,does kickboxing for energy,,conv-41_b01,R1
+conv-41,4,Maria,1,D1:5,0,0.0000,1,0.00,platitude plus question,,conv-41_b01,R1
+conv-41,5,John,1,D1:6,0,0.0000,4,0.75,hopes to enter local politics,,conv-41_b01,R1
+conv-41,6,Maria,1,D1:7,0,0.0000,1,0.00,enthusiasm plus question,,conv-41_b01,R1
+conv-41,7,John,1,D1:8,1965,0.5070,4,0.75,education and infrastructure focus,,conv-41_b01,R1
+conv-41,8,Maria,1,D1:9,0,0.0000,1,0.00,reaction plus question,,conv-41_b01,R1
+conv-41,9,John,1,D1:10,653,0.1685,4,0.75,growing up saw neglect plus photo,,conv-41_b01,R1
+conv-41,10,Maria,1,D1:11,0,0.0000,1,0.00,reaction plus question,,conv-41_b01,R1
+conv-41,11,John,1,D1:12,651,0.1680,3,0.50,funding paid repairs and renovations,,conv-41_b01,R1
+conv-41,12,Maria,1,D1:13,0,0.0000,1,0.00,reaction plus question,,conv-41_b01,R1
+conv-41,13,John,1,D1:14,0,0.0000,4,0.75,plan to talk with local leaders,,conv-41_b01,R1
+conv-41,14,Maria,1,D1:15,0,0.0000,1,0.00,support only,,conv-41_b01,R1
+conv-41,15,John,1,D1:16,0,0.0000,1,0.00,acknowledgement,,conv-41_b01,R1
+conv-41,16,Maria,2,D2:1,3876,1.0000,4,0.75,donated old car at shelter yesterday,,conv-41_b01,R1
+conv-41,17,John,2,D2:2,0,0.0000,3,0.50,networking for campaign input,,conv-41_b01,R1
+conv-41,18,Maria,2,D2:3,0,0.0000,1,0.00,platitude plus question,,conv-41_b01,R1
+conv-41,19,John,2,D2:4,0,0.0000,3,0.50,talked to someone with stories,,conv-41_b01,R1
+conv-41,20,Maria,2,D2:5,0,0.0000,1,0.00,reaction only,,conv-41_b01,R1
+conv-41,21,John,2,D2:6,0,0.0000,2,0.25,his view investing in youth,,conv-41_b01,R1
+conv-41,22,Maria,2,D2:7,0,0.0000,1,0.00,praise only,,conv-41_b01,R1
+conv-41,23,John,2,D2:8,0,0.0000,1,0.00,thanks plus platitude,,conv-41_b01,R1
+conv-41,24,Maria,2,D2:9,0,0.0000,1,0.00,encouragement only,,conv-41_b01,R1
+conv-41,25,John,2,D2:10,0,0.0000,4,0.75,family photo and their support,,conv-41_b01,R1
+conv-41,26,Maria,2,D2:11,0,0.0000,1,0.00,reaction only,,conv-41_b01,R1
+conv-41,27,John,2,D2:12,0,0.0000,2,0.25,family keeps him centered,,conv-41_b01,R1
+conv-41,28,Maria,2,D2:13,0,0.0000,1,0.00,platitude only,,conv-41_b01,R1
+conv-41,29,John,2,D2:14,633,0.1633,2,0.25,family his rock and value,,conv-41_b01,R1
+conv-41,30,Maria,2,D2:15,0,0.0000,1,0.00,reaction plus question,,conv-41_b01,R1
+conv-41,31,John,2,D2:16,0,0.0000,3,0.50,family playground activities,,conv-41_b01,R1
+conv-41,32,Maria,2,D2:17,0,0.0000,4,0.75,small fam friends movies hikes,,conv-41_b01,R1
+conv-41,33,John,2,D2:18,0,0.0000,1,0.00,platitude only,,conv-41_b01,R1
+conv-41,34,Maria,2,D2:19,0,0.0000,1,0.00,platitude only,,conv-41_b01,R1
+conv-41,35,John,2,D2:20,0,0.0000,3,0.50,family dinner photo shared,,conv-41_b01,R1
+conv-41,36,Maria,2,D2:21,0,0.0000,1,0.00,reaction only,,conv-41_b01,R1
+conv-41,37,John,2,D2:22,0,0.0000,2,0.25,meal times keep them close,,conv-41_b01,R1
+conv-41,38,Maria,2,D2:23,0,0.0000,1,0.00,platitude plus question,,conv-41_b01,R1
+conv-41,39,John,2,D2:24,623,0.1607,3,0.50,made pizza together with family,,conv-41_b01,R1
