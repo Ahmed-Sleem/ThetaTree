@@ -94,3 +94,12 @@ rubric reread: yes — 2026-12-27T23:28:04Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (363 299/0.0771, 364 298/0.0769, 368 588/0.1517, 376 286/0.0738, 378 568/0.1465, 385 831/0.2144, 387 550/0.1419, 392 540/0.1393, 396 798/0.2059). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 390 at **5** (his promotion — a life event he raises as the headline news); 362/363/385/387/392/396 at 4 (the camping trip, the mountaineering trip, joining the gym, her fitness goals and kundalini yoga, assistant manager, the hurdles and self-doubt); 364/365/366/372/373/376/383/388 at 3; 368/378/380/394/398 at 2
+
+## conv-41_b11 — msg_index 400–439 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:28:16Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 440 rows. Level distribution: L1 22, L2 8, L3 5, L4 5, L5 0
+- A columns from the worksheet print (407 255/0.0658, 414 496/0.1280, 431 462/0.1192, 433 458/0.1182). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 406/407/414/419/433 at 4 (the California vacation, her Florida photo, the live music event, the shelter memory, the car accident and her cousin); 402/408/411/429/435 at 3 (his working hours, a family vacation photo, her current struggle, the shelter kids' photo, the cousin's housing trouble); 431 at 2 (a tease with no content)
