@@ -98,3 +98,12 @@ rubric reread: yes — 2026-12-27T23:32:56Z
 - A columns from the worksheet print (400 228/0.0755, 401 908/0.3007, 403 450/0.1490, 406 222/0.0735, 407 442/0.1464, 408 660/0.2185, 410 218/0.0722, 414 642/0.2126, 418 420/0.1391, 419 836/0.2768, 425 609/0.2017, 426 404/0.1338, 436 384/0.1272). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 401 at **4** (teaching vegan ice cream on his own cooking show — public recognition, one notch below her screen credit); 419/426 at 4; 400 at 3 (buying the backup drive is a concrete consequence); recipe listings kept at 2
+
+## conv-42_b12 — msg_index 440–479 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:33:08Z
+
+- Rows written: 40. Level distribution: L1 24, L2 11, L3 3, L4 2, L5 0
+- A columns from the worksheet print (441 374/0.1238, 447 362/0.1199, 455 173/0.0573, 457 684/0.2265, 458 340/0.1126, 466 486/0.1609, 472 312/0.1033, 473 310/0.1026, 474 308/0.1020, 476 456/0.1510, 478 300/0.0993). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 441/476 at **4** (the game convention; the childhood dog lost to allergies — the most personal disclosure of the session); 443/473/474 at 3; movie and living-room chit-chat at 2
