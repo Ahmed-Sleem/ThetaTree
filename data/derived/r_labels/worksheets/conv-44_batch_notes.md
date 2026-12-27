@@ -107,3 +107,12 @@ rubric reread: yes — 2026-12-27T23:40:37Z
 - A columns from the worksheet print (444 460/0.1069, 455 219/0.0509, 459 215/0.0500, 475 199/0.0462, 479 390/0.0906). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 455 at 3 only (the beach trip next month); 440/460 at 2; 444/459/475/479 left at 1 though cited. This batch is the flattest in the conversation — mostly birdwatching logistics and photo reactions.
+
+## conv-44_b13 — msg_index 480–519 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:40:48Z
+
+- Rows written: 40. Level distribution: L1 33, L2 3, L3 4, L4 0, L5 0
+- A columns from the worksheet print (487 187/0.0434, 489 185/0.0430, 496 178/0.0414, 499 175/0.0407, 513 322/0.0748, 517 628/0.1459, 519 155/0.0360). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 496/513/517/519 at 3 (the beach outing, the knee injury that stopped dog walks, the recycled-jewelry craft, selling with donated profits); 487/499/501 at 2; 489 left at 1 though cited
