@@ -62,3 +62,12 @@ rubric reread: yes — 2026-12-27T23:39:40Z
 - A columns from the worksheet print (249 425/0.0987, 252 844/0.1961, 254 840/0.1952). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 246/252 at 3 (the picnic with his girlfriend; the next-month hike with a trail shared); 249/250/251/254/277 at 2; long stretches of photo reactions and anticipation left at 1
+
+## conv-44_b08 — msg_index 280–319 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:39:51Z
+
+- Rows written: 40. Level distribution: L1 29, L2 4, L3 6, L4 1, L5 0
+- A columns from the worksheet print (284 2730/0.6343, 286 1164/0.2704, 301 1492/0.3467, 306 736/0.1710, 308 1098/0.2551, 310 1092/0.2537, 317 714/0.1659, 318 1780/0.4136). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 284 at **4** (adopting the puppy Toby — a major life change, not a routine disclosure); 301/306/308/310/317/318 at 3; 286–289 at 2
