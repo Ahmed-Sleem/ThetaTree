@@ -74,3 +74,13 @@ rubric reread: yes — 2026-12-27T23:24:09Z (approved research/RUBRIC_R1.md)
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 280) ✓, unique dia_id ✓, A in [0,1] ✓
 - Judgment calls: 254/267/274/278 at 4 (mentoring session yesterday, her own dancing photo and past, the Rome trip, tomorrow's official opening); 255/256/258 at 3 (store growth, promotion and marketing question, videos posted); 257/263 at 2 (generic advice); 247/268/276 at 2 (his own view of the system, his love of performing, studio continuity); 270 at 1 despite citation (thanks only)
+
+## conv-30_b08 — msg_index 280–319 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:24:22Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 320 rows. Level distribution: L1 24, L2 7, L3 4, L4 5, L5 0
+- A columns: copied from the worksheet citation print for this range. One transcription slip caught by the post-batch reconciliation and fixed immediately: row 286 `D15:9` was entered as `82` and corrected to `86` (worksheet 86 × 1 citation, d=86, 0.0586); no B level changed.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Checks: 40 rows ✓, levels ✓, B_score ✓, reasons ✓, dataset match (all 320) ✓, unique dia_id ✓, A in [0,1] ✓
+- Judgment calls: 298/301/312/313/315 at 4 (limited-edition line last week, networking events yesterday, fashion editors noticing her, the decision to go full-time, learning marketing and analytics tools today); 296/303/305/317 at 3 (new pieces, restated job loss plus commitment, writing plans down, mentoring ambition); 280/282/289/300/307/309/319 at 2 (feelings, his own views); 286 at 1 despite citation (anticipation only)
