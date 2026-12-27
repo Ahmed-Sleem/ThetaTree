@@ -107,3 +107,12 @@ rubric reread: yes — 2026-12-27T23:36:44Z
 - A columns from the worksheet print (442 237/0.0741, 453 452/0.1412, 460 219/0.0684, 472 207/0.0647, 479 200/0.0625). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 460/472/476/479 at 3 (the hometown forest, the Rockies trip, the travel club, just under a year as a pro); 476 held at 3 rather than conv-42's writers-group 4 — the travel club is not tied to his core pursuit; long platitude stretches at 1
+
+## conv-43_b13 — msg_index 480–519 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:36:56Z
+
+- Rows written: 40. Level distribution: L1 22, L2 10, L3 7, L4 1, L5 0
+- A columns from the worksheet print (484 390/0.1219, 486 579/0.1809, 488 573/0.1791, 496 183/0.0572, 498 181/0.0566, 506 173/0.0541, 507 688/0.2150, 513 166/0.0519, 514 495/0.1547, 515 492/0.1537, 517 162/0.0506, 519 160/0.0500). Reconciliation clean after a correction: D22:2's A (183/0.0572) was first pasted on the uncited row 495; the checker flagged it and the values were moved to row 496.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 515 at **4** (career-high assists against the rival); 483/484/486/495/498/514/519 at 3; 513 kept at 1 as a bare question
