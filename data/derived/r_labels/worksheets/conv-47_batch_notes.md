@@ -136,3 +136,12 @@ rubric reread: yes — 2026-12-27T23:49:15Z
 - A columns from the worksheet print (567 242/0.0462, 569 238/0.0454, 574 114/0.0218, 580 216/0.0412, 581 214/0.0409, 585 206/0.0393, 596 92/0.0176, 599 89/0.0170). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 581 at **4** (releasing his first game to the community); 565/567/580/599 at 3 (the non-profit gig, the mentor role, the online coding comp, the seminar); 572/585/596 at 2; 569/574 left at 1 though cited
+
+## conv-47_b16 — msg_index 600–639 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:49:27Z
+
+- Rows written: 40. Level distribution: L1 33, L2 3, L3 2, L4 2, L5 0
+- A columns from the worksheet print (612 152/0.0290, 618 70/0.0134, 620 68/0.0130, 629 472/0.0901, 631 285/0.0544, 636 208/0.0397, 638 300/0.0573). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 629 at **4** (the Fortnite tourney that raised money for a children's hospital); 636 at **4** (deciding to move in with Samantha); 631/638 at 3; 612/614/618 at 2; 620 left at 1 despite citation
