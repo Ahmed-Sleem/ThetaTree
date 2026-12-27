@@ -30,3 +30,12 @@ rubric reread: yes — 2026-12-27T23:26:20Z (approved research/RUBRIC_R1.md)
 - Judgment calls: 87/92/94/96/103/107/111/112/118 at 4 (the community meeting, the kids' shelter event, her aunt's history, the girl at the shelter, last Friday's charity event, David's story, her childhood money troubles, the food drive with photo, the volunteers' photo); 91/99/106/109/114 at 3 (he has kids, his childhood doll, his drive to serve, linking David to help, the motivation behind the drive); 88/89/105/116/119 at 2 (stances and feelings)
 
 Correction (follow-up commit): rows 94 and 96 were appended without their level/score fields and were fixed to L4 / 0.75 each (both were scored 4 — her aunt's influence and the girl at the shelter). A field-count guard now runs before every commit.
+
+## conv-41_b04 — msg_index 120–159 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:26:43Z (approved research/RUBRIC_R1.md)
+
+- Rows written: 40. CSV now 160 rows. Level distribution: L1 21, L2 3, L3 6, L4 9, L5 1
+- A columns from the worksheet print (125 1074/0.2771, 126 536/0.1383, 128 1068/0.2755, 129 533/0.1375, 131 531/0.1370, 140 1566/0.4040, 142 520/0.1342, 145 1551/0.4002, 149 1026/0.2647, 153 509/0.1313, 156 2530/0.6527, 159 1006/0.2595). Reconciliation clean; the field-count guard ran before the commit.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 142 at **5** (his grandmother's death last week is central life information); 125/126/129/143/145/149/153/156/159 at 4 (the writing class, running for office again, meeting Jean, the picnic with wife and kids, his son Kyle, the park routine, the violin concert, her England trip and painting, the retaken aptitude test); 127/128/131/140/154/158 at 3; 124/147/151 at 2
