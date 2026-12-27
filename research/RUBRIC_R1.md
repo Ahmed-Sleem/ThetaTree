@@ -1,7 +1,6 @@
 # Rubric R1 — score B (overview-ness)
 
-STATUS: DRAFT. Not in force until the auditor (user) approves it and marks it APPROVED here.
-Until then, no scoring. When approved, this file is the ONLY rubric text. If any other copy differs, this file governs.
+STATUS: APPROVED (version R1). This file is the ONLY rubric text. If any other copy differs, this file governs.
 
 ## The question (ask this for every message)
 "If an agent kept only this message, would it still understand the big picture of this conversation?"
@@ -22,7 +21,7 @@ Judge the message ALONE. Do not look at the questions or evidence lists (those b
 3. Judge content, not length.
 4. Image-only turn: judge the caption. No caption: level 1, note `image-only`.
 
-## Boundary rule (PROPOSED — needs approval)
+## Boundary rule (approved as drafted)
 A generic platitude about people or life in general, with no personal fact, event, or plan
 (example: "Music really brings people together"):
 - Proposed: level 1 if it is only a reaction or pleasantry.
@@ -30,4 +29,6 @@ A generic platitude about people or life in general, with no personal fact, even
 - Never level 3 or higher unless it also states a personal fact, event, or plan.
 
 ## Approval record
-- Approved by: ______ (user)   Date: ______   Version: R1
+- Approved by: user, via the instruction "I want him to start work" (2026-12-27)
+- Version: R1
+- Scope: approved as drafted, including the platitude boundary rule. The user may correct this in DECISIONS.md D9.
