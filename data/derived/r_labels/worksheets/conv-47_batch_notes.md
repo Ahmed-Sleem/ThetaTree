@@ -10,3 +10,12 @@ rubric reread: yes — 2026-12-27T23:46:13Z
 - A columns from the worksheet print (3 685/0.1308, 7 681/0.1300, 11 1354/0.2585, 13 2025/0.3866, 15 673/0.1285, 25 663/0.1266, 26 662/0.1264, 35 653/0.1247). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 7/13/19/37 at 3 (his Python and C++ work with a site and mods; the dogs' names with the dog-walking app plan; the childhood game project; joining the new gaming platform); 15/35 left at 1 though cited
+
+## conv-47_b02 — msg_index 40–79 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:46:29Z
+
+- Rows written: 40. Level distribution: L1 31, L2 8, L3 1, L4 0, L5 0
+- A columns from the worksheet print (48 640/0.1222, 53 635/0.1212, 54 634/0.1210, 55 633/0.1208, 59 629/0.1201, 60 628/0.1199, 62 1252/0.2390, 68 1240/0.2367). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 66 at 3 only (the gaming convention with the CS:GO tournament); 46/48/53/58/59/60/65/68 at 2; 54/55/62 left at 1 though cited
