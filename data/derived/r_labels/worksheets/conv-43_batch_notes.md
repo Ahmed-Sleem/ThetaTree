@@ -26,3 +26,12 @@ rubric reread: yes — 2026-12-27T23:34:48Z
 - A columns from the worksheet print (80 1797/0.5616, 81 2392/0.7475, 83 596/0.1862, 89 1180/0.3688, 90 1767/0.5522, 94 585/0.1828, 103 576/0.1800, 109 1140/0.3563, 111 2272/0.7100, 114 565/0.1766, 116 563/0.1759). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 81/89/90/109/111/114/119 at 3; book recommendations and team-bond reflections at 2; no 4s in this stretch — the sessions are travel and reading small talk
+
+## conv-43_b04 — msg_index 120–159 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:35:00Z
+
+- Rows written: 40. Level distribution: L1 24, L2 8, L3 6, L4 2, L5 0
+- A columns from the worksheet print (121 1674/0.5231, 123 2780/0.8688, 125 1108/0.3463, 132 1641/0.5128, 137 1626/0.5081, 138 1623/0.5072, 140 1617/0.5053, 152 1054/0.3294, 159 1560/0.4875). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none. One row (142) was first written with the empty notes field omitted; the checker's field-count error caught it and the row was repaired before committing.
+- Judgment calls: 121/123 at **4** (the whole basketball life story; championship goal plus giving back); 125/132/137/148/152/159 at 3; the signed ball exchange (138/140/142) stays at 2 — sentimental but small
