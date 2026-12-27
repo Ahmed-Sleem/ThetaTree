@@ -44,3 +44,9 @@ Stages, each a separate function so variants can be tried and compared:
 - Why: user request to avoid hidden automation; scores are auditable row by row.
 - Known issue: A favours old messages because every question is at the end. Recorded as design, to be discussed.
 - Status: active. Calibration set (`research/calibration/CALIBRATION_R1.md`) is still to be written.
+
+## D9 · PENDING (awaiting user) · Rubric approval and R2 gate
+- Rubric `research/RUBRIC_R1.md` is a DRAFT. Not in force. The boundary rule for platitudes is PROPOSED.
+- R2 gate FAILED (21/30 agree, 9 misses; limit 4). No waiver has been given.
+- Scoring stays stopped until the user records an explicit decision here: rubric approved (yes/no, boundary rule yes/no/changed), and R2 waived or discrepancy review first.
+- The agent's stop report: `research/SCORING_ISSUES.md` (sections I5–I6) on arena/b37e16bf-thetatree.
