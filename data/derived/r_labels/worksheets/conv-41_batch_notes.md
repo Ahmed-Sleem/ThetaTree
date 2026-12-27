@@ -148,3 +148,21 @@ rubric reread: yes — 2026-12-27T23:29:15Z (approved research/RUBRIC_R1.md)
 - A columns from the worksheet print (600 372/0.0960, 605 228/0.0588, 613 49/0.0126, 623 39/0.0101, 624 114/0.0294, 626 108/0.0279, 632 60/0.0155, 641 21/0.0054, 656 6/0.0015, 659 3/0.0008 — the conversation minimum). Reconciliation clean.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 600/605/623/624/626/631/639/646/659 at 4 (the puppy Coco, the camping trip with Max, the school mentoring, adopting Shadow, Shadow's details, the student's essay, his wife and kids, the fire brigade, her front-desk shift); 602/603/613/617/632/641/652/656 at 3; 607/609/611/615/619/628/629/634/648/650/654 at 2
+
+## conv-41 — conversation-level checks (all rows)
+
+| Check | Result |
+|---|---|
+| rows = 663, msg_index 0–662 | PASS |
+| unique dia_id | PASS |
+| dataset match (dia_id / speaker / session vs locomo10.json) | PASS (663/663) |
+| B_level in 1–5, B_score = (level−1)/4, reasons non-empty | PASS |
+| rubric_version = R1, sample_id = conv-41 | PASS |
+| rows with A_raw > 0 == worksheet cited messages | PASS (128 = 128) |
+| worksheet citation count total | PASS (251 = expected 251) |
+| A_norm == A_raw / 3876 (max = D2:1) for every row | PASS |
+| A_norm in [0, 1] | PASS |
+| UNSURE rows | 0 |
+
+Final level distribution: L1 363, L2 94, L3 93, L4 109, L5 4 (total 663).
+Per-batch distribution and judgment calls: see the batch sections above. Data-entry problems caught before commit: row 162's dia_id (`D8:22` → `D8:21`) and rows 94/96 missing their level fields (fixed in the follow-up commit).
