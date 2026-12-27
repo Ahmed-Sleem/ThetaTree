@@ -26,3 +26,12 @@ rubric reread: yes — 2026-12-27T23:38:35Z
 - A columns from the worksheet print (81 593/0.1378, 82 592/0.1375, 101 1146/0.2663, 103 571/0.1327, 105 1138/0.2644, 113 1683/0.3910, 115 1118/0.2598, 117 1671/0.3882, 118 556/0.1292). Reconciliation clean after a correction: five rows (111/113/115/117/118) were written shifted one row, so D5:3/D5:5/D5:7/D5:8 values sat on the wrong rows; the checker flagged the whole chain and all five rows were realigned.
 - UNSURE count: 0 (0.0%); evidence problems: none
 - Judgment calls: 81/82/111/113/118 at 3 (hummingbird hike, the new open space, the shelter search, breed-fit reasoning, the national-park road trip)
+
+## conv-44_b04 — msg_index 120–159 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:38:50Z
+
+- Rows written: 40. Level distribution: L1 32, L2 2, L3 5, L4 1, L5 0
+- A columns from the worksheet print (133 541/0.1257, 134 2160/0.5019, 136 4304/1.0000, 144 530/0.1231, 156 2072/0.4814). Reconciliation clean.
+- UNSURE count: 0 (0.0%); evidence problems: none
+- Judgment calls: 134 at **4** (signing up for the pet-bonding workshop); 136 the conversation's **max-A row (8 citations, 4304)** but held at 3 — the flyer anecdote is a single concrete event; 133/149/151/156 at 3
