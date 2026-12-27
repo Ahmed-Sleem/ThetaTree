@@ -23,3 +23,12 @@ rubric reread: yes — 2026-12-27T23:50:19Z
 - Judgment calls: 50/69 at 3 (the robotics project; the rural water purifier); 43/53/67/73/76 at 2. Row 41 is the conversation's max-A row (8 citations, 5112) but the content is a one-line "bought it a year ago" answer — kept at 1.
 
 **Correction (b03):** row 80 was committed with A_raw 0/0.0000; the checker flagged it (`('A', [(80, 'D4:16', '0', ...`). It is now 600/0.1174. Note for the record: in this run `check.py` printed the problem but still exited 0, so the batch commit went through before the fix; the follow-up commit carries the correction.
+
+## conv-48_b04 — msg_index 120–159 (40 rows)
+
+rubric reread: yes — 2026-12-27T23:50:49Z
+
+- Rows written: 40. Level distribution: L1 32, L2 3, L3 4, L4 1, L5 0
+- A columns from the worksheet print (126 554/0.1084, 129 3306/0.6467, 133 547/0.1070, 135 2180/0.4264, 148 1064/0.2081, 150 1060/0.2074, 159 1563/0.3058). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 129 at **4** (losing a friend last week); 133/135/142/159 at 3 (the last photo with Karlie, the Bali trip, school-plus-gaming balance, the daily routine with the first jog); 126/148/150 at 2
