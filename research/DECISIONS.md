@@ -37,3 +37,10 @@ Stages, each a separate function so variants can be tried and compared:
 ## D7 · 2026-12-27 · Data stays out of Git
 - `data/`, `outputs/`, `runs/` are gitignored. Fetch via `scripts/fetch_datasets.sh`.
 - Status: active.
+
+## D8 · 2026-12-27 · Scores A and B are scored MANUALLY by the dataset agent
+- A: manual tally from evidence lists using the fixed formula (sum of d for citing questions, normalized per conversation).
+- B: manual 1–5 judgment with a fixed rubric (`research/SCORING_INSTRUCTIONS.md`, rubric R1), judged without looking at questions or evidence.
+- Why: user request to avoid hidden automation; scores are auditable row by row.
+- Known issue: A favours old messages because every question is at the end. Recorded as design, to be discussed.
+- Status: active. Calibration set (`research/calibration/CALIBRATION_R1.md`) is still to be written.
