@@ -17,3 +17,5 @@ Counts:
 - After split, typo fix, bare-token drop, and per-question dedup: **2,822**
 - After dropping the unresolved ids: **2,819** (this was the expected evidence total until the conv-50 correction below)
 - **Correction 2026-12-28:** `D30:05` was wrongly recorded as unresolved — `D30:5` exists, so it is repaired rather than dropped. conv-50 therefore counts **269** references instead of 268: the token contributes its citation to `D30:5` (which already had one) and is no longer discarded. The expected evidence total is **2,821**, not 2,819. Arithmetic is in `data/derived/r_labels/worksheets/conv-50_A.md`.
+- **Correction 2026-12-28 (auditor):** conv-50's worksheet counted `D4:5` twice inside question q6 ("What are Dave's dreams?"). Rule R1-E counts each id once per question. The conv-50 total is therefore **268** (not 269), and the grand expected total is **2,820** (not 2,821). The `A_raw` of `D4:5` is corrected from 2,020 to 1,515 and its `A_norm` from 0.7495 to 0.5622 (max unchanged at 2,695).
+

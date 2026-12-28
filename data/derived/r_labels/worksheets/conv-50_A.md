@@ -185,3 +185,8 @@ q153:D30:5  q154:D30:9  q155:D30:2  q156:D30:4  q157:D30:15  q158:D30:12  q159:D
 q168:D11:6  q169:D12:7  q170:D13:1  q171:D13:7  q172:D13:7  q173:D15:12  q174:D16:8  q175:D16:14  q176:D16:20  q177:D16:20  q178:D17:1  q179:D17:5  q180:D17:6  q181:D19:6
 q182:D20:6/D20:8  q183:D21:4  q184:D21:10  q185:D22:5  q186:D22:5  q187:D23:16  q188:D23:9  q189:D24:19  q190:D24:19  q191:D25:17  q192:D26:6  q193:D26:9  q194:D28:1  q195:D28:8
 q196:D28:31  q197:D28:40  q198:D28:10  q199:D28:10  q200:D29:1  q201:D30:5  q202:D30:9  q203:D30:4  q204:D30:15
+
+## Auditor correction (2026-12-28)
+- `D4:5` appears twice in q6 ("What are Dave's dreams?"). R1-E counts each id once per question, so q6 counts `D4:5` once.
+- Corrected: references 269 → **268**; `A_raw(D4:5)` 2020 → **1515**; `A_norm(D4:5)` 0.7495 → **0.5622**. Max stays 2695.
+- The statement "Duplicate ids within a question: 0" above is incorrect; there was 1 duplicate, now resolved.
