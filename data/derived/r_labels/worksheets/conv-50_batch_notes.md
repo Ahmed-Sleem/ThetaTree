@@ -97,3 +97,12 @@ rubric reread: yes — 2026-12-28T00:30:11Z
 - A columns from the worksheet print (360 414/0.1536, 365 202/0.0750, 369 396/0.1469, 373 1164/0.4319, 375 192/0.0712, 386 181/0.0672, 391 528/0.1959, 393 174/0.0646, 398 676/0.2508). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 398 at **4** (the new Ferrari — a big purchase, phrased as a mood-lifter for Dave); 369/373/383/387 at 3 (car show, childhood in his dad's garage now his job, the lost deal, the music festival); 371 at 2; 391 stays 1 although cited at 0.1959
+
+## conv-50_b11 — msg_index 400–439 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:30:22Z
+
+- Rows written: 40. Level distribution: L1 34, L2 4, L3 2, L4 0, L5 0
+- A columns from the worksheet print (405 324/0.1202, 417 150/0.0557, 419 740/0.2746, 420 147/0.0545, 425 142/0.0527, 427 140/0.0519, 429 138/0.0512, 431 136/0.0505, 433 134/0.0497, 435 264/0.0980, 438 129/0.0479). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 401 at 3 (the tour re-told, already an L5 at 119) and 438 at 3 (fascinated by machines since he was ten); 405/417/425/427 at 2; 419 is the batch's heaviest row yet only lists sightseeing stops, so 1
