@@ -199,3 +199,43 @@ conv-50,196,Dave,11,D11:7,0,0.0000,1,0.00,praise plus question,,conv-50_b05,R1
 conv-50,197,Calvin,11,D11:8,0,0.0000,1,0.00,reflection only,,conv-50_b05,R1
 conv-50,198,Dave,11,D11:9,0,0.0000,1,0.00,comment plus question,,conv-50_b05,R1
 conv-50,199,Calvin,11,D11:10,0,0.0000,1,0.00,reflection only,,conv-50_b05,R1
+conv-50,200,Dave,11,D11:11,0,0.0000,1,0.00,praise only,,conv-50_b06,R1
+conv-50,201,Calvin,11,D11:12,0,0.0000,1,0.00,thanks only,,conv-50_b06,R1
+conv-50,202,Dave,11,D11:13,0,0.0000,1,0.00,encouragement only,,conv-50_b06,R1
+conv-50,203,Calvin,11,D11:14,0,0.0000,1,0.00,farewell only,,conv-50_b06,R1
+conv-50,204,Calvin,12,D12:1,0,0.0000,1,0.00,car service complaint,,conv-50_b06,R1
+conv-50,205,Dave,12,D12:2,1448,0.5373,3,0.50,dad taught him car work,,conv-50_b06,R1
+conv-50,206,Calvin,12,D12:3,0,0.0000,1,0.00,praise plus question,,conv-50_b06,R1
+conv-50,207,Dave,12,D12:4,1080,0.4007,3,0.50,restored a car with dad,,conv-50_b06,R1
+conv-50,208,Calvin,12,D12:5,0,0.0000,1,0.00,comment plus question,,conv-50_b06,R1
+conv-50,209,Dave,12,D12:6,0,0.0000,1,0.00,sharing photo,,conv-50_b06,R1
+conv-50,210,Calvin,12,D12:7,1071,0.3974,2,0.25,Ferrari dealership car pride,,conv-50_b06,R1
+conv-50,211,Dave,12,D12:8,0,0.0000,1,0.00,praise only,,conv-50_b06,R1
+conv-50,212,Calvin,12,D12:9,0,0.0000,1,0.00,thanks plus comment,,conv-50_b06,R1
+conv-50,213,Dave,12,D12:10,0,0.0000,1,0.00,comment plus question,,conv-50_b06,R1
+conv-50,214,Calvin,12,D12:11,1059,0.3929,3,0.50,plan to grow brand worldwide,,conv-50_b06,R1
+conv-50,215,Dave,12,D12:12,0,0.0000,1,0.00,encouragement only,,conv-50_b06,R1
+conv-50,216,Calvin,12,D12:13,0,0.0000,1,0.00,thanks only,,conv-50_b06,R1
+conv-50,217,Dave,12,D12:14,350,0.1299,1,0.00,encouragement only,,conv-50_b06,R1
+conv-50,218,Calvin,12,D12:15,0,0.0000,1,0.00,thanks only,,conv-50_b06,R1
+conv-50,219,Dave,12,D12:16,0,0.0000,1,0.00,encouragement only,,conv-50_b06,R1
+conv-50,220,Calvin,12,D12:17,0,0.0000,1,0.00,thanks only,,conv-50_b06,R1
+conv-50,221,Dave,13,D13:1,692,0.2568,3,0.50,picked for a car mod workshop,,conv-50_b06,R1
+conv-50,222,Calvin,13,D13:2,0,0.0000,1,0.00,congrats plus question,,conv-50_b06,R1
+conv-50,223,Dave,13,D13:3,344,0.1276,2,0.25,workshop is a dream come true,,conv-50_b06,R1
+conv-50,224,Calvin,13,D13:4,0,0.0000,1,0.00,praise plus question,,conv-50_b06,R1
+conv-50,225,Dave,13,D13:5,0,0.0000,1,0.00,thanks plus photo,,conv-50_b06,R1
+conv-50,226,Calvin,13,D13:6,0,0.0000,1,0.00,praise plus questions,,conv-50_b06,R1
+conv-50,227,Dave,13,D13:7,2040,0.7570,2,0.25,engine swaps on a muscle car,,conv-50_b06,R1
+conv-50,228,Calvin,13,D13:8,0,0.0000,1,0.00,praise only,,conv-50_b06,R1
+conv-50,229,Dave,13,D13:9,0,0.0000,1,0.00,thanks plus comment,,conv-50_b06,R1
+conv-50,230,Calvin,13,D13:10,0,0.0000,1,0.00,praise only,,conv-50_b06,R1
+conv-50,231,Dave,13,D13:11,336,0.1247,1,0.00,thanks plus platitude,,conv-50_b06,R1
+conv-50,232,Calvin,13,D13:12,0,0.0000,1,0.00,platitude only,,conv-50_b06,R1
+conv-50,233,Dave,13,D13:13,0,0.0000,1,0.00,platitude only,,conv-50_b06,R1
+conv-50,234,Calvin,13,D13:14,0,0.0000,1,0.00,praise only,,conv-50_b06,R1
+conv-50,235,Dave,13,D13:15,0,0.0000,1,0.00,offer plus photo,,conv-50_b06,R1
+conv-50,236,Calvin,13,D13:16,0,0.0000,1,0.00,thanks plus decline,,conv-50_b06,R1
+conv-50,237,Dave,13,D13:17,0,0.0000,1,0.00,reply only,,conv-50_b06,R1
+conv-50,238,Calvin,13,D13:18,0,0.0000,1,0.00,thanks only,,conv-50_b06,R1
+conv-50,239,Dave,13,D13:19,0,0.0000,1,0.00,farewell only,,conv-50_b06,R1

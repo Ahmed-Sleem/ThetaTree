@@ -52,3 +52,12 @@ rubric reread: yes — 2026-12-28T00:29:05Z
 - A columns from the worksheet print (166 802/0.2976, 173 394/0.1462, 175 784/0.2909, 183 384/0.1425, 190 377/0.1399, 195 1116/0.4141). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 193 at **4** (converting the Japanese mansion into a recording studio — the biggest project in the middle sessions); 169 at 3 (joining a rock band) and 190 at 3 (the road trip); 166/175/195 at 2; 183 stays 1 (never been to Japan) though cited
+
+## conv-50_b06 — msg_index 200–239 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:29:20Z
+
+- Rows written: 40. Level distribution: L1 33, L2 3, L3 4, L4 0, L5 0
+- A columns from the worksheet print (205 1448/0.5373, 207 1080/0.4007, 210 1071/0.3974, 214 1059/0.3929, 217 350/0.1299, 221 692/0.2568, 223 344/0.1276, 227 2040/0.7570, 231 336/0.1247). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 205/207 at 3 (his dad taught him car work; the summer they restored a car together) and 214 at 3 (plan to grow his brand worldwide), 221 at 3 (picked for the workshop); 210/223/227 at 2; 227 is the batch's heaviest row yet reads as a technical progress update
