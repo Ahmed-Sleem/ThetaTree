@@ -34,3 +34,12 @@ rubric reread: yes — 2026-12-28T00:24:49Z
 - A columns from the worksheet print (81 854/0.2510, 82 426/0.1252, 83 850/0.2499, 85 1692/0.4974, 87 421/0.1238, 89 419/0.1232, 93 1245/0.3660, 102 1218/0.3580, 103 405/0.1190, 105 403/0.1185, 107 401/0.1179, 114 1182/0.3474, 115 393/0.1155, 116 392/0.1152). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 102 at **4** (the Canada holiday with the new partner); 81/83/85/93/103/107/109/114/115 at 2; the whole 90–101 motivational exchange stays 1, and 114's lost-keys aside is capped at 2 despite its weight
+
+## conv-49_b04 — msg_index 120–159 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:25:01Z
+
+- Rows written: 40. Level distribution: L1 31, L2 5, L3 2, L4 2, L5 0
+- A columns from the worksheet print (121 1161/0.3413, 122 3088/0.9077, 123 385/0.1132, 124 1536/0.4515, 125 383/0.1126, 126 382/0.1123, 127 381/0.1120, 128 380/0.1117, 129 379/0.1114, 130 378/0.1111, 132 752/0.2210, 137 2226/0.6543, 141 367/0.1079, 143 1095/0.3219, 144 364/0.1070, 148 1440/0.4233, 149 359/0.1055, 150 1432/0.4209, 153 355/0.1044, 154 1062/0.3122, 156 1056/0.3104, 158 350/0.1029). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 122 at **4** (its second-highest A — the wake-up call plus the new cooking class) and 121 at **4** (his son's soccer injury); 137 at 3 (the "big news" diet announcement) and 148 at 3 (starting painting classes); 124/132/141/150/154 at 2; 143 and 156 carry solid weight yet stay 1 (recipe share and landscape preference)
