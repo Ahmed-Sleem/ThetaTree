@@ -176,3 +176,9 @@ Stages, each a separate function so variants can be tried and compared:
 - Not yet done: no code copied, no numbers re-run. Tests of the repo (48) not run here.
 - Kaggle connector: not available (`list_connector_tools` says unsupported). Tokens: not requested and not stored. Plan: the user keeps any Kaggle token in Kaggle's own secrets store.
 - Status: recorded. Open D25, D26, D27 unchanged.
+## D31 · 2026-12-23 · Running tests without the user (PROPOSED, needs user yes)
+- Idea: user stores tokens as GitHub repo secrets; I write a GitHub Actions workflow that runs the numeric tests and reads the run logs and artifacts with `gh`.
+- Checked: repo is public; `gh` is logged in; no `.github/` folder yet; no workflows exist. Reading Actions settings returns 403 (token scope limited). Pushing a workflow file may need the `workflow` scope. Not yet tested.
+- Limits: free GitHub runners are CPU only. GPU fine-tuning still needs Kaggle, Modal or another GPU host.
+- Secrets: the user sets them. I never see or store values.
+- Status: proposed, waiting for user yes. Nothing pushed.
