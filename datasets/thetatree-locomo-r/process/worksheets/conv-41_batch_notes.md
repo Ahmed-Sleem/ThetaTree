@@ -166,3 +166,10 @@ rubric reread: yes — 2026-12-27T23:29:15Z (approved research/RUBRIC_R1.md)
 
 Final level distribution: L1 363, L2 94, L3 93, L4 109, L5 4 (total 663).
 Per-batch distribution and judgment calls: see the batch sections above. Data-entry problems caught before commit: row 162's dia_id (`D8:22` → `D8:21`) and rows 94/96 missing their level fields (fixed in the follow-up commit).
+
+## Re-score of batch 16 (batch-size deviation, 63 messages)
+
+Batch 16 (msg_index 600–662) was re-scored from scratch under the normal per-batch procedure, in two sub-batches of 40 and 23 (`process/rescore/conv-41_b16r1.csv`, `conv-41_b16r2.csv`). The original B levels are kept in `process/rescore/originals/conv-41_original_rows.csv`.
+- Re-score distribution (600–662): L1 37, L2 12, L3 7, L4 4, L5 3. The earlier distribution above is superseded for this range.
+- Three L5 rows: 615 (D30:16, stated goal), 646 (D32:1, new identity: fire-fighting brigade), 654 (D32:9, stated calling). Each meets the rubric's goal/identity tie-break.
+- Score A was not changed.

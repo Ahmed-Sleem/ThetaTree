@@ -174,3 +174,9 @@ rubric reread: yes — 2026-12-27T23:49:39Z
 Batch distribution check: b01 27/9/4/0/0, b02 31/8/1/0/0, b03 32/7/0/1/0, b04 28/6/5/1/0, b05 34/4/2/0/0, b06 31/4/4/1/0, b07 27/7/4/2/0, b08 29/9/2/0/0, b09 29/7/3/1/0, b10 30/7/3/0/0, b11 29/5/4/2/0, b12 28/11/0/1/0, b13 29/7/3/1/0, b14 29/8/2/1/0, b15 32/3/4/1/0, b16 33/3/2/2/0, b17 41/4/4/0/0 — columns sum to the total distribution above.
 
 Level-4 rows (14): 106 (adopted Ned), 127 (the stranger he fell for at first sight), 230 (the CS:GO charity tournament), 242 (volunteered programming for a charity), 277 (dream job), 356 (Toronto tickets), 401 (quit his IT job), 434 (met Samantha), 479 (his Unity game finished), 498 (Samantha became his girlfriend), 546 (first mobile game), 581 (released his first game), 629 (charity tourney for a children's hospital), 636 (moving in with Samantha). No L5 — even the biggest items are mid-thread catch-ups, not session-headline news.
+
+## Re-score of batch 17 (batch-size deviation, 49 messages)
+
+Batch 17 (msg_index 640–688) was re-scored from scratch under the normal per-batch procedure, in two sub-batches (`process/rescore/conv-47_b17r1.csv` rows 640–679, `conv-47_b17r2.csv` rows 680–688). The original B levels are kept in `process/rescore/originals/conv-47_original_rows.csv`.
+- Re-score distribution (640–688): L1 31, L2 10, L3 5, L4 3, L5 0. The earlier distribution above is superseded for this range.
+- Score A was not changed.

@@ -7,6 +7,9 @@
 - Re-score agreement with the original B levels: 80/113 exact (70.8%), mean absolute difference 0.398 levels, 33 rows changed. Raw data in `process/rescore/agreement.json`.
 - `messages.csv` regenerated from the labels files; `--check` passes.
 
+- `split.csv` status changed from PROPOSED to APPROVED (user approved 6/2/2: test conv-41, conv-47; dev conv-30, conv-44; train the rest).
+- Licence check: upstream `LICENSE.txt` is CC BY-NC 4.0; the card uses it.
+
 ### Documented
 - Category mapping for the `category` field (1 multi-hop, 2 temporal, 3 open-domain, 4 single-hop, 5 adversarial), from the LoCoMo evaluation code.
 
@@ -17,7 +20,7 @@ Scope: all 10 LoCoMo conversations (`snap-research/locomo`, `data/locomo10.json`
 ### Added
 - Per-message labels for score A (evidence-based future usefulness) and score B (overview-ness, rubric R1).
 - `messages.csv` and `probes.csv`, generated and checked by `scripts/build_locomo_r_dataset.py`.
-- `split.csv` (train / dev / test), status PROPOSED.
+- `split.csv` (train / dev / test), status PROPOSED at the time of v1.0 (now APPROVED, see Unreleased).
 - Licence and attribution notice (CC BY-NC 4.0, inherited from LoCoMo).
 
 ### Corrections made during the build
@@ -34,4 +37,6 @@ Scope: all 10 LoCoMo conversations (`snap-research/locomo`, `data/locomo10.json`
 - Batch-size deviations (conv-41 63-message batch, conv-47 49-message batch, conv-48 1-message batch with no reread note).
 - Score B is skewed (67% level 1).
 - Score A favours older messages by construction.
-- Split is proposed, not approved.
+- Split was proposed at v1.0; approved by the user later (6/2/2, see Unreleased).
+- Batch-size deviations: resolved by the re-score (see Unreleased).
+- Licence discrepancy (arXiv says CC BY-NC-SA 4.0; upstream LICENSE.txt says CC BY-NC 4.0) still needs confirmation before public release.
