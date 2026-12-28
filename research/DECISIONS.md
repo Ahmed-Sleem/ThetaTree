@@ -55,3 +55,12 @@ Stages, each a separate function so variants can be tried and compared:
 - User instruction: "I want him to start work." Read as: rubric R1 approved as drafted (including the platitude rule), and R2 gate waived.
 - Recorded in `research/RUBRIC_R1.md` (STATUS: APPROVED). R2 result stays on record: 21/30 agree, 9 misses.
 - The user may reverse this in a later entry.
+
+## D10 · 2026-12-28 · Dataset v1.0 packaging and licence
+- Dataset moved to `datasets/thetatree-locomo-r/` (labels, worksheets, reports, calibration items, card, changelog).
+- Licence: CC BY-NC 4.0, inherited from LoCoMo (`LICENSE.txt` in `snap-research/locomo`). Code: MIT.
+- Public calibration key (R1) removed from the repo. Calibration R2 key was never committed.
+- D30:05 repair kept (see CHANGELOG v1.0).
+- Split (test conv-41, conv-47; dev conv-30, conv-44) is PROPOSED, not approved.
+- `scripts/build_locomo_r_dataset.py` replaces `scripts/check_r_labels.py`.
+
