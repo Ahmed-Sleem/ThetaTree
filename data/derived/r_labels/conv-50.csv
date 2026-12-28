@@ -1,1 +1,41 @@
 sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-50,0,Calvin,1,D1:1,0,0.0000,1,0.00,greeting only,,conv-50_b01,R1
+conv-50,1,Dave,1,D1:2,566,0.2100,3,0.50,attended classic car event,,conv-50_b01,R1
+conv-50,2,Calvin,1,D1:3,565,0.2096,5,1.00,bought a new mansion,,conv-50_b01,R1
+conv-50,3,Dave,1,D1:4,0,0.0000,1,0.00,congrats plus question,,conv-50_b01,R1
+conv-50,4,Calvin,1,D1:5,0,0.0000,1,0.00,enthusiasm only,,conv-50_b01,R1
+conv-50,5,Dave,1,D1:6,0,0.0000,1,0.00,comment plus question,,conv-50_b01,R1
+conv-50,6,Calvin,1,D1:7,0,0.0000,1,0.00,comment only,,conv-50_b01,R1
+conv-50,7,Dave,1,D1:8,0,0.0000,1,0.00,comment plus question,,conv-50_b01,R1
+conv-50,8,Calvin,1,D1:9,0,0.0000,2,0.25,heading to Japan next month,,conv-50_b01,R1
+conv-50,9,Dave,1,D1:10,0,0.0000,1,0.00,comment plus question,,conv-50_b01,R1
+conv-50,10,Calvin,1,D1:11,0,0.0000,1,0.00,brief answer,,conv-50_b01,R1
+conv-50,11,Dave,1,D1:12,0,0.0000,1,0.00,comment plus question,,conv-50_b01,R1
+conv-50,12,Calvin,1,D1:13,0,0.0000,2,0.25,explore city and meet musicians,,conv-50_b01,R1
+conv-50,13,Dave,1,D1:14,0,0.0000,1,0.00,comment plus question,,conv-50_b01,R1
+conv-50,14,Calvin,1,D1:15,553,0.2052,3,0.50,months in Japan then Boston,,conv-50_b01,R1
+conv-50,15,Dave,1,D1:16,552,0.2048,1,0.00,frequents a park,,conv-50_b01,R1
+conv-50,16,Calvin,1,D1:17,0,0.0000,1,0.00,comment only,,conv-50_b01,R1
+conv-50,17,Dave,1,D1:18,0,0.0000,1,0.00,well wishes,,conv-50_b01,R1
+conv-50,18,Calvin,1,D1:19,0,0.0000,1,0.00,farewell only,,conv-50_b01,R1
+conv-50,19,Calvin,2,D2:1,1096,0.4067,4,0.75,new luxury car dream come true,,conv-50_b01,R1
+conv-50,20,Dave,2,D2:2,0,0.0000,1,0.00,congrats plus question,,conv-50_b01,R1
+conv-50,21,Calvin,2,D2:3,0,0.0000,1,0.00,car praise,,conv-50_b01,R1
+conv-50,22,Dave,2,D2:4,0,0.0000,1,0.00,questions only,,conv-50_b01,R1
+conv-50,23,Calvin,2,D2:5,0,0.0000,1,0.00,enthusiasm comment,,conv-50_b01,R1
+conv-50,24,Dave,2,D2:6,0,0.0000,1,0.00,praise only,,conv-50_b01,R1
+conv-50,25,Calvin,2,D2:7,0,0.0000,1,0.00,feeling comment,,conv-50_b01,R1
+conv-50,26,Dave,2,D2:8,0,0.0000,3,0.50,music festival in Boston,,conv-50_b01,R1
+conv-50,27,Calvin,2,D2:9,0,0.0000,1,0.00,comment plus question,,conv-50_b01,R1
+conv-50,28,Dave,2,D2:10,2695,1.0000,1,0.00,favourite band is Aerosmith,,conv-50_b01,R1
+conv-50,29,Calvin,2,D2:11,0,0.0000,1,0.00,reaction only,,conv-50_b01,R1
+conv-50,30,Dave,2,D2:12,0,0.0000,2,0.25,saw Aerosmith live,,conv-50_b01,R1
+conv-50,31,Calvin,2,D2:13,0,0.0000,1,0.00,comment plus question,,conv-50_b01,R1
+conv-50,32,Dave,2,D2:14,0,0.0000,1,0.00,short answer,,conv-50_b01,R1
+conv-50,33,Calvin,2,D2:15,0,0.0000,1,0.00,platitude only,,conv-50_b01,R1
+conv-50,34,Dave,2,D2:16,0,0.0000,1,0.00,thanks plus question,,conv-50_b01,R1
+conv-50,35,Calvin,2,D2:17,0,0.0000,3,0.50,studio sessions and new tunes,,conv-50_b01,R1
+conv-50,36,Dave,2,D2:18,0,0.0000,1,0.00,encouragement only,,conv-50_b01,R1
+conv-50,37,Calvin,2,D2:19,0,0.0000,1,0.00,reply only,,conv-50_b01,R1
+conv-50,38,Dave,2,D2:20,0,0.0000,1,0.00,farewell only,,conv-50_b01,R1
+conv-50,39,Calvin,2,D2:21,0,0.0000,1,0.00,farewell only,,conv-50_b01,R1
