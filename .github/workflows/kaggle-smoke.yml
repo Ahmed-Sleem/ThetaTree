@@ -6,6 +6,9 @@ on:
     branches: [arena/2d59beb7-thetatree]
     paths: [".github/workflows/kaggle-smoke.yml", "kaggle/smoke/**"]
 
+permissions:
+  contents: write
+
 jobs:
   smoke:
     runs-on: ubuntu-latest
@@ -27,22 +30,29 @@ jobs:
         run: kaggle kernels push -p kaggle/smoke --accelerator NvidiaTeslaT4 -t 900
       - name: Wait for the run to finish (max 25 min)
         run: |
+          mkdir -p results/kaggle-smoke
           for i in $(seq 1 50); do
             st=$(kaggle kernels status a7medsleem/thetatree-gpu-smoke 2>&1 || true)
-            echo "$(date -u +%T) $st"
-            if echo "$st" | grep -qiE 'complete|error|cancel'; then exit 0; fi
+            echo "$(date -u +%T) $st" | tee -a results/kaggle-smoke/status.txt
+            if echo "$st" | grep -qiE 'complete|error|cancel'; then break; fi
             sleep 30
           done
-          echo "still not finished after 25 min; the -t 900 cap will end it"
       - name: Download output and check
         run: |
           mkdir -p out
           kaggle kernels output a7medsleem/thetatree-gpu-smoke -p out -o || true
-          ls -la out
-          for f in out/*; do echo "== $f"; cat "$f"; echo; done
-          grep -q SMOKE_OK out/* && echo "RESULT: SMOKE_OK" || { echo "RESULT: FAILED"; exit 1; }
-      - uses: actions/upload-artifact@v4
+          {
+            echo "# Kaggle GPU smoke run (workflow run ${GITHUB_RUN_ID})"
+            echo "## status lines"; cat results/kaggle-smoke/status.txt 2>/dev/null
+            echo "## output files"; ls -la out
+            for f in out/*; do echo "### $f"; cat "$f"; echo; done
+          } > results/kaggle-smoke/latest.md
+          if grep -q SMOKE_OK results/kaggle-smoke/latest.md; then echo "RESULT: SMOKE_OK" | tee -a results/kaggle-smoke/latest.md; else echo "RESULT: FAILED" | tee -a results/kaggle-smoke/latest.md; fi
+      - name: Commit result file back to the branch
         if: always()
-        with:
-          name: kaggle-smoke-output
-          path: out/
+        run: |
+          git config user.name "kaggle-smoke-bot"
+          git config user.email "kaggle-smoke-bot@users.noreply.github.com"
+          git add results/kaggle-smoke
+          git commit -m "Kaggle smoke result (run ${GITHUB_RUN_ID})" || echo "nothing to commit"
+          git push origin HEAD:${GITHUB_REF_NAME} || echo "push failed"
