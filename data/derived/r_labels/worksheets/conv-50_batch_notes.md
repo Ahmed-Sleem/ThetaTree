@@ -115,3 +115,12 @@ rubric reread: yes — 2026-12-28T00:30:33Z
 - A columns from the worksheet print (440 381/0.1414, 442 125/0.0464, 445 122/0.0453, 455 112/0.0416, 456 111/0.0412, 460 428/0.1588, 463 312/0.1158, 465 102/0.0378, 470 97/0.0360, 471 192/0.0712, 475 184/0.0683, 479 88/0.0327). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 460 at 3 (his dad took him to a car show at ten, now he is an automotive engineer); 440/455/456/463/470/471/479 at 2; the long 448–454 concert-platitude stretch stays 1
+
+## conv-50_b13 — msg_index 480–519 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:30:45Z
+
+- Rows written: 40. Level distribution: L1 35, L2 3, L3 2, L4 0, L5 0
+- A columns from the worksheet print (483 252/0.0935, 490 231/0.0857, 492 300/0.1113, 502 65/0.0241, 513 162/0.0601, 516 51/0.0189). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 483 at 3 (the album party at his Japanese house) and 490 at 3 (starting the car-mods blog); 492/502/506 at 2; 513/516 stay 1
