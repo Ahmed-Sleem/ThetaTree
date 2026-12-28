@@ -1387,69 +1387,69 @@ conv-41,596,29,D29:15,Maria,test,0,0.0000,1,0.00,platitude only,,conv-41_b15,R1
 conv-41,597,29,D29:16,John,test,0,0.0000,1,0.00,thanks only,,conv-41_b15,R1
 conv-41,598,29,D29:17,Maria,test,0,0.0000,1,0.00,praise only,,conv-41_b15,R1
 conv-41,599,29,D29:18,John,test,0,0.0000,1,0.00,platitude only,,conv-41_b15,R1
-conv-41,600,30,D30:1,Maria,test,372,0.0960,4,0.75,got puppy Coco two weeks ago,,conv-41_b16,R1
-conv-41,601,30,D30:2,John,test,0,0.0000,1,0.00,reaction plus question,,conv-41_b16,R1
-conv-41,602,30,D30:3,Maria,test,0,0.0000,3,0.50,daily life with puppy Coco,,conv-41_b16,R1
-conv-41,603,30,D30:4,John,test,0,0.0000,3,0.50,shares pic of Max,,conv-41_b16,R1
-conv-41,604,30,D30:5,Maria,test,0,0.0000,1,0.00,reaction plus question,,conv-41_b16,R1
-conv-41,605,30,D30:6,John,test,228,0.0588,4,0.75,camping trip with Max last summer,,conv-41_b16,R1
-conv-41,606,30,D30:7,Maria,test,0,0.0000,1,0.00,reaction plus question,,conv-41_b16,R1
-conv-41,607,30,D30:8,John,test,0,0.0000,2,0.25,his view on the nature break,,conv-41_b16,R1
-conv-41,608,30,D30:9,Maria,test,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
-conv-41,609,30,D30:10,John,test,0,0.0000,2,0.25,his reflection on the trip,,conv-41_b16,R1
-conv-41,610,30,D30:11,Maria,test,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
-conv-41,611,30,D30:12,John,test,0,0.0000,2,0.25,hints at recent tough times,,conv-41_b16,R1
-conv-41,612,30,D30:13,Maria,test,0,0.0000,1,0.00,sympathy plus question,,conv-41_b16,R1
-conv-41,613,30,D30:14,John,test,49,0.0126,3,0.50,feels stuck questioning his goals,,conv-41_b16,R1
-conv-41,614,30,D30:15,Maria,test,0,0.0000,1,0.00,understanding plus question,,conv-41_b16,R1
-conv-41,615,30,D30:16,John,test,0,0.0000,2,0.25,his view on being stuck,,conv-41_b16,R1
-conv-41,616,30,D30:17,Maria,test,0,0.0000,1,0.00,advice plus question,,conv-41_b16,R1
-conv-41,617,30,D30:18,John,test,0,0.0000,3,0.50,idea to join local organisations,,conv-41_b16,R1
-conv-41,618,30,D30:19,Maria,test,0,0.0000,1,0.00,advice only,,conv-41_b16,R1
-conv-41,619,30,D30:20,John,test,0,0.0000,2,0.25,intends to make a list,,conv-41_b16,R1
-conv-41,620,30,D30:21,Maria,test,0,0.0000,1,0.00,support only,,conv-41_b16,R1
-conv-41,621,30,D30:22,John,test,0,0.0000,1,0.00,thanks plus praise,,conv-41_b16,R1
-conv-41,622,30,D30:23,Maria,test,0,0.0000,1,0.00,thanks plus sign off,,conv-41_b16,R1
-conv-41,623,31,D31:1,John,test,39,0.0101,4,0.75,mentoring at a local school,,conv-41_b16,R1
-conv-41,624,31,D31:2,Maria,test,114,0.0294,4,0.75,adopted a shelter pup last week,,conv-41_b16,R1
-conv-41,625,31,D31:3,John,test,0,0.0000,1,0.00,reaction plus questions,,conv-41_b16,R1
-conv-41,626,31,D31:4,Maria,test,108,0.0279,4,0.75,pup named Shadow gets along,,conv-41_b16,R1
-conv-41,627,31,D31:5,John,test,0,0.0000,1,0.00,platitude plus question,,conv-41_b16,R1
-conv-41,628,31,D31:6,Maria,test,0,0.0000,2,0.25,no childhood pets,,conv-41_b16,R1
-conv-41,629,31,D31:7,John,test,0,0.0000,2,0.25,may look into shelters,,conv-41_b16,R1
-conv-41,630,31,D31:8,Maria,test,0,0.0000,1,0.00,platitude plus questions,,conv-41_b16,R1
-conv-41,631,31,D31:9,John,test,0,0.0000,4,0.75,student showed off essay last week,,conv-41_b16,R1
-conv-41,632,31,D31:10,Maria,test,60,0.0155,3,0.50,pup learning commands and training,,conv-41_b16,R1
-conv-41,633,31,D31:11,John,test,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
-conv-41,634,31,D31:12,Maria,test,0,0.0000,2,0.25,her joy watching her grow,,conv-41_b16,R1
-conv-41,635,31,D31:13,John,test,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
-conv-41,636,31,D31:14,Maria,test,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
-conv-41,637,31,D31:15,John,test,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
-conv-41,638,31,D31:16,Maria,test,0,0.0000,1,0.00,agreement only,,conv-41_b16,R1
-conv-41,639,31,D31:17,John,test,0,0.0000,4,0.75,wife and kids family support,,conv-41_b16,R1
-conv-41,640,31,D31:18,Maria,test,0,0.0000,1,0.00,reaction plus question,,conv-41_b16,R1
-conv-41,641,31,D31:19,John,test,21,0.0054,3,0.50,hikes park picnics board games,,conv-41_b16,R1
-conv-41,642,31,D31:20,Maria,test,0,0.0000,1,0.00,praise only,,conv-41_b16,R1
-conv-41,643,31,D31:21,John,test,0,0.0000,1,0.00,sign off,,conv-41_b16,R1
-conv-41,644,31,D31:22,Maria,test,0,0.0000,1,0.00,wish only,,conv-41_b16,R1
-conv-41,645,31,D31:23,John,test,0,0.0000,1,0.00,thanks only,,conv-41_b16,R1
-conv-41,646,32,D32:1,John,test,0,0.0000,4,0.75,now in the fire-fighting brigade,,conv-41_b16,R1
-conv-41,647,32,D32:2,Maria,test,0,0.0000,1,0.00,praise plus question,,conv-41_b16,R1
-conv-41,648,32,D32:3,John,test,0,0.0000,2,0.25,impressed by their dedication,,conv-41_b16,R1
-conv-41,649,32,D32:4,Maria,test,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
-conv-41,650,32,D32:5,John,test,0,0.0000,2,0.25,event took two hours,,conv-41_b16,R1
-conv-41,651,32,D32:6,Maria,test,0,0.0000,1,0.00,reaction plus question,,conv-41_b16,R1
-conv-41,652,32,D32:7,John,test,0,0.0000,3,0.50,raised food toiletries clothes,,conv-41_b16,R1
-conv-41,653,32,D32:8,Maria,test,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
-conv-41,654,32,D32:9,John,test,0,0.0000,2,0.25,feels this is his true calling,,conv-41_b16,R1
-conv-41,655,32,D32:10,Maria,test,0,0.0000,1,0.00,praise only,,conv-41_b16,R1
-conv-41,656,32,D32:11,John,test,6,0.0015,3,0.50,donations bought a fire truck,,conv-41_b16,R1
-conv-41,657,32,D32:12,Maria,test,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
-conv-41,658,32,D32:13,John,test,0,0.0000,1,0.00,thanks only,,conv-41_b16,R1
-conv-41,659,32,D32:14,Maria,test,3,0.0008,4,0.75,front desk shelter shift last Friday,,conv-41_b16,R1
-conv-41,660,32,D32:15,John,test,0,0.0000,1,0.00,reaction only,,conv-41_b16,R1
-conv-41,661,32,D32:16,Maria,test,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
-conv-41,662,32,D32:17,John,test,0,0.0000,1,0.00,platitude only,,conv-41_b16,R1
+conv-41,600,30,D30:1,Maria,test,372,0.0960,3,0.50,new puppy; specific life fact,rescored,conv-41_b16r1,R1
+conv-41,601,30,D30:2,John,test,0,0.0000,1,0.00,reaction plus question,rescored,conv-41_b16r1,R1
+conv-41,602,30,D30:3,Maria,test,0,0.0000,2,0.25,local comment on adjusting to pet,rescored,conv-41_b16r1,R1
+conv-41,603,30,D30:4,John,test,0,0.0000,2,0.25,local remark about pet and past,rescored,conv-41_b16r1,R1
+conv-41,604,30,D30:5,Maria,test,0,0.0000,1,0.00,reaction plus question,rescored,conv-41_b16r1,R1
+conv-41,605,30,D30:6,John,test,228,0.0588,3,0.50,specific camping trip with general meaning,rescored,conv-41_b16r1,R1
+conv-41,606,30,D30:7,Maria,test,0,0.0000,1,0.00,reaction plus question,rescored,conv-41_b16r1,R1
+conv-41,607,30,D30:8,John,test,0,0.0000,2,0.25,local comment on trip,rescored,conv-41_b16r1,R1
+conv-41,608,30,D30:9,Maria,test,0,0.0000,1,0.00,reaction only,rescored,conv-41_b16r1,R1
+conv-41,609,30,D30:10,John,test,0,0.0000,2,0.25,personal view on mind and spirit,rescored,conv-41_b16r1,R1
+conv-41,610,30,D30:11,Maria,test,0,0.0000,1,0.00,pleasantry about nature,rescored,conv-41_b16r1,R1
+conv-41,611,30,D30:12,John,test,0,0.0000,3,0.50,mentions tough times lately,rescored,conv-41_b16r1,R1
+conv-41,612,30,D30:13,Maria,test,0,0.0000,1,0.00,question only,rescored,conv-41_b16r1,R1
+conv-41,613,30,D30:14,John,test,49,0.0126,4,0.75,states ongoing feeling about purpose and goals,rescored,conv-41_b16r1,R1
+conv-41,614,30,D30:15,Maria,test,0,0.0000,1,0.00,reassurance plus question,rescored,conv-41_b16r1,R1
+conv-41,615,30,D30:16,John,test,0,0.0000,5,1.00,stated goal to positively affect people,rescored,conv-41_b16r1,R1
+conv-41,616,30,D30:17,Maria,test,0,0.0000,1,0.00,advice question,rescored,conv-41_b16r1,R1
+conv-41,617,30,D30:18,John,test,0,0.0000,3,0.50,tentative plan to volunteer,rescored,conv-41_b16r1,R1
+conv-41,618,30,D30:19,Maria,test,0,0.0000,1,0.00,encouragement,rescored,conv-41_b16r1,R1
+conv-41,619,30,D30:20,John,test,0,0.0000,3,0.50,specific plan to list and contact groups,rescored,conv-41_b16r1,R1
+conv-41,620,30,D30:21,Maria,test,0,0.0000,1,0.00,pleasantry,rescored,conv-41_b16r1,R1
+conv-41,621,30,D30:22,John,test,0,0.0000,1,0.00,thanks and sign-off,rescored,conv-41_b16r1,R1
+conv-41,622,30,D30:23,Maria,test,0,0.0000,1,0.00,thanks and sign-off,rescored,conv-41_b16r1,R1
+conv-41,623,31,D31:1,John,test,39,0.0101,4,0.75,current volunteering role,rescored,conv-41_b16r1,R1
+conv-41,624,31,D31:2,Maria,test,114,0.0294,3,0.50,specific event: new pet adoption,rescored,conv-41_b16r1,R1
+conv-41,625,31,D31:3,John,test,0,0.0000,1,0.00,question only,rescored,conv-41_b16r1,R1
+conv-41,626,31,D31:4,Maria,test,108,0.0279,2,0.25,pet name and local detail,rescored,conv-41_b16r1,R1
+conv-41,627,31,D31:5,John,test,0,0.0000,1,0.00,question only,rescored,conv-41_b16r1,R1
+conv-41,628,31,D31:6,Maria,test,0,0.0000,1,0.00,filler,rescored,conv-41_b16r1,R1
+conv-41,629,31,D31:7,John,test,0,0.0000,2,0.25,local plan to look at shelters,rescored,conv-41_b16r1,R1
+conv-41,630,31,D31:8,Maria,test,0,0.0000,1,0.00,question only,rescored,conv-41_b16r1,R1
+conv-41,631,31,D31:9,John,test,0,0.0000,2,0.25,local mentoring progress,rescored,conv-41_b16r1,R1
+conv-41,632,31,D31:10,Maria,test,60,0.0155,2,0.25,local pet update,rescored,conv-41_b16r1,R1
+conv-41,633,31,D31:11,John,test,0,0.0000,1,0.00,pleasantry,rescored,conv-41_b16r1,R1
+conv-41,634,31,D31:12,Maria,test,0,0.0000,1,0.00,pleasantry,rescored,conv-41_b16r1,R1
+conv-41,635,31,D31:13,John,test,0,0.0000,1,0.00,platitude about animals,rescored,conv-41_b16r1,R1
+conv-41,636,31,D31:14,Maria,test,0,0.0000,1,0.00,platitude about animals,rescored,conv-41_b16r1,R1
+conv-41,637,31,D31:15,John,test,0,0.0000,1,0.00,platitude about animals,rescored,conv-41_b16r1,R1
+conv-41,638,31,D31:16,Maria,test,0,0.0000,1,0.00,pleasantry,rescored,conv-41_b16r1,R1
+conv-41,639,31,D31:17,John,test,0,0.0000,4,0.75,family fact,rescored,conv-41_b16r1,R1
+conv-41,640,31,D31:18,Maria,test,0,0.0000,1,0.00,question only,rescored,conv-41_b16r2,R1
+conv-41,641,31,D31:19,John,test,21,0.0054,4,0.75,family routines: outdoor and home activities,rescored,conv-41_b16r2,R1
+conv-41,642,31,D31:20,Maria,test,0,0.0000,1,0.00,pleasantry,rescored,conv-41_b16r2,R1
+conv-41,643,31,D31:21,John,test,0,0.0000,1,0.00,sign-off,rescored,conv-41_b16r2,R1
+conv-41,644,31,D31:22,Maria,test,0,0.0000,1,0.00,sign-off,rescored,conv-41_b16r2,R1
+conv-41,645,31,D31:23,John,test,0,0.0000,1,0.00,sign-off,rescored,conv-41_b16r2,R1
+conv-41,646,32,D32:1,John,test,0,0.0000,5,1.00,states new identity: joins fire-fighting brigade,rescored,conv-41_b16r2,R1
+conv-41,647,32,D32:2,Maria,test,0,0.0000,1,0.00,question only,rescored,conv-41_b16r2,R1
+conv-41,648,32,D32:3,John,test,0,0.0000,2,0.25,local reaction to group work,rescored,conv-41_b16r2,R1
+conv-41,649,32,D32:4,Maria,test,0,0.0000,1,0.00,reaction only,rescored,conv-41_b16r2,R1
+conv-41,650,32,D32:5,John,test,0,0.0000,2,0.25,specific local event: two-hour volunteer task,rescored,conv-41_b16r2,R1
+conv-41,651,32,D32:6,Maria,test,0,0.0000,1,0.00,question only,rescored,conv-41_b16r2,R1
+conv-41,652,32,D32:7,John,test,0,0.0000,2,0.25,specific local detail: donation items,rescored,conv-41_b16r2,R1
+conv-41,653,32,D32:8,Maria,test,0,0.0000,1,0.00,reaction only,rescored,conv-41_b16r2,R1
+conv-41,654,32,D32:9,John,test,0,0.0000,5,1.00,states purpose and calling: true calling,rescored,conv-41_b16r2,R1
+conv-41,655,32,D32:10,Maria,test,0,0.0000,1,0.00,reaction only,rescored,conv-41_b16r2,R1
+conv-41,656,32,D32:11,John,test,6,0.0015,2,0.25,specific local outcome: new fire truck,rescored,conv-41_b16r2,R1
+conv-41,657,32,D32:12,Maria,test,0,0.0000,1,0.00,reaction only,rescored,conv-41_b16r2,R1
+conv-41,658,32,D32:13,John,test,0,0.0000,1,0.00,thanks only,rescored,conv-41_b16r2,R1
+conv-41,659,32,D32:14,Maria,test,3,0.0008,3,0.50,specific volunteering event with meaning,rescored,conv-41_b16r2,R1
+conv-41,660,32,D32:15,John,test,0,0.0000,1,0.00,encouragement only,rescored,conv-41_b16r2,R1
+conv-41,661,32,D32:16,Maria,test,0,0.0000,1,0.00,encouragement only,rescored,conv-41_b16r2,R1
+conv-41,662,32,D32:17,John,test,0,0.0000,1,0.00,encouragement only,rescored,conv-41_b16r2,R1
 conv-42,0,1,D1:1,Nate,train,0,0.0000,1,0.00,greeting only,,conv-42_b01,R1
 conv-42,1,1,D1:2,Joanna,train,0,0.0000,2,0.25,vague project mention,,conv-42_b01,R1
 conv-42,2,1,D1:3,Nate,train,1878,0.6219,4,0.75,won first video game tournament,,conv-42_b01,R1
@@ -4074,55 +4074,55 @@ conv-47,636,29,D29:8,James,test,208,0.0397,4,0.75,moving in with Samantha,,conv-
 conv-47,637,29,D29:9,John,test,0,0.0000,1,0.00,comment plus question,,conv-47_b16,R1
 conv-47,638,29,D29:10,James,test,300,0.0573,3,0.50,rented flat near McGees bar,,conv-47_b16,R1
 conv-47,639,29,D29:11,John,test,0,0.0000,1,0.00,question only,,conv-47_b16,R1
-conv-47,640,29,D29:12,James,test,96,0.0183,1,0.00,bar criterion comment,,conv-47_b17,R1
-conv-47,641,29,D29:13,John,test,0,0.0000,1,0.00,encouragement only,,conv-47_b17,R1
-conv-47,642,29,D29:14,James,test,0,0.0000,1,0.00,thanks only,,conv-47_b17,R1
-conv-47,643,29,D29:15,John,test,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
-conv-47,644,29,D29:16,James,test,0,0.0000,1,0.00,thanks only,,conv-47_b17,R1
-conv-47,645,30,D30:1,James,test,43,0.0082,3,0.50,road trip with family and dogs,,conv-47_b17,R1
-conv-47,646,30,D30:2,John,test,42,0.0080,2,0.25,teases a Tuesday accomplishment,,conv-47_b17,R1
-conv-47,647,30,D30:3,James,test,0,0.0000,1,0.00,question only,,conv-47_b17,R1
-conv-47,648,30,D30:4,John,test,40,0.0076,3,0.50,won the regional chess tournament,,conv-47_b17,R1
-conv-47,649,30,D30:5,James,test,0,0.0000,1,0.00,congrats plus question,,conv-47_b17,R1
-conv-47,650,30,D30:6,John,test,0,0.0000,1,0.00,feeling comment,,conv-47_b17,R1
-conv-47,651,30,D30:7,James,test,0,0.0000,1,0.00,questions only,,conv-47_b17,R1
-conv-47,652,30,D30:8,John,test,0,0.0000,1,0.00,strategy comment,,conv-47_b17,R1
-conv-47,653,30,D30:9,James,test,0,0.0000,1,0.00,comment plus question,,conv-47_b17,R1
-conv-47,654,30,D30:10,John,test,0,0.0000,1,0.00,chess advice only,,conv-47_b17,R1
-conv-47,655,30,D30:11,James,test,0,0.0000,1,0.00,thanks only,,conv-47_b17,R1
-conv-47,656,30,D30:12,John,test,0,0.0000,1,0.00,resource offer,,conv-47_b17,R1
-conv-47,657,30,D30:13,James,test,0,0.0000,1,0.00,thanks plus question,,conv-47_b17,R1
-conv-47,658,30,D30:14,John,test,90,0.0172,1,0.00,hooked on FIFA 23,,conv-47_b17,R1
-conv-47,659,30,D30:15,James,test,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
-conv-47,660,30,D30:16,John,test,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
-conv-47,661,30,D30:17,James,test,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
-conv-47,662,30,D30:18,John,test,26,0.0050,1,0.00,gamepad timing tip,,conv-47_b17,R1
-conv-47,663,30,D30:19,James,test,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
-conv-47,664,31,D31:1,James,test,24,0.0046,3,0.50,on road trip visiting Josh and Mark,,conv-47_b17,R1
-conv-47,665,31,D31:2,John,test,23,0.0044,3,0.50,worked with a game developer,,conv-47_b17,R1
-conv-47,666,31,D31:3,James,test,0,0.0000,1,0.00,question only,,conv-47_b17,R1
-conv-47,667,31,D31:4,John,test,42,0.0080,2,0.25,built an online board game,,conv-47_b17,R1
-conv-47,668,31,D31:5,James,test,0,0.0000,1,0.00,comment plus question,,conv-47_b17,R1
-conv-47,669,31,D31:6,John,test,0,0.0000,1,0.00,release plan only,,conv-47_b17,R1
-conv-47,670,31,D31:7,James,test,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
-conv-47,671,31,D31:8,John,test,0,0.0000,1,0.00,thanks only,,conv-47_b17,R1
-conv-47,672,31,D31:9,James,test,0,0.0000,1,0.00,tease only,,conv-47_b17,R1
-conv-47,673,31,D31:10,John,test,0,0.0000,1,0.00,question only,,conv-47_b17,R1
-conv-47,674,31,D31:11,James,test,0,0.0000,2,0.25,visited an animal sanctuary,,conv-47_b17,R1
-conv-47,675,31,D31:12,John,test,0,0.0000,1,0.00,comment plus question,,conv-47_b17,R1
-conv-47,676,31,D31:13,James,test,0,0.0000,2,0.25,three dogs already enough,,conv-47_b17,R1
-conv-47,677,31,D31:14,John,test,0,0.0000,1,0.00,wants a dog someday,,conv-47_b17,R1
-conv-47,678,31,D31:15,James,test,0,0.0000,1,0.00,platitude only,,conv-47_b17,R1
-conv-47,679,31,D31:16,John,test,0,0.0000,1,0.00,platitude only,,conv-47_b17,R1
-conv-47,680,31,D31:17,James,test,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
-conv-47,681,31,D31:18,John,test,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
-conv-47,682,31,D31:19,James,test,0,0.0000,1,0.00,platitude only,,conv-47_b17,R1
-conv-47,683,31,D31:20,John,test,0,0.0000,1,0.00,comment plus photo,,conv-47_b17,R1
-conv-47,684,31,D31:21,James,test,0,0.0000,1,0.00,question only,,conv-47_b17,R1
-conv-47,685,31,D31:22,John,test,6,0.0011,1,0.00,name answer only,,conv-47_b17,R1
-conv-47,686,31,D31:23,James,test,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
-conv-47,687,31,D31:24,John,test,0,0.0000,1,0.00,farewell only,,conv-47_b17,R1
-conv-47,688,31,D31:25,James,test,0,0.0000,1,0.00,farewell only,,conv-47_b17,R1
+conv-47,640,29,D29:12,James,test,96,0.0183,2,0.25,local detail about apartment choice,rescored,conv-47_b17r1,R1
+conv-47,641,29,D29:13,John,test,0,0.0000,1,0.00,reaction plus wish,rescored,conv-47_b17r1,R1
+conv-47,642,29,D29:14,James,test,0,0.0000,1,0.00,sign-off,rescored,conv-47_b17r1,R1
+conv-47,643,29,D29:15,John,test,0,0.0000,1,0.00,reassurance only,rescored,conv-47_b17r1,R1
+conv-47,644,29,D29:16,James,test,0,0.0000,1,0.00,thanks and sign-off,rescored,conv-47_b17r1,R1
+conv-47,645,30,D30:1,James,test,43,0.0082,3,0.50,specific event: road trip with family and dogs,rescored,conv-47_b17r1,R1
+conv-47,646,30,D30:2,John,test,42,0.0080,2,0.25,specific local announcement,rescored,conv-47_b17r1,R1
+conv-47,647,30,D30:3,James,test,0,0.0000,1,0.00,question only,rescored,conv-47_b17r1,R1
+conv-47,648,30,D30:4,John,test,40,0.0076,3,0.50,specific achievement: regional chess win,rescored,conv-47_b17r1,R1
+conv-47,649,30,D30:5,James,test,0,0.0000,1,0.00,reaction only,rescored,conv-47_b17r1,R1
+conv-47,650,30,D30:6,John,test,0,0.0000,2,0.25,local reaction to the chess win,rescored,conv-47_b17r1,R1
+conv-47,651,30,D30:7,James,test,0,0.0000,1,0.00,question only,rescored,conv-47_b17r1,R1
+conv-47,652,30,D30:8,John,test,0,0.0000,2,0.25,specific local detail: his strategy,rescored,conv-47_b17r1,R1
+conv-47,653,30,D30:9,James,test,0,0.0000,1,0.00,question only,rescored,conv-47_b17r1,R1
+conv-47,654,30,D30:10,John,test,0,0.0000,3,0.50,describes ongoing chess practice approach,rescored,conv-47_b17r1,R1
+conv-47,655,30,D30:11,James,test,0,0.0000,1,0.00,thanks only,rescored,conv-47_b17r1,R1
+conv-47,656,30,D30:12,John,test,0,0.0000,1,0.00,pleasantry,rescored,conv-47_b17r1,R1
+conv-47,657,30,D30:13,James,test,0,0.0000,1,0.00,question only,rescored,conv-47_b17r1,R1
+conv-47,658,30,D30:14,John,test,90,0.0172,2,0.25,specific current hobby: game,rescored,conv-47_b17r1,R1
+conv-47,659,30,D30:15,James,test,0,0.0000,2,0.25,specific local detail: trying a new genre,rescored,conv-47_b17r1,R1
+conv-47,660,30,D30:16,John,test,0,0.0000,1,0.00,instruction only,rescored,conv-47_b17r1,R1
+conv-47,661,30,D30:17,James,test,0,0.0000,1,0.00,reaction only,rescored,conv-47_b17r1,R1
+conv-47,662,30,D30:18,John,test,26,0.0050,1,0.00,instruction only,rescored,conv-47_b17r1,R1
+conv-47,663,30,D30:19,James,test,0,0.0000,1,0.00,sign-off,rescored,conv-47_b17r1,R1
+conv-47,664,31,D31:1,James,test,24,0.0046,2,0.25,specific local news: visiting friends,rescored,conv-47_b17r1,R1
+conv-47,665,31,D31:2,John,test,23,0.0044,3,0.50,specific project with creative meaning,rescored,conv-47_b17r1,R1
+conv-47,666,31,D31:3,James,test,0,0.0000,1,0.00,question only,rescored,conv-47_b17r1,R1
+conv-47,667,31,D31:4,John,test,42,0.0080,3,0.50,specific project: online board game,rescored,conv-47_b17r1,R1
+conv-47,668,31,D31:5,James,test,0,0.0000,1,0.00,question only,rescored,conv-47_b17r1,R1
+conv-47,669,31,D31:6,John,test,0,0.0000,2,0.25,specific local news: demo release soon,rescored,conv-47_b17r1,R1
+conv-47,670,31,D31:7,James,test,0,0.0000,1,0.00,reaction only,rescored,conv-47_b17r1,R1
+conv-47,671,31,D31:8,John,test,0,0.0000,1,0.00,thanks only,rescored,conv-47_b17r1,R1
+conv-47,672,31,D31:9,James,test,0,0.0000,1,0.00,one-off teaser remark,rescored,conv-47_b17r1,R1
+conv-47,673,31,D31:10,John,test,0,0.0000,1,0.00,reaction only,rescored,conv-47_b17r1,R1
+conv-47,674,31,D31:11,James,test,0,0.0000,2,0.25,specific local event: animal sanctuary visit,rescored,conv-47_b17r1,R1
+conv-47,675,31,D31:12,John,test,0,0.0000,1,0.00,question only,rescored,conv-47_b17r1,R1
+conv-47,676,31,D31:13,James,test,0,0.0000,4,0.75,general fact: owns three dogs,rescored,conv-47_b17r1,R1
+conv-47,677,31,D31:14,John,test,0,0.0000,4,0.75,general fact: no dog yet,rescored,conv-47_b17r1,R1
+conv-47,678,31,D31:15,James,test,0,0.0000,1,0.00,platitude about dogs,rescored,conv-47_b17r1,R1
+conv-47,679,31,D31:16,John,test,0,0.0000,1,0.00,platitude about dogs,rescored,conv-47_b17r1,R1
+conv-47,680,31,D31:17,James,test,0,0.0000,4,0.75,general pattern: dogs help on dark days,rescored,conv-47_b17r2,R1
+conv-47,681,31,D31:18,John,test,0,0.0000,1,0.00,platitude about dogs,rescored,conv-47_b17r2,R1
+conv-47,682,31,D31:19,James,test,0,0.0000,1,0.00,platitude about dogs,rescored,conv-47_b17r2,R1
+conv-47,683,31,D31:20,John,test,0,0.0000,2,0.25,personal view on dogs plus local detail,rescored,conv-47_b17r2,R1
+conv-47,684,31,D31:21,James,test,0,0.0000,1,0.00,question only,rescored,conv-47_b17r2,R1
+conv-47,685,31,D31:22,John,test,6,0.0011,1,0.00,one-word answer,rescored,conv-47_b17r2,R1
+conv-47,686,31,D31:23,James,test,0,0.0000,1,0.00,reaction only,rescored,conv-47_b17r2,R1
+conv-47,687,31,D31:24,John,test,0,0.0000,1,0.00,sign-off,rescored,conv-47_b17r2,R1
+conv-47,688,31,D31:25,James,test,0,0.0000,1,0.00,sign-off,rescored,conv-47_b17r2,R1
 conv-48,0,1,D1:1,Deborah,train,0,0.0000,1,0.00,greeting plus question,,conv-48_b01,R1
 conv-48,1,1,D1:2,Jolene,train,2037,0.3985,3,0.50,finished an engineering project,,conv-48_b01,R1
 conv-48,2,1,D1:3,Deborah,train,0,0.0000,3,0.50,visited her late mothers house,,conv-48_b01,R1
@@ -4803,7 +4803,7 @@ conv-48,676,30,D30:14,Jolene,train,0,0.0000,1,0.00,comment only,,conv-48_b17,R1
 conv-48,677,30,D30:15,Deborah,train,0,0.0000,1,0.00,praise only,,conv-48_b17,R1
 conv-48,678,30,D30:16,Jolene,train,0,0.0000,1,0.00,comment only,,conv-48_b17,R1
 conv-48,679,30,D30:17,Deborah,train,0,0.0000,1,0.00,thanks only,,conv-48_b17,R1
-conv-48,680,30,D30:18,Jolene,train,0,0.0000,1,0.00,farewell only,,conv-48_b18,R1
+conv-48,680,30,D30:18,Jolene,train,0,0.0000,1,0.00,pleasantry only,rescored,conv-48_b18r1,R1
 conv-49,0,1,D1:1,Sam,train,0,0.0000,1,0.00,greeting plus question,,conv-49_b01,R1
 conv-49,1,1,D1:2,Evan,train,3042,0.8942,3,0.50,family trip in new Prius,,conv-49_b01,R1
 conv-49,2,1,D1:3,Sam,train,0,0.0000,1,0.00,questions only,,conv-49_b01,R1

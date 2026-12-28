@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased — batch re-score
+
+### Changed
+- **Batch-size deviations re-scored.** conv-41 batch 16 (63 messages, rows 600–662), conv-47 batch 17 (49 messages, rows 640–688) and conv-48 batch 18 (1 message, row 680) were re-scored under the normal per-batch procedure. 113 score-B rows were replaced. Original and new rows are in `process/rescore/`.
+- Re-score agreement with the original B levels: 80/113 exact (70.8%), mean absolute difference 0.398 levels, 33 rows changed. Raw data in `process/rescore/agreement.json`.
+- `messages.csv` regenerated from the labels files; `--check` passes.
+
+### Documented
+- Category mapping for the `category` field (1 multi-hop, 2 temporal, 3 open-domain, 4 single-hop, 5 adversarial), from the LoCoMo evaluation code.
+
 ## v1.0 — 2026-12-28 (first public release)
 
 Scope: all 10 LoCoMo conversations (`snap-research/locomo`, `data/locomo10.json`), 5,882 messages, 1,986 questions.

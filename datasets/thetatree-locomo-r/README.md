@@ -53,7 +53,7 @@ Cite LoCoMo as: Maharana, A., Lee, D.-H., Tulyakov, S., Bansal, M., Barbieri, F.
 | column | meaning |
 |---|---|
 | `sample_id`, `question_index` | conversation id, and the 0-based index of the question in LoCoMo's `qa` list (the question text is not included) |
-| `category` | LoCoMo category number, copied from the raw file. The repository does not document the mapping for categories 1–4. |
+| `category` | LoCoMo category number, copied from the raw file. Mapping taken from `data/locomo/task_eval/evaluation.py`: 1 = multi-hop, 2 = temporal, 3 = open-domain, 4 = single-hop, 5 = adversarial. The LoCoMo paper names the five types but does not give the numbers. |
 | `probe_type` | `answerable` (has resolvable evidence), `adversarial` (category 5; LoCoMo gives `adversarial_answer` instead of `answer`), or `no_evidence` (LoCoMo gives no evidence) |
 | `n_evidence` | number of resolved evidence messages |
 | `evidence_ids` | resolved evidence `dia_id`s, `;`-separated |
