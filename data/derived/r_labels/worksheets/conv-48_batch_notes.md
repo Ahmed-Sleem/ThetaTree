@@ -50,3 +50,12 @@ rubric reread: yes — 2026-12-28T00:20:31Z
 - A columns from the worksheet print (201 479/0.0937, 211 469/0.0917, 212 468/0.0915, 213 467/0.0914, 220 1380/0.2700, 224 912/0.1784, 227 1359/0.2658, 235 890/0.1741, 238 442/0.0865, 239 1323/0.2588). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 220 at 3 (the Eisenhower Matrix explanation — genuinely reusable content); 224 at 3 (the sunset talk with Anna); 232 at 3 (the Friday project breakthrough, uncited); 213/238/239 left at 1 though cited
+
+## conv-48_b07 — msg_index 240–279 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:20:51Z
+
+- Rows written: 40. Level distribution: L1 31, L2 5, L3 4, L4 0, L5 0
+- A columns from the worksheet print (240 880/0.1721, 241 1317/0.2576, 246 2170/0.4245, 248 1296/0.2535, 251 1287/0.2518, 255 425/0.0831, 262 836/0.1635, 266 1242/0.2430, 276 808/0.1581, 278 804/0.1573). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 246/248/262/266 at 3 (bike ride plus art show; her mother's love of art; finishing the project; the firm internship); 251/255/274/276/278 at 2; 240/241 left at 1 as music preferences despite strong A
