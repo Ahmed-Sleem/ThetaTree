@@ -32,7 +32,7 @@ Stages, each a separate function so variants can be tried and compared:
 ## D6 · 2026-12-27 · r label = evidence-based usefulness across distance
 - `r_i = mean_q [i ∈ evidence(q)] · w(distance)`, normalized to [0, 1]. No LLM labelling.
 - Must beat a pure recency score on the same probes, or r is just recency.
-- Status: proposed, awaiting user confirmation (asked in previous turn).
+- Status: APPROVED by the user (see D12).
 
 ## D7 · 2026-12-27 · Data stays out of Git
 - `data/`, `outputs/`, `runs/` are gitignored. Fetch via `scripts/fetch_datasets.sh`.
@@ -70,5 +70,14 @@ Stages, each a separate function so variants can be tried and compared:
 - Calibration: the R1 calibration run on `main` is VOID (answer key read before scoring). The R2 gate stays waived (21/30) per D9.
 - Second-pass check of score B on 30 train messages: 24/30 (80%). Same agent in a separate run, so this is a self-check, not an independent labeller. No labels changed. See `datasets/thetatree-locomo-r/process/second_labeller/README.md`.
 - Licence: CC BY-NC 4.0, chosen by the user (matches upstream `data/locomo/LICENSE.txt`). The arXiv abstract page lists CC BY-NC-SA 4.0; not used.
+- Status: active.
+
+## D12 · 2026-12-28 · D6 approved; v2 of the dataset; no further datasets for now
+- User approved D6 (evidence-based usefulness). The condition in D6 (must beat a pure recency score on the same probes) stays in force.
+- Built v2 of the LoCoMo r-label dataset in `datasets/thetatree-locomo-r-v2/` (`scripts/build_locomo_r_v2.py`). v1 is unchanged and still in the repo.
+  - A2: age multiplier removed (age correlation 0.21 → 0.02).
+  - B2: percentile rank of B_level (spacing only; 67% level 1 remains).
+- Next dataset (LongMemEval, BEAM): not started. User decision: use only the current LoCoMo dataset.
+- Open for the user: keep the R2 waiver (21/30); whether the D30:05 repair is permanent; whether to commission an independent second labeller.
 - Status: active.
 
