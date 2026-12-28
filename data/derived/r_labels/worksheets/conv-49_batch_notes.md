@@ -106,3 +106,12 @@ rubric reread: yes — 2026-12-28T00:27:01Z
 - A columns from the worksheet print (402 106/0.0312, 404 416/0.1223, 406 102/0.0300, 407 101/0.0297, 408 100/0.0294, 409 99/0.0291, 410 98/0.0288, 411 485/0.1426, 412 192/0.0564, 414 188/0.0553, 415 93/0.0273, 420 88/0.0259, 422 172/0.0506, 424 84/0.0247, 429 79/0.0232, 432 304/0.0894, 434 74/0.0218, 436 72/0.0212). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 411 (hiking trip with friends), 412 (mountain drive and scrape), 432 (telling the extended family about the marriage) at 3; 400/404/414/429 at 2; the snack-recipe and lost-keys stretches stay 1
+
+## conv-49_b12 — msg_index 440–479 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:27:16Z
+
+- Rows written: 40. Level distribution: L1 30, L2 8, L3 2, L4 0, L5 0
+- A columns from the worksheet print (446 248/0.0729, 454 108/0.0317, 456 52/0.0153, 457 51/0.0150, 467 41/0.0121, 473 105/0.0309, 475 33/0.0097, 476 32/0.0094, 478 60/0.0176, 479 29/0.0085). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 454 at 3 (the Canada honeymoon next month) and 474 at 3 (his new meal plan and workout schedule); 446/456/467/469/471/473/476/478 at 2; the whole 440–444 family-platitude block stays 1
