@@ -95,3 +95,12 @@ rubric reread: yes — 2026-12-28T00:21:47Z
 - A columns from the worksheet print (402 278/0.0544, 408 1632/0.3192, 410 810/0.1585, 411 538/0.1052, 413 267/0.0522, 415 265/0.0518, 417 263/0.0514, 418 524/0.1025, 419 522/0.1021, 421 259/0.0507, 425 255/0.0499, 436 244/0.0477). First pass mismapped 417–419 A values (row 418 left at 0); fixed in place with assert-guarded replacements before commit — reconciliation now clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 402 (console gift on the 17th), 417 (park bench with mother), 421 (sunset in silence) at 3; 401/403/405/408/410/411/419/425/426/428/430 at 2; 413/415/436 stay 1 as short preference or habit comments
+
+## conv-48_b12 — msg_index 440–479 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:22:04Z
+
+- Rows written: 40. Level distribution: L1 29, L2 4, L3 7, L4 0, L5 0
+- A columns from the worksheet print (443 237/0.0464, 445 235/0.0460, 451 229/0.0448, 456 1120/0.2191, 458 666/0.1303, 473 621/0.1215, 475 410/0.0802, 477 406/0.0794, 479 402/0.0786). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 451 (yoga retreat near her mom's place), 456 (career goal plus conference talk), 471 (values from mom and partner's dad), 473/475/477/479 (value-driven project goals) at 3; 445/458/468/469 at 2; 443 favourite pose stays 1
