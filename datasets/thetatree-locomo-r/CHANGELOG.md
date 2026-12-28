@@ -8,7 +8,7 @@
 - `messages.csv` regenerated from the labels files; `--check` passes.
 
 - `split.csv` status changed from PROPOSED to APPROVED (user approved 6/2/2: test conv-41, conv-47; dev conv-30, conv-44; train the rest).
-- Licence check: upstream `LICENSE.txt` is CC BY-NC 4.0; the card uses it.
+- Licence confirmed as CC BY-NC 4.0 by the user (matches upstream `LICENSE.txt`).
 
 - Second-pass check of score B on 30 train messages: 24/30 exact agreement (mean abs diff 0.367). Same-agent self-check, not an independent labeller. No labels changed. Details: `process/second_labeller/README.md`.
 
@@ -41,4 +41,4 @@ Scope: all 10 LoCoMo conversations (`snap-research/locomo`, `data/locomo10.json`
 - Score A favours older messages by construction.
 - Split was proposed at v1.0; approved by the user later (6/2/2, see Unreleased).
 - Batch-size deviations: resolved by the re-score (see Unreleased).
-- Licence discrepancy (arXiv says CC BY-NC-SA 4.0; upstream LICENSE.txt says CC BY-NC 4.0) still needs confirmation before public release.
+- Licence: CC BY-NC 4.0 (decided by the user).

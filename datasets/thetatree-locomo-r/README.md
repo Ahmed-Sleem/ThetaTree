@@ -12,7 +12,7 @@ To use it, fetch the original LoCoMo data (see *Rebuild*).
 - **The original LoCoMo data is licensed CC BY-NC 4.0** (Attribution-NonCommercial 4.0 International).
   This derived dataset is therefore released under **CC BY-NC 4.0** as well.
   Non-commercial use only. You must credit LoCoMo and this dataset.
-  Licence check: the upstream `data/locomo/LICENSE.txt` in the LoCoMo repo says CC BY-NC 4.0, which is what this card uses. The arXiv abstract page lists CC BY-NC-SA 4.0. The upstream file was used because it is the licence shipped with the data. This discrepancy should be confirmed before any public release.
+  Licence decision: CC BY-NC 4.0, chosen by the user. The upstream `data/locomo/LICENSE.txt` says the same. (The arXiv abstract page lists CC BY-NC-SA 4.0; that difference is not used here.)
 - Original dataset: https://github.com/snap-research/locomo (paper: https://arxiv.org/abs/2402.17753).
 - The code in `scripts/` is under the repository's MIT licence.
 

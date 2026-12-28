@@ -69,6 +69,6 @@ Stages, each a separate function so variants can be tried and compared:
 - Batch-size deviations (conv-41 b16 63 msgs; conv-47 b17 49 msgs; conv-48 b18 1 msg) were re-scored under the normal procedure by user instruction. 113 B rows replaced; originals in `process/rescore/originals/`. Agreement 80/113 exact.
 - Calibration: the R1 calibration run on `main` is VOID (answer key read before scoring). The R2 gate stays waived (21/30) per D9.
 - Second-pass check of score B on 30 train messages: 24/30 (80%). Same agent in a separate run, so this is a self-check, not an independent labeller. No labels changed. See `datasets/thetatree-locomo-r/process/second_labeller/README.md`.
-- Licence: upstream `data/locomo/LICENSE.txt` says CC BY-NC 4.0 (used). The arXiv abstract page lists CC BY-NC-SA 4.0. OPEN: needs the user's confirmation before public release.
+- Licence: CC BY-NC 4.0, chosen by the user (matches upstream `data/locomo/LICENSE.txt`). The arXiv abstract page lists CC BY-NC-SA 4.0; not used.
 - Status: active.
 
