@@ -70,3 +70,12 @@ rubric reread: yes — 2026-12-28T00:29:35Z
 - A columns from the worksheet print (240 1635/0.6067, 245 322/0.1195, 250 317/0.1176, 256 622/0.2308, 257 310/0.1150, 259 616/0.2286, 267 900/0.3340, 272 295/0.1095, 274 293/0.1087, 276 291/0.1080, 278 578/0.2145). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 257 at **5** (the deal to keep collaborating with Frank Ocean — career-defining, announced as the session's news despite modest A); 240/243/259/276 at 3; 256/267/274/278 at 2; 245/250/272 stay 1
+
+## conv-50_b08 — msg_index 280–319 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:29:47Z
+
+- Rows written: 40. Level distribution: L1 35, L2 2, L3 2, L4 0, L5 1
+- A columns from the worksheet print (283 284/0.1054, 284 849/0.3150, 288 279/0.1035, 289 278/0.1032, 290 1108/0.4111, 296 1897/0.7039, 300 534/0.1981, 301 798/0.2961, 306 261/0.0968, 312 765/0.2839, 316 251/0.0931). First pass left 306 at 0; fixed in place before commit — reconciliation now clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 306 at **5** (his album dropped — the milestone the whole arc was building to, and only a 0.0968 A_norm row); 296/301 at 3 (back from the San Francisco workshop; booked the Boston flight); 284/312 at 2; 283/288/290/300/316 stay 1
