@@ -131,3 +131,12 @@ rubric reread: yes — 2026-12-28T00:22:50Z
 - A columns from the worksheet print (570 110/0.0215, 574 212/0.0415, 576 208/0.0407, 579 101/0.0198, 586 376/0.0736, 590 90/0.0176, 594 86/0.0168, 597 166/0.0325). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 565 (storm cancelled the getaway), 586 (weeks in Phuket at a retreat), 599 (reconnected with her mom's old friends) at 3; 567/568/570/574/588/590 at 2; the whole 574–585 scheduling exchange stays 1 apart from the initial proposal
+
+## conv-48_b16 — msg_index 600–639 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:23:06Z
+
+- Rows written: 40. Level distribution: L1 30, L2 5, L3 5, L4 0, L5 0
+- A columns from the worksheet print (605 150/0.0293, 609 355/0.0694, 613 67/0.0131, 614 66/0.0129, 616 64/0.0125, 620 60/0.0117, 624 56/0.0110, 629 153/0.0299, 632 96/0.0188, 635 90/0.0176, 637 86/0.0168). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 609 (married on that beach), 629 (free gardening class), 632 (scuba lesson), 633 (visited her mom's old house), 637 (pineapple birthday cakes) at 3; 601/603/605/614/635 at 2
