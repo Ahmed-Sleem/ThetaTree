@@ -59,3 +59,12 @@ rubric reread: yes — 2026-12-28T00:20:51Z
 - A columns from the worksheet print (240 880/0.1721, 241 1317/0.2576, 246 2170/0.4245, 248 1296/0.2535, 251 1287/0.2518, 255 425/0.0831, 262 836/0.1635, 266 1242/0.2430, 276 808/0.1581, 278 804/0.1573). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 246/248/262/266 at 3 (bike ride plus art show; her mother's love of art; finishing the project; the firm internship); 251/255/274/276/278 at 2; 240/241 left at 1 as music preferences despite strong A
+
+## conv-48_b08 — msg_index 280–319 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:21:08Z
+
+- Rows written: 40. Level distribution: L1 30, L2 8, L3 2, L4 0, L5 0
+- A columns from the worksheet print (291 389/0.0761, 292 388/0.0759, 294 1544/0.3020, 303 754/0.1475, 312 1104/0.2160, 314 732/0.1432). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 289 (yoga retreat with buddies) and 312 (running group with Anna) at 3; 285 advice, 291 pose, 292 aquarium purchase, 294 the snake, 300 breakthrough, 313 workout schedule, 314 group motivation, 317 partner support at 2; 303 pose photo and 306/308 retreat musings stay 1
