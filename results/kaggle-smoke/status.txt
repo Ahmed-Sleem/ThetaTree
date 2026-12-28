@@ -1,0 +1,3 @@
+23:20:26 a7medsleem/thetatree-gpu-smoke has status "KernelWorkerStatus.QUEUED"
+23:20:57 a7medsleem/thetatree-gpu-smoke has status "KernelWorkerStatus.RUNNING"
+23:21:27 a7medsleem/thetatree-gpu-smoke has status "KernelWorkerStatus.COMPLETE"
