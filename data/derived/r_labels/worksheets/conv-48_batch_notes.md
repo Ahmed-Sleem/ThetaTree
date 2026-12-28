@@ -41,3 +41,12 @@ rubric reread: yes — 2026-12-28T00:20:14Z
 - A columns from the worksheet print (161 519/0.1015, 166 1028/0.2011, 172 508/0.0994, 180 500/0.0978, 183 497/0.0972, 186 494/0.0966, 192 488/0.0955). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 190/192 at 3 (starting the neighbourhood yoga class; hosting the first class on Friday); 161/165/166/168/172/178/180/183 at 2; 186 left at 1 though cited
+
+## conv-48_b06 — msg_index 200–239 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:20:31Z
+
+- Rows written: 40. Level distribution: L1 31, L2 6, L3 3, L4 0, L5 0
+- A columns from the worksheet print (201 479/0.0937, 211 469/0.0917, 212 468/0.0915, 213 467/0.0914, 220 1380/0.2700, 224 912/0.1784, 227 1359/0.2658, 235 890/0.1741, 238 442/0.0865, 239 1323/0.2588). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 220 at 3 (the Eisenhower Matrix explanation — genuinely reusable content); 224 at 3 (the sunset talk with Anna); 232 at 3 (the Friday project breakthrough, uncited); 213/238/239 left at 1 though cited
