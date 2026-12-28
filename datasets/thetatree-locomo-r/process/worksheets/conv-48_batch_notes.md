@@ -178,3 +178,7 @@ rubric reread: yes — 2026-12-28T00:23:17Z
 Batch distribution check: b01 24/7/7/2/0, b02 33/5/2/0/0, b03 28/10/2/0/0, b04 32/3/4/1/0, b05 30/8/2/0/0, b06 31/6/3/0/0, b07 31/5/4/0/0, b08 30/8/2/0/0, b09 32/4/4/0/0, b10 29/6/5/0/0, b11 26/11/3/0/0, b12 29/4/7/0/0, b13 28/8/4/0/0, b14 32/5/3/0/0, b15 31/6/3/0/0, b16 30/5/5/0/0, b17 30/6/3/1/0, b18 1/0/0/0/0 — columns sum to the total distribution above.
 
 Level-4 rows (4): 4 (her mother's death), 18 (his father died two days ago), 129 (a friend died last week), 663 (the music festival plus her mom's lullabies). No L5: the death disclosures are the heaviest raw content, but each arrives as a short matter-of-fact aside inside routine catch-up rather than as session-headline news delivered for its own sake.
+
+## Re-score of batch 18 (one-message batch, row 680)
+
+Batch 18 was a single message (msg_index 680), with no reread note. It was re-scored under the normal procedure (`process/rescore/conv-48_b18r1.csv`): level 1, pleasantry only. Original kept in `process/rescore/originals/conv-48_original_rows.csv`. Score A was not changed.

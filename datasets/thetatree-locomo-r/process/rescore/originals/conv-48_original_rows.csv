@@ -1,0 +1,2 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-48,680,Jolene,30,D30:18,0,0.0000,1,0.00,farewell only,,conv-48_b18,R1

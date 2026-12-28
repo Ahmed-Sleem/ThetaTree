@@ -61,6 +61,14 @@ Stages, each a separate function so variants can be tried and compared:
 - Licence: CC BY-NC 4.0, inherited from LoCoMo (`LICENSE.txt` in `snap-research/locomo`). Code: MIT.
 - Public calibration key (R1) removed from the repo. Calibration R2 key was never committed.
 - D30:05 repair kept (see CHANGELOG v1.0).
-- Split (test conv-41, conv-47; dev conv-30, conv-44) is PROPOSED, not approved.
+- Split (test conv-41, conv-47; dev conv-30, conv-44) was PROPOSED here; APPROVED by the user later (see D11).
 - `scripts/build_locomo_r_dataset.py` replaces `scripts/check_r_labels.py`.
+
+## D11 · 2026-12-28 · Split approved; batch re-score; second-pass check; licence open
+- Split approved by the user (6/2/2): test conv-41, conv-47; dev conv-30, conv-44; train conv-26, 42, 43, 48, 49, 50. `split.csv` status set to APPROVED.
+- Batch-size deviations (conv-41 b16 63 msgs; conv-47 b17 49 msgs; conv-48 b18 1 msg) were re-scored under the normal procedure by user instruction. 113 B rows replaced; originals in `process/rescore/originals/`. Agreement 80/113 exact.
+- Calibration: the R1 calibration run on `main` is VOID (answer key read before scoring). The R2 gate stays waived (21/30) per D9.
+- Second-pass check of score B on 30 train messages: 24/30 (80%). Same agent in a separate run, so this is a self-check, not an independent labeller. No labels changed. See `datasets/thetatree-locomo-r/process/second_labeller/README.md`.
+- Licence: CC BY-NC 4.0, chosen by the user (matches upstream `data/locomo/LICENSE.txt`). The arXiv abstract page lists CC BY-NC-SA 4.0; not used.
+- Status: active.
 
