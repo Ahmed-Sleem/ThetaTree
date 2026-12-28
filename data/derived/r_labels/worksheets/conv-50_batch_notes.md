@@ -88,3 +88,12 @@ rubric reread: yes — 2026-12-28T00:29:59Z
 - A columns from the worksheet print (322 245/0.0909, 327 480/0.1781, 328 239/0.0887, 330 237/0.0879, 334 699/0.2594, 337 230/0.0853, 339 912/0.3384, 341 678/0.2516, 351 432/0.1603, 353 428/0.1588, 354 1065/0.3952). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 322 (band rehearsal plus the Boston concert), 334 (engine trouble on the Mustang), 351 (meeting Boston artists), 354 (the junkyard Mustang) at 3; 328/337/339 at 2; 341 names a song but is still a bare memory hook at 1
+
+## conv-50_b10 — msg_index 360–399 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:30:11Z
+
+- Rows written: 40. Level distribution: L1 34, L2 1, L3 4, L4 1, L5 0
+- A columns from the worksheet print (360 414/0.1536, 365 202/0.0750, 369 396/0.1469, 373 1164/0.4319, 375 192/0.0712, 386 181/0.0672, 391 528/0.1959, 393 174/0.0646, 398 676/0.2508). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 398 at **4** (the new Ferrari — a big purchase, phrased as a mood-lifter for Dave); 369/373/383/387 at 3 (car show, childhood in his dad's garage now his job, the lost deal, the music festival); 371 at 2; 391 stays 1 although cited at 0.1959
