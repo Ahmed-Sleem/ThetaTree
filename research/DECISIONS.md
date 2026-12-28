@@ -199,3 +199,8 @@ Stages, each a separate function so variants can be tried and compared:
 - Access facts: the sandbox cannot read Action logs or artifacts (storage host blocked). Results are written back to `results/kaggle-smoke/` by the workflow instead.
 - Not verified: the user's account quota drop (GPU 30h of 30h shown by the user before the run). Secret value was never read by me.
 - Status: smoke test passed. Next: the numeric test workflow (D31) and the package.
+## D34 · 2026-12-23 · General playbook for Kaggle GPU runs through GitHub Actions (written)
+- File: `workspace/prompts/01_engineering/KAGGLE_GPU_VIA_GITHUB_ACTIONS_PLAYBOOK.md`. General, no account names. Covers setup (secrets, variables), rules, kernel folder, workflow template, agent loop, data options, cost control, failure table, done checklist.
+- Tested: the single-file GPU run (D33). UNTESTED as written: the variable-driven workflow template, multi-file packages, Kaggle dataset attach.
+- Public-repo note: the existing smoke files (`.github/workflows/kaggle-smoke.yml`, `kaggle/smoke/`, `results/kaggle-smoke/`) still contain the Kaggle username. Options: move it to a repo variable (needs the user to set it), or accept it. Not changed yet.
+- Status: written; not yet committed at time of writing (see commit).
