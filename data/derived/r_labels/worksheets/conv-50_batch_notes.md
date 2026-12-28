@@ -34,3 +34,12 @@ rubric reread: yes — 2026-12-28T00:28:36Z
 - A columns from the worksheet print (81 486/0.1803, 83 2420/0.8980, 90 954/0.3540, 93 474/0.1759, 94 473/0.1755, 95 472/0.1751, 96 1413/0.5243, 101 466/0.1729, 103 1392/0.5165, 105 462/0.1714, 108 1377/0.5109, 111 456/0.1692, 119 896/0.3325). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 119 at **5** (touring with Frank Ocean, the session-7 headline); 103 at **4** (the flood) and 108 at **4** (the shop opening re-told to Calvin); 86/90/111 at 3; 83/95/105 at 2; 96 carries heavy A yet is a generic advice turn at 1
+
+## conv-50_b04 — msg_index 120–159 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:28:51Z
+
+- Rows written: 40. Level distribution: L1 36, L2 1, L3 2, L4 1, L5 0
+- A columns from the worksheet print (123 444/0.1647, 124 886/0.3288, 129 876/0.3250, 138 429/0.1592, 141 852/0.3161, 145 422/0.1566, 147 420/0.1558, 152 1245/0.4620). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 152 at **4** (the car accident plus insurance ordeal, first thing in session 9); 138 at 3 (meeting the album team) and 147 at 3 (booked mountain trip); 124 at 2; 129/141/145 carry heavy A yet stay 1 (performance joy, park walks, "haven't hiked recently")
