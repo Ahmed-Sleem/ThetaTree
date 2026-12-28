@@ -43,3 +43,12 @@ rubric reread: yes — 2026-12-28T00:28:51Z
 - A columns from the worksheet print (123 444/0.1647, 124 886/0.3288, 129 876/0.3250, 138 429/0.1592, 141 852/0.3161, 145 422/0.1566, 147 420/0.1558, 152 1245/0.4620). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 152 at **4** (the car accident plus insurance ordeal, first thing in session 9); 138 at 3 (meeting the album team) and 147 at 3 (booked mountain trip); 124 at 2; 129/141/145 carry heavy A yet stay 1 (performance joy, park walks, "haven't hiked recently")
+
+## conv-50_b05 — msg_index 160–199 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:29:05Z
+
+- Rows written: 40. Level distribution: L1 34, L2 3, L3 2, L4 1, L5 0
+- A columns from the worksheet print (166 802/0.2976, 173 394/0.1462, 175 784/0.2909, 183 384/0.1425, 190 377/0.1399, 195 1116/0.4141). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 193 at **4** (converting the Japanese mansion into a recording studio — the biggest project in the middle sessions); 169 at 3 (joining a rock band) and 190 at 3 (the road trip); 166/175/195 at 2; 183 stays 1 (never been to Japan) though cited
