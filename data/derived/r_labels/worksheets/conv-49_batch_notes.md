@@ -88,3 +88,12 @@ rubric reread: yes — 2026-12-28T00:26:28Z
 - A columns from the worksheet print (331 354/0.1041, 342 664/0.1952, 343 165/0.0485, 344 328/0.0964, 346 162/0.0476, 347 322/0.0947, 348 160/0.0470, 349 318/0.0935, 351 157/0.0461, 357 453/0.1332, 359 149/0.0438). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 357 at **5** — the first L5 of the conversation: his partner's pregnancy is session-headline life news that reframes the whole thread. 342 at 3 (the new Prius breaking down) and 359 at 3 (looking forward to parenthood); 327/331/347/348 at 2; 349/351 carry citations yet stay 1
+
+## conv-49_b10 — msg_index 360–399 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:26:44Z
+
+- Rows written: 40. Level distribution: L1 31, L2 5, L3 3, L4 0, L5 1
+- A columns from the worksheet print (363 290/0.0852, 367 423/0.1243, 374 268/0.0788, 377 262/0.0770, 380 128/0.0376, 384 248/0.0729, 386 244/0.0717, 388 240/0.0705, 389 119/0.0350, 390 354/0.1041, 397 222/0.0653, 398 220/0.0647). First pass left 389 at 0; fixed in place before commit — reconciliation now clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 390 at **5** (married last week — clear session-headline life news); 367 at 3 (family reunion next summer), 374 at 3 (his son's bike accident), 379 at 3 (weight hurting his confidence); 361/363/386/388/397 at 2; 377 stays 1 as a nostalgic remark
