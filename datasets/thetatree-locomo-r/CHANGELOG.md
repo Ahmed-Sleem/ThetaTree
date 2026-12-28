@@ -10,6 +10,8 @@
 - `split.csv` status changed from PROPOSED to APPROVED (user approved 6/2/2: test conv-41, conv-47; dev conv-30, conv-44; train the rest).
 - Licence check: upstream `LICENSE.txt` is CC BY-NC 4.0; the card uses it.
 
+- Second-pass check of score B on 30 train messages: 24/30 exact agreement (mean abs diff 0.367). Same-agent self-check, not an independent labeller. No labels changed. Details: `process/second_labeller/README.md`.
+
 ### Documented
 - Category mapping for the `category` field (1 multi-hop, 2 temporal, 3 open-domain, 4 single-hop, 5 adversarial), from the LoCoMo evaluation code.
 
