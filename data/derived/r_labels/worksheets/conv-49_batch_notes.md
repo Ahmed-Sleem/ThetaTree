@@ -97,3 +97,12 @@ rubric reread: yes — 2026-12-28T00:26:44Z
 - A columns from the worksheet print (363 290/0.0852, 367 423/0.1243, 374 268/0.0788, 377 262/0.0770, 380 128/0.0376, 384 248/0.0729, 386 244/0.0717, 388 240/0.0705, 389 119/0.0350, 390 354/0.1041, 397 222/0.0653, 398 220/0.0647). First pass left 389 at 0; fixed in place before commit — reconciliation now clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 390 at **5** (married last week — clear session-headline life news); 367 at 3 (family reunion next summer), 374 at 3 (his son's bike accident), 379 at 3 (weight hurting his confidence); 361/363/386/388/397 at 2; 377 stays 1 as a nostalgic remark
+
+## conv-49_b11 — msg_index 400–439 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:27:01Z
+
+- Rows written: 40. Level distribution: L1 33, L2 4, L3 3, L4 0, L5 0
+- A columns from the worksheet print (402 106/0.0312, 404 416/0.1223, 406 102/0.0300, 407 101/0.0297, 408 100/0.0294, 409 99/0.0291, 410 98/0.0288, 411 485/0.1426, 412 192/0.0564, 414 188/0.0553, 415 93/0.0273, 420 88/0.0259, 422 172/0.0506, 424 84/0.0247, 429 79/0.0232, 432 304/0.0894, 434 74/0.0218, 436 72/0.0212). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 411 (hiking trip with friends), 412 (mountain drive and scrape), 432 (telling the extended family about the marriage) at 3; 400/404/414/429 at 2; the snack-recipe and lost-keys stretches stay 1
