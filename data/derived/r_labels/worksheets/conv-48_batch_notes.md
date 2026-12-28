@@ -104,3 +104,12 @@ rubric reread: yes — 2026-12-28T00:22:04Z
 - A columns from the worksheet print (443 237/0.0464, 445 235/0.0460, 451 229/0.0448, 456 1120/0.2191, 458 666/0.1303, 473 621/0.1215, 475 410/0.0802, 477 406/0.0794, 479 402/0.0786). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 451 (yoga retreat near her mom's place), 456 (career goal plus conference talk), 471 (values from mom and partner's dad), 473/475/477/479 (value-driven project goals) at 3; 445/458/468/469 at 2; 443 favourite pose stays 1
+
+## conv-48_b13 — msg_index 480–519 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:22:16Z
+
+- Rows written: 40. Level distribution: L1 28, L2 8, L3 4, L4 0, L5 0
+- A columns from the worksheet print (481 199/0.0389, 490 570/0.1115, 492 940/0.1839, 494 930/0.1819, 496 552/0.1080, 498 1456/0.2848, 500 720/0.1408, 501 179/0.0350, 506 174/0.0340, 512 336/0.0657, 514 332/0.0649, 515 660/0.1291, 517 163/0.0319, 519 322/0.0630). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 490 (took her mother's cat when she died), 498 (Rio trip), 501 (her mom's house), 519 (quote from a friend who died) at 3; 483/492/494/496/500/506/514/515 at 2; 512/517 photo captions at 1
