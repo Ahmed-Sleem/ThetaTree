@@ -25,3 +25,12 @@ rubric reread: yes — 2026-12-28T00:28:23Z
 - A columns from the worksheet print (40 1581/0.5866, 46 1042/0.3866, 48 519/0.1926, 49 518/0.1922, 51 1548/0.5744, 58 1527/0.5666, 62 2020/0.7495, 64 503/0.1866, 74 493/0.1829, 76 982/0.3644). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 58 at **5** (opened his own car maintenance shop — his stated dream, the session's headline); 40 (Tokyo music festival), 48 (world-tour dream plus Boston), 51 (car show and auto engineering) at 3; 42/46/62/64/76 at 2; 49 and 74 carry weight yet stay 1
+
+## conv-50_b03 — msg_index 80–119 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:28:36Z
+
+- Rows written: 40. Level distribution: L1 31, L2 3, L3 3, L4 2, L5 1
+- A columns from the worksheet print (81 486/0.1803, 83 2420/0.8980, 90 954/0.3540, 93 474/0.1759, 94 473/0.1755, 95 472/0.1751, 96 1413/0.5243, 101 466/0.1729, 103 1392/0.5165, 105 462/0.1714, 108 1377/0.5109, 111 456/0.1692, 119 896/0.3325). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 119 at **5** (touring with Frank Ocean, the session-7 headline); 103 at **4** (the flood) and 108 at **4** (the shop opening re-told to Calvin); 86/90/111 at 3; 83/95/105 at 2; 96 carries heavy A yet is a generic advice turn at 1

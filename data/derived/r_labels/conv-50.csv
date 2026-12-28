@@ -79,3 +79,43 @@ conv-50,76,Dave,4,D4:19,982,0.3644,2,0.25,works on all kinds of cars,,conv-50_b0
 conv-50,77,Calvin,4,D4:20,0,0.0000,1,0.00,comment only,,conv-50_b02,R1
 conv-50,78,Dave,4,D4:21,0,0.0000,1,0.00,passion comment,,conv-50_b02,R1
 conv-50,79,Calvin,4,D4:22,0,0.0000,1,0.00,praise only,,conv-50_b02,R1
+conv-50,80,Dave,4,D4:23,0,0.0000,1,0.00,thanks only,,conv-50_b03,R1
+conv-50,81,Calvin,4,D4:24,486,0.1803,1,0.00,praise plus photo,,conv-50_b03,R1
+conv-50,82,Dave,4,D4:25,0,0.0000,1,0.00,comment plus question,,conv-50_b03,R1
+conv-50,83,Calvin,4,D4:26,2420,0.8980,2,0.25,gift reminding him to hustle,,conv-50_b03,R1
+conv-50,84,Dave,4,D4:27,0,0.0000,1,0.00,encouragement only,,conv-50_b03,R1
+conv-50,85,Calvin,4,D4:28,0,0.0000,1,0.00,platitude only,,conv-50_b03,R1
+conv-50,86,Dave,5,D5:1,0,0.0000,3,0.50,teaming up with a local garage,,conv-50_b03,R1
+conv-50,87,Calvin,5,D5:2,0,0.0000,1,0.00,congrats plus question,,conv-50_b03,R1
+conv-50,88,Dave,5,D5:3,0,0.0000,1,0.00,comment only,,conv-50_b03,R1
+conv-50,89,Calvin,5,D5:4,0,0.0000,1,0.00,praise plus question,,conv-50_b03,R1
+conv-50,90,Dave,5,D5:5,954,0.3540,3,0.50,dream of building a custom car,,conv-50_b03,R1
+conv-50,91,Calvin,5,D5:6,0,0.0000,1,0.00,praise only,,conv-50_b03,R1
+conv-50,92,Dave,5,D5:7,0,0.0000,1,0.00,thanks plus question,,conv-50_b03,R1
+conv-50,93,Calvin,5,D5:8,474,0.1759,1,0.00,long drives relax him,,conv-50_b03,R1
+conv-50,94,Dave,5,D5:9,473,0.1755,1,0.00,walks de-stress him,,conv-50_b03,R1
+conv-50,95,Calvin,5,D5:10,472,0.1751,2,0.25,loving Japanese culture plus block,,conv-50_b03,R1
+conv-50,96,Dave,5,D5:11,1413,0.5243,1,0.00,advice only,,conv-50_b03,R1
+conv-50,97,Calvin,5,D5:12,0,0.0000,1,0.00,thanks only,,conv-50_b03,R1
+conv-50,98,Dave,5,D5:13,0,0.0000,1,0.00,encouragement only,,conv-50_b03,R1
+conv-50,99,Calvin,5,D5:14,0,0.0000,1,0.00,farewell only,,conv-50_b03,R1
+conv-50,100,Dave,5,D5:15,0,0.0000,1,0.00,farewell only,,conv-50_b03,R1
+conv-50,101,Calvin,6,D6:1,466,0.1729,1,0.00,teaser only,,conv-50_b03,R1
+conv-50,102,Dave,6,D6:2,0,0.0000,1,0.00,greeting plus question,,conv-50_b03,R1
+conv-50,103,Calvin,6,D6:3,1392,0.5165,4,0.75,flood at his place saved gear,,conv-50_b03,R1
+conv-50,104,Dave,6,D6:4,0,0.0000,1,0.00,sympathy plus offer,,conv-50_b03,R1
+conv-50,105,Calvin,6,D6:5,462,0.1714,2,0.25,waiting on insurance repairs,,conv-50_b03,R1
+conv-50,106,Dave,6,D6:6,0,0.0000,1,0.00,praise plus support,,conv-50_b03,R1
+conv-50,107,Calvin,6,D6:7,0,0.0000,1,0.00,thanks plus question,,conv-50_b03,R1
+conv-50,108,Dave,6,D6:8,1377,0.5109,4,0.75,car shop opened last week,,conv-50_b03,R1
+conv-50,109,Calvin,6,D6:9,0,0.0000,1,0.00,congrats only,,conv-50_b03,R1
+conv-50,110,Dave,6,D6:10,0,0.0000,1,0.00,thanks plus question,,conv-50_b03,R1
+conv-50,111,Calvin,6,D6:11,456,0.1692,3,0.50,Tokyo show this month,,conv-50_b03,R1
+conv-50,112,Dave,6,D6:12,0,0.0000,1,0.00,well wishes,,conv-50_b03,R1
+conv-50,113,Calvin,6,D6:13,0,0.0000,1,0.00,thanks plus photo,,conv-50_b03,R1
+conv-50,114,Dave,6,D6:14,0,0.0000,1,0.00,comment plus question,,conv-50_b03,R1
+conv-50,115,Calvin,6,D6:15,0,0.0000,1,0.00,short answer,,conv-50_b03,R1
+conv-50,116,Dave,6,D6:16,0,0.0000,1,0.00,praise plus aside,,conv-50_b03,R1
+conv-50,117,Calvin,6,D6:17,0,0.0000,1,0.00,thanks only,,conv-50_b03,R1
+conv-50,118,Dave,6,D6:18,0,0.0000,1,0.00,reply only,,conv-50_b03,R1
+conv-50,119,Calvin,7,D7:1,896,0.3325,5,1.00,touring with Frank Ocean,,conv-50_b03,R1
