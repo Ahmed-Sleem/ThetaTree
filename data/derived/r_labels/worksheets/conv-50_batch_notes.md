@@ -106,3 +106,12 @@ rubric reread: yes — 2026-12-28T00:30:22Z
 - A columns from the worksheet print (405 324/0.1202, 417 150/0.0557, 419 740/0.2746, 420 147/0.0545, 425 142/0.0527, 427 140/0.0519, 429 138/0.0512, 431 136/0.0505, 433 134/0.0497, 435 264/0.0980, 438 129/0.0479). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 401 at 3 (the tour re-told, already an L5 at 119) and 438 at 3 (fascinated by machines since he was ten); 405/417/425/427 at 2; 419 is the batch's heaviest row yet only lists sightseeing stops, so 1
+
+## conv-50_b12 — msg_index 440–479 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:30:33Z
+
+- Rows written: 40. Level distribution: L1 32, L2 7, L3 1, L4 0, L5 0
+- A columns from the worksheet print (440 381/0.1414, 442 125/0.0464, 445 122/0.0453, 455 112/0.0416, 456 111/0.0412, 460 428/0.1588, 463 312/0.1158, 465 102/0.0378, 470 97/0.0360, 471 192/0.0712, 475 184/0.0683, 479 88/0.0327). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 460 at 3 (his dad took him to a car show at ten, now he is an automotive engineer); 440/455/456/463/470/471/479 at 2; the long 448–454 concert-platitude stretch stays 1
