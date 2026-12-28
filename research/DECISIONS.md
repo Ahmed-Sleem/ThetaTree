@@ -192,3 +192,10 @@ Stages, each a separate function so variants can be tried and compared:
 - My sandbox cannot reach kaggle.com (allowed hosts: GitHub, npm, PyPI). Only the Action runner could test this.
 - Quota: about 30 GPU h/week (Kaggle says "sometimes higher"). One T4x2 hour costs one hour of quota.
 - Status: researched; waiting for user to add secret `KAGGLE_API_TOKEN` and give Kaggle username. Nothing built.
+## D33 · 2026-12-23 · Kaggle GPU smoke test: PASSED
+- Workflow `.github/workflows/kaggle-smoke.yml` (runs on push to this branch, or manually) pushed `kaggle/smoke/` to kernel `a7medsleem/thetatree-gpu-smoke` with `--accelerator NvidiaTeslaT4` and a 900 s cap.
+- Result (`results/kaggle-smoke/latest.md`): 2× Tesla T4, CUDA available, torch 2.11 (cu130), a 256×256 matmul on GPU, prints SMOKE_OK. Status went QUEUED → RUNNING → COMPLETE in about one minute.
+- The kernel is a script run, so it ends on its own. No interactive session is left open.
+- Access facts: the sandbox cannot read Action logs or artifacts (storage host blocked). Results are written back to `results/kaggle-smoke/` by the workflow instead.
+- Not verified: the user's account quota drop (GPU 30h of 30h shown by the user before the run). Secret value was never read by me.
+- Status: smoke test passed. Next: the numeric test workflow (D31) and the package.
