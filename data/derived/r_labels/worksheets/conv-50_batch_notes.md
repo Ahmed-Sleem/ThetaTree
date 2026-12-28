@@ -79,3 +79,12 @@ rubric reread: yes — 2026-12-28T00:29:47Z
 - A columns from the worksheet print (283 284/0.1054, 284 849/0.3150, 288 279/0.1035, 289 278/0.1032, 290 1108/0.4111, 296 1897/0.7039, 300 534/0.1981, 301 798/0.2961, 306 261/0.0968, 312 765/0.2839, 316 251/0.0931). First pass left 306 at 0; fixed in place before commit — reconciliation now clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 306 at **5** (his album dropped — the milestone the whole arc was building to, and only a 0.0968 A_norm row); 296/301 at 3 (back from the San Francisco workshop; booked the Boston flight); 284/312 at 2; 283/288/290/300/316 stay 1
+
+## conv-50_b09 — msg_index 320–359 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:29:59Z
+
+- Rows written: 40. Level distribution: L1 33, L2 3, L3 4, L4 0, L5 0
+- A columns from the worksheet print (322 245/0.0909, 327 480/0.1781, 328 239/0.0887, 330 237/0.0879, 334 699/0.2594, 337 230/0.0853, 339 912/0.3384, 341 678/0.2516, 351 432/0.1603, 353 428/0.1588, 354 1065/0.3952). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 322 (band rehearsal plus the Boston concert), 334 (engine trouble on the Mustang), 351 (meeting Boston artists), 354 (the junkyard Mustang) at 3; 328/337/339 at 2; 341 names a song but is still a bare memory hook at 1
