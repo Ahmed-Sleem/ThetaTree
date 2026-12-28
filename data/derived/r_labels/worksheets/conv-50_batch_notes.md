@@ -124,3 +124,45 @@ rubric reread: yes — 2026-12-28T00:30:45Z
 - A columns from the worksheet print (483 252/0.0935, 490 231/0.0857, 492 300/0.1113, 502 65/0.0241, 513 162/0.0601, 516 51/0.0189). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 483 at 3 (the album party at his Japanese house) and 490 at 3 (starting the car-mods blog); 492/502/506 at 2; 513/516 stay 1
+
+## conv-50_b14 — msg_index 520–559 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:30:56Z
+
+- Rows written: 40. Level distribution: L1 34, L2 5, L3 1, L4 0, L5 0
+- A columns from the worksheet print (522 135/0.0501, 526 82/0.0304, 532 35/0.0130, 544 46/0.0171, 545 22/0.0082, 547 40/0.0148, 548 57/0.0212, 552 30/0.0111, 555 12/0.0045, 558 18/0.0067). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 526 at 3 (his old high-school friend came to the Boston show); 534/544/545/547/548 at 2 (mentoring young musicians, photography, the gala, the artist chat, the vintage camera); 532/552/555/558 stay 1
+
+## conv-50_b15 — msg_index 560–567 (8 rows, final batch)
+
+rubric reread: yes — 2026-12-28T00:30:56Z
+
+- Rows written: 8. Level distribution: L1 7, L2 0, L3 1, L4 0, L5 0
+- A: none of 560–567 is cited by any question (all A_raw 0, A_norm 0.0000). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 563 at 3 (invitation to perform at an upcoming Boston show — the conversation's closing news); the rest are farewells and invitations at 1
+
+## conv-50 — completion checks
+
+| Check | Expected | Observed | Result |
+|---|---|---|---|
+| Rows | 568 | 568 | PASS |
+| msg_index coverage 0..567, no gaps | 568 | 568 | PASS |
+| Unique dia_id | 568 | 568 | PASS |
+| Sum A_raw vs Σ_q Σ_{i∈ev(q)} d(i) | 75643 | 75643 | PASS |
+| Distinct cited dia_id | 133 | 133 | PASS |
+| Rows with A_raw > 0 | 133 | 133 | PASS |
+| Max A_raw (argmax) | 2695 (D2:10, idx 28) | 2695 (D2:10, idx 28) | PASS |
+| Cleaned evidence refs (1 typo repaired) | 269 | 269 | PASS |
+| UNSURE rows | 0 | 0 | PASS |
+| Batches | b01–b15 | b01–b15 | PASS |
+| Level distribution | — | 471 / 47 / 39 / 6 / 5 | recorded |
+
+Batch distribution check: b01 31/3/4/1/1, b02 31/5/3/0/1, b03 31/3/3/2/1, b04 36/1/2/1/0, b05 34/3/2/1/0, b06 33/3/4/0/0, b07 31/4/4/0/1, b08 35/2/2/0/1, b09 33/3/4/0/0, b10 34/1/4/1/0, b11 34/4/2/0/0, b12 32/7/1/0/0, b13 35/3/2/0/0, b14 34/5/1/0/0, b15 7/0/1/0/0 — columns sum to the total distribution above.
+
+Level-5 rows (5): 2 (the new mansion), 58 (opened his own car maintenance shop), 119 (touring with Frank Ocean), 257 (the deal to keep collaborating with Frank Ocean), 306 (his album dropped). This is the only conversation in R1 with five L5s, because both speakers narrate a sequence of announced milestones rather than one.
+
+Level-4 rows (6): 19 (the new luxury car), 103 (the flood), 108 (the shop opening re-told), 152 (the car accident), 193 (the mansion converted into a recording studio), 398 (the new Ferrari). All are big events that recur later but are first told as catch-up detail rather than as the session's headline.
+
+A-vs-B note: the max-A row 28 (A_norm 1.0000, "my favourite band is Aerosmith") is scored 1, while the two rows with the lowest A_norm (306 at 0.0968 and 257 at 0.1150) are scored 5. This is the sharpest illustration in the corpus that evidence weight and content level measure different things.
