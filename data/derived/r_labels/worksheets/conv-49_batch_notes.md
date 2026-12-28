@@ -61,3 +61,12 @@ rubric reread: yes — 2026-12-28T00:25:38Z
 - A columns from the worksheet print (200 616/0.1811, 201 614/0.1805, 202 612/0.1799, 203 305/0.0897, 204 608/0.1787, 205 303/0.0891, 208 900/0.2646, 209 299/0.0879, 210 596/0.1752, 217 1164/0.3422, 219 578/0.1699, 221 287/0.0844, 223 855/0.2513, 224 852/0.2504, 226 282/0.0829, 229 279/0.0820, 233 275/0.0808). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 223 at **4** (the doctor calling his weight a serious health risk); 204/208/224 at 3 (the basketball knee injury, the lost tourist, a year of weightlifting); 201/203/206/212/217/219 at 2; 210 carries heavy A yet stays 1 (bare "painting is a stress reliever")
+
+## conv-49_b07 — msg_index 240–279 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:25:56Z
+
+- Rows written: 40. Level distribution: L1 32, L2 6, L3 1, L4 1, L5 0
+- A columns from the worksheet print (241 534/0.1570, 243 530/0.1558, 245 263/0.0773, 247 522/0.1534, 249 259/0.0761, 253 765/0.2249, 256 2016/0.5926, 257 1004/0.2951, 262 246/0.0723, 263 245/0.0720, 267 482/0.1417, 272 236/0.0694, 279 458/0.1346). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 256 at **4** (the ER visit and gastritis diagnosis); 257 at 3 (fitness focus plus a second lost tourist); 241/249/253/263/272/279 at 2; 243/245/247 carry weight yet stay 1 (work-stress remark, vague outdoor idea, mere consideration)
