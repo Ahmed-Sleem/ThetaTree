@@ -182,3 +182,13 @@ Stages, each a separate function so variants can be tried and compared:
 - Limits: free GitHub runners are CPU only. GPU fine-tuning still needs Kaggle, Modal or another GPU host.
 - Secrets: the user sets them. I never see or store values.
 - Status: proposed, waiting for user yes. Nothing pushed.
+## D32 · 2026-12-23 · Kaggle GPU from GitHub Actions (researched, NOT tested)
+- Auth: Kaggle CLI 1.8+ reads a `KGAT_` token from env `KAGGLE_API_TOKEN` (no file needed in CI). Kaggle's current docs say this is the way; legacy kaggle.json still works.
+- Run: `kaggle kernels push -p <folder> --accelerator NvidiaTeslaT4 -t <secs>`; status: `kaggle kernels status <user/slug>`; results: `kaggle kernels output <user/slug> -p <dir>`. Output is more reliable than status (community reports of status 500s).
+- Conflicts found: one community note says API push ignores accelerator/machine_shape; official docs list `--accelerator`. One note says API pushes ignore `enable_internet`. Treat both as unverified until a run shows them.
+- Internet: the Kaggle cell cannot rely on internet. Plan: the Action copies the repo into a Kaggle dataset (`kaggle datasets create`) and the kernel attaches it via `dataset_sources`. No internet needed.
+- Phone verification: needed for GPU per Kaggle staff reports. Verification status cannot be read from here. The first real run is the test.
+- Kaggle MCP server (https://www.kaggle.com/mcp, KGAT bearer) exists: an alternative to the CLI. Not chosen yet.
+- My sandbox cannot reach kaggle.com (allowed hosts: GitHub, npm, PyPI). Only the Action runner could test this.
+- Quota: about 30 GPU h/week (Kaggle says "sometimes higher"). One T4x2 hour costs one hour of quota.
+- Status: researched; waiting for user to add secret `KAGGLE_API_TOKEN` and give Kaggle username. Nothing built.
