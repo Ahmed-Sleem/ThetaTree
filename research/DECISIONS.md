@@ -87,3 +87,44 @@ Stages, each a separate function so variants can be tried and compared:
 - Independent second labeller: NOT now. The user's reply was "keet it", read as "keep it" (keep the same-agent check only).
 - Status: active.
 
+## D14 · 2026-12-28 · Build the memory package + separate tests (plan adopted, awaiting user approval)
+- Goal (user): a memory package on GitHub, installable on Kaggle; a test code that imports the package (does not contain it); run from Kaggle; repo stays public.
+- Plan, contract draft, reuse audit and protocol survey: `research/BUILD_PLAN_THETATREE.md`, `CONTRACT_DRAFT.md`, `REUSE_AUDIT.md`, `EVAL_PROTOCOLS.md`.
+- Order: plan → contract tests (fail first) → implementation → dataset-level tests (no LLM) → retrieval → embedder → forget curve on Kaggle → publish.
+- Status: proposed. No code built yet.
+
+## D15 · 2026-12-28 · Where the tests live (OPEN)
+- Options: same repo (`tests/` imports `thetatree`, proposed) or a second repo that installs `thetatree` from GitHub.
+- Status: open, user to decide.
+
+## D16 · 2026-12-28 · One-cell rule vs importing from GitHub (OPEN)
+- `EXPERIMENT_CODE_MASTER_RULES.md` §1 asks for one self-contained Kaggle cell with no imports of user modules. The request is that Kaggle imports the package from GitHub.
+- Proposal: the one cell runs `pip install` from GitHub, then runs `tests/`. No hand-copied modules.
+- Status: open, user to decide.
+
+## D17 · 2026-12-28 · Reader and judge for the forget curve (OPEN)
+- Reader answers; a different model judges (no self-grading). Both must fit Kaggle T4×2.
+- The judge's agreement with human checks must be measured before its scores are used.
+- Status: open, user to choose the models.
+
+## D18 · 2026-12-28 · Pre-registered thresholds (OPEN)
+- Proposed: M3 Spearman margin ≥ 0.05 over controls on dev; M7 G3 beats the RAPTOR-style tree by ≥ 3 accuracy points at equal budget.
+- Must be fixed before the test split is run. Status: open, user to confirm.
+
+## D19 · 2026-12-28 · Attribution file for reused MIT code (OPEN)
+- LongMemEval (MIT) metric code and RAPTOR (MIT) baseline would be reused. The reuse rules say to ask before writing an attribution file.
+- Status: open.
+
+## D20 · 2026-12-28 · Stable-sphere repo not found (OPEN)
+- `github.com/Ahmed-Sleem/stable-sphere-embeddings` returns 404 (via gh and codeload). Need the correct URL or confirmation that it is private.
+- Status: open, blocks step 6 only.
+
+## D21 · 2026-12-28 · Scope: no knowledge-update data on LoCoMo (OPEN)
+- FAMA and conflict-resolution tests need knowledge updates, which LoCoMo does not have. With "only this dataset" (D12), these tests cannot be run.
+- Status: open, user to accept the limit or revisit.
+
+## D22 · 2026-12-28 · Platform facts (recorded)
+- Kaggle: only GPU T4 × 2 (P100 retired 2026-09-15); ~30 GPU h/week; 12 h session cap; phone verification needed for GPU and internet; quota resets Saturday 00:00 UTC.
+- `EXPERIMENT_CODE_MASTER_RULES.md` §2.2 is out of date (still lists P100). Not edited here; to be fixed when the rules file is next changed.
+- Status: active.
+
