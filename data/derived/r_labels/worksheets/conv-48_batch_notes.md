@@ -77,3 +77,12 @@ rubric reread: yes — 2026-12-28T00:21:26Z
 - A columns from the worksheet print (321 718/0.1405, 322 358/0.0700, 329 702/0.1373, 331 349/0.0683, 336 344/0.0673, 338 684/0.1338, 340 340/0.0665, 352 328/0.0642, 354 326/0.0638, 356 1620/0.3169). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 331 (snake adventure memory), 351 (community cleanup project), 352 (project setback), 356 (adopting Susie) at 3; 322/324/329/338 at 2; 321 favourite game and 336 cat-not-dog fact stay 1 as preferences
+
+## conv-48_b10 — msg_index 360–399 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:21:37Z
+
+- Rows written: 40. Level distribution: L1 29, L2 6, L3 5, L4 0, L5 0
+- A columns from the worksheet print (365 315/0.0616, 376 608/0.1189, 380 300/0.0587, 382 298/0.0583, 388 876/0.1714, 393 287/0.0561). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 371/376/380/382/393 at 3 (meditation guide, notebook designs, surveillance prototype, system aim, care-home session); 360/365/372/386/388/395 at 2
