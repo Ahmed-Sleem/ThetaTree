@@ -52,3 +52,12 @@ rubric reread: yes — 2026-12-28T00:25:18Z
 - A columns from the worksheet print (162 692/0.2034, 163 690/0.2028, 164 344/0.1011, 166 342/0.1005, 170 1014/0.2981, 171 1011/0.2972, 174 334/0.0982, 175 999/0.2937, 177 662/0.1946, 179 658/0.1934, 180 656/0.1928, 190 318/0.0935, 194 628/0.1846, 196 936/0.2751, 199 309/0.0908). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 170 (new diet and exercise routine) and 171 (twisted knee) at 3, plus 190 (the before-and-after photo) at 3; 162/164/175/177/179/192/194/196 at 2; 180 carries heavy weight yet stays 1 (general nature preference with no fact)
+
+## conv-49_b06 — msg_index 200–239 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:25:38Z
+
+- Rows written: 40. Level distribution: L1 30, L2 6, L3 3, L4 1, L5 0
+- A columns from the worksheet print (200 616/0.1811, 201 614/0.1805, 202 612/0.1799, 203 305/0.0897, 204 608/0.1787, 205 303/0.0891, 208 900/0.2646, 209 299/0.0879, 210 596/0.1752, 217 1164/0.3422, 219 578/0.1699, 221 287/0.0844, 223 855/0.2513, 224 852/0.2504, 226 282/0.0829, 229 279/0.0820, 233 275/0.0808). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 223 at **4** (the doctor calling his weight a serious health risk); 204/208/224 at 3 (the basketball knee injury, the lost tourist, a year of weightlifting); 201/203/206/212/217/219 at 2; 210 carries heavy A yet stays 1 (bare "painting is a stress reliever")
