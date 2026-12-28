@@ -32,3 +32,12 @@ rubric reread: yes — 2026-12-27T23:50:49Z
 - A columns from the worksheet print (126 554/0.1084, 129 3306/0.6467, 133 547/0.1070, 135 2180/0.4264, 148 1064/0.2081, 150 1060/0.2074, 159 1563/0.3058). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 129 at **4** (losing a friend last week); 133/135/142/159 at 3 (the last photo with Karlie, the Bali trip, school-plus-gaming balance, the daily routine with the first jog); 126/148/150 at 2
+
+## conv-48_b05 — msg_index 160–199 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:20:14Z
+
+- Rows written: 40. Level distribution: L1 30, L2 8, L3 2, L4 0, L5 0
+- A columns from the worksheet print (161 519/0.1015, 166 1028/0.2011, 172 508/0.0994, 180 500/0.0978, 183 497/0.0972, 186 494/0.0966, 192 488/0.0955). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 190/192 at 3 (starting the neighbourhood yoga class; hosting the first class on Friday); 161/165/166/168/172/178/180/183 at 2; 186 left at 1 though cited
