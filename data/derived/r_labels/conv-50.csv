@@ -239,3 +239,43 @@ conv-50,236,Calvin,13,D13:16,0,0.0000,1,0.00,thanks plus decline,,conv-50_b06,R1
 conv-50,237,Dave,13,D13:17,0,0.0000,1,0.00,reply only,,conv-50_b06,R1
 conv-50,238,Calvin,13,D13:18,0,0.0000,1,0.00,thanks only,,conv-50_b06,R1
 conv-50,239,Dave,13,D13:19,0,0.0000,1,0.00,farewell only,,conv-50_b06,R1
+conv-50,240,Dave,14,D14:1,1635,0.6067,3,0.50,car workshop in San Francisco,,conv-50_b07,R1
+conv-50,241,Calvin,14,D14:2,0,0.0000,1,0.00,praise only,,conv-50_b07,R1
+conv-50,242,Dave,14,D14:3,0,0.0000,1,0.00,platitude plus question,,conv-50_b07,R1
+conv-50,243,Calvin,14,D14:4,0,0.0000,3,0.50,tour ended in Japan new place,,conv-50_b07,R1
+conv-50,244,Dave,14,D14:5,0,0.0000,1,0.00,comment plus questions,,conv-50_b07,R1
+conv-50,245,Calvin,14,D14:6,322,0.1195,1,0.00,Tokyo show memory,,conv-50_b07,R1
+conv-50,246,Dave,14,D14:7,0,0.0000,1,0.00,comment plus request,,conv-50_b07,R1
+conv-50,247,Calvin,14,D14:8,0,0.0000,1,0.00,photo caption,,conv-50_b07,R1
+conv-50,248,Dave,14,D14:9,0,0.0000,1,0.00,comment only,,conv-50_b07,R1
+conv-50,249,Calvin,14,D14:10,0,0.0000,1,0.00,comment plus question,,conv-50_b07,R1
+conv-50,250,Dave,14,D14:11,317,0.1176,1,0.00,photo of restore project,,conv-50_b07,R1
+conv-50,251,Calvin,14,D14:12,0,0.0000,1,0.00,praise plus question,,conv-50_b07,R1
+conv-50,252,Dave,14,D14:13,0,0.0000,1,0.00,short answer,,conv-50_b07,R1
+conv-50,253,Calvin,14,D14:14,0,0.0000,1,0.00,praise only,,conv-50_b07,R1
+conv-50,254,Dave,14,D14:15,0,0.0000,1,0.00,thanks only,,conv-50_b07,R1
+conv-50,255,Calvin,14,D14:16,0,0.0000,1,0.00,farewell only,,conv-50_b07,R1
+conv-50,256,Dave,15,D15:1,622,0.2308,2,0.25,card night with friends,,conv-50_b07,R1
+conv-50,257,Calvin,15,D15:2,310,0.1150,5,1.00,deal to keep working with Frank Ocean,,conv-50_b07,R1
+conv-50,258,Dave,15,D15:3,0,0.0000,1,0.00,congrats plus question,,conv-50_b07,R1
+conv-50,259,Calvin,15,D15:4,616,0.2286,3,0.50,met Frank Ocean and recorded a song,,conv-50_b07,R1
+conv-50,260,Dave,15,D15:5,0,0.0000,1,0.00,comment only,,conv-50_b07,R1
+conv-50,261,Calvin,15,D15:6,0,0.0000,1,0.00,feeling comment,,conv-50_b07,R1
+conv-50,262,Dave,15,D15:7,0,0.0000,1,0.00,comment plus question,,conv-50_b07,R1
+conv-50,263,Calvin,15,D15:8,0,0.0000,1,0.00,feeling comment,,conv-50_b07,R1
+conv-50,264,Dave,15,D15:9,0,0.0000,1,0.00,comment plus questions,,conv-50_b07,R1
+conv-50,265,Calvin,15,D15:10,0,0.0000,1,0.00,aside plus suggestion,,conv-50_b07,R1
+conv-50,266,Dave,15,D15:11,0,0.0000,1,0.00,agreement only,,conv-50_b07,R1
+conv-50,267,Calvin,15,D15:12,900,0.3340,2,0.25,recorded a rap podcast,,conv-50_b07,R1
+conv-50,268,Dave,15,D15:13,0,0.0000,1,0.00,praise only,,conv-50_b07,R1
+conv-50,269,Calvin,15,D15:14,0,0.0000,1,0.00,farewell only,,conv-50_b07,R1
+conv-50,270,Dave,15,D15:15,0,0.0000,1,0.00,farewell only,,conv-50_b07,R1
+conv-50,271,Dave,16,D16:1,0,0.0000,1,0.00,greeting plus question,,conv-50_b07,R1
+conv-50,272,Calvin,16,D16:2,295,0.1095,1,0.00,tour was amazing,,conv-50_b07,R1
+conv-50,273,Dave,16,D16:3,0,0.0000,1,0.00,comment plus question,,conv-50_b07,R1
+conv-50,274,Calvin,16,D16:4,293,0.1087,2,0.25,big stage a dream come true,,conv-50_b07,R1
+conv-50,275,Dave,16,D16:5,0,0.0000,1,0.00,congrats only,,conv-50_b07,R1
+conv-50,276,Calvin,16,D16:6,291,0.1080,3,0.50,started shooting album video,,conv-50_b07,R1
+conv-50,277,Dave,16,D16:7,0,0.0000,1,0.00,comment plus question,,conv-50_b07,R1
+conv-50,278,Calvin,16,D16:8,578,0.2145,2,0.25,Miami beach shoot planned,,conv-50_b07,R1
+conv-50,279,Dave,16,D16:9,0,0.0000,1,0.00,comment only,,conv-50_b07,R1

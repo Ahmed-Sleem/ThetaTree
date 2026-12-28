@@ -61,3 +61,12 @@ rubric reread: yes — 2026-12-28T00:29:20Z
 - A columns from the worksheet print (205 1448/0.5373, 207 1080/0.4007, 210 1071/0.3974, 214 1059/0.3929, 217 350/0.1299, 221 692/0.2568, 223 344/0.1276, 227 2040/0.7570, 231 336/0.1247). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 205/207 at 3 (his dad taught him car work; the summer they restored a car together) and 214 at 3 (plan to grow his brand worldwide), 221 at 3 (picked for the workshop); 210/223/227 at 2; 227 is the batch's heaviest row yet reads as a technical progress update
+
+## conv-50_b07 — msg_index 240–279 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:29:35Z
+
+- Rows written: 40. Level distribution: L1 31, L2 4, L3 4, L4 0, L5 1
+- A columns from the worksheet print (240 1635/0.6067, 245 322/0.1195, 250 317/0.1176, 256 622/0.2308, 257 310/0.1150, 259 616/0.2286, 267 900/0.3340, 272 295/0.1095, 274 293/0.1087, 276 291/0.1080, 278 578/0.2145). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 257 at **5** (the deal to keep collaborating with Frank Ocean — career-defining, announced as the session's news despite modest A); 240/243/259/276 at 3; 256/267/274/278 at 2; 245/250/272 stay 1
