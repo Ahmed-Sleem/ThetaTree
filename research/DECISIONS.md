@@ -204,3 +204,13 @@ Stages, each a separate function so variants can be tried and compared:
 - Tested: the single-file GPU run (D33). UNTESTED as written: the variable-driven workflow template, multi-file packages, Kaggle dataset attach.
 - Public-repo note: the existing smoke files (`.github/workflows/kaggle-smoke.yml`, `kaggle/smoke/`, `results/kaggle-smoke/`) still contain the Kaggle username. Options: move it to a repo variable (needs the user to set it), or accept it. Not changed yet.
 - Status: written; not yet committed at time of writing (see commit).
+## D35 · 2026-12-23 · User answers to the open decisions
+- **D18 pass marks: DECIDED (accepted as proposed).** Rival test: our method beats the best rival by at least 3 points at the same word budget. Seed stability: two seeds agree within a margin set after measuring the noise on the first run. Radius correlation: beats the best simple control (age, length, shuffled) by at least 0.05.
+- **D25 rival without an LLM: DECIDED: NavTree** (arXiv 2610.06902). Leaves-only tree navigation, no summaries, no LLM. Compared against flat search and recency at the same word budget.
+- **D26 how code reaches Kaggle: DECIDED: pull from GitHub at run time.** The Kaggle run downloads the public repo. Note: needs internet on for the run, which must be verified (see D32: API pushes may ignore the internet flag). If it fails, fall back to bundling the code (D26 option 2).
+- **D27 length to radius: OPEN, recommendation below.** The user does not know which option is better, and asked for tests and model sizes that are legit but not slow on Kaggle.
+  - Recommendation: **rank among train messages** (each message's radius = its percentile of length on the train split). Reasons: no tuning, no outlier problem, cheap to compute on CPU, easy to explain ("more important than X% of messages"), and it cannot leave [0, 1].
+  - Cost of this choice: it loses how much bigger one length is than another.
+  - Alternatives: min-max on train (outliers stretch the scale); fixed squash (needs a scale we would have to guess).
+  - Size constraints: keep the embedder at MiniLM-L6 (22.7M parameters, as in the stable-sphere paper). Training runs of about 150 steps at batch 32 take minutes on a T4. Numeric tests run on CPU in Actions. Set run caps (`-t`) to keep each Kaggle job under about 30 minutes.
+- Status: D18, D25, D26 decided. D27 recommended, awaiting the user's yes.
