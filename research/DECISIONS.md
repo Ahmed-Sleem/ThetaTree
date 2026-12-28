@@ -163,3 +163,8 @@ Stages, each a separate function so variants can be tried and compared:
 - Budgets are counted in words (whitespace split), so no tokenizer model is needed. Tokens can be added later if needed.
 - Status: proposed.
 
+## D29 · 2026-12-23 · User picks for test methods and pass marks
+- **Main tests the user likes: DECIDED.** (1) Retrieval recall of the evidence message inside the word budget. (2) Correlation with the dataset labels.
+- **D18 pass marks, scope: PARTLY DECIDED.** The user wants pass marks for the **rival test** and, maybe, the **seed-stability** test. Numbers still to confirm (proposals in D18 chat text and `BUILD_PLAN_THETATREE.md` §4).
+- **D25 (rival without an LLM): OPEN.** Candidate evidence: NavTree (arXiv 2610.06902) is a leaves-only, zero-LLM tree retriever that beats an extractive RAPTOR re-implementation at matched cost. It is a candidate for option (c) or as an extra rival.
+- Status: recorded. Nothing built.
