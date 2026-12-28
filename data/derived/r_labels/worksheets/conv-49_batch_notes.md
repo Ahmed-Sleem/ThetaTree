@@ -70,3 +70,12 @@ rubric reread: yes — 2026-12-28T00:25:56Z
 - A columns from the worksheet print (241 534/0.1570, 243 530/0.1558, 245 263/0.0773, 247 522/0.1534, 249 259/0.0761, 253 765/0.2249, 256 2016/0.5926, 257 1004/0.2951, 262 246/0.0723, 263 245/0.0720, 267 482/0.1417, 272 236/0.0694, 279 458/0.1346). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 256 at **4** (the ER visit and gastritis diagnosis); 257 at 3 (fitness focus plus a second lost tourist); 241/249/253/263/272/279 at 2; 243/245/247 carry weight yet stay 1 (work-stress remark, vague outdoor idea, mere consideration)
+
+## conv-49_b08 — msg_index 280–319 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:26:13Z
+
+- Rows written: 40. Level distribution: L1 31, L2 4, L3 3, L4 2, L5 0
+- A columns from the worksheet print (292 216/0.0635, 299 836/0.2457, 305 203/0.0597, 306 202/0.0594, 307 201/0.0591, 309 199/0.0585, 312 392/0.1152, 313 195/0.0573, 315 193/0.0567, 316 192/0.0564). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 299 at **4** (the vintage guitar plus the job loss) and 315 at **4** (the hospital false-alarm scare); 290 at 3 (becoming a Weight Watchers coach), 301 at 3 (company downsizing), 316 at 3 (discomfort limiting movement); 281/309/313/319 at 2; 305–307 and 312 carry citations yet stay 1
