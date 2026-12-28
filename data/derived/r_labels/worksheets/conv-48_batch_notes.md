@@ -86,3 +86,12 @@ rubric reread: yes — 2026-12-28T00:21:37Z
 - A columns from the worksheet print (365 315/0.0616, 376 608/0.1189, 380 300/0.0587, 382 298/0.0583, 388 876/0.1714, 393 287/0.0561). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 371/376/380/382/393 at 3 (meditation guide, notebook designs, surveillance prototype, system aim, care-home session); 360/365/372/386/388/395 at 2
+
+## conv-48_b11 — msg_index 400–439 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:21:47Z
+
+- Rows written: 40. Level distribution: L1 26, L2 11, L3 3, L4 0, L5 0
+- A columns from the worksheet print (402 278/0.0544, 408 1632/0.3192, 410 810/0.1585, 411 538/0.1052, 413 267/0.0522, 415 265/0.0518, 417 263/0.0514, 418 524/0.1025, 419 522/0.1021, 421 259/0.0507, 425 255/0.0499, 436 244/0.0477). First pass mismapped 417–419 A values (row 418 left at 0); fixed in place with assert-guarded replacements before commit — reconciliation now clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 402 (console gift on the 17th), 417 (park bench with mother), 421 (sunset in silence) at 3; 401/403/405/408/410/411/419/425/426/428/430 at 2; 413/415/436 stay 1 as short preference or habit comments
