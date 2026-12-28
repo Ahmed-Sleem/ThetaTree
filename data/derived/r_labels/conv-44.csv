@@ -1,0 +1,676 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-44,0,Audrey,1,D1:1,0,0.0000,1,0.00,greeting only,,conv-44_b01,R1
+conv-44,1,Andrew,1,D1:2,1346,0.3127,4,0.75,new job as financial analyst,,conv-44_b01,R1
+conv-44,2,Audrey,1,D1:3,0,0.0000,2,0.25,new collars and tags,,conv-44_b01,R1
+conv-44,3,Andrew,1,D1:4,0,0.0000,1,0.00,request only,,conv-44_b01,R1
+conv-44,4,Audrey,1,D1:5,0,0.0000,2,0.25,shows the dogs in collars,,conv-44_b01,R1
+conv-44,5,Andrew,1,D1:6,0,0.0000,1,0.00,question only,,conv-44_b01,R1
+conv-44,6,Audrey,1,D1:7,2004,0.4656,3,0.50,dog names and three years,,conv-44_b01,R1
+conv-44,7,Andrew,1,D1:8,0,0.0000,1,0.00,question only,,conv-44_b01,R1
+conv-44,8,Audrey,1,D1:9,0,0.0000,2,0.25,city dogs explore parks,,conv-44_b01,R1
+conv-44,9,Andrew,1,D1:10,0,0.0000,1,0.00,comment only,,conv-44_b01,R1
+conv-44,10,Audrey,1,D1:11,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,11,Andrew,1,D1:12,0,0.0000,2,0.25,no pets but loves animals,,conv-44_b01,R1
+conv-44,12,Audrey,1,D1:13,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,13,Andrew,1,D1:14,661,0.1536,2,0.25,awed by birds,,conv-44_b01,R1
+conv-44,14,Audrey,1,D1:15,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,15,Andrew,1,D1:16,1318,0.3062,2,0.25,eagles mesmerize him,,conv-44_b01,R1
+conv-44,16,Audrey,1,D1:17,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,17,Andrew,1,D1:18,0,0.0000,1,0.00,comment only,,conv-44_b01,R1
+conv-44,18,Audrey,1,D1:19,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,19,Andrew,1,D1:20,0,0.0000,2,0.25,Fox Hollow trail recommendation,,conv-44_b01,R1
+conv-44,20,Audrey,1,D1:21,0,0.0000,1,0.00,thanks only,,conv-44_b01,R1
+conv-44,21,Andrew,1,D1:22,0,0.0000,1,0.00,comment only,,conv-44_b01,R1
+conv-44,22,Audrey,1,D1:23,0,0.0000,1,0.00,farewell only,,conv-44_b01,R1
+conv-44,23,Andrew,1,D1:24,0,0.0000,1,0.00,farewell only,,conv-44_b01,R1
+conv-44,24,Audrey,2,D2:1,2600,0.6041,4,0.75,adopted another puppy Pixie,,conv-44_b01,R1
+conv-44,25,Andrew,2,D2:2,0,0.0000,1,0.00,comment plus question,,conv-44_b01,R1
+conv-44,26,Audrey,2,D2:3,0,0.0000,2,0.25,puppy kept her busy,,conv-44_b01,R1
+conv-44,27,Andrew,2,D2:4,0,0.0000,1,0.00,comment plus questions,,conv-44_b01,R1
+conv-44,28,Audrey,2,D2:5,0,0.0000,2,0.25,Pixie settled with the dogs,,conv-44_b01,R1
+conv-44,29,Andrew,2,D2:6,0,0.0000,1,0.00,question only,,conv-44_b01,R1
+conv-44,30,Audrey,2,D2:7,0,0.0000,2,0.25,Pepper now always with Pixie,,conv-44_b01,R1
+conv-44,31,Andrew,2,D2:8,643,0.1494,3,0.50,considering a dog in the city,,conv-44_b01,R1
+conv-44,32,Audrey,2,D2:9,0,0.0000,2,0.25,used pet-friendly websites,,conv-44_b01,R1
+conv-44,33,Andrew,2,D2:10,0,0.0000,1,0.00,thanks only,,conv-44_b01,R1
+conv-44,34,Audrey,2,D2:11,0,0.0000,1,0.00,good wishes only,,conv-44_b01,R1
+conv-44,35,Andrew,2,D2:12,639,0.1485,1,0.00,hope statement only,,conv-44_b01,R1
+conv-44,36,Audrey,2,D2:13,0,0.0000,1,0.00,hope statement only,,conv-44_b01,R1
+conv-44,37,Andrew,2,D2:14,0,0.0000,1,0.00,hope statement only,,conv-44_b01,R1
+conv-44,38,Audrey,2,D2:15,636,0.1478,1,0.00,platitude only,,conv-44_b01,R1
+conv-44,39,Andrew,2,D2:16,635,0.1475,2,0.25,family dog photo,,conv-44_b01,R1
+conv-44,40,Audrey,2,D2:17,0,0.0000,1,0.00,photo only,,conv-44_b02,R1
+conv-44,41,Andrew,2,D2:18,1266,0.2941,2,0.25,misses hiking with family dog,,conv-44_b02,R1
+conv-44,42,Audrey,2,D2:19,0,0.0000,1,0.00,comment only,,conv-44_b02,R1
+conv-44,43,Andrew,2,D2:20,0,0.0000,1,0.00,platitude only,,conv-44_b02,R1
+conv-44,44,Audrey,2,D2:21,0,0.0000,1,0.00,comment only,,conv-44_b02,R1
+conv-44,45,Andrew,2,D2:22,0,0.0000,1,0.00,comment only,,conv-44_b02,R1
+conv-44,46,Audrey,2,D2:23,0,0.0000,1,0.00,hope only,,conv-44_b02,R1
+conv-44,47,Andrew,2,D2:24,0,0.0000,1,0.00,intent only,,conv-44_b02,R1
+conv-44,48,Audrey,2,D2:25,0,0.0000,1,0.00,well wishes only,,conv-44_b02,R1
+conv-44,49,Andrew,2,D2:26,0,0.0000,1,0.00,farewell only,,conv-44_b02,R1
+conv-44,50,Andrew,3,D3:1,1248,0.2900,3,0.50,cafe outing with girlfriend,,conv-44_b02,R1
+conv-44,51,Audrey,3,D3:2,0,0.0000,1,0.00,comment only,,conv-44_b02,R1
+conv-44,52,Andrew,3,D3:3,0,0.0000,2,0.25,nature connects him,,conv-44_b02,R1
+conv-44,53,Audrey,3,D3:4,0,0.0000,1,0.00,reflection only,,conv-44_b02,R1
+conv-44,54,Andrew,3,D3:5,0,0.0000,1,0.00,platitude only,,conv-44_b02,R1
+conv-44,55,Audrey,3,D3:6,0,0.0000,2,0.25,park walks with dogs center her,,conv-44_b02,R1
+conv-44,56,Andrew,3,D3:7,618,0.1436,2,0.25,city living blocks nature,,conv-44_b02,R1
+conv-44,57,Audrey,3,D3:8,0,0.0000,1,0.00,comment only,,conv-44_b02,R1
+conv-44,58,Andrew,3,D3:9,0,0.0000,1,0.00,feeling only,,conv-44_b02,R1
+conv-44,59,Audrey,3,D3:10,0,0.0000,1,0.00,question only,,conv-44_b02,R1
+conv-44,60,Andrew,3,D3:11,614,0.1427,2,0.25,explores new places to eat,,conv-44_b02,R1
+conv-44,61,Audrey,3,D3:12,0,0.0000,1,0.00,comment plus question,,conv-44_b02,R1
+conv-44,62,Andrew,3,D3:13,0,0.0000,2,0.25,found cafe with pastries,,conv-44_b02,R1
+conv-44,63,Audrey,3,D3:14,0,0.0000,1,0.00,question only,,conv-44_b02,R1
+conv-44,64,Andrew,3,D3:15,0,0.0000,1,0.00,photo only,,conv-44_b02,R1
+conv-44,65,Audrey,3,D3:16,0,0.0000,1,0.00,questions only,,conv-44_b02,R1
+conv-44,66,Andrew,3,D3:17,608,0.1413,1,0.00,pastry list only,,conv-44_b02,R1
+conv-44,67,Audrey,3,D3:18,1214,0.2821,3,0.50,baked treats and pastry party plan,,conv-44_b02,R1
+conv-44,68,Andrew,3,D3:19,0,0.0000,1,0.00,agreement only,,conv-44_b02,R1
+conv-44,69,Audrey,3,D3:20,0,0.0000,1,0.00,comment only,,conv-44_b02,R1
+conv-44,70,Andrew,3,D3:21,0,0.0000,1,0.00,comment only,,conv-44_b02,R1
+conv-44,71,Audrey,3,D3:22,0,0.0000,1,0.00,comment only,,conv-44_b02,R1
+conv-44,72,Andrew,3,D3:23,0,0.0000,1,0.00,comment only,,conv-44_b02,R1
+conv-44,73,Audrey,3,D3:24,0,0.0000,1,0.00,platitude only,,conv-44_b02,R1
+conv-44,74,Andrew,3,D3:25,0,0.0000,1,0.00,comment only,,conv-44_b02,R1
+conv-44,75,Audrey,3,D3:26,1797,0.4175,3,0.50,tattoos of the dogs,,conv-44_b02,R1
+conv-44,76,Andrew,3,D3:27,0,0.0000,1,0.00,praise only,,conv-44_b02,R1
+conv-44,77,Audrey,3,D3:28,0,0.0000,2,0.25,tattoo shows love for pups,,conv-44_b02,R1
+conv-44,78,Andrew,3,D3:29,0,0.0000,1,0.00,question only,,conv-44_b02,R1
+conv-44,79,Audrey,3,D3:30,0,0.0000,2,0.25,strong bond with the dogs,,conv-44_b02,R1
+conv-44,80,Andrew,3,D3:31,0,0.0000,1,0.00,comment only,,conv-44_b03,R1
+conv-44,81,Audrey,4,D4:1,593,0.1378,3,0.50,hike and hummingbird sighting,,conv-44_b03,R1
+conv-44,82,Andrew,4,D4:2,592,0.1375,3,0.50,found a new open hiking space,,conv-44_b03,R1
+conv-44,83,Audrey,4,D4:3,0,0.0000,1,0.00,question only,,conv-44_b03,R1
+conv-44,84,Andrew,4,D4:4,0,0.0000,2,0.25,escapes city once a weekend,,conv-44_b03,R1
+conv-44,85,Audrey,4,D4:5,0,0.0000,1,0.00,comment only,,conv-44_b03,R1
+conv-44,86,Andrew,4,D4:6,0,0.0000,2,0.25,nature is therapeutic for him,,conv-44_b03,R1
+conv-44,87,Audrey,4,D4:7,0,0.0000,1,0.00,comment only,,conv-44_b03,R1
+conv-44,88,Andrew,4,D4:8,0,0.0000,2,0.25,captures and shares moments,,conv-44_b03,R1
+conv-44,89,Audrey,4,D4:9,0,0.0000,1,0.00,comment only,,conv-44_b03,R1
+conv-44,90,Andrew,4,D4:10,0,0.0000,1,0.00,platitude only,,conv-44_b03,R1
+conv-44,91,Audrey,4,D4:11,0,0.0000,1,0.00,platitude only,,conv-44_b03,R1
+conv-44,92,Andrew,4,D4:12,0,0.0000,1,0.00,platitude only,,conv-44_b03,R1
+conv-44,93,Audrey,4,D4:13,0,0.0000,1,0.00,platitude only,,conv-44_b03,R1
+conv-44,94,Andrew,4,D4:14,0,0.0000,1,0.00,platitude plus question,,conv-44_b03,R1
+conv-44,95,Audrey,4,D4:15,0,0.0000,1,0.00,generic update only,,conv-44_b03,R1
+conv-44,96,Andrew,4,D4:16,0,0.0000,1,0.00,question only,,conv-44_b03,R1
+conv-44,97,Audrey,4,D4:17,0,0.0000,2,0.25,dogs love hikes their happy place,,conv-44_b03,R1
+conv-44,98,Andrew,4,D4:18,0,0.0000,1,0.00,question only,,conv-44_b03,R1
+conv-44,99,Audrey,4,D4:19,0,0.0000,1,0.00,tease only,,conv-44_b03,R1
+conv-44,100,Andrew,4,D4:20,0,0.0000,1,0.00,comment plus question,,conv-44_b03,R1
+conv-44,101,Audrey,4,D4:21,1146,0.2663,2,0.25,fetch and doggie playdates,,conv-44_b03,R1
+conv-44,102,Andrew,4,D4:22,0,0.0000,1,0.00,comment only,,conv-44_b03,R1
+conv-44,103,Audrey,4,D4:23,571,0.1327,2,0.25,energy and new pals at playdates,,conv-44_b03,R1
+conv-44,104,Andrew,4,D4:24,0,0.0000,1,0.00,comment plus questions,,conv-44_b03,R1
+conv-44,105,Audrey,4,D4:25,1138,0.2644,2,0.25,party hats and dog park tip,,conv-44_b03,R1
+conv-44,106,Andrew,4,D4:26,0,0.0000,1,0.00,question only,,conv-44_b03,R1
+conv-44,107,Audrey,4,D4:27,0,0.0000,1,0.00,location answer,,conv-44_b03,R1
+conv-44,108,Andrew,4,D4:28,0,0.0000,1,0.00,thanks only,,conv-44_b03,R1
+conv-44,109,Audrey,4,D4:29,0,0.0000,1,0.00,comment only,,conv-44_b03,R1
+conv-44,110,Andrew,4,D4:30,0,0.0000,1,0.00,thanks and farewell,,conv-44_b03,R1
+conv-44,111,Andrew,5,D5:1,0,0.0000,3,0.50,searching shelters for a dog,,conv-44_b03,R1
+conv-44,112,Audrey,5,D5:2,0,0.0000,1,0.00,comment plus question,,conv-44_b03,R1
+conv-44,113,Andrew,5,D5:3,1683,0.3910,3,0.50,smaller dog fits apartment,,conv-44_b03,R1
+conv-44,114,Audrey,5,D5:4,0,0.0000,1,0.00,agreement only,,conv-44_b03,R1
+conv-44,115,Andrew,5,D5:5,1118,0.2598,2,0.25,pet-friendly housing is tough,,conv-44_b03,R1
+conv-44,116,Audrey,5,D5:6,0,0.0000,1,0.00,comment plus question,,conv-44_b03,R1
+conv-44,117,Andrew,5,D5:7,1671,0.3882,2,0.25,wants place near park or woods,,conv-44_b03,R1
+conv-44,118,Audrey,5,D5:8,556,0.1292,3,0.50,road trip to a national park,,conv-44_b03,R1
+conv-44,119,Andrew,5,D5:9,0,0.0000,1,0.00,comment plus question,,conv-44_b03,R1
+conv-44,120,Audrey,5,D5:10,0,0.0000,2,0.25,road trips every few months,,conv-44_b04,R1
+conv-44,121,Andrew,5,D5:11,0,0.0000,1,0.00,wish only,,conv-44_b04,R1
+conv-44,122,Audrey,5,D5:12,0,0.0000,1,0.00,comment only,,conv-44_b04,R1
+conv-44,123,Andrew,5,D5:13,0,0.0000,1,0.00,bucket list comment,,conv-44_b04,R1
+conv-44,124,Audrey,5,D5:14,0,0.0000,1,0.00,good luck only,,conv-44_b04,R1
+conv-44,125,Andrew,5,D5:15,0,0.0000,1,0.00,thanks only,,conv-44_b04,R1
+conv-44,126,Audrey,5,D5:16,0,0.0000,1,0.00,good luck only,,conv-44_b04,R1
+conv-44,127,Andrew,5,D5:17,0,0.0000,1,0.00,promise only,,conv-44_b04,R1
+conv-44,128,Audrey,5,D5:18,0,0.0000,1,0.00,offer only,,conv-44_b04,R1
+conv-44,129,Andrew,5,D5:19,0,0.0000,1,0.00,thanks only,,conv-44_b04,R1
+conv-44,130,Audrey,5,D5:20,0,0.0000,1,0.00,expectation only,,conv-44_b04,R1
+conv-44,131,Andrew,5,D5:21,0,0.0000,1,0.00,shelter mention,,conv-44_b04,R1
+conv-44,132,Audrey,5,D5:22,0,0.0000,1,0.00,farewell only,,conv-44_b04,R1
+conv-44,133,Andrew,6,D6:1,541,0.1257,3,0.50,hike with friends and girlfriend,,conv-44_b04,R1
+conv-44,134,Audrey,6,D6:2,2160,0.5019,4,0.75,signed up for pet bonding workshop,,conv-44_b04,R1
+conv-44,135,Andrew,6,D6:3,0,0.0000,1,0.00,question only,,conv-44_b04,R1
+conv-44,136,Audrey,6,D6:4,4304,1.0000,3,0.50,workshop flyer at pet store,,conv-44_b04,R1
+conv-44,137,Andrew,6,D6:5,0,0.0000,1,0.00,comment plus question,,conv-44_b04,R1
+conv-44,138,Audrey,6,D6:6,0,0.0000,1,0.00,comment only,,conv-44_b04,R1
+conv-44,139,Andrew,6,D6:7,0,0.0000,1,0.00,request only,,conv-44_b04,R1
+conv-44,140,Audrey,6,D6:8,0,0.0000,1,0.00,promise only,,conv-44_b04,R1
+conv-44,141,Andrew,6,D6:9,0,0.0000,1,0.00,thanks only,,conv-44_b04,R1
+conv-44,142,Audrey,6,D6:10,0,0.0000,1,0.00,comment only,,conv-44_b04,R1
+conv-44,143,Andrew,6,D6:11,0,0.0000,1,0.00,comment only,,conv-44_b04,R1
+conv-44,144,Audrey,6,D6:12,530,0.1231,2,0.25,positive reinforcement not punishment,,conv-44_b04,R1
+conv-44,145,Andrew,6,D6:13,0,0.0000,1,0.00,agreement only,,conv-44_b04,R1
+conv-44,146,Audrey,6,D6:14,0,0.0000,1,0.00,feeling only,,conv-44_b04,R1
+conv-44,147,Andrew,6,D6:15,0,0.0000,1,0.00,comment and farewell,,conv-44_b04,R1
+conv-44,148,Audrey,6,D6:16,0,0.0000,1,0.00,farewell only,,conv-44_b04,R1
+conv-44,149,Audrey,7,D7:1,0,0.0000,3,0.50,pups off leash at the park,,conv-44_b04,R1
+conv-44,150,Andrew,7,D7:2,0,0.0000,1,0.00,comment plus question,,conv-44_b04,R1
+conv-44,151,Audrey,7,D7:3,0,0.0000,3,0.50,national park peak at sunset,,conv-44_b04,R1
+conv-44,152,Andrew,7,D7:4,0,0.0000,1,0.00,comment plus question,,conv-44_b04,R1
+conv-44,153,Audrey,7,D7:5,0,0.0000,1,0.00,photo only,,conv-44_b04,R1
+conv-44,154,Andrew,7,D7:6,0,0.0000,1,0.00,comment only,,conv-44_b04,R1
+conv-44,155,Audrey,7,D7:7,0,0.0000,1,0.00,comment plus question,,conv-44_b04,R1
+conv-44,156,Andrew,7,D7:8,2072,0.4814,3,0.50,still hunting pet-friendly spot,,conv-44_b04,R1
+conv-44,157,Audrey,7,D7:9,0,0.0000,1,0.00,encouragement only,,conv-44_b04,R1
+conv-44,158,Andrew,7,D7:10,0,0.0000,1,0.00,resolve only,,conv-44_b04,R1
+conv-44,159,Audrey,7,D7:11,0,0.0000,1,0.00,offer only,,conv-44_b04,R1
+conv-44,160,Andrew,7,D7:12,0,0.0000,1,0.00,thanks only,,conv-44_b05,R1
+conv-44,161,Audrey,7,D7:13,0,0.0000,1,0.00,support only,,conv-44_b05,R1
+conv-44,162,Andrew,8,D8:1,1024,0.2379,4,0.75,rock climbing class reached the top,,conv-44_b05,R1
+conv-44,163,Audrey,8,D8:2,0,0.0000,1,0.00,praise plus request,,conv-44_b05,R1
+conv-44,164,Andrew,8,D8:3,0,0.0000,2,0.25,climb was challenging and satisfying,,conv-44_b05,R1
+conv-44,165,Audrey,8,D8:4,0,0.0000,1,0.00,comment plus question,,conv-44_b05,R1
+conv-44,166,Andrew,8,D8:5,0,0.0000,2,0.25,newbie climbed with friend support,,conv-44_b05,R1
+conv-44,167,Audrey,8,D8:6,0,0.0000,1,0.00,comment plus question,,conv-44_b05,R1
+conv-44,168,Andrew,8,D8:7,1012,0.2351,3,0.50,wants kayaking and bungee jumping,,conv-44_b05,R1
+conv-44,169,Audrey,8,D8:8,0,0.0000,3,0.50,found new dog walking spot,,conv-44_b05,R1
+conv-44,170,Andrew,8,D8:9,0,0.0000,1,0.00,acceptance only,,conv-44_b05,R1
+conv-44,171,Audrey,8,D8:10,0,0.0000,1,0.00,anticipation only,,conv-44_b05,R1
+conv-44,172,Andrew,8,D8:11,0,0.0000,1,0.00,anticipation only,,conv-44_b05,R1
+conv-44,173,Audrey,8,D8:12,0,0.0000,1,0.00,photo only,,conv-44_b05,R1
+conv-44,174,Andrew,8,D8:13,0,0.0000,1,0.00,comment plus question,,conv-44_b05,R1
+conv-44,175,Audrey,8,D8:14,499,0.1159,1,0.00,walk duration answer,,conv-44_b05,R1
+conv-44,176,Andrew,8,D8:15,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,177,Audrey,8,D8:16,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,178,Andrew,8,D8:17,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,179,Audrey,8,D8:18,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,180,Andrew,8,D8:19,0,0.0000,1,0.00,platitude only,,conv-44_b05,R1
+conv-44,181,Audrey,8,D8:20,0,0.0000,1,0.00,platitude only,,conv-44_b05,R1
+conv-44,182,Andrew,8,D8:21,0,0.0000,1,0.00,agreement only,,conv-44_b05,R1
+conv-44,183,Audrey,8,D8:22,0,0.0000,1,0.00,photo comment,,conv-44_b05,R1
+conv-44,184,Andrew,8,D8:23,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,185,Audrey,8,D8:24,0,0.0000,1,0.00,feeling only,,conv-44_b05,R1
+conv-44,186,Andrew,8,D8:25,0,0.0000,1,0.00,platitude only,,conv-44_b05,R1
+conv-44,187,Audrey,8,D8:26,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,188,Andrew,8,D8:27,486,0.1129,1,0.00,nature reset comment,,conv-44_b05,R1
+conv-44,189,Audrey,8,D8:28,0,0.0000,1,0.00,platitude only,,conv-44_b05,R1
+conv-44,190,Audrey,9,D9:1,484,0.1125,4,0.75,moved to place with big backyard,,conv-44_b05,R1
+conv-44,191,Andrew,9,D9:2,0,0.0000,1,0.00,comment plus question,,conv-44_b05,R1
+conv-44,192,Audrey,9,D9:3,0,0.0000,2,0.25,dogs love the new space,,conv-44_b05,R1
+conv-44,193,Andrew,9,D9:4,0,0.0000,1,0.00,comment plus question,,conv-44_b05,R1
+conv-44,194,Audrey,9,D9:5,1440,0.3346,3,0.50,set up doggy agility area,,conv-44_b05,R1
+conv-44,195,Andrew,9,D9:6,0,0.0000,1,0.00,comment only,,conv-44_b05,R1
+conv-44,196,Audrey,9,D9:7,0,0.0000,1,0.00,question only,,conv-44_b05,R1
+conv-44,197,Andrew,9,D9:8,0,0.0000,2,0.25,mentions doggy daycare nearby,,conv-44_b05,R1
+conv-44,198,Audrey,9,D9:9,0,0.0000,1,0.00,thanks only,,conv-44_b05,R1
+conv-44,199,Andrew,9,D9:10,0,0.0000,1,0.00,offer only,,conv-44_b05,R1
+conv-44,200,Audrey,9,D9:11,0,0.0000,1,0.00,thanks only,,conv-44_b06,R1
+conv-44,201,Andrew,9,D9:12,0,0.0000,1,0.00,comment only,,conv-44_b06,R1
+conv-44,202,Audrey,9,D9:13,0,0.0000,1,0.00,platitude only,,conv-44_b06,R1
+conv-44,203,Andrew,9,D9:14,0,0.0000,1,0.00,comment only,,conv-44_b06,R1
+conv-44,204,Audrey,9,D9:15,0,0.0000,1,0.00,comment only,,conv-44_b06,R1
+conv-44,205,Andrew,9,D9:16,0,0.0000,1,0.00,photo plus question,,conv-44_b06,R1
+conv-44,206,Audrey,9,D9:17,0,0.0000,2,0.25,unpacking after moving house,,conv-44_b06,R1
+conv-44,207,Andrew,9,D9:18,0,0.0000,2,0.25,hiked with friends last Friday,,conv-44_b06,R1
+conv-44,208,Audrey,9,D9:19,0,0.0000,1,0.00,request only,,conv-44_b06,R1
+conv-44,209,Andrew,9,D9:20,465,0.1080,2,0.25,misses connection with nature,,conv-44_b06,R1
+conv-44,210,Audrey,9,D9:21,0,0.0000,1,0.00,comment only,,conv-44_b06,R1
+conv-44,211,Andrew,9,D9:22,0,0.0000,1,0.00,question only,,conv-44_b06,R1
+conv-44,212,Audrey,9,D9:23,462,0.1073,3,0.50,mountain lake hike years ago,,conv-44_b06,R1
+conv-44,213,Andrew,9,D9:24,0,0.0000,1,0.00,comment only,,conv-44_b06,R1
+conv-44,214,Audrey,9,D9:25,0,0.0000,1,0.00,comment only,,conv-44_b06,R1
+conv-44,215,Andrew,9,D9:26,0,0.0000,1,0.00,comment only,,conv-44_b06,R1
+conv-44,216,Audrey,9,D9:27,0,0.0000,1,0.00,platitude only,,conv-44_b06,R1
+conv-44,217,Audrey,10,D10:1,914,0.2124,3,0.50,taking dog training course,,conv-44_b06,R1
+conv-44,218,Andrew,10,D10:2,0,0.0000,2,0.25,still no dog-friendly rental,,conv-44_b06,R1
+conv-44,219,Audrey,10,D10:3,0,0.0000,2,0.25,course a time sink but paying off,,conv-44_b06,R1
+conv-44,220,Andrew,10,D10:4,0,0.0000,1,0.00,comment only,,conv-44_b06,R1
+conv-44,221,Audrey,10,D10:5,453,0.1053,1,0.00,feeling comment,,conv-44_b06,R1
+conv-44,222,Andrew,10,D10:6,0,0.0000,1,0.00,questions only,,conv-44_b06,R1
+conv-44,223,Audrey,10,D10:7,451,0.1048,3,0.50,breeds are Jack Russell and Chihuahua,,conv-44_b06,R1
+conv-44,224,Andrew,10,D10:8,0,0.0000,1,0.00,comment plus questions,,conv-44_b06,R1
+conv-44,225,Audrey,10,D10:9,0,0.0000,2,0.25,all three and a playdate,,conv-44_b06,R1
+conv-44,226,Andrew,10,D10:10,0,0.0000,1,0.00,comment only,,conv-44_b06,R1
+conv-44,227,Audrey,10,D10:11,0,0.0000,1,0.00,comment plus question,,conv-44_b06,R1
+conv-44,228,Andrew,10,D10:12,446,0.1036,3,0.50,getting into cooking new recipes,,conv-44_b06,R1
+conv-44,229,Audrey,10,D10:13,1335,0.3102,2,0.25,chicken pot pie favorite recipe,,conv-44_b06,R1
+conv-44,230,Andrew,10,D10:14,0,0.0000,1,0.00,request plus question,,conv-44_b06,R1
+conv-44,231,Audrey,10,D10:15,0,0.0000,2,0.25,family recipe reminds her of grandma,,conv-44_b06,R1
+conv-44,232,Andrew,10,D10:16,884,0.2054,2,0.25,cooking helps him de-stress,,conv-44_b06,R1
+conv-44,233,Audrey,10,D10:17,0,0.0000,2,0.25,cooking is an escape for her,,conv-44_b06,R1
+conv-44,234,Andrew,10,D10:18,0,0.0000,2,0.25,cooking becoming a favorite hobby,,conv-44_b06,R1
+conv-44,235,Audrey,10,D10:19,0,0.0000,2,0.25,cooking as self-care with music,,conv-44_b06,R1
+conv-44,236,Andrew,10,D10:20,0,0.0000,1,0.00,comment plus question,,conv-44_b06,R1
+conv-44,237,Audrey,10,D10:21,0,0.0000,1,0.00,garlic answer only,,conv-44_b06,R1
+conv-44,238,Andrew,10,D10:22,0,0.0000,1,0.00,comment plus request,,conv-44_b06,R1
+conv-44,239,Audrey,10,D10:23,1305,0.3032,2,0.25,roasted chicken recipe offer,,conv-44_b06,R1
+conv-44,240,Andrew,10,D10:24,0,0.0000,1,0.00,question only,,conv-44_b07,R1
+conv-44,241,Audrey,10,D10:25,0,0.0000,2,0.25,recipe based on Mediterranean flavors,,conv-44_b07,R1
+conv-44,242,Andrew,10,D10:26,0,0.0000,1,0.00,thanks only,,conv-44_b07,R1
+conv-44,243,Audrey,10,D10:27,0,0.0000,1,0.00,request only,,conv-44_b07,R1
+conv-44,244,Andrew,10,D10:28,0,0.0000,1,0.00,promise only,,conv-44_b07,R1
+conv-44,245,Audrey,10,D10:29,0,0.0000,1,0.00,farewell only,,conv-44_b07,R1
+conv-44,246,Andrew,11,D11:1,0,0.0000,3,0.50,picnic with girlfriend last Friday,,conv-44_b07,R1
+conv-44,247,Audrey,11,D11:2,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,248,Andrew,11,D11:3,0,0.0000,1,0.00,question with wishes,,conv-44_b07,R1
+conv-44,249,Audrey,11,D11:4,425,0.0987,2,0.25,found a breeder nearby,,conv-44_b07,R1
+conv-44,250,Andrew,11,D11:5,0,0.0000,2,0.25,found a few leash parks,,conv-44_b07,R1
+conv-44,251,Audrey,11,D11:6,0,0.0000,2,0.25,wants to join the hike,,conv-44_b07,R1
+conv-44,252,Andrew,11,D11:7,844,0.1961,3,0.50,plans next month trail hike,,conv-44_b07,R1
+conv-44,253,Audrey,11,D11:8,0,0.0000,1,0.00,anticipation only,,conv-44_b07,R1
+conv-44,254,Andrew,11,D11:9,840,0.1952,2,0.25,shares trail map for next month,,conv-44_b07,R1
+conv-44,255,Audrey,11,D11:10,0,0.0000,1,0.00,intention only,,conv-44_b07,R1
+conv-44,256,Andrew,11,D11:11,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,257,Audrey,11,D11:12,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,258,Andrew,11,D11:13,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,259,Audrey,11,D11:14,0,0.0000,1,0.00,tease only,,conv-44_b07,R1
+conv-44,260,Andrew,11,D11:15,0,0.0000,1,0.00,comment plus question,,conv-44_b07,R1
+conv-44,261,Audrey,11,D11:16,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,262,Andrew,11,D11:17,0,0.0000,1,0.00,anticipation only,,conv-44_b07,R1
+conv-44,263,Audrey,11,D11:18,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,264,Andrew,11,D11:19,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,265,Audrey,11,D11:20,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,266,Andrew,11,D11:21,0,0.0000,1,0.00,photo comment,,conv-44_b07,R1
+conv-44,267,Audrey,11,D11:22,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,268,Andrew,11,D11:23,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,269,Audrey,11,D11:24,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,270,Andrew,11,D11:25,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,271,Audrey,11,D11:26,0,0.0000,1,0.00,anticipation only,,conv-44_b07,R1
+conv-44,272,Andrew,11,D11:27,0,0.0000,1,0.00,anticipation only,,conv-44_b07,R1
+conv-44,273,Audrey,11,D11:28,0,0.0000,1,0.00,photo comment,,conv-44_b07,R1
+conv-44,274,Andrew,11,D11:29,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,275,Audrey,11,D11:30,0,0.0000,1,0.00,photo only,,conv-44_b07,R1
+conv-44,276,Andrew,11,D11:31,0,0.0000,1,0.00,question only,,conv-44_b07,R1
+conv-44,277,Audrey,11,D11:32,0,0.0000,2,0.25,hiked there last year three hours away,,conv-44_b07,R1
+conv-44,278,Andrew,11,D11:33,0,0.0000,1,0.00,comment only,,conv-44_b07,R1
+conv-44,279,Audrey,11,D11:34,0,0.0000,1,0.00,feeling comment,,conv-44_b07,R1
+conv-44,280,Andrew,11,D11:35,0,0.0000,1,0.00,comment only,,conv-44_b08,R1
+conv-44,281,Audrey,11,D11:36,0,0.0000,1,0.00,comment only,,conv-44_b08,R1
+conv-44,282,Andrew,11,D11:37,0,0.0000,1,0.00,platitude only,,conv-44_b08,R1
+conv-44,283,Audrey,11,D11:38,0,0.0000,1,0.00,platitude only,,conv-44_b08,R1
+conv-44,284,Andrew,12,D12:1,2730,0.6343,4,0.75,adopted puppy Toby new in life,,conv-44_b08,R1
+conv-44,285,Audrey,12,D12:2,0,0.0000,1,0.00,congrats only,,conv-44_b08,R1
+conv-44,286,Andrew,12,D12:3,1164,0.2704,2,0.25,work piling up misses hikes,,conv-44_b08,R1
+conv-44,287,Audrey,12,D12:4,0,0.0000,2,0.25,suggests joint hike with pups,,conv-44_b08,R1
+conv-44,288,Andrew,12,D12:5,0,0.0000,2,0.25,hike plans for next month,,conv-44_b08,R1
+conv-44,289,Audrey,12,D12:6,0,0.0000,2,0.25,made personalized tags for dogs,,conv-44_b08,R1
+conv-44,290,Andrew,12,D12:7,0,0.0000,1,0.00,comment plus question,,conv-44_b08,R1
+conv-44,291,Audrey,12,D12:8,0,0.0000,1,0.00,confirmation only,,conv-44_b08,R1
+conv-44,292,Andrew,12,D12:9,0,0.0000,1,0.00,comment only,,conv-44_b08,R1
+conv-44,293,Audrey,12,D12:10,0,0.0000,1,0.00,comment only,,conv-44_b08,R1
+conv-44,294,Andrew,12,D12:11,0,0.0000,1,0.00,comment only,,conv-44_b08,R1
+conv-44,295,Audrey,12,D12:12,0,0.0000,1,0.00,platitude only,,conv-44_b08,R1
+conv-44,296,Andrew,12,D12:13,0,0.0000,1,0.00,anticipation only,,conv-44_b08,R1
+conv-44,297,Audrey,12,D12:14,0,0.0000,1,0.00,anticipation only,,conv-44_b08,R1
+conv-44,298,Andrew,12,D12:15,0,0.0000,1,0.00,comment only,,conv-44_b08,R1
+conv-44,299,Audrey,12,D12:16,0,0.0000,1,0.00,anticipation only,,conv-44_b08,R1
+conv-44,300,Andrew,12,D12:17,0,0.0000,1,0.00,farewell only,,conv-44_b08,R1
+conv-44,301,Andrew,13,D13:1,1492,0.3467,3,0.50,volunteered at pet shelter Monday,,conv-44_b08,R1
+conv-44,302,Audrey,13,D13:2,0,0.0000,1,0.00,praise only,,conv-44_b08,R1
+conv-44,303,Andrew,13,D13:3,0,0.0000,1,0.00,comment plus question,,conv-44_b08,R1
+conv-44,304,Audrey,13,D13:4,0,0.0000,1,0.00,pic only,,conv-44_b08,R1
+conv-44,305,Andrew,13,D13:5,0,0.0000,1,0.00,questions only,,conv-44_b08,R1
+conv-44,306,Audrey,13,D13:6,736,0.1710,3,0.50,describes four dogs personalities,,conv-44_b08,R1
+conv-44,307,Andrew,13,D13:7,0,0.0000,1,0.00,comment only,,conv-44_b08,R1
+conv-44,308,Audrey,13,D13:8,1098,0.2551,3,0.50,Max her childhood dog,,conv-44_b08,R1
+conv-44,309,Andrew,13,D13:9,0,0.0000,1,0.00,comment plus question,,conv-44_b08,R1
+conv-44,310,Audrey,13,D13:10,1092,0.2537,3,0.50,walks with Max as a kid,,conv-44_b08,R1
+conv-44,311,Andrew,13,D13:11,0,0.0000,1,0.00,platitude only,,conv-44_b08,R1
+conv-44,312,Audrey,13,D13:12,0,0.0000,1,0.00,platitude only,,conv-44_b08,R1
+conv-44,313,Andrew,13,D13:13,0,0.0000,1,0.00,comment only,,conv-44_b08,R1
+conv-44,314,Audrey,13,D13:14,0,0.0000,1,0.00,platitude only,,conv-44_b08,R1
+conv-44,315,Andrew,13,D13:15,0,0.0000,1,0.00,comment only,,conv-44_b08,R1
+conv-44,316,Audrey,13,D13:16,0,0.0000,1,0.00,praise only,,conv-44_b08,R1
+conv-44,317,Andrew,14,D14:1,714,0.1659,3,0.50,camping weekend with girlfriend and Toby,,conv-44_b08,R1
+conv-44,318,Audrey,14,D14:2,1780,0.4136,3,0.50,started agility classes with pups,,conv-44_b08,R1
+conv-44,319,Andrew,14,D14:3,0,0.0000,1,0.00,comment only,,conv-44_b08,R1
+conv-44,320,Audrey,14,D14:4,354,0.0822,2,0.25,park practice twice a week,,conv-44_b09,R1
+conv-44,321,Andrew,14,D14:5,0,0.0000,1,0.00,comment plus photo,,conv-44_b09,R1
+conv-44,322,Audrey,14,D14:6,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,323,Andrew,14,D14:7,0,0.0000,1,0.00,question only,,conv-44_b09,R1
+conv-44,324,Audrey,14,D14:8,350,0.0813,2,0.25,two hour hike with views,,conv-44_b09,R1
+conv-44,325,Andrew,14,D14:9,0,0.0000,1,0.00,wish only,,conv-44_b09,R1
+conv-44,326,Audrey,14,D14:10,0,0.0000,1,0.00,comment plus question,,conv-44_b09,R1
+conv-44,327,Andrew,14,D14:11,0,0.0000,1,0.00,opinion only,,conv-44_b09,R1
+conv-44,328,Audrey,14,D14:12,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,329,Andrew,14,D14:13,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,330,Audrey,14,D14:14,0,0.0000,1,0.00,feeling comment,,conv-44_b09,R1
+conv-44,331,Andrew,14,D14:15,0,0.0000,1,0.00,platitude only,,conv-44_b09,R1
+conv-44,332,Audrey,14,D14:16,0,0.0000,1,0.00,platitude only,,conv-44_b09,R1
+conv-44,333,Andrew,14,D14:17,0,0.0000,1,0.00,hope only,,conv-44_b09,R1
+conv-44,334,Audrey,14,D14:18,0,0.0000,1,0.00,question only,,conv-44_b09,R1
+conv-44,335,Andrew,14,D14:19,0,0.0000,2,0.25,Toby is a German Shepherd,,conv-44_b09,R1
+conv-44,336,Audrey,14,D14:20,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,337,Andrew,14,D14:21,0,0.0000,1,0.00,intention only,,conv-44_b09,R1
+conv-44,338,Audrey,14,D14:22,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,339,Andrew,14,D14:23,0,0.0000,1,0.00,question only,,conv-44_b09,R1
+conv-44,340,Audrey,14,D14:24,0,0.0000,2,0.25,advice on time and energy,,conv-44_b09,R1
+conv-44,341,Andrew,14,D14:25,0,0.0000,1,0.00,thanks only,,conv-44_b09,R1
+conv-44,342,Audrey,14,D14:26,0,0.0000,1,0.00,good luck only,,conv-44_b09,R1
+conv-44,343,Andrew,14,D14:27,331,0.0769,1,0.00,farewell mention only,,conv-44_b09,R1
+conv-44,344,Audrey,15,D15:1,330,0.0767,3,0.50,got tattoo of her four dogs,,conv-44_b09,R1
+conv-44,345,Andrew,15,D15:2,0,0.0000,2,0.25,farm trip for fresh veggies,,conv-44_b09,R1
+conv-44,346,Audrey,15,D15:3,0,0.0000,3,0.50,vet trip chaotic with four dogs,,conv-44_b09,R1
+conv-44,347,Andrew,15,D15:4,0,0.0000,1,0.00,comment plus question,,conv-44_b09,R1
+conv-44,348,Audrey,15,D15:5,0,0.0000,3,0.50,names four dogs and their spots,,conv-44_b09,R1
+conv-44,349,Andrew,15,D15:6,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,350,Audrey,15,D15:7,0,0.0000,1,0.00,photo only,,conv-44_b09,R1
+conv-44,351,Andrew,15,D15:8,0,0.0000,1,0.00,comment plus question,,conv-44_b09,R1
+conv-44,352,Audrey,15,D15:9,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,353,Andrew,15,D15:10,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,354,Audrey,15,D15:11,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,355,Andrew,15,D15:12,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,356,Audrey,15,D15:13,0,0.0000,1,0.00,feeling comment,,conv-44_b09,R1
+conv-44,357,Andrew,15,D15:14,317,0.0737,1,0.00,platitude only,,conv-44_b09,R1
+conv-44,358,Audrey,15,D15:15,316,0.0734,1,0.00,photo plus platitude,,conv-44_b09,R1
+conv-44,359,Andrew,15,D15:16,0,0.0000,1,0.00,comment only,,conv-44_b09,R1
+conv-44,360,Audrey,15,D15:17,0,0.0000,1,0.00,comment only,,conv-44_b10,R1
+conv-44,361,Andrew,15,D15:18,0,0.0000,1,0.00,comment only,,conv-44_b10,R1
+conv-44,362,Audrey,15,D15:19,0,0.0000,1,0.00,thanks only,,conv-44_b10,R1
+conv-44,363,Andrew,16,D16:1,622,0.1445,3,0.50,took a break at new cafe,,conv-44_b10,R1
+conv-44,364,Audrey,16,D16:2,310,0.0720,3,0.50,learned to groom her dogs,,conv-44_b10,R1
+conv-44,365,Andrew,16,D16:3,0,0.0000,1,0.00,comment plus request,,conv-44_b10,R1
+conv-44,366,Audrey,16,D16:4,0,0.0000,1,0.00,photo only,,conv-44_b10,R1
+conv-44,367,Andrew,16,D16:5,0,0.0000,1,0.00,comment plus question,,conv-44_b10,R1
+conv-44,368,Audrey,16,D16:6,306,0.0711,3,0.50,took dog grooming course,,conv-44_b10,R1
+conv-44,369,Andrew,16,D16:7,0,0.0000,1,0.00,interest only,,conv-44_b10,R1
+conv-44,370,Audrey,16,D16:8,304,0.0706,2,0.25,grooming tips patient and gentle,,conv-44_b10,R1
+conv-44,371,Andrew,16,D16:9,0,0.0000,1,0.00,thanks only,,conv-44_b10,R1
+conv-44,372,Audrey,16,D16:10,0,0.0000,1,0.00,offer only,,conv-44_b10,R1
+conv-44,373,Andrew,16,D16:11,0,0.0000,1,0.00,thanks plus question,,conv-44_b10,R1
+conv-44,374,Audrey,16,D16:12,0,0.0000,1,0.00,weekend stroll plan,,conv-44_b10,R1
+conv-44,375,Andrew,16,D16:13,0,0.0000,3,0.50,weekend trip to nature reserve,,conv-44_b10,R1
+conv-44,376,Audrey,16,D16:14,0,0.0000,1,0.00,comment only,,conv-44_b10,R1
+conv-44,377,Andrew,16,D16:15,0,0.0000,1,0.00,promise only,,conv-44_b10,R1
+conv-44,378,Audrey,16,D16:16,0,0.0000,1,0.00,thanks only,,conv-44_b10,R1
+conv-44,379,Andrew,16,D16:17,0,0.0000,1,0.00,comment only,,conv-44_b10,R1
+conv-44,380,Audrey,16,D16:18,0,0.0000,1,0.00,farewell only,,conv-44_b10,R1
+conv-44,381,Andrew,16,D16:19,0,0.0000,1,0.00,farewell only,,conv-44_b10,R1
+conv-44,382,Andrew,17,D17:1,584,0.1357,3,0.50,fishing trip with girlfriend,,conv-44_b10,R1
+conv-44,383,Audrey,17,D17:2,0,0.0000,3,0.50,remembered mountain lake with friends,,conv-44_b10,R1
+conv-44,384,Andrew,17,D17:3,0,0.0000,1,0.00,comment plus question,,conv-44_b10,R1
+conv-44,385,Audrey,17,D17:4,867,0.2014,2,0.25,grooming routine for her dogs,,conv-44_b10,R1
+conv-44,386,Andrew,17,D17:5,0,0.0000,1,0.00,comment only,,conv-44_b10,R1
+conv-44,387,Audrey,17,D17:6,0,0.0000,1,0.00,feeling comment,,conv-44_b10,R1
+conv-44,388,Andrew,17,D17:7,0,0.0000,1,0.00,platitude only,,conv-44_b10,R1
+conv-44,389,Audrey,17,D17:8,0,0.0000,1,0.00,feeling comment,,conv-44_b10,R1
+conv-44,390,Andrew,17,D17:9,0,0.0000,1,0.00,hope only,,conv-44_b10,R1
+conv-44,391,Audrey,17,D17:10,0,0.0000,1,0.00,feeling comment,,conv-44_b10,R1
+conv-44,392,Andrew,17,D17:11,0,0.0000,1,0.00,comment only,,conv-44_b10,R1
+conv-44,393,Audrey,17,D17:12,0,0.0000,1,0.00,offer only,,conv-44_b10,R1
+conv-44,394,Andrew,17,D17:13,0,0.0000,1,0.00,thanks only,,conv-44_b10,R1
+conv-44,395,Audrey,17,D17:14,0,0.0000,1,0.00,advice only,,conv-44_b10,R1
+conv-44,396,Andrew,17,D17:15,0,0.0000,1,0.00,thanks only,,conv-44_b10,R1
+conv-44,397,Audrey,17,D17:16,0,0.0000,1,0.00,offer only,,conv-44_b10,R1
+conv-44,398,Andrew,17,D17:17,0,0.0000,1,0.00,thanks plus photo,,conv-44_b10,R1
+conv-44,399,Audrey,17,D17:18,0,0.0000,1,0.00,comment only,,conv-44_b10,R1
+conv-44,400,Andrew,17,D17:19,0,0.0000,1,0.00,comment only,,conv-44_b11,R1
+conv-44,401,Audrey,17,D17:20,0,0.0000,1,0.00,comment only,,conv-44_b11,R1
+conv-44,402,Andrew,17,D17:21,0,0.0000,1,0.00,anticipation only,,conv-44_b11,R1
+conv-44,403,Andrew,18,D18:1,813,0.1889,3,0.50,work stress upsetting his balance,,conv-44_b11,R1
+conv-44,404,Audrey,18,D18:2,0,0.0000,1,0.00,support only,,conv-44_b11,R1
+conv-44,405,Andrew,18,D18:3,0,0.0000,1,0.00,question only,,conv-44_b11,R1
+conv-44,406,Audrey,18,D18:4,0,0.0000,1,0.00,routine description,,conv-44_b11,R1
+conv-44,407,Andrew,18,D18:5,0,0.0000,1,0.00,small habits comment,,conv-44_b11,R1
+conv-44,408,Audrey,18,D18:6,532,0.1236,3,0.50,organized doggy playdate with neighbors,,conv-44_b11,R1
+conv-44,409,Andrew,18,D18:7,0,0.0000,1,0.00,comment plus question,,conv-44_b11,R1
+conv-44,410,Audrey,18,D18:8,0,0.0000,1,0.00,photo only,,conv-44_b11,R1
+conv-44,411,Andrew,18,D18:9,0,0.0000,1,0.00,comment only,,conv-44_b11,R1
+conv-44,412,Audrey,18,D18:10,786,0.1826,2,0.25,bought new beds for dogs,,conv-44_b11,R1
+conv-44,413,Andrew,18,D18:11,0,0.0000,1,0.00,comment plus question,,conv-44_b11,R1
+conv-44,414,Audrey,18,D18:12,520,0.1208,1,0.00,photo only,,conv-44_b11,R1
+conv-44,415,Andrew,18,D18:13,0,0.0000,1,0.00,question only,,conv-44_b11,R1
+conv-44,416,Audrey,18,D18:14,0,0.0000,1,0.00,comment only,,conv-44_b11,R1
+conv-44,417,Andrew,18,D18:15,0,0.0000,2,0.25,weekend hike sunset escape,,conv-44_b11,R1
+conv-44,418,Audrey,18,D18:16,0,0.0000,1,0.00,comment plus question,,conv-44_b11,R1
+conv-44,419,Andrew,18,D18:17,0,0.0000,1,0.00,comment only,,conv-44_b11,R1
+conv-44,420,Audrey,18,D18:18,0,0.0000,1,0.00,question only,,conv-44_b11,R1
+conv-44,421,Andrew,18,D18:19,0,0.0000,1,0.00,status answer only,,conv-44_b11,R1
+conv-44,422,Audrey,18,D18:20,0,0.0000,1,0.00,encouragement only,,conv-44_b11,R1
+conv-44,423,Andrew,18,D18:21,0,0.0000,1,0.00,thanks only,,conv-44_b11,R1
+conv-44,424,Audrey,18,D18:22,0,0.0000,1,0.00,encouragement only,,conv-44_b11,R1
+conv-44,425,Andrew,19,D19:1,0,0.0000,1,0.00,greeting plus question,,conv-44_b11,R1
+conv-44,426,Audrey,19,D19:2,0,0.0000,4,0.75,leash snapped dog bolted at park,,conv-44_b11,R1
+conv-44,427,Andrew,19,D19:3,0,0.0000,1,0.00,sympathy plus question,,conv-44_b11,R1
+conv-44,428,Audrey,19,D19:4,492,0.1143,2,0.25,calmed her with hugs and calm talk,,conv-44_b11,R1
+conv-44,429,Andrew,19,D19:5,0,0.0000,1,0.00,comment plus question,,conv-44_b11,R1
+conv-44,430,Audrey,19,D19:6,244,0.0567,2,0.25,trust needs patience and training,,conv-44_b11,R1
+conv-44,431,Andrew,19,D19:7,0,0.0000,1,0.00,thanks plus question,,conv-44_b11,R1
+conv-44,432,Audrey,19,D19:8,0,0.0000,2,0.25,teaches sit stay shake tricks,,conv-44_b11,R1
+conv-44,433,Andrew,19,D19:9,0,0.0000,1,0.00,comment plus question,,conv-44_b11,R1
+conv-44,434,Audrey,19,D19:10,480,0.1115,1,0.00,walk frequency answer,,conv-44_b11,R1
+conv-44,435,Andrew,19,D19:11,0,0.0000,1,0.00,question only,,conv-44_b11,R1
+conv-44,436,Audrey,19,D19:12,476,0.1106,3,0.50,Jack Russell and Chihuahua mixes,,conv-44_b11,R1
+conv-44,437,Andrew,19,D19:13,0,0.0000,1,0.00,comment only,,conv-44_b11,R1
+conv-44,438,Audrey,19,D19:14,0,0.0000,1,0.00,feeling comment,,conv-44_b11,R1
+conv-44,439,Andrew,19,D19:15,235,0.0546,1,0.00,photo comment,,conv-44_b11,R1
+conv-44,440,Audrey,19,D19:16,0,0.0000,2,0.25,keeps a small garden too,,conv-44_b12,R1
+conv-44,441,Andrew,19,D19:17,0,0.0000,1,0.00,question only,,conv-44_b12,R1
+conv-44,442,Audrey,19,D19:18,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,443,Andrew,19,D19:19,0,0.0000,1,0.00,question only,,conv-44_b12,R1
+conv-44,444,Audrey,19,D19:20,460,0.1069,1,0.00,flower name answer,,conv-44_b12,R1
+conv-44,445,Andrew,19,D19:21,0,0.0000,1,0.00,comment plus question,,conv-44_b12,R1
+conv-44,446,Audrey,19,D19:22,0,0.0000,1,0.00,care answer only,,conv-44_b12,R1
+conv-44,447,Andrew,19,D19:23,0,0.0000,1,0.00,question only,,conv-44_b12,R1
+conv-44,448,Audrey,19,D19:24,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,449,Andrew,19,D19:25,0,0.0000,1,0.00,question only,,conv-44_b12,R1
+conv-44,450,Audrey,19,D19:26,0,0.0000,1,0.00,short answer,,conv-44_b12,R1
+conv-44,451,Andrew,19,D19:27,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,452,Audrey,19,D19:28,0,0.0000,1,0.00,feeling comment,,conv-44_b12,R1
+conv-44,453,Andrew,19,D19:29,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,454,Audrey,19,D19:30,0,0.0000,1,0.00,feeling comment,,conv-44_b12,R1
+conv-44,455,Andrew,20,D20:1,219,0.0509,3,0.50,beach trip planned next month,,conv-44_b12,R1
+conv-44,456,Audrey,20,D20:2,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,457,Andrew,20,D20:3,0,0.0000,1,0.00,anticipation only,,conv-44_b12,R1
+conv-44,458,Audrey,20,D20:4,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,459,Andrew,20,D20:5,215,0.0500,1,0.00,comment plus question,,conv-44_b12,R1
+conv-44,460,Audrey,20,D20:6,0,0.0000,2,0.25,dog park visit last Saturday,,conv-44_b12,R1
+conv-44,461,Andrew,20,D20:7,0,0.0000,1,0.00,anticipation only,,conv-44_b12,R1
+conv-44,462,Audrey,20,D20:8,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,463,Andrew,20,D20:9,0,0.0000,1,0.00,platitude only,,conv-44_b12,R1
+conv-44,464,Audrey,20,D20:10,0,0.0000,1,0.00,comment plus question,,conv-44_b12,R1
+conv-44,465,Andrew,20,D20:11,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,466,Audrey,20,D20:12,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,467,Andrew,20,D20:13,0,0.0000,1,0.00,platitude only,,conv-44_b12,R1
+conv-44,468,Audrey,20,D20:14,0,0.0000,1,0.00,pending wish only,,conv-44_b12,R1
+conv-44,469,Andrew,20,D20:15,0,0.0000,1,0.00,offer only,,conv-44_b12,R1
+conv-44,470,Audrey,20,D20:16,0,0.0000,1,0.00,book mention only,,conv-44_b12,R1
+conv-44,471,Andrew,20,D20:17,0,0.0000,1,0.00,offer only,,conv-44_b12,R1
+conv-44,472,Audrey,20,D20:18,0,0.0000,1,0.00,intention only,,conv-44_b12,R1
+conv-44,473,Andrew,20,D20:19,0,0.0000,1,0.00,anticipation only,,conv-44_b12,R1
+conv-44,474,Audrey,20,D20:20,0,0.0000,1,0.00,intention only,,conv-44_b12,R1
+conv-44,475,Andrew,20,D20:21,199,0.0462,1,0.00,packing plan only,,conv-44_b12,R1
+conv-44,476,Audrey,20,D20:22,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,477,Andrew,20,D20:23,0,0.0000,1,0.00,comment only,,conv-44_b12,R1
+conv-44,478,Audrey,20,D20:24,0,0.0000,1,0.00,question only,,conv-44_b12,R1
+conv-44,479,Andrew,20,D20:25,390,0.0906,1,0.00,reading reflection,,conv-44_b12,R1
+conv-44,480,Audrey,20,D20:26,0,0.0000,1,0.00,comment only,,conv-44_b13,R1
+conv-44,481,Andrew,20,D20:27,0,0.0000,1,0.00,platitude only,,conv-44_b13,R1
+conv-44,482,Audrey,20,D20:28,0,0.0000,1,0.00,platitude only,,conv-44_b13,R1
+conv-44,483,Andrew,20,D20:29,0,0.0000,1,0.00,platitude only,,conv-44_b13,R1
+conv-44,484,Audrey,20,D20:30,0,0.0000,1,0.00,platitude only,,conv-44_b13,R1
+conv-44,485,Andrew,20,D20:31,0,0.0000,1,0.00,platitude plus question,,conv-44_b13,R1
+conv-44,486,Audrey,20,D20:32,0,0.0000,1,0.00,comment plus question,,conv-44_b13,R1
+conv-44,487,Andrew,20,D20:33,187,0.0434,2,0.25,suggests biking or transit,,conv-44_b13,R1
+conv-44,488,Audrey,20,D20:34,0,0.0000,1,0.00,comment only,,conv-44_b13,R1
+conv-44,489,Andrew,20,D20:35,185,0.0430,1,0.00,comment only,,conv-44_b13,R1
+conv-44,490,Audrey,20,D20:36,0,0.0000,1,0.00,question only,,conv-44_b13,R1
+conv-44,491,Andrew,20,D20:37,0,0.0000,1,0.00,comment only,,conv-44_b13,R1
+conv-44,492,Audrey,20,D20:38,0,0.0000,1,0.00,request only,,conv-44_b13,R1
+conv-44,493,Andrew,20,D20:39,0,0.0000,1,0.00,comment only,,conv-44_b13,R1
+conv-44,494,Audrey,20,D20:40,0,0.0000,1,0.00,anticipation only,,conv-44_b13,R1
+conv-44,495,Andrew,21,D21:1,0,0.0000,1,0.00,greeting only,,conv-44_b13,R1
+conv-44,496,Audrey,21,D21:2,178,0.0414,3,0.50,beach trip with the pups,,conv-44_b13,R1
+conv-44,497,Andrew,21,D21:3,0,0.0000,1,0.00,comment plus question,,conv-44_b13,R1
+conv-44,498,Audrey,21,D21:4,0,0.0000,1,0.00,comment plus question,,conv-44_b13,R1
+conv-44,499,Andrew,21,D21:5,175,0.0407,2,0.25,misses outdoors with work balance,,conv-44_b13,R1
+conv-44,500,Audrey,21,D21:6,0,0.0000,1,0.00,sympathy only,,conv-44_b13,R1
+conv-44,501,Andrew,21,D21:7,0,0.0000,2,0.25,feels a void without nature,,conv-44_b13,R1
+conv-44,502,Audrey,21,D21:8,0,0.0000,1,0.00,advice only,,conv-44_b13,R1
+conv-44,503,Andrew,21,D21:9,0,0.0000,1,0.00,intention only,,conv-44_b13,R1
+conv-44,504,Audrey,21,D21:10,0,0.0000,1,0.00,offer only,,conv-44_b13,R1
+conv-44,505,Andrew,21,D21:11,0,0.0000,1,0.00,thanks only,,conv-44_b13,R1
+conv-44,506,Audrey,21,D21:12,0,0.0000,1,0.00,thanks only,,conv-44_b13,R1
+conv-44,507,Andrew,21,D21:13,0,0.0000,1,0.00,thanks only,,conv-44_b13,R1
+conv-44,508,Audrey,21,D21:14,0,0.0000,1,0.00,comment only,,conv-44_b13,R1
+conv-44,509,Andrew,21,D21:15,0,0.0000,1,0.00,thanks and farewell,,conv-44_b13,R1
+conv-44,510,Audrey,21,D21:16,0,0.0000,1,0.00,farewell only,,conv-44_b13,R1
+conv-44,511,Andrew,21,D21:17,0,0.0000,1,0.00,farewell only,,conv-44_b13,R1
+conv-44,512,Audrey,21,D21:18,0,0.0000,1,0.00,farewell only,,conv-44_b13,R1
+conv-44,513,Audrey,22,D22:1,322,0.0748,3,0.50,knee injury stopped dog walks,,conv-44_b13,R1
+conv-44,514,Andrew,22,D22:2,0,0.0000,1,0.00,comment only,,conv-44_b13,R1
+conv-44,515,Audrey,22,D22:3,0,0.0000,1,0.00,comment only,,conv-44_b13,R1
+conv-44,516,Andrew,22,D22:4,0,0.0000,1,0.00,request plus recap,,conv-44_b13,R1
+conv-44,517,Audrey,22,D22:5,628,0.1459,3,0.50,recycled jewelry hobby and sales,,conv-44_b13,R1
+conv-44,518,Andrew,22,D22:6,0,0.0000,1,0.00,comment plus questions,,conv-44_b13,R1
+conv-44,519,Audrey,22,D22:7,155,0.0360,3,0.50,sells jewelry and donates profits,,conv-44_b13,R1
+conv-44,520,Andrew,22,D22:8,0,0.0000,1,0.00,questions only,,conv-44_b14,R1
+conv-44,521,Audrey,22,D22:9,153,0.0355,2,0.25,donates to an animal shelter,,conv-44_b14,R1
+conv-44,522,Andrew,22,D22:10,0,0.0000,1,0.00,comment only,,conv-44_b14,R1
+conv-44,523,Audrey,22,D22:11,0,0.0000,1,0.00,platitude only,,conv-44_b14,R1
+conv-44,524,Andrew,22,D22:12,0,0.0000,1,0.00,platitude only,,conv-44_b14,R1
+conv-44,525,Audrey,22,D22:13,0,0.0000,1,0.00,thanks only,,conv-44_b14,R1
+conv-44,526,Andrew,23,D23:1,296,0.0688,3,0.50,board game night with gf and Toby,,conv-44_b14,R1
+conv-44,527,Audrey,23,D23:2,294,0.0683,3,0.50,baked goodies for neighbors,,conv-44_b14,R1
+conv-44,528,Andrew,23,D23:3,146,0.0339,2,0.25,plans cozy cafe weekend visit,,conv-44_b14,R1
+conv-44,529,Audrey,23,D23:4,0,0.0000,1,0.00,question only,,conv-44_b14,R1
+conv-44,530,Andrew,23,D23:5,0,0.0000,1,0.00,comment only,,conv-44_b14,R1
+conv-44,531,Audrey,23,D23:6,0,0.0000,1,0.00,question only,,conv-44_b14,R1
+conv-44,532,Andrew,23,D23:7,0,0.0000,1,0.00,suggestion only,,conv-44_b14,R1
+conv-44,533,Audrey,23,D23:8,0,0.0000,1,0.00,comment only,,conv-44_b14,R1
+conv-44,534,Andrew,23,D23:9,0,0.0000,1,0.00,comment plus question,,conv-44_b14,R1
+conv-44,535,Audrey,23,D23:10,139,0.0323,1,0.00,dog park comment,,conv-44_b14,R1
+conv-44,536,Andrew,23,D23:11,0,0.0000,2,0.25,squirrel chase anecdote,,conv-44_b14,R1
+conv-44,537,Audrey,23,D23:12,548,0.1273,3,0.50,dogs hate snow memory,,conv-44_b14,R1
+conv-44,538,Andrew,23,D23:13,0,0.0000,1,0.00,breed already known,,conv-44_b14,R1
+conv-44,539,Audrey,23,D23:14,405,0.0941,2,0.25,dogs love fetch and frisbee,,conv-44_b14,R1
+conv-44,540,Andrew,23,D23:15,0,0.0000,1,0.00,comment only,,conv-44_b14,R1
+conv-44,541,Audrey,23,D23:16,0,0.0000,1,0.00,feeling comment,,conv-44_b14,R1
+conv-44,542,Andrew,23,D23:17,0,0.0000,1,0.00,comment only,,conv-44_b14,R1
+conv-44,543,Audrey,23,D23:18,262,0.0609,3,0.50,added drawings to dog tattoo,,conv-44_b14,R1
+conv-44,544,Andrew,23,D23:19,0,0.0000,1,0.00,question only,,conv-44_b14,R1
+conv-44,545,Audrey,23,D23:20,129,0.0300,1,0.00,answer only,,conv-44_b14,R1
+conv-44,546,Andrew,23,D23:21,0,0.0000,1,0.00,comment plus photo,,conv-44_b14,R1
+conv-44,547,Audrey,23,D23:22,0,0.0000,1,0.00,comment plus question,,conv-44_b14,R1
+conv-44,548,Andrew,23,D23:23,0,0.0000,1,0.00,comment only,,conv-44_b14,R1
+conv-44,549,Audrey,23,D23:24,250,0.0581,2,0.25,misses walks due to busy life,,conv-44_b14,R1
+conv-44,550,Andrew,23,D23:25,0,0.0000,1,0.00,platitude only,,conv-44_b14,R1
+conv-44,551,Audrey,23,D23:26,0,0.0000,1,0.00,intention only,,conv-44_b14,R1
+conv-44,552,Andrew,23,D23:27,0,0.0000,1,0.00,comment only,,conv-44_b14,R1
+conv-44,553,Audrey,23,D23:28,0,0.0000,1,0.00,comment only,,conv-44_b14,R1
+conv-44,554,Audrey,24,D24:1,120,0.0279,3,0.50,pet store toy run last Monday,,conv-44_b14,R1
+conv-44,555,Andrew,24,D24:2,595,0.1382,4,0.75,adopted another pup from shelter,,conv-44_b14,R1
+conv-44,556,Audrey,24,D24:3,0,0.0000,1,0.00,question only,,conv-44_b14,R1
+conv-44,557,Andrew,24,D24:4,0,0.0000,2,0.25,new pup adjusting to Toby,,conv-44_b14,R1
+conv-44,558,Audrey,24,D24:5,0,0.0000,1,0.00,question only,,conv-44_b14,R1
+conv-44,559,Andrew,24,D24:6,115,0.0267,2,0.25,named the new pup Buddy,,conv-44_b14,R1
+conv-44,560,Audrey,24,D24:7,0,0.0000,1,0.00,question only,,conv-44_b15,R1
+conv-44,561,Andrew,24,D24:8,339,0.0788,1,0.00,walks with Buddy,,conv-44_b15,R1
+conv-44,562,Audrey,24,D24:9,0,0.0000,1,0.00,comment only,,conv-44_b15,R1
+conv-44,563,Andrew,24,D24:10,111,0.0258,1,0.00,trails comment,,conv-44_b15,R1
+conv-44,564,Audrey,24,D24:11,0,0.0000,1,0.00,comment only,,conv-44_b15,R1
+conv-44,565,Andrew,24,D24:12,0,0.0000,1,0.00,intention only,,conv-44_b15,R1
+conv-44,566,Audrey,24,D24:13,108,0.0251,1,0.00,anticipation only,,conv-44_b15,R1
+conv-44,567,Andrew,24,D24:14,0,0.0000,1,0.00,comment only,,conv-44_b15,R1
+conv-44,568,Audrey,24,D24:15,0,0.0000,1,0.00,question only,,conv-44_b15,R1
+conv-44,569,Andrew,24,D24:16,0,0.0000,1,0.00,comment only,,conv-44_b15,R1
+conv-44,570,Audrey,24,D24:17,0,0.0000,1,0.00,comment only,,conv-44_b15,R1
+conv-44,571,Andrew,24,D24:18,0,0.0000,1,0.00,agreement only,,conv-44_b15,R1
+conv-44,572,Audrey,24,D24:19,0,0.0000,1,0.00,intention only,,conv-44_b15,R1
+conv-44,573,Andrew,24,D24:20,0,0.0000,1,0.00,thanks only,,conv-44_b15,R1
+conv-44,574,Audrey,24,D24:21,0,0.0000,1,0.00,teasing only,,conv-44_b15,R1
+conv-44,575,Andrew,24,D24:22,0,0.0000,1,0.00,comment only,,conv-44_b15,R1
+conv-44,576,Andrew,25,D25:1,294,0.0683,3,0.50,wine tasting with girlfriend,,conv-44_b15,R1
+conv-44,577,Audrey,25,D25:2,97,0.0225,3,0.50,park accident left one arm hurt,,conv-44_b15,R1
+conv-44,578,Andrew,25,D25:3,192,0.0446,2,0.25,tried sushi at a new spot,,conv-44_b15,R1
+conv-44,579,Audrey,25,D25:4,0,0.0000,1,0.00,thanks only,,conv-44_b15,R1
+conv-44,580,Andrew,25,D25:5,0,0.0000,1,0.00,comment plus question,,conv-44_b15,R1
+conv-44,581,Audrey,25,D25:6,93,0.0216,1,0.00,sushi enthusiasm,,conv-44_b15,R1
+conv-44,582,Andrew,25,D25:7,0,0.0000,1,0.00,thanks plus question,,conv-44_b15,R1
+conv-44,583,Audrey,25,D25:8,182,0.0423,2,0.25,sushi beginner tips,,conv-44_b15,R1
+conv-44,584,Andrew,25,D25:9,0,0.0000,1,0.00,thanks only,,conv-44_b15,R1
+conv-44,585,Audrey,25,D25:10,0,0.0000,1,0.00,comment only,,conv-44_b15,R1
+conv-44,586,Andrew,25,D25:11,0,0.0000,1,0.00,anticipation only,,conv-44_b15,R1
+conv-44,587,Audrey,25,D25:12,0,0.0000,1,0.00,comment only,,conv-44_b15,R1
+conv-44,588,Andrew,25,D25:13,0,0.0000,1,0.00,promise only,,conv-44_b15,R1
+conv-44,589,Audrey,25,D25:14,85,0.0197,1,0.00,ordering sushi tonight,,conv-44_b15,R1
+conv-44,590,Andrew,25,D25:15,0,0.0000,1,0.00,comment only,,conv-44_b15,R1
+conv-44,591,Audrey,25,D25:16,0,0.0000,1,0.00,farewell only,,conv-44_b15,R1
+conv-44,592,Audrey,26,D26:1,0,0.0000,3,0.50,booked animal behaviorist appointment,,conv-44_b15,R1
+conv-44,593,Andrew,26,D26:2,0,0.0000,1,0.00,questions only,,conv-44_b15,R1
+conv-44,594,Audrey,26,D26:3,0,0.0000,1,0.00,appointment recap,,conv-44_b15,R1
+conv-44,595,Andrew,26,D26:4,0,0.0000,1,0.00,questions only,,conv-44_b15,R1
+conv-44,596,Audrey,26,D26:5,78,0.0181,3,0.50,behaviorist tips and new routine,,conv-44_b15,R1
+conv-44,597,Andrew,26,D26:6,0,0.0000,1,0.00,question only,,conv-44_b15,R1
+conv-44,598,Audrey,26,D26:7,0,0.0000,1,0.00,progress report,,conv-44_b15,R1
+conv-44,599,Andrew,26,D26:8,0,0.0000,1,0.00,encouragement only,,conv-44_b15,R1
+conv-44,600,Audrey,26,D26:9,0,0.0000,1,0.00,thanks only,,conv-44_b16,R1
+conv-44,601,Andrew,26,D26:10,0,0.0000,1,0.00,praise only,,conv-44_b16,R1
+conv-44,602,Audrey,26,D26:11,0,0.0000,1,0.00,photo comment,,conv-44_b16,R1
+conv-44,603,Andrew,26,D26:12,0,0.0000,1,0.00,comment plus question,,conv-44_b16,R1
+conv-44,604,Audrey,26,D26:13,70,0.0163,3,0.50,Lab and Chihuahua mix breeds,,conv-44_b16,R1
+conv-44,605,Andrew,26,D26:14,0,0.0000,1,0.00,photo only,,conv-44_b16,R1
+conv-44,606,Audrey,26,D26:15,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,607,Andrew,26,D26:16,0,0.0000,1,0.00,hope only,,conv-44_b16,R1
+conv-44,608,Audrey,26,D26:17,0,0.0000,1,0.00,question only,,conv-44_b16,R1
+conv-44,609,Andrew,26,D26:18,0,0.0000,1,0.00,invitation only,,conv-44_b16,R1
+conv-44,610,Audrey,26,D26:19,0,0.0000,1,0.00,agreement only,,conv-44_b16,R1
+conv-44,611,Andrew,26,D26:20,189,0.0439,2,0.25,picnic date mention,,conv-44_b16,R1
+conv-44,612,Audrey,26,D26:21,0,0.0000,1,0.00,confirm only,,conv-44_b16,R1
+conv-44,613,Andrew,26,D26:22,0,0.0000,1,0.00,anticipation only,,conv-44_b16,R1
+conv-44,614,Audrey,26,D26:23,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,615,Andrew,26,D26:24,0,0.0000,1,0.00,question only,,conv-44_b16,R1
+conv-44,616,Audrey,26,D26:25,0,0.0000,1,0.00,plan comment,,conv-44_b16,R1
+conv-44,617,Andrew,26,D26:26,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,618,Audrey,26,D26:27,0,0.0000,1,0.00,photo comment,,conv-44_b16,R1
+conv-44,619,Andrew,26,D26:28,0,0.0000,1,0.00,comment plus question,,conv-44_b16,R1
+conv-44,620,Audrey,26,D26:29,0,0.0000,1,0.00,trail suggestion,,conv-44_b16,R1
+conv-44,621,Andrew,26,D26:30,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,622,Audrey,26,D26:31,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,623,Andrew,26,D26:32,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,624,Audrey,26,D26:33,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,625,Andrew,26,D26:34,0,0.0000,1,0.00,photo plus question,,conv-44_b16,R1
+conv-44,626,Audrey,26,D26:35,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,627,Andrew,26,D26:36,47,0.0109,1,0.00,suggestion only,,conv-44_b16,R1
+conv-44,628,Audrey,26,D26:37,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,629,Andrew,26,D26:38,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,630,Audrey,26,D26:39,0,0.0000,1,0.00,anticipation only,,conv-44_b16,R1
+conv-44,631,Andrew,26,D26:40,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,632,Audrey,26,D26:41,0,0.0000,1,0.00,anticipation only,,conv-44_b16,R1
+conv-44,633,Andrew,26,D26:42,0,0.0000,1,0.00,photo comment,,conv-44_b16,R1
+conv-44,634,Audrey,26,D26:43,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,635,Andrew,26,D26:44,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,636,Audrey,26,D26:45,0,0.0000,1,0.00,comment only,,conv-44_b16,R1
+conv-44,637,Andrew,26,D26:46,0,0.0000,1,0.00,farewell only,,conv-44_b16,R1
+conv-44,638,Audrey,26,D26:47,0,0.0000,1,0.00,farewell only,,conv-44_b16,R1
+conv-44,639,Andrew,27,D27:1,35,0.0081,3,0.50,bike ride found park outside town,,conv-44_b16,R1
+conv-44,640,Audrey,27,D27:2,68,0.0158,3,0.50,joined dog owners group recently,,conv-44_b17,R1
+conv-44,641,Andrew,27,D27:3,0,0.0000,1,0.00,comment plus question,,conv-44_b17,R1
+conv-44,642,Audrey,27,D27:4,64,0.0149,2,0.25,meets dog owners weekly,,conv-44_b17,R1
+conv-44,643,Andrew,27,D27:5,0,0.0000,2,0.25,thinking about another dog,,conv-44_b17,R1
+conv-44,644,Audrey,27,D27:6,0,0.0000,1,0.00,advice only,,conv-44_b17,R1
+conv-44,645,Andrew,27,D27:7,0,0.0000,1,0.00,thanks only,,conv-44_b17,R1
+conv-44,646,Audrey,27,D27:8,0,0.0000,1,0.00,comment only,,conv-44_b17,R1
+conv-44,647,Andrew,27,D27:9,0,0.0000,1,0.00,comment only,,conv-44_b17,R1
+conv-44,648,Audrey,27,D27:10,26,0.0060,2,0.25,city dog care advice,,conv-44_b17,R1
+conv-44,649,Andrew,27,D27:11,0,0.0000,1,0.00,thanks only,,conv-44_b17,R1
+conv-44,650,Audrey,27,D27:12,24,0.0056,2,0.25,socialize and exercise daily,,conv-44_b17,R1
+conv-44,651,Andrew,27,D27:13,0,0.0000,1,0.00,question only,,conv-44_b17,R1
+conv-44,652,Audrey,27,D27:14,22,0.0051,2,0.25,puzzles and hide-and-seek activities,,conv-44_b17,R1
+conv-44,653,Andrew,27,D27:15,0,0.0000,1,0.00,thanks only,,conv-44_b17,R1
+conv-44,654,Audrey,27,D27:16,0,0.0000,1,0.00,comment only,,conv-44_b17,R1
+conv-44,655,Andrew,27,D27:17,0,0.0000,1,0.00,thanks only,,conv-44_b17,R1
+conv-44,656,Audrey,27,D27:18,0,0.0000,1,0.00,comment only,,conv-44_b17,R1
+conv-44,657,Audrey,28,D28:1,0,0.0000,3,0.50,pet salon trip last Friday,,conv-44_b17,R1
+conv-44,658,Andrew,28,D28:2,0,0.0000,1,0.00,comment plus question,,conv-44_b17,R1
+conv-44,659,Audrey,28,D28:3,0,0.0000,1,0.00,photo comment,,conv-44_b17,R1
+conv-44,660,Andrew,28,D28:4,0,0.0000,1,0.00,comment only,,conv-44_b17,R1
+conv-44,661,Audrey,28,D28:5,0,0.0000,1,0.00,comment plus question,,conv-44_b17,R1
+conv-44,662,Andrew,28,D28:6,48,0.0112,4,0.75,adopted a third dog Scout,,conv-44_b17,R1
+conv-44,663,Audrey,28,D28:7,0,0.0000,1,0.00,question only,,conv-44_b17,R1
+conv-44,664,Andrew,28,D28:8,10,0.0023,2,0.25,named the pup Scout,,conv-44_b17,R1
+conv-44,665,Audrey,28,D28:9,0,0.0000,1,0.00,comment plus question,,conv-44_b17,R1
+conv-44,666,Andrew,28,D28:10,8,0.0019,2,0.25,first park trip for Scout,,conv-44_b17,R1
+conv-44,667,Audrey,28,D28:11,0,0.0000,1,0.00,advice only,,conv-44_b17,R1
+conv-44,668,Andrew,28,D28:12,18,0.0042,3,0.50,bought bed toys and puppy pads,,conv-44_b17,R1
+conv-44,669,Audrey,28,D28:13,0,0.0000,1,0.00,comment only,,conv-44_b17,R1
+conv-44,670,Andrew,28,D28:14,0,0.0000,1,0.00,thanks plus question,,conv-44_b17,R1
+conv-44,671,Audrey,28,D28:15,0,0.0000,1,0.00,status comment,,conv-44_b17,R1
+conv-44,672,Andrew,28,D28:16,0,0.0000,1,0.00,platitude only,,conv-44_b17,R1
+conv-44,673,Audrey,28,D28:17,0,0.0000,1,0.00,platitude only,,conv-44_b17,R1
+conv-44,674,Andrew,28,D28:18,0,0.0000,1,0.00,platitude only,,conv-44_b17,R1

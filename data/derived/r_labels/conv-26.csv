@@ -1,0 +1,420 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-26,0,Caroline,1,D1:1,0,0.0000,1,0.00,greeting and empty question,,conv-26_b01,R1
+conv-26,1,Melanie,1,D1:2,0,0.0000,1,0.00,greeting and passing status,,conv-26_b01,R1
+conv-26,2,Caroline,1,D1:3,832,0.2905,3,0.50,went to support group event,,conv-26_b01,R1
+conv-26,3,Melanie,1,D1:4,0,0.0000,1,0.00,reaction plus empty question,,conv-26_b01,R1
+conv-26,4,Caroline,1,D1:5,414,0.1446,2,0.25,reaction to event personal feeling,,conv-26_b01,R1
+conv-26,5,Melanie,1,D1:6,0,0.0000,1,0.00,reaction plus empty question,,conv-26_b01,R1
+conv-26,6,Caroline,1,D1:7,0,0.0000,4,0.75,durable effect feeling accepted courage,,conv-26_b01,R1
+conv-26,7,Melanie,1,D1:8,0,0.0000,1,0.00,reaction plus empty question,,conv-26_b01,R1
+conv-26,8,Caroline,1,D1:9,410,0.1432,4,0.75,aim to continue education and careers,,conv-26_b01,R1
+conv-26,9,Melanie,1,D1:10,0,0.0000,2,0.25,question only about job ideas,,conv-26_b01,R1
+conv-26,10,Caroline,1,D1:11,816,0.2849,4,0.75,career interest counselling mental health,,conv-26_b01,R1
+conv-26,11,Melanie,1,D1:12,1221,0.4263,2,0.25,praise plus shares picture,,conv-26_b01,R1
+conv-26,12,Caroline,1,D1:13,0,0.0000,1,0.00,thanks plus question,,conv-26_b01,R1
+conv-26,13,Melanie,1,D1:14,0,0.0000,3,0.50,specific painting fact special to her,,conv-26_b01,R1
+conv-26,14,Caroline,1,D1:15,0,0.0000,2,0.25,personal view painting as outlet,,conv-26_b01,R1
+conv-26,15,Melanie,1,D1:16,0,0.0000,4,0.75,her pattern painting relaxes her,,conv-26_b01,R1
+conv-26,16,Caroline,1,D1:17,0,0.0000,1,0.00,agreement and sign-off,,conv-26_b01,R1
+conv-26,17,Melanie,1,D1:18,802,0.2800,2,0.25,local plan swimming with kids,,conv-26_b01,R1
+conv-26,18,Melanie,2,D2:1,400,0.1397,3,0.50,charity race event with meaning,,conv-26_b01,R1
+conv-26,19,Caroline,2,D2:2,399,0.1393,2,0.25,value statement plus praise,,conv-26_b01,R1
+conv-26,20,Melanie,2,D2:3,796,0.2779,4,0.75,self-care pattern for family,,conv-26_b01,R1
+conv-26,21,Caroline,2,D2:4,0,0.0000,2,0.25,value statement agreement,,conv-26_b01,R1
+conv-26,22,Melanie,2,D2:5,792,0.2765,4,0.75,daily self-care habits and violin,,conv-26_b01,R1
+conv-26,23,Caroline,2,D2:6,0,0.0000,2,0.25,value statement plus praise,,conv-26_b01,R1
+conv-26,24,Melanie,2,D2:7,394,0.1376,2,0.25,local summer camping plans,,conv-26_b01,R1
+conv-26,25,Caroline,2,D2:8,1179,0.4117,5,1.00,adoption dream stated,,conv-26_b01,R1
+conv-26,26,Melanie,2,D2:9,0,0.0000,1,0.00,praise only,,conv-26_b01,R1
+conv-26,27,Caroline,2,D2:10,0,0.0000,5,1.00,goal restated plus agency,,conv-26_b01,R1
+conv-26,28,Melanie,2,D2:11,0,0.0000,1,0.00,reaction plus question,,conv-26_b01,R1
+conv-26,29,Caroline,2,D2:12,1556,0.5433,4,0.75,values behind agency choice,,conv-26_b01,R1
+conv-26,30,Melanie,2,D2:13,0,0.0000,1,0.00,reaction plus question,,conv-26_b01,R1
+conv-26,31,Caroline,2,D2:14,1161,0.4054,4,0.75,single parent determination,,conv-26_b01,R1
+conv-26,32,Melanie,2,D2:15,386,0.1348,1,0.00,praise and good luck,,conv-26_b01,R1
+conv-26,33,Caroline,2,D2:16,0,0.0000,3,0.50,thanks plus commitment,,conv-26_b01,R1
+conv-26,34,Melanie,2,D2:17,0,0.0000,1,0.00,praise only,,conv-26_b01,R1
+conv-26,35,Caroline,3,D3:1,766,0.2675,3,0.50,school talk event with identity,,conv-26_b01,R1
+conv-26,36,Melanie,3,D3:2,0,0.0000,1,0.00,praise only,,conv-26_b01,R1
+conv-26,37,Caroline,3,D3:3,381,0.1330,4,0.75,reflection on identity journey,,conv-26_b01,R1
+conv-26,38,Melanie,3,D3:4,0,0.0000,1,0.00,praise plus general value,,conv-26_b01,R1
+conv-26,39,Caroline,3,D3:5,379,0.1323,3,0.50,personal value and support history,,conv-26_b01,R1
+conv-26,40,Melanie,3,D3:6,0,0.0000,2,0.25,personal value encouragement no fact,,conv-26_b02,R1
+conv-26,41,Caroline,3,D3:7,0,0.0000,4,0.75,aim to keep advocating,,conv-26_b02,R1
+conv-26,42,Melanie,3,D3:8,0,0.0000,1,0.00,thanks and pleasantry,,conv-26_b02,R1
+conv-26,43,Caroline,3,D3:9,0,0.0000,1,0.00,cheerleading pleasantry,,conv-26_b02,R1
+conv-26,44,Melanie,3,D3:10,0,0.0000,4,0.75,family motivates her pattern,,conv-26_b02,R1
+conv-26,45,Caroline,3,D3:11,746,0.2605,4,0.75,support network her rocks,,conv-26_b02,R1
+conv-26,46,Melanie,3,D3:12,0,0.0000,1,0.00,reaction plus question,,conv-26_b02,R1
+conv-26,47,Caroline,3,D3:13,1113,0.3886,4,0.75,moved country friends four years,,conv-26_b02,R1
+conv-26,48,Melanie,3,D3:14,370,0.1292,4,0.75,husband and kids durable facts,,conv-26_b02,R1
+conv-26,49,Caroline,3,D3:15,0,0.0000,1,0.00,reaction plus question,,conv-26_b02,R1
+conv-26,50,Melanie,3,D3:16,368,0.1285,3,0.50,married five years specific fact,,conv-26_b02,R1
+conv-26,51,Caroline,3,D3:17,0,0.0000,1,0.00,congratulations pleasantry,,conv-26_b02,R1
+conv-26,52,Melanie,3,D3:18,0,0.0000,1,0.00,thanks plus closing value,,conv-26_b02,R1
+conv-26,53,Caroline,3,D3:19,0,0.0000,1,0.00,reaction plus questions,,conv-26_b02,R1
+conv-26,54,Melanie,3,D3:20,0,0.0000,2,0.25,local family day detail,,conv-26_b02,R1
+conv-26,55,Caroline,3,D3:21,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b02,R1
+conv-26,56,Melanie,3,D3:22,0,0.0000,2,0.25,personal value family no fact,,conv-26_b02,R1
+conv-26,57,Caroline,3,D3:23,0,0.0000,2,0.25,agreement plus personal value,,conv-26_b02,R1
+conv-26,58,Caroline,4,D4:1,360,0.1257,1,0.00,greeting and teaser,,conv-26_b02,R1
+conv-26,59,Melanie,4,D4:2,0,0.0000,1,0.00,greeting reaction question,,conv-26_b02,R1
+conv-26,60,Caroline,4,D4:3,2864,1.0000,4,0.75,grandma necklace and Sweden roots,,conv-26_b02,R1
+conv-26,61,Melanie,4,D4:4,0,0.0000,1,0.00,reaction platitude question,,conv-26_b02,R1
+conv-26,62,Caroline,4,D4:5,1068,0.3729,3,0.50,hand-painted bowl birthday gift,,conv-26_b02,R1
+conv-26,63,Melanie,4,D4:6,355,0.1240,3,0.50,camping trip last week,,conv-26_b02,R1
+conv-26,64,Caroline,4,D4:7,0,0.0000,1,0.00,reaction plus questions,,conv-26_b02,R1
+conv-26,65,Melanie,4,D4:8,1412,0.4930,3,0.50,camping detail two younger kids,,conv-26_b02,R1
+conv-26,66,Caroline,4,D4:9,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b02,R1
+conv-26,67,Melanie,4,D4:10,0,0.0000,1,0.00,thanks plus question,,conv-26_b02,R1
+conv-26,68,Caroline,4,D4:11,0,0.0000,4,0.75,career aim counselling mental health,,conv-26_b02,R1
+conv-26,69,Melanie,4,D4:12,0,0.0000,2,0.25,question only about counselling,,conv-26_b02,R1
+conv-26,70,Caroline,4,D4:13,2088,0.7291,4,0.75,plan working with trans people,,conv-26_b02,R1
+conv-26,71,Melanie,4,D4:14,0,0.0000,1,0.00,praise plus question,,conv-26_b02,R1
+conv-26,72,Caroline,4,D4:15,1730,0.6041,4,0.75,own journey motivation pattern,,conv-26_b02,R1
+conv-26,73,Melanie,4,D4:16,0,0.0000,1,0.00,praise only,,conv-26_b02,R1
+conv-26,74,Caroline,4,D4:17,0,0.0000,1,0.00,thanks only,,conv-26_b02,R1
+conv-26,75,Melanie,4,D4:18,0,0.0000,1,0.00,congratulations only,,conv-26_b02,R1
+conv-26,76,Caroline,5,D5:1,1026,0.3582,3,0.50,pride parade event belonged,,conv-26_b02,R1
+conv-26,77,Melanie,5,D5:2,0,0.0000,1,0.00,reaction plus question,,conv-26_b02,R1
+conv-26,78,Caroline,5,D5:3,0,0.0000,4,0.75,reaffirms counselling career aim,,conv-26_b02,R1
+conv-26,79,Melanie,5,D5:4,1017,0.3551,3,0.50,pottery class signed up therapy,,conv-26_b02,R1
+conv-26,80,Caroline,5,D5:5,0,0.0000,3,0.50,learning piano personal fact,,conv-26_b03,R1
+conv-26,81,Melanie,5,D5:6,337,0.1177,3,0.50,pottery fan calming detail,,conv-26_b03,R1
+conv-26,82,Caroline,5,D5:7,0,0.0000,1,0.00,reaction plus question,,conv-26_b03,R1
+conv-26,83,Melanie,5,D5:8,670,0.2339,3,0.50,made bowl in class,,conv-26_b03,R1
+conv-26,84,Caroline,5,D5:9,0,0.0000,1,0.00,praise only,,conv-26_b03,R1
+conv-26,85,Melanie,5,D5:10,0,0.0000,4,0.75,pottery huge part of her life,,conv-26_b03,R1
+conv-26,86,Caroline,5,D5:11,0,0.0000,1,0.00,reaction and encouragement,,conv-26_b03,R1
+conv-26,87,Melanie,5,D5:12,0,0.0000,1,0.00,thanks plus question,,conv-26_b03,R1
+conv-26,88,Caroline,5,D5:13,330,0.1152,3,0.50,transgender conference upcoming,,conv-26_b03,R1
+conv-26,89,Melanie,5,D5:14,0,0.0000,1,0.00,pleasantry only,,conv-26_b03,R1
+conv-26,90,Caroline,5,D5:15,0,0.0000,1,0.00,sign-off,,conv-26_b03,R1
+conv-26,91,Melanie,5,D5:16,0,0.0000,1,0.00,sign-off,,conv-26_b03,R1
+conv-26,92,Caroline,6,D6:1,0,0.0000,1,0.00,greeting only,,conv-26_b03,R1
+conv-26,93,Melanie,6,D6:2,0,0.0000,1,0.00,greeting plus question,,conv-26_b03,R1
+conv-26,94,Caroline,6,D6:3,0,0.0000,4,0.75,counselling career aim restated,,conv-26_b03,R1
+conv-26,95,Melanie,6,D6:4,646,0.2256,3,0.50,museum trip with kids,,conv-26_b03,R1
+conv-26,96,Caroline,6,D6:5,0,0.0000,1,0.00,reaction plus question,,conv-26_b03,R1
+conv-26,97,Melanie,6,D6:6,321,0.1121,3,0.50,dinosaur exhibit kids love animals,,conv-26_b03,R1
+conv-26,98,Caroline,6,D6:7,0,0.0000,4,0.75,building library for future kids,,conv-26_b03,R1
+conv-26,99,Melanie,6,D6:8,0,0.0000,2,0.25,question only about books,,conv-26_b03,R1
+conv-26,100,Caroline,6,D6:9,636,0.2221,3,0.50,contents of her kids library,,conv-26_b03,R1
+conv-26,101,Melanie,6,D6:10,634,0.2214,3,0.50,charlottes web childhood memory,,conv-26_b03,R1
+conv-26,102,Caroline,6,D6:11,316,0.1103,4,0.75,support network aids transition,,conv-26_b03,R1
+conv-26,103,Melanie,6,D6:12,0,0.0000,1,0.00,reaction plus question,,conv-26_b03,R1
+conv-26,104,Caroline,6,D6:13,0,0.0000,4,0.75,support network helped her,,conv-26_b03,R1
+conv-26,105,Melanie,6,D6:14,0,0.0000,1,0.00,reaction only,,conv-26_b03,R1
+conv-26,106,Caroline,6,D6:15,0,0.0000,4,0.75,support helped her grow,,conv-26_b03,R1
+conv-26,107,Melanie,6,D6:16,622,0.2172,3,0.50,family camping beach photo,,conv-26_b03,R1
+conv-26,108,Caroline,7,D7:1,310,0.1082,3,0.50,lgbtq conference event,,conv-26_b03,R1
+conv-26,109,Melanie,7,D7:2,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b03,R1
+conv-26,110,Caroline,7,D7:3,0,0.0000,4,0.75,aim to help make difference,,conv-26_b03,R1
+conv-26,111,Melanie,7,D7:4,307,0.1072,1,0.00,reaction plus question,,conv-26_b03,R1
+conv-26,112,Caroline,7,D7:5,306,0.1068,4,0.75,counselling job search aim,,conv-26_b03,R1
+conv-26,113,Melanie,7,D7:6,0,0.0000,1,0.00,praise plus question,,conv-26_b03,R1
+conv-26,114,Caroline,7,D7:7,0,0.0000,4,0.75,mental health struggle motivation,,conv-26_b03,R1
+conv-26,115,Melanie,7,D7:8,606,0.2116,3,0.50,book reminds her pursue dreams,,conv-26_b03,R1
+conv-26,116,Caroline,7,D7:9,302,0.1054,4,0.75,books huge part of journey,,conv-26_b03,R1
+conv-26,117,Melanie,7,D7:10,0,0.0000,1,0.00,reaction plus question,,conv-26_b03,R1
+conv-26,118,Caroline,7,D7:11,600,0.2095,3,0.50,book becoming nicole meaning,,conv-26_b03,R1
+conv-26,119,Melanie,7,D7:12,0,0.0000,1,0.00,reaction plus question,,conv-26_b03,R1
+conv-26,120,Caroline,7,D7:13,298,0.1041,3,0.50,lessons from book self-acceptance,,conv-26_b04,R1
+conv-26,121,Melanie,7,D7:14,0,0.0000,2,0.25,agreement plus personal view,,conv-26_b04,R1
+conv-26,122,Caroline,7,D7:15,0,0.0000,1,0.00,reaction plus question,,conv-26_b04,R1
+conv-26,123,Melanie,7,D7:16,0,0.0000,4,0.75,has pup and kitty,,conv-26_b04,R1
+conv-26,124,Caroline,7,D7:17,0,0.0000,1,0.00,reaction question platitude,,conv-26_b04,R1
+conv-26,125,Melanie,7,D7:18,586,0.2046,2,0.25,pet names and new shoes,,conv-26_b04,R1
+conv-26,126,Caroline,7,D7:19,584,0.2039,1,0.00,reaction plus question,,conv-26_b04,R1
+conv-26,127,Melanie,7,D7:20,0,0.0000,4,0.75,running habit to destress,,conv-26_b04,R1
+conv-26,128,Caroline,7,D7:21,580,0.2025,2,0.25,question only about running,,conv-26_b04,R1
+conv-26,129,Melanie,7,D7:22,289,0.1009,4,0.75,running farther helps headspace,,conv-26_b04,R1
+conv-26,130,Caroline,7,D7:23,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b04,R1
+conv-26,131,Melanie,7,D7:24,574,0.2004,4,0.75,running for mental health keep up,,conv-26_b04,R1
+conv-26,132,Caroline,7,D7:25,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b04,R1
+conv-26,133,Melanie,7,D7:26,0,0.0000,2,0.25,thanks plus personal value,,conv-26_b04,R1
+conv-26,134,Caroline,7,D7:27,0,0.0000,1,0.00,reaction only,,conv-26_b04,R1
+conv-26,135,Caroline,8,D8:1,0,0.0000,1,0.00,greeting only,,conv-26_b04,R1
+conv-26,136,Melanie,8,D8:2,564,0.1969,3,0.50,pottery workshop with kids,,conv-26_b04,R1
+conv-26,137,Caroline,8,D8:3,0,0.0000,1,0.00,reaction plus question,,conv-26_b04,R1
+conv-26,138,Melanie,8,D8:4,840,0.2933,3,0.50,kids excited about clay pots,,conv-26_b04,R1
+conv-26,139,Caroline,8,D8:5,279,0.0974,1,0.00,reaction platitude question,,conv-26_b04,R1
+conv-26,140,Melanie,8,D8:6,1390,0.4853,3,0.50,painting together nature inspired,,conv-26_b04,R1
+conv-26,141,Caroline,8,D8:7,0,0.0000,1,0.00,reaction plus question,,conv-26_b04,R1
+conv-26,142,Melanie,8,D8:8,0,0.0000,3,0.50,bonded painting found flowers,,conv-26_b04,R1
+conv-26,143,Caroline,8,D8:9,825,0.2881,4,0.75,adoption council meeting determined,,conv-26_b04,R1
+conv-26,144,Melanie,8,D8:10,0,0.0000,1,0.00,praise plus question,,conv-26_b04,R1
+conv-26,145,Caroline,8,D8:11,273,0.0953,2,0.25,blue favourite flower meanings,,conv-26_b04,R1
+conv-26,146,Melanie,8,D8:12,272,0.0950,3,0.50,flowers wedding decor meaning,,conv-26_b04,R1
+conv-26,147,Caroline,8,D8:13,0,0.0000,1,0.00,pleasantry only,,conv-26_b04,R1
+conv-26,148,Melanie,8,D8:14,0,0.0000,3,0.50,wedding day reflection,,conv-26_b04,R1
+conv-26,149,Caroline,8,D8:15,0,0.0000,1,0.00,reaction plus question,,conv-26_b04,R1
+conv-26,150,Melanie,8,D8:16,0,0.0000,3,0.50,marrying partner best part,,conv-26_b04,R1
+conv-26,151,Caroline,8,D8:17,267,0.0932,3,0.50,pride parade special memory,,conv-26_b04,R1
+conv-26,152,Melanie,8,D8:18,0,0.0000,1,0.00,reaction plus question,,conv-26_b04,R1
+conv-26,153,Caroline,8,D8:19,0,0.0000,3,0.50,felt accepted at parade,,conv-26_b04,R1
+conv-26,154,Melanie,8,D8:20,0,0.0000,1,0.00,reaction plus question,,conv-26_b04,R1
+conv-26,155,Caroline,8,D8:21,0,0.0000,3,0.50,proud community not alone,,conv-26_b04,R1
+conv-26,156,Melanie,8,D8:22,0,0.0000,1,0.00,reaction plus question,,conv-26_b04,R1
+conv-26,157,Caroline,8,D8:23,0,0.0000,2,0.25,personal value feeling inspired,,conv-26_b04,R1
+conv-26,158,Melanie,8,D8:24,0,0.0000,1,0.00,reaction plus question,,conv-26_b04,R1
+conv-26,159,Caroline,8,D8:25,0,0.0000,4,0.75,identity courage to transition,,conv-26_b04,R1
+conv-26,160,Melanie,8,D8:26,0,0.0000,2,0.25,praise plus general value,,conv-26_b05,R1
+conv-26,161,Caroline,8,D8:27,0,0.0000,2,0.25,thanks plus personal reflection,,conv-26_b05,R1
+conv-26,162,Melanie,8,D8:28,0,0.0000,4,0.75,creativity and family keep peace,,conv-26_b05,R1
+conv-26,163,Caroline,8,D8:29,0,0.0000,1,0.00,reaction plus question,,conv-26_b05,R1
+conv-26,164,Melanie,8,D8:30,0,0.0000,3,0.50,family helped during move,,conv-26_b05,R1
+conv-26,165,Caroline,8,D8:31,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b05,R1
+conv-26,166,Melanie,8,D8:32,252,0.0880,3,0.50,family support and camping trip,,conv-26_b05,R1
+conv-26,167,Caroline,8,D8:33,0,0.0000,1,0.00,reaction plus question,,conv-26_b05,R1
+conv-26,168,Melanie,8,D8:34,0,0.0000,3,0.50,hiking and forest family activity,,conv-26_b05,R1
+conv-26,169,Caroline,8,D8:35,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b05,R1
+conv-26,170,Melanie,8,D8:36,0,0.0000,2,0.25,personal value favourite memories,,conv-26_b05,R1
+conv-26,171,Caroline,8,D8:37,0,0.0000,1,0.00,thanks and pleasantry,,conv-26_b05,R1
+conv-26,172,Melanie,8,D8:38,0,0.0000,1,0.00,thanks only,,conv-26_b05,R1
+conv-26,173,Caroline,8,D8:39,0,0.0000,1,0.00,pleasantry and sign-off,,conv-26_b05,R1
+conv-26,174,Melanie,9,D9:1,732,0.2556,3,0.50,quiet weekend after camping,,conv-26_b05,R1
+conv-26,175,Caroline,9,D9:2,729,0.2545,4,0.75,joined lgbtq youth mentorship,,conv-26_b05,R1
+conv-26,176,Melanie,9,D9:3,0,0.0000,1,0.00,praise plus questions,,conv-26_b05,R1
+conv-26,177,Caroline,9,D9:4,0,0.0000,3,0.50,mentoring going well resilience,,conv-26_b05,R1
+conv-26,178,Melanie,9,D9:5,0,0.0000,1,0.00,reaction platitude question,,conv-26_b05,R1
+conv-26,179,Caroline,9,D9:6,0,0.0000,4,0.75,mentors transgender teen durable fact,,conv-26_b05,R1
+conv-26,180,Melanie,9,D9:7,0,0.0000,1,0.00,reaction plus questions,,conv-26_b05,R1
+conv-26,181,Caroline,9,D9:8,0,0.0000,2,0.25,feeling about pride event,,conv-26_b05,R1
+conv-26,182,Melanie,9,D9:9,0,0.0000,1,0.00,reaction plus question,,conv-26_b05,R1
+conv-26,183,Caroline,9,D9:10,0,0.0000,3,0.50,mentee face lit up moment,,conv-26_b05,R1
+conv-26,184,Melanie,9,D9:11,0,0.0000,1,0.00,platitude plus question,,conv-26_b05,R1
+conv-26,185,Caroline,9,D9:12,233,0.0814,3,0.50,upcoming lgbtq art show,,conv-26_b05,R1
+conv-26,186,Melanie,9,D9:13,0,0.0000,1,0.00,reaction plus question,,conv-26_b05,R1
+conv-26,187,Caroline,9,D9:14,231,0.0807,2,0.25,shares painting for art show,,conv-26_b05,R1
+conv-26,188,Melanie,9,D9:15,0,0.0000,1,0.00,reaction plus question,,conv-26_b05,R1
+conv-26,189,Caroline,9,D9:16,687,0.2399,3,0.50,painting inspired by lgbtq center,,conv-26_b05,R1
+conv-26,190,Melanie,9,D9:17,228,0.0796,3,0.50,kids painting like last one,,conv-26_b05,R1
+conv-26,191,Caroline,10,D10:1,0,0.0000,1,0.00,greeting only,,conv-26_b05,R1
+conv-26,192,Melanie,10,D10:2,0,0.0000,1,0.00,greeting plus question,,conv-26_b05,R1
+conv-26,193,Caroline,10,D10:3,450,0.1571,4,0.75,joined lgbtq activist group,,conv-26_b05,R1
+conv-26,194,Melanie,10,D10:4,0,0.0000,1,0.00,reaction plus question,,conv-26_b05,R1
+conv-26,195,Caroline,10,D10:5,0,0.0000,4,0.75,group activities durable facts,,conv-26_b05,R1
+conv-26,196,Melanie,10,D10:6,0,0.0000,1,0.00,reaction platitude question,,conv-26_b05,R1
+conv-26,197,Caroline,10,D10:7,0,0.0000,3,0.50,city pride parade reminder,,conv-26_b05,R1
+conv-26,198,Melanie,10,D10:8,220,0.0768,2,0.25,beach trip with kids,,conv-26_b05,R1
+conv-26,199,Caroline,10,D10:9,0,0.0000,1,0.00,reaction plus questions,,conv-26_b05,R1
+conv-26,200,Melanie,10,D10:10,436,0.1522,3,0.50,kids happy at beach,,conv-26_b06,R1
+conv-26,201,Caroline,10,D10:11,0,0.0000,1,0.00,reaction plus question,,conv-26_b06,R1
+conv-26,202,Melanie,10,D10:12,432,0.1508,3,0.50,family camping ritual detail,,conv-26_b06,R1
+conv-26,203,Caroline,10,D10:13,0,0.0000,1,0.00,reaction plus question,,conv-26_b06,R1
+conv-26,204,Melanie,10,D10:14,642,0.2242,3,0.50,meteor shower memorable trip,,conv-26_b06,R1
+conv-26,205,Caroline,10,D10:15,0,0.0000,1,0.00,empty question only,,conv-26_b06,R1
+conv-26,206,Melanie,10,D10:16,0,0.0000,3,0.50,clear sky starry description,,conv-26_b06,R1
+conv-26,207,Caroline,10,D10:17,0,0.0000,1,0.00,reaction only,,conv-26_b06,R1
+conv-26,208,Melanie,10,D10:18,420,0.1466,2,0.25,personal value awe of life,,conv-26_b06,R1
+conv-26,209,Caroline,10,D10:19,0,0.0000,1,0.00,reaction plus question,,conv-26_b06,R1
+conv-26,210,Melanie,10,D10:20,0,0.0000,3,0.50,youngest first steps milestone,,conv-26_b06,R1
+conv-26,211,Caroline,10,D10:21,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b06,R1
+conv-26,212,Melanie,10,D10:22,0,0.0000,2,0.25,personal value grateful for family,,conv-26_b06,R1
+conv-26,213,Caroline,10,D10:23,0,0.0000,1,0.00,reaction only,,conv-26_b06,R1
+conv-26,214,Melanie,10,D10:24,0,0.0000,3,0.50,thanks plus lucky to have family,,conv-26_b06,R1
+conv-26,215,Melanie,11,D11:1,406,0.1418,3,0.50,daughter birthday concert event,,conv-26_b06,R1
+conv-26,216,Caroline,11,D11:2,0,0.0000,2,0.25,reaction questions mention event,,conv-26_b06,R1
+conv-26,217,Melanie,11,D11:3,402,0.1404,2,0.25,concert artist detail,,conv-26_b06,R1
+conv-26,218,Caroline,11,D11:4,200,0.0698,3,0.50,pride parade last friday,,conv-26_b06,R1
+conv-26,219,Melanie,11,D11:5,0,0.0000,1,0.00,reaction plus question,,conv-26_b06,R1
+conv-26,220,Caroline,11,D11:6,0,0.0000,3,0.50,crowd pushed her to fight,,conv-26_b06,R1
+conv-26,221,Melanie,11,D11:7,0,0.0000,2,0.25,value plus question,,conv-26_b06,R1
+conv-26,222,Caroline,11,D11:8,196,0.0684,4,0.75,inclusivity central to her art,,conv-26_b06,R1
+conv-26,223,Melanie,11,D11:9,0,0.0000,2,0.25,question only about art,,conv-26_b06,R1
+conv-26,224,Caroline,11,D11:10,0,0.0000,4,0.75,art expresses trans experience,,conv-26_b06,R1
+conv-26,225,Melanie,11,D11:11,0,0.0000,1,0.00,praise only,,conv-26_b06,R1
+conv-26,226,Caroline,11,D11:12,192,0.0670,3,0.50,embracing identity painting meaning,,conv-26_b06,R1
+conv-26,227,Melanie,11,D11:13,0,0.0000,1,0.00,reaction plus question,,conv-26_b06,R1
+conv-26,228,Caroline,11,D11:14,190,0.0663,4,0.75,art helps her transition,,conv-26_b06,R1
+conv-26,229,Melanie,11,D11:15,0,0.0000,1,0.00,platitude plus thanks,,conv-26_b06,R1
+conv-26,230,Caroline,11,D11:16,0,0.0000,1,0.00,thanks only,,conv-26_b06,R1
+conv-26,231,Melanie,11,D11:17,0,0.0000,1,0.00,sign-off,,conv-26_b06,R1
+conv-26,232,Caroline,12,D12:1,558,0.1948,3,0.50,hike unpleasant encounter reflection,,conv-26_b06,R1
+conv-26,233,Melanie,12,D12:2,0,0.0000,2,0.25,sympathy value plus new project,,conv-26_b06,R1
+conv-26,234,Caroline,12,D12:3,0,0.0000,1,0.00,pleasantry only,,conv-26_b06,R1
+conv-26,235,Melanie,12,D12:4,0,0.0000,2,0.25,shares image with brief comment,,conv-26_b06,R1
+conv-26,236,Caroline,12,D12:5,0,0.0000,1,0.00,reaction plus question,,conv-26_b06,R1
+conv-26,237,Melanie,12,D12:6,362,0.1264,4,0.75,art helps express feelings,,conv-26_b06,R1
+conv-26,238,Caroline,12,D12:7,0,0.0000,1,0.00,praise plus platitude,,conv-26_b06,R1
+conv-26,239,Melanie,12,D12:8,0,0.0000,4,0.75,longstanding connection to art,,conv-26_b06,R1
+conv-26,240,Caroline,12,D12:9,0,0.0000,2,0.25,reaction plus personal value,,conv-26_b07,R1
+conv-26,241,Melanie,12,D12:10,0,0.0000,2,0.25,agreement plus general view,,conv-26_b07,R1
+conv-26,242,Caroline,12,D12:11,0,0.0000,2,0.25,value plus gratitude,,conv-26_b07,R1
+conv-26,243,Melanie,12,D12:12,0,0.0000,1,0.00,agreement plus pleasantry,,conv-26_b07,R1
+conv-26,244,Caroline,12,D12:13,0,0.0000,1,0.00,thanks only,,conv-26_b07,R1
+conv-26,245,Melanie,12,D12:14,173,0.0604,2,0.25,friendship reciprocity remark,,conv-26_b07,R1
+conv-26,246,Caroline,12,D12:15,172,0.0601,3,0.50,pride fest last year memory,,conv-26_b07,R1
+conv-26,247,Melanie,12,D12:16,0,0.0000,2,0.25,reaction plus outing proposal,,conv-26_b07,R1
+conv-26,248,Caroline,12,D12:17,0,0.0000,2,0.25,planning summer outing,,conv-26_b07,R1
+conv-26,249,Melanie,12,D12:18,0,0.0000,1,0.00,agreement only,,conv-26_b07,R1
+conv-26,250,Caroline,12,D12:19,0,0.0000,1,0.00,pleasantry only,,conv-26_b07,R1
+conv-26,251,Melanie,12,D12:20,0,0.0000,1,0.00,filler only,,conv-26_b07,R1
+conv-26,252,Caroline,12,D12:21,0,0.0000,1,0.00,platitude plus sign-off,,conv-26_b07,R1
+conv-26,253,Caroline,13,D13:1,165,0.0576,5,1.00,applied to adoption agencies decision,,conv-26_b07,R1
+conv-26,254,Melanie,13,D13:2,0,0.0000,1,0.00,praise plus questions,,conv-26_b07,R1
+conv-26,255,Caroline,13,D13:3,326,0.1138,3,0.50,guinea pig oscar named,,conv-26_b07,R1
+conv-26,256,Melanie,13,D13:4,324,0.1131,3,0.50,new cat bailey durable fact,,conv-26_b07,R1
+conv-26,257,Caroline,13,D13:5,0,0.0000,2,0.25,reaction question pet detail,,conv-26_b07,R1
+conv-26,258,Melanie,13,D13:6,320,0.1117,2,0.25,funny pet anecdote,,conv-26_b07,R1
+conv-26,259,Caroline,13,D13:7,318,0.1110,4,0.75,horseback riding with dad,,conv-26_b07,R1
+conv-26,260,Melanie,13,D13:8,158,0.0552,3,0.50,horse painting recently,,conv-26_b07,R1
+conv-26,261,Caroline,13,D13:9,0,0.0000,1,0.00,reaction plus question,,conv-26_b07,R1
+conv-26,262,Melanie,13,D13:10,0,0.0000,3,0.50,loves painting animals pattern,,conv-26_b07,R1
+conv-26,263,Caroline,13,D13:11,155,0.0541,3,0.50,shares self-portrait art pattern,,conv-26_b07,R1
+conv-26,264,Melanie,13,D13:12,0,0.0000,1,0.00,reaction plus question,,conv-26_b07,R1
+conv-26,265,Caroline,13,D13:13,0,0.0000,4,0.75,painting helps identity therapy,,conv-26_b07,R1
+conv-26,266,Melanie,13,D13:14,0,0.0000,1,0.00,platitude plus question,,conv-26_b07,R1
+conv-26,267,Caroline,13,D13:15,0,0.0000,4,0.75,values authenticity and rights,,conv-26_b07,R1
+conv-26,268,Melanie,13,D13:16,150,0.0524,1,0.00,praise plus well wishes,,conv-26_b07,R1
+conv-26,269,Caroline,13,D13:17,0,0.0000,1,0.00,thanks plus sign-off,,conv-26_b07,R1
+conv-26,270,Melanie,13,D13:18,0,0.0000,1,0.00,sign-off,,conv-26_b07,R1
+conv-26,271,Caroline,14,D14:1,147,0.0513,3,0.50,hike conflict she apologized,,conv-26_b07,R1
+conv-26,272,Melanie,14,D14:2,0,0.0000,2,0.25,sympathy praise plus pointer,,conv-26_b07,R1
+conv-26,273,Caroline,14,D14:3,0,0.0000,1,0.00,thanks reaction question,,conv-26_b07,R1
+conv-26,274,Melanie,14,D14:4,144,0.0503,3,0.50,plate made in pottery class,,conv-26_b07,R1
+conv-26,275,Caroline,14,D14:5,143,0.0499,2,0.25,shares painting local detail,,conv-26_b07,R1
+conv-26,276,Melanie,14,D14:6,0,0.0000,1,0.00,reaction plus question,,conv-26_b07,R1
+conv-26,277,Caroline,14,D14:7,0,0.0000,3,0.50,beach sunset inspired painting,,conv-26_b07,R1
+conv-26,278,Melanie,14,D14:8,0,0.0000,1,0.00,praise only,,conv-26_b07,R1
+conv-26,279,Caroline,14,D14:9,0,0.0000,1,0.00,thanks plus feeling,,conv-26_b07,R1
+conv-26,280,Melanie,14,D14:10,0,0.0000,3,0.50,volunteering at homeless shelter,,conv-26_b08,R1
+conv-26,281,Caroline,14,D14:11,0,0.0000,1,0.00,praise only,,conv-26_b08,R1
+conv-26,282,Melanie,14,D14:12,0,0.0000,2,0.25,thanks plus substantive question,,conv-26_b08,R1
+conv-26,283,Caroline,14,D14:13,0,0.0000,4,0.75,community acceptance meant a lot,,conv-26_b08,R1
+conv-26,284,Melanie,14,D14:14,0,0.0000,1,0.00,reaction plus question,,conv-26_b08,R1
+conv-26,285,Caroline,14,D14:15,133,0.0464,3,0.50,mural symbols courage resilience,,conv-26_b08,R1
+conv-26,286,Melanie,14,D14:16,0,0.0000,1,0.00,praise plus question,,conv-26_b08,R1
+conv-26,287,Caroline,14,D14:17,262,0.0915,3,0.50,stained glass window meaning,,conv-26_b08,R1
+conv-26,288,Melanie,14,D14:18,0,0.0000,1,0.00,reaction plus question,,conv-26_b08,R1
+conv-26,289,Caroline,14,D14:19,129,0.0450,3,0.50,made for church own journey,,conv-26_b08,R1
+conv-26,290,Melanie,14,D14:20,0,0.0000,1,0.00,reaction only,,conv-26_b08,R1
+conv-26,291,Caroline,14,D14:21,0,0.0000,3,0.50,symbol of togetherness future intent,,conv-26_b08,R1
+conv-26,292,Melanie,14,D14:22,0,0.0000,1,0.00,reaction plus question,,conv-26_b08,R1
+conv-26,293,Caroline,14,D14:23,250,0.0873,3,0.50,rainbow sidewalk pride month,,conv-26_b08,R1
+conv-26,294,Melanie,14,D14:24,0,0.0000,2,0.25,reaction plus personal view,,conv-26_b08,R1
+conv-26,295,Caroline,14,D14:25,0,0.0000,2,0.25,agreement small event platitude,,conv-26_b08,R1
+conv-26,296,Melanie,14,D14:26,0,0.0000,2,0.25,reaction plus general view,,conv-26_b08,R1
+conv-26,297,Caroline,14,D14:27,0,0.0000,2,0.25,art joy personal value,,conv-26_b08,R1
+conv-26,298,Melanie,14,D14:28,0,0.0000,1,0.00,reaction plus question,,conv-26_b08,R1
+conv-26,299,Caroline,14,D14:29,0,0.0000,2,0.25,personal preference plus question,,conv-26_b08,R1
+conv-26,300,Melanie,14,D14:30,0,0.0000,3,0.50,paints landscapes and still life,,conv-26_b08,R1
+conv-26,301,Caroline,14,D14:31,0,0.0000,1,0.00,reaction plus question,,conv-26_b08,R1
+conv-26,302,Melanie,14,D14:32,0,0.0000,2,0.25,autumn plan plus question,,conv-26_b08,R1
+conv-26,303,Caroline,14,D14:33,0,0.0000,3,0.50,lgbtq art show next month,,conv-26_b08,R1
+conv-26,304,Melanie,14,D14:34,0,0.0000,1,0.00,praise plus platitude,,conv-26_b08,R1
+conv-26,305,Caroline,14,D14:35,0,0.0000,3,0.50,show purpose understanding acceptance,,conv-26_b08,R1
+conv-26,306,Caroline,15,D15:1,0,0.0000,1,0.00,greeting plus question,,conv-26_b08,R1
+conv-26,307,Melanie,15,D15:2,111,0.0388,2,0.25,park outing with kids,,conv-26_b08,R1
+conv-26,308,Caroline,15,D15:3,0,0.0000,3,0.50,volunteered lgbtq youth center,,conv-26_b08,R1
+conv-26,309,Melanie,15,D15:4,0,0.0000,1,0.00,platitude plus questions,,conv-26_b08,R1
+conv-26,310,Caroline,15,D15:5,0,0.0000,3,0.50,sharing story felt fulfilled,,conv-26_b08,R1
+conv-26,311,Melanie,15,D15:6,0,0.0000,2,0.25,question only about meaning,,conv-26_b08,R1
+conv-26,312,Caroline,15,D15:7,0,0.0000,3,0.50,reminded her own struggles,,conv-26_b08,R1
+conv-26,313,Melanie,15,D15:8,0,0.0000,1,0.00,reaction platitude question,,conv-26_b08,R1
+conv-26,314,Caroline,15,D15:9,0,0.0000,4,0.75,carrying on volunteering commitment,,conv-26_b08,R1
+conv-26,315,Melanie,15,D15:10,0,0.0000,1,0.00,praise plus question,,conv-26_b08,R1
+conv-26,316,Caroline,15,D15:11,102,0.0356,3,0.50,talent show next month,,conv-26_b08,R1
+conv-26,317,Melanie,15,D15:12,0,0.0000,2,0.25,reaction plus loves live music,,conv-26_b08,R1
+conv-26,318,Caroline,15,D15:13,100,0.0349,1,0.00,question only,,conv-26_b08,R1
+conv-26,319,Melanie,15,D15:14,0,0.0000,3,0.50,show she went to music value,,conv-26_b08,R1
+conv-26,320,Caroline,15,D15:15,0,0.0000,1,0.00,reaction plus question,,conv-26_b09,R1
+conv-26,321,Melanie,15,D15:16,97,0.0339,3,0.50,band summer sounds detail,,conv-26_b09,R1
+conv-26,322,Caroline,15,D15:17,0,0.0000,2,0.25,platitude plus personal value,,conv-26_b09,R1
+conv-26,323,Melanie,15,D15:18,0,0.0000,2,0.25,question only about music,,conv-26_b09,R1
+conv-26,324,Caroline,15,D15:19,0,0.0000,3,0.50,plays guitar for emotions,,conv-26_b09,R1
+conv-26,325,Melanie,15,D15:20,0,0.0000,1,0.00,reaction plus questions,,conv-26_b09,R1
+conv-26,326,Caroline,15,D15:21,0,0.0000,3,0.50,acoustic guitar five years,,conv-26_b09,R1
+conv-26,327,Melanie,15,D15:22,0,0.0000,2,0.25,platitude plus question,,conv-26_b09,R1
+conv-26,328,Caroline,15,D15:23,180,0.0628,3,0.50,brave song significance,,conv-26_b09,R1
+conv-26,329,Melanie,15,D15:24,0,0.0000,1,0.00,praise plus platitude,,conv-26_b09,R1
+conv-26,330,Caroline,15,D15:25,0,0.0000,1,0.00,thanks plus question,,conv-26_b09,R1
+conv-26,331,Melanie,15,D15:26,174,0.0608,4,0.75,plays clarinet since young,,conv-26_b09,R1
+conv-26,332,Caroline,15,D15:27,0,0.0000,1,0.00,question only,,conv-26_b09,R1
+conv-26,333,Melanie,15,D15:28,425,0.1484,2,0.25,music taste preferences,,conv-26_b09,R1
+conv-26,334,Caroline,16,D16:1,84,0.0293,3,0.50,biking day out with gang,,conv-26_b09,R1
+conv-26,335,Melanie,16,D16:2,0,0.0000,3,0.50,camping and hiking with kids,,conv-26_b09,R1
+conv-26,336,Caroline,16,D16:3,0,0.0000,1,0.00,reaction only,,conv-26_b09,R1
+conv-26,337,Melanie,16,D16:4,81,0.0283,3,0.50,campfire marshmallows family moments,,conv-26_b09,R1
+conv-26,338,Caroline,16,D16:5,0,0.0000,4,0.75,inspired by work and support,,conv-26_b09,R1
+conv-26,339,Melanie,16,D16:6,0,0.0000,1,0.00,reaction plus question,,conv-26_b09,R1
+conv-26,340,Caroline,16,D16:7,78,0.0272,3,0.50,art since age seventeen,,conv-26_b09,R1
+conv-26,341,Melanie,16,D16:8,77,0.0269,4,0.75,seven years painting and pottery,,conv-26_b09,R1
+conv-26,342,Caroline,16,D16:9,0,0.0000,4,0.75,art central to transition identity,,conv-26_b09,R1
+conv-26,343,Melanie,16,D16:10,0,0.0000,3,0.50,pottery therapy view plus question,,conv-26_b09,R1
+conv-26,344,Caroline,16,D16:11,0,0.0000,2,0.25,mild plan plus shares piece,,conv-26_b09,R1
+conv-26,345,Melanie,16,D16:12,0,0.0000,1,0.00,reaction plus question,,conv-26_b09,R1
+conv-26,346,Caroline,16,D16:13,0,0.0000,4,0.75,painting her path as trans woman,,conv-26_b09,R1
+conv-26,347,Melanie,16,D16:14,0,0.0000,1,0.00,praise plus question,,conv-26_b09,R1
+conv-26,348,Caroline,16,D16:15,70,0.0244,4,0.75,relationships changed after transition,,conv-26_b09,R1
+conv-26,349,Melanie,16,D16:16,138,0.0482,3,0.50,cafe visit with sign,,conv-26_b09,R1
+conv-26,350,Caroline,16,D16:17,0,0.0000,1,0.00,reaction plus question,,conv-26_b09,R1
+conv-26,351,Melanie,16,D16:18,67,0.0234,2,0.25,explanation plus thanks,,conv-26_b09,R1
+conv-26,352,Caroline,16,D16:19,0,0.0000,1,0.00,reaction only,,conv-26_b09,R1
+conv-26,353,Melanie,16,D16:20,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b09,R1
+conv-26,354,Caroline,17,D17:1,0,0.0000,5,1.00,contacted adoption mentor decision,,conv-26_b09,R1
+conv-26,355,Melanie,17,D17:2,0,0.0000,1,0.00,praise only,,conv-26_b09,R1
+conv-26,356,Caroline,17,D17:3,62,0.0216,5,1.00,adoption dream stated again,,conv-26_b09,R1
+conv-26,357,Melanie,17,D17:4,0,0.0000,3,0.50,friend adopted last year,,conv-26_b09,R1
+conv-26,358,Caroline,17,D17:5,0,0.0000,2,0.25,value plus offer of help,,conv-26_b09,R1
+conv-26,359,Melanie,17,D17:6,0,0.0000,1,0.00,thanks plus question,,conv-26_b09,R1
+conv-26,360,Caroline,17,D17:7,58,0.0203,3,0.50,adoption practical advice,,conv-26_b10,R1
+conv-26,361,Melanie,17,D17:8,171,0.0597,3,0.50,injury break from pottery,,conv-26_b10,R1
+conv-26,362,Caroline,17,D17:9,0,0.0000,2,0.25,sympathy plus value and offer,,conv-26_b10,R1
+conv-26,363,Melanie,17,D17:10,165,0.0576,2,0.25,reading and painting to keep busy,,conv-26_b10,R1
+conv-26,364,Caroline,17,D17:11,0,0.0000,1,0.00,reaction plus question,,conv-26_b10,R1
+conv-26,365,Melanie,17,D17:12,53,0.0185,3,0.50,sunset painting last week,,conv-26_b10,R1
+conv-26,366,Caroline,17,D17:13,0,0.0000,3,0.50,trying abstract art recently,,conv-26_b10,R1
+conv-26,367,Melanie,17,D17:14,51,0.0178,3,0.50,her abstract painting calm,,conv-26_b10,R1
+conv-26,368,Caroline,17,D17:15,0,0.0000,1,0.00,reaction plus question,,conv-26_b10,R1
+conv-26,369,Melanie,17,D17:16,0,0.0000,3,0.50,blue for tranquility meaning,,conv-26_b10,R1
+conv-26,370,Caroline,17,D17:17,0,0.0000,3,0.50,went to poetry reading,,conv-26_b10,R1
+conv-26,371,Melanie,17,D17:18,94,0.0328,2,0.25,questions only,,conv-26_b10,R1
+conv-26,372,Caroline,17,D17:19,92,0.0321,3,0.50,transgender poetry reading safe place,,conv-26_b10,R1
+conv-26,373,Melanie,17,D17:20,0,0.0000,1,0.00,reaction plus questions,,conv-26_b10,R1
+conv-26,374,Caroline,17,D17:21,0,0.0000,3,0.50,event energy inspired her art,,conv-26_b10,R1
+conv-26,375,Melanie,17,D17:22,0,0.0000,1,0.00,question only,,conv-26_b10,R1
+conv-26,376,Caroline,17,D17:23,42,0.0147,4,0.75,drawing means freedom true self,,conv-26_b10,R1
+conv-26,377,Melanie,17,D17:24,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b10,R1
+conv-26,378,Caroline,17,D17:25,40,0.0140,2,0.25,platitude about being ourselves,,conv-26_b10,R1
+conv-26,379,Melanie,17,D17:26,0,0.0000,1,0.00,platitude plus pleasantry,,conv-26_b10,R1
+conv-26,380,Melanie,18,D18:1,190,0.0663,3,0.50,son accident on roadtrip,,conv-26_b10,R1
+conv-26,381,Caroline,18,D18:2,0,0.0000,1,0.00,sympathy plus platitude,,conv-26_b10,R1
+conv-26,382,Melanie,18,D18:3,36,0.0126,3,0.50,accident reminder life precious,,conv-26_b10,R1
+conv-26,383,Caroline,18,D18:4,0,0.0000,2,0.25,sympathy plus personal value,,conv-26_b10,R1
+conv-26,384,Melanie,18,D18:5,204,0.0712,4,0.75,family means the world pattern,,conv-26_b10,R1
+conv-26,385,Caroline,18,D18:6,66,0.0230,1,0.00,reaction plus question,,conv-26_b10,R1
+conv-26,386,Melanie,18,D18:7,160,0.0559,3,0.50,reassured kids after accident,,conv-26_b10,R1
+conv-26,387,Caroline,18,D18:8,0,0.0000,2,0.25,platitude about resilience,,conv-26_b10,R1
+conv-26,388,Melanie,18,D18:9,30,0.0105,3,0.50,they give her strength,,conv-26_b10,R1
+conv-26,389,Caroline,18,D18:10,0,0.0000,2,0.25,platitude loved ones strength,,conv-26_b10,R1
+conv-26,390,Melanie,18,D18:11,0,0.0000,2,0.25,agreement plus personal value,,conv-26_b10,R1
+conv-26,391,Caroline,18,D18:12,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b10,R1
+conv-26,392,Melanie,18,D18:13,26,0.0091,1,0.00,thanks plus value,,conv-26_b10,R1
+conv-26,393,Caroline,18,D18:14,0,0.0000,1,0.00,platitude only,,conv-26_b10,R1
+conv-26,394,Melanie,18,D18:15,0,0.0000,2,0.25,family helps value,,conv-26_b10,R1
+conv-26,395,Caroline,18,D18:16,0,0.0000,1,0.00,reaction plus questions,,conv-26_b10,R1
+conv-26,396,Melanie,18,D18:17,66,0.0230,3,0.50,outing yesterday after roadtrip,,conv-26_b10,R1
+conv-26,397,Caroline,18,D18:18,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b10,R1
+conv-26,398,Melanie,18,D18:19,0,0.0000,3,0.50,nature resets and recharges her,,conv-26_b10,R1
+conv-26,399,Caroline,18,D18:20,0,0.0000,2,0.25,question only about camping,,conv-26_b10,R1
+conv-26,400,Melanie,18,D18:21,18,0.0063,3,0.50,camping presence and bonding,,conv-26_b11,R1
+conv-26,401,Caroline,18,D18:22,0,0.0000,1,0.00,reaction plus platitude,,conv-26_b11,R1
+conv-26,402,Melanie,18,D18:23,0,0.0000,1,0.00,thanks plus platitude,,conv-26_b11,R1
+conv-26,403,Caroline,18,D18:24,0,0.0000,1,0.00,reaction only,,conv-26_b11,R1
+conv-26,404,Caroline,19,D19:1,28,0.0098,4,0.75,passed adoption agency interviews,,conv-26_b11,R1
+conv-26,405,Melanie,19,D19:2,26,0.0091,2,0.25,praise figurines plus question,,conv-26_b11,R1
+conv-26,406,Caroline,19,D19:3,12,0.0042,5,1.00,goal build family giving back,,conv-26_b11,R1
+conv-26,407,Melanie,19,D19:4,0,0.0000,1,0.00,praise plus platitude,,conv-26_b11,R1
+conv-26,408,Caroline,19,D19:5,0,0.0000,5,1.00,dream safe loving home,,conv-26_b11,R1
+conv-26,409,Melanie,19,D19:6,0,0.0000,1,0.00,agreement plus praise,,conv-26_b11,R1
+conv-26,410,Caroline,19,D19:7,0,0.0000,4,0.75,self-acceptance long process,,conv-26_b11,R1
+conv-26,411,Melanie,19,D19:8,0,0.0000,1,0.00,praise only,,conv-26_b11,R1
+conv-26,412,Caroline,19,D19:9,0,0.0000,4,0.75,transition help history and aim,,conv-26_b11,R1
+conv-26,413,Melanie,19,D19:10,0,0.0000,1,0.00,praise only,,conv-26_b11,R1
+conv-26,414,Caroline,19,D19:11,0,0.0000,2,0.25,thanks plus reflection,,conv-26_b11,R1
+conv-26,415,Melanie,19,D19:12,0,0.0000,1,0.00,pleasantry only,,conv-26_b11,R1
+conv-26,416,Caroline,19,D19:13,0,0.0000,3,0.50,support made her who she is,,conv-26_b11,R1
+conv-26,417,Melanie,19,D19:14,0,0.0000,1,0.00,pleasantry plus platitude,,conv-26_b11,R1
+conv-26,418,Caroline,19,D19:15,0,0.0000,2,0.25,platitude about being yourself,,conv-26_b11,R1

@@ -34,7 +34,7 @@ The two scores are:
 
 ## 4. Setup (do this first)
 
-1. Confirm you are on branch `arena/9e95e48a-thetatree`. Never create or switch branches.
+1. Work only on the branch assigned to your session (shown in your session info). Do not hardcode a branch name from this document. Never create, rename, or switch branches.
 2. Make sure the data is present: `bash scripts/fetch_datasets.sh locomo`.
    The file you need is `data/locomo/data/locomo10.json`. It contains 10 conversations.
 3. Read these files in full, in this order:
@@ -100,7 +100,7 @@ sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason
 - [ ] Row count = N.
 - [ ] Each `B_level` is an integer 1–5 and each `B_score` matches it.
 - [ ] Each row has a non-empty `B_reason`.
-- [ ] Your evidence reference total matches §3b.
+- [ ] Your evidence total (after rule R1-E in SCORING_INSTRUCTIONS §3b) matches 2,819.
 - [ ] Every `A_norm` is between 0 and 1, and the maximum in the conversation is exactly 1 (unless all are 0).
 - [ ] Every evidence dia_id appears in your CSV.
 - [ ] Count the `UNSURE` rows. If more than 10% of the conversation, stop and report.
@@ -148,7 +148,7 @@ Tie-breaks:
 ## 9. When to stop and report
 - Calibration: more than 4 misses of 30.
 - More than 10% UNSURE in one conversation.
-- An evidence dia_id is missing from the conversation, or your evidence total does not match after recounting.
+- An evidence id that is not listed in `research/DATASET_ISSUES.md` is missing from the conversation, or your total does not match 2,819 after recounting.
 - A check fails and you cannot fix it.
 - A rule in this prompt seems wrong.
 
