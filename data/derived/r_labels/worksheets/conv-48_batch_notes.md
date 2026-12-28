@@ -113,3 +113,12 @@ rubric reread: yes — 2026-12-28T00:22:16Z
 - A columns from the worksheet print (481 199/0.0389, 490 570/0.1115, 492 940/0.1839, 494 930/0.1819, 496 552/0.1080, 498 1456/0.2848, 500 720/0.1408, 501 179/0.0350, 506 174/0.0340, 512 336/0.0657, 514 332/0.0649, 515 660/0.1291, 517 163/0.0319, 519 322/0.0630). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 490 (took her mother's cat when she died), 498 (Rio trip), 501 (her mom's house), 519 (quote from a friend who died) at 3; 483/492/494/496/500/506/514/515 at 2; 512/517 photo captions at 1
+
+## conv-48_b14 — msg_index 520–559 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:22:32Z
+
+- Rows written: 40. Level distribution: L1 32, L2 5, L3 3, L4 0, L5 0
+- A columns from the worksheet print (526 462/0.0904, 530 150/0.0293, 531 298/0.0583, 534 292/0.0571, 535 725/0.1418, 537 143/0.0280, 539 282/0.0552, 543 137/0.0268, 545 135/0.0264, 549 131/0.0256). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 534 (mum as biggest fan), 535 (parents started her gaming at ten), 545 (meditation course signup) at 3; 530/531/532/537/543 at 2; 526 plant and 539 favourite game stay 1
