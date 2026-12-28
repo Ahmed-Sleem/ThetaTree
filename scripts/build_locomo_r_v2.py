@@ -11,7 +11,11 @@ Changes in v2 (see datasets/thetatree-locomo-r-v2/README.md):
   2. Skewed score B rescaled. B2 is the percentile rank of the v1 B_level across
      all messages (ties share the average rank). This changes spacing only; it adds
      no new judgement. The original B_level is kept.
-  3. probes.csv and split.csv are copied unchanged from v1.
+  3. Decision D13: the D30:05 repair is dropped in v2. Question index 69 of
+     conv-50 (raw ID "D30:05") has no evidence in v2. Its evidence is removed and
+     it becomes probe_type no_evidence. Two other questions cite D30:5 directly and
+     are unchanged.
+  4. split.csv is copied unchanged from v1.
 
 Usage
   python scripts/build_locomo_r_v2.py --check   # check only, write nothing
@@ -26,7 +30,8 @@ import shutil
 V1 = "datasets/thetatree-locomo-r"
 V2 = "datasets/thetatree-locomo-r-v2"
 
-EXPECTED = {"messages": 5882, "questions": 1986, "refs": 2820}
+EXPECTED_V1 = {"messages": 5882, "questions": 1986, "refs": 2820}
+EXPECTED_V2 = {"messages": 5882, "questions": 1986, "refs": 2819, "no_evidence": 5}
 
 
 def read(path):
@@ -40,9 +45,27 @@ def build():
     split = read(f"{V1}/split.csv")
 
     # --- checks on v1 inputs
-    assert len(msgs) == EXPECTED["messages"], len(msgs)
-    assert len(probes) == EXPECTED["questions"], len(probes)
-    assert sum(int(r["n_evidence"]) for r in probes) == EXPECTED["refs"]
+    assert len(msgs) == EXPECTED_V1["messages"], len(msgs)
+    assert len(probes) == EXPECTED_V1["questions"], len(probes)
+    assert sum(int(r["n_evidence"]) for r in probes) == EXPECTED_V1["refs"]
+
+    # --- D13: drop the D30:05 repair in v2
+    dropped = 0
+    for q in probes:
+        if q["sample_id"] == "conv-50" and q["question_index"] == "69":
+            assert q["evidence_ids"] == "D30:5", q["evidence_ids"]
+            q["dropped_evidence_ids"] = "D30:05"
+            q["evidence_ids"] = ""
+            q["evidence_sessions"] = ""
+            q["evidence_ages"] = ""
+            q["n_evidence"] = "0"
+            q["probe_type"] = "no_evidence"
+            dropped += 1
+    assert dropped == 1
+
+    # --- checks on the v2 probes after D13
+    assert sum(int(r["n_evidence"]) for r in probes) == EXPECTED_V2["refs"]
+    assert sum(1 for r in probes if r["probe_type"] == "no_evidence") == EXPECTED_V2["no_evidence"]
 
     # --- A2: distinct questions citing each message
     cites = collections.Counter()
@@ -131,7 +154,11 @@ def main():
         w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
         w.writeheader()
         w.writerows(out)
-    shutil.copy(f"{V1}/probes.csv", f"{V2}/probes.csv")
+    fields_p = list(probes[0].keys())
+    with open(f"{V2}/probes.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fields_p, lineterminator="\n")
+        w.writeheader()
+        w.writerows(probes)
     shutil.copy(f"{V1}/split.csv", f"{V2}/split.csv")
     print(f"wrote {V2}/messages.csv, probes.csv, split.csv")
 

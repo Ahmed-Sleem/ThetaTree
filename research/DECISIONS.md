@@ -81,3 +81,9 @@ Stages, each a separate function so variants can be tried and compared:
 - Open for the user: keep the R2 waiver (21/30); whether the D30:05 repair is permanent; whether to commission an independent second labeller.
 - Status: active.
 
+## D13 · 2026-12-28 · User decisions on open items (v2)
+- Calibration waiver (R2, 21/30): KEEP the waiver.
+- D30:05 repair: DROP it in v2. conv-50 question index 69 (raw ID "D30:05", "When did Dave buy a vintage camera?") has no evidence. Refs 2,820 → 2,819; no-evidence questions 4 → 5. v1 is unchanged and still has the repair. The two other questions that cite D30:5 directly (index 152, 200) are unchanged.
+- Independent second labeller: NOT now. The user's reply was "keet it", read as "keep it" (keep the same-agent check only).
+- Status: active.
+

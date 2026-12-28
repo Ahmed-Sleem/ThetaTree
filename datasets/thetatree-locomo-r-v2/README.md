@@ -10,14 +10,15 @@ v2 is a second version of the same dataset. **v1 is still in the repo** at `data
 | Skewed score B | 67% of messages are level 1 | **Only partly fixed.** B2 is a percentile rank of the same B_level. It changes spacing, not the ranking, and adds no new judgement. 67% of messages still share the lowest value (0.33). A real fix needs re-judging messages under a different rubric. |
 | Rubric D6 | proposed | **Approved** by the user (see `research/DECISIONS.md`, D6 and D12). |
 | Next dataset | LongMemEval/BEAM planned | **Dropped.** Only this LoCoMo dataset is used. |
+| D30:05 repair | kept in v1 | **Dropped in v2** (your decision, D13). Question index 69 of conv-50 now has no evidence. Refs 2,820 → 2,819; no-evidence questions 4 → 5. |
 
 ## Files
 
 | file | what it is |
 |---|---|
 | `messages.csv` | one row per message, 5,882 rows |
-| `probes.csv` | one row per question, 1,986 rows (copied unchanged from v1; includes `evidence_ages` for the forgetting curve) |
-| `split.csv` | train / dev / test (copied unchanged; test = conv-41, conv-47) |
+| `probes.csv` | one row per question, 1,986 rows (from v1, with the D30:05 repair dropped for one question; includes `evidence_ages` for the forgetting curve) |
+| `split.csv` | train / dev / test (unchanged; test = conv-41, conv-47) |
 
 ## Columns of `messages.csv`
 
@@ -46,10 +47,10 @@ python scripts/build_locomo_r_v2.py                # writes v2
 v2 is built from v1's `messages.csv` and `probes.csv`, so v1 must pass its check first.
 
 ## Known limits (carried from v1)
-- Score B is from one labeller. A same-agent check agreed on 24/30 (80%). See `datasets/thetatree-locomo-r/process/second_labeller/README.md`.
-- The calibration gate R2 was waived (21/30). The first R1 calibration run is void.
+- Score B is from one labeller. You chose not to commission an independent second labeller for now. A same-agent check agreed on 24/30 (80%). See `datasets/thetatree-locomo-r/process/second_labeller/README.md`.
+- The calibration gate R2 was waived (21/30), and you chose to keep the waiver. The first R1 calibration run is void.
 - Adversarial probes (446, category 5) should not be mixed into the forgetting curve.
-- Four questions have no evidence.
+- Five questions have no evidence (four from v1, plus conv-50 question index 69 after the D30:05 repair was dropped).
 - LoCoMo conversations are simulated by language models, not recorded from people.
 - The message text is not included. Use the original LoCoMo file.
 

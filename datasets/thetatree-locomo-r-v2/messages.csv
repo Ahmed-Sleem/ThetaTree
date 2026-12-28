@@ -5861,7 +5861,7 @@ conv-50,544,30,D30:1,Dave,train,23,2,0.2857,2,0.7493,taken up photography,R1
 conv-50,545,30,D30:2,Calvin,train,22,1,0.1429,2,0.7493,attended a Boston gala,R1
 conv-50,546,30,D30:3,Dave,train,21,0,0.0000,1,0.3345,comment plus question,R1
 conv-50,547,30,D30:4,Calvin,train,20,2,0.2857,2,0.7493,inspiring chat with an artist,R1
-conv-50,548,30,D30:5,Dave,train,19,3,0.4286,2,0.7493,bought a vintage camera,R1
+conv-50,548,30,D30:5,Dave,train,19,2,0.2857,2,0.7493,bought a vintage camera,R1
 conv-50,549,30,D30:6,Calvin,train,18,0,0.0000,1,0.3345,comment plus question,R1
 conv-50,550,30,D30:7,Dave,train,17,0,0.0000,1,0.3345,short answer,R1
 conv-50,551,30,D30:8,Calvin,train,16,0,0.0000,1,0.3345,comment plus question,R1

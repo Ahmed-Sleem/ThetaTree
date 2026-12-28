@@ -1850,7 +1850,7 @@ conv-50,65,2,answerable,1,D27:6,27,92,
 conv-50,66,1,answerable,4,D27:10;D13:7;D25:17;D20:1,27;13;25;20,88;340;127;233,
 conv-50,67,2,answerable,1,D28:1,28,84,
 conv-50,68,2,answerable,1,D28:20,28,65,
-conv-50,69,2,answerable,1,D30:5,30,19,
+conv-50,69,2,no_evidence,0,,,,D30:05
 conv-50,70,2,answerable,1,D30:1,30,23,
 conv-50,71,4,answerable,1,D1:15,1,553,
 conv-50,72,4,answerable,1,D2:10,2,539,

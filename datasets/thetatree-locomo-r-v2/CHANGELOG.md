@@ -7,8 +7,10 @@
 - **Score B (B2):** percentile rank of the v1 `B_level` across all messages. Spacing change only. No labels were changed.
 - **Decision D6 approved** (user), recorded in `research/DECISIONS.md`.
 
+- **D30:05 repair dropped** (decision D13): conv-50 question index 69 now has no evidence. `probes.csv` changed for that one row. Totals: 2,819 references, 5 with no evidence.
+
 ### Kept from v1
-- `probes.csv`, `split.csv` (unchanged), `B_level`, `B_reason`, the evidence rules R1-E.
+- `split.csv` (unchanged), `B_level`, `B_reason`, the other evidence rules R1-E.
 
 ### Not done
 - No new B judgements. The 67% level-1 share is unchanged; re-judging would need a rubric change and is a separate decision.
