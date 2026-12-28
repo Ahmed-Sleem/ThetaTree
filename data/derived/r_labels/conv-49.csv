@@ -479,3 +479,32 @@ conv-49,476,Sam,24,D24:12,32,0.0094,2,0.25,doctor appointment planned,,conv-49_b
 conv-49,477,Evan,24,D24:13,0,0.0000,1,0.00,question only,,conv-49_b12,R1
 conv-49,478,Sam,24,D24:14,60,0.0176,2,0.25,will ask doc about diet and exercise,,conv-49_b12,R1
 conv-49,479,Evan,24,D24:15,29,0.0085,1,0.00,advice only,,conv-49_b12,R1
+conv-49,480,Sam,24,D24:16,0,0.0000,1,0.00,comment plus questions,,conv-49_b13,R1
+conv-49,481,Evan,24,D24:17,54,0.0159,1,0.00,salad source plus tips,,conv-49_b13,R1
+conv-49,482,Sam,24,D24:18,52,0.0153,1,0.00,movie motivation,,conv-49_b13,R1
+conv-49,483,Evan,24,D24:19,75,0.0220,1,0.00,yoga comment,,conv-49_b13,R1
+conv-49,484,Sam,24,D24:20,24,0.0071,1,0.00,hopeful comment,,conv-49_b13,R1
+conv-49,485,Evan,24,D24:21,23,0.0068,1,0.00,beach sunset tip,,conv-49_b13,R1
+conv-49,486,Sam,24,D24:22,22,0.0065,2,0.25,flying dream recurring,,conv-49_b13,R1
+conv-49,487,Evan,24,D24:23,0,0.0000,1,0.00,joke comment,,conv-49_b13,R1
+conv-49,488,Sam,24,D24:24,0,0.0000,1,0.00,farewell only,,conv-49_b13,R1
+conv-49,489,Sam,25,D25:1,19,0.0056,3,0.50,weight keeping him from living,,conv-49_b13,R1
+conv-49,490,Evan,25,D25:2,18,0.0053,2,0.25,apologised for drunken night,,conv-49_b13,R1
+conv-49,491,Sam,25,D25:3,17,0.0050,1,0.00,sympathy plus question,,conv-49_b13,R1
+conv-49,492,Evan,25,D25:4,0,0.0000,1,0.00,short answer plus question,,conv-49_b13,R1
+conv-49,493,Sam,25,D25:5,0,0.0000,2,0.25,car rides in the country,,conv-49_b13,R1
+conv-49,494,Evan,25,D25:6,0,0.0000,1,0.00,question only,,conv-49_b13,R1
+conv-49,495,Sam,25,D25:7,0,0.0000,1,0.00,agreement only,,conv-49_b13,R1
+conv-49,496,Evan,25,D25:8,36,0.0106,2,0.25,camping trip last summer,,conv-49_b13,R1
+conv-49,497,Sam,25,D25:9,0,0.0000,1,0.00,praise only,,conv-49_b13,R1
+conv-49,498,Evan,25,D25:10,20,0.0059,2,0.25,kayaking and sunset last summer,,conv-49_b13,R1
+conv-49,499,Sam,25,D25:11,0,0.0000,1,0.00,comment plus question,,conv-49_b13,R1
+conv-49,500,Evan,25,D25:12,0,0.0000,1,0.00,platitude only,,conv-49_b13,R1
+conv-49,501,Sam,25,D25:13,0,0.0000,1,0.00,platitude plus aside,,conv-49_b13,R1
+conv-49,502,Evan,25,D25:14,0,0.0000,2,0.25,down last spring photo helped,,conv-49_b13,R1
+conv-49,503,Sam,25,D25:15,0,0.0000,1,0.00,comment plus question,,conv-49_b13,R1
+conv-49,504,Evan,25,D25:16,0,0.0000,1,0.00,platitude only,,conv-49_b13,R1
+conv-49,505,Sam,25,D25:17,0,0.0000,1,0.00,thanks only,,conv-49_b13,R1
+conv-49,506,Evan,25,D25:18,0,0.0000,1,0.00,support only,,conv-49_b13,R1
+conv-49,507,Sam,25,D25:19,0,0.0000,1,0.00,thanks only,,conv-49_b13,R1
+conv-49,508,Evan,25,D25:20,0,0.0000,1,0.00,sign-off only,,conv-49_b13,R1

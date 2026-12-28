@@ -115,3 +115,34 @@ rubric reread: yes — 2026-12-28T00:27:16Z
 - A columns from the worksheet print (446 248/0.0729, 454 108/0.0317, 456 52/0.0153, 457 51/0.0150, 467 41/0.0121, 473 105/0.0309, 475 33/0.0097, 476 32/0.0094, 478 60/0.0176, 479 29/0.0085). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 454 at 3 (the Canada honeymoon next month) and 474 at 3 (his new meal plan and workout schedule); 446/456/467/469/471/473/476/478 at 2; the whole 440–444 family-platitude block stays 1
+
+## conv-49_b13 — msg_index 480–508 (29 rows, final batch)
+
+rubric reread: yes — 2026-12-28T00:27:31Z
+
+- Rows written: 29. Level distribution: L1 22, L2 6, L3 1, L4 0, L5 0
+- A columns from the worksheet print (481 54/0.0159, 482 52/0.0153, 483 75/0.0220, 484 24/0.0071, 485 23/0.0068, 486 22/0.0065, 489 19/0.0056, 490 18/0.0053, 491 17/0.0050, 496 36/0.0106, 498 20/0.0059). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 489 at 3 (weight keeping him from fully living) — the closing session's one substantive disclosure; 486/490/493/496/498/502 at 2; the rest of the closing exchange is pleasantries at 1
+
+## conv-49 — completion checks
+
+| Check | Expected | Observed | Result |
+|---|---|---|---|
+| Rows | 509 | 509 | PASS |
+| msg_index coverage 0..508, no gaps | 509 | 509 | PASS |
+| Unique dia_id | 509 | 509 | PASS |
+| Sum A_raw vs Σ_q Σ_{i∈ev(q)} d(i) | 109070 | 109070 | PASS |
+| Distinct cited dia_id | 186 | 186 | PASS |
+| Rows with A_raw > 0 | 186 | 186 | PASS |
+| Max A_raw (argmax) | 3402 (D2:1, idx 22) | 3402 (D2:1, idx 22) | PASS |
+| Cleaned evidence refs (3 packed tokens split) | 376 | 376 | PASS |
+| UNSURE rows | 0 | 0 | PASS |
+| Batches | b01–b13 | b01–b13 | PASS |
+| Level distribution | — | 390 / 78 / 29 / 10 / 2 | recorded |
+
+Batch distribution check: b01 28/6/4/2/0, b02 30/7/2/1/0, b03 30/9/0/1/0, b04 31/5/2/2/0, b05 29/8/3/0/0, b06 30/6/3/1/0, b07 32/6/1/1/0, b08 31/4/3/2/0, b09 33/4/2/0/1, b10 31/5/3/0/1, b11 33/4/3/0/0, b12 30/8/2/0/0, b13 22/6/1/0/0 — columns sum to the total distribution above.
+
+Level-5 rows (2): 357 (his partner is pregnant — announced as "some amazing news" at the head of session 19), 390 (married last week — the opener of session 21). Both are exactly the rubric's "big life change that shapes the whole conversation" case, and both are echoed in later sessions, which is why they outrank the L4 disclosures.
+
+Level-4 rows (10): 22 (family road trip to Jasper), 39 (heart palpitation scare), 77 (met the Canadian woman), 102 (Canada holiday with the new partner), 121 (his son's soccer injury), 122 (health wake-up call plus the cooking class), 223 (doctor calls his weight a serious risk), 256 (ER visit and gastritis), 299 (vintage guitar plus the job loss), 315 (hospital false-alarm scare). These are multi-clause event or health disclosures that matter later in the thread but never get announced as headline news.
