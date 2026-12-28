@@ -140,3 +140,41 @@ rubric reread: yes — 2026-12-28T00:23:06Z
 - A columns from the worksheet print (605 150/0.0293, 609 355/0.0694, 613 67/0.0131, 614 66/0.0129, 616 64/0.0125, 620 60/0.0117, 624 56/0.0110, 629 153/0.0299, 632 96/0.0188, 635 90/0.0176, 637 86/0.0168). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 609 (married on that beach), 629 (free gardening class), 632 (scuba lesson), 633 (visited her mom's old house), 637 (pineapple birthday cakes) at 3; 601/603/605/614/635 at 2
+
+## conv-48_b17 — msg_index 640–679 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:23:17Z
+
+- Rows written: 40. Level distribution: L1 30, L2 6, L3 3, L4 1, L5 0
+- A columns from the worksheet print (640 80/0.0156, 653 27/0.0053, 654 26/0.0051, 655 25/0.0049, 658 22/0.0043, 662 18/0.0035, 663 51/0.0100). First pass left 654 and 655 at 0; fixed in place with assert-guarded replacements before commit — reconciliation now clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 663 at **4** (the music festival plus his mom's lullabies); 664/666/670 at 3 (last year's festival and the recent trip, the retreat sunrise, the waterfall hike); 640/650/658/662/672/673 at 2; 653 and 654–661 scheduling chatter stay 1
+
+## conv-48_b18 — msg_index 680 (1 row, final batch)
+
+rubric reread: yes — 2026-12-28T00:23:17Z
+
+- Rows written: 1. Level distribution: L1 1, L2 0, L3 0, L4 0, L5 0
+- A: 680 is not cited (A_raw 0, A_norm 0.0000). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 680 is a pure farewell, so 1
+
+## conv-48 — completion checks
+
+| Check | Expected | Observed | Result |
+|---|---|---|---|
+| Rows | 681 | 681 | PASS |
+| msg_index coverage 0..680, no gaps | 681 | 681 | PASS |
+| Unique dia_id | 681 | 681 | PASS |
+| Sum A_raw vs Σ_q Σ_{i∈ev(q)} d(i) | 124362 | 124362 | PASS |
+| Distinct cited dia_id | 168 | 168 | PASS |
+| Rows with A_raw > 0 | 168 | 168 | PASS |
+| Max A_raw (argmax) | 5112 (D2:24, idx 41) | 5112 (D2:24, idx 41) | PASS |
+| Cleaned evidence refs | 344 | 344 | PASS |
+| UNSURE rows | 0 | 0 | PASS |
+| Batches | b01–b18 | b01–b18 | PASS |
+| Level distribution | — | 507 / 107 / 63 / 4 / 0 | recorded |
+
+Batch distribution check: b01 24/7/7/2/0, b02 33/5/2/0/0, b03 28/10/2/0/0, b04 32/3/4/1/0, b05 30/8/2/0/0, b06 31/6/3/0/0, b07 31/5/4/0/0, b08 30/8/2/0/0, b09 32/4/4/0/0, b10 29/6/5/0/0, b11 26/11/3/0/0, b12 29/4/7/0/0, b13 28/8/4/0/0, b14 32/5/3/0/0, b15 31/6/3/0/0, b16 30/5/5/0/0, b17 30/6/3/1/0, b18 1/0/0/0/0 — columns sum to the total distribution above.
+
+Level-4 rows (4): 4 (her mother's death), 18 (his father died two days ago), 129 (a friend died last week), 663 (the music festival plus her mom's lullabies). No L5: the death disclosures are the heaviest raw content, but each arrives as a short matter-of-fact aside inside routine catch-up rather than as session-headline news delivered for its own sake.
