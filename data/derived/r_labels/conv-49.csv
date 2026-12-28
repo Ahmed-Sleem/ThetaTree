@@ -319,3 +319,43 @@ conv-49,316,Sam,17,D17:3,192,0.0564,3,0.50,discomfort limiting movement,,conv-49
 conv-49,317,Evan,17,D17:4,0,0.0000,1,0.00,support plus question,,conv-49_b08,R1
 conv-49,318,Sam,17,D17:5,0,0.0000,1,0.00,brief aside,,conv-49_b08,R1
 conv-49,319,Evan,17,D17:6,0,0.0000,2,0.25,doctors say he is fine,,conv-49_b08,R1
+conv-49,320,Sam,17,D17:7,0,0.0000,1,0.00,platitude plus question,,conv-49_b09,R1
+conv-49,321,Evan,17,D17:8,0,0.0000,1,0.00,platitude only,,conv-49_b09,R1
+conv-49,322,Sam,17,D17:9,0,0.0000,1,0.00,thanks only,,conv-49_b09,R1
+conv-49,323,Evan,17,D17:10,0,0.0000,1,0.00,support only,,conv-49_b09,R1
+conv-49,324,Sam,17,D17:11,0,0.0000,1,0.00,platitude only,,conv-49_b09,R1
+conv-49,325,Evan,17,D17:12,0,0.0000,1,0.00,platitude only,,conv-49_b09,R1
+conv-49,326,Sam,17,D17:13,0,0.0000,1,0.00,comment plus question,,conv-49_b09,R1
+conv-49,327,Evan,17,D17:14,0,0.0000,2,0.25,gym and drives keep him fit,,conv-49_b09,R1
+conv-49,328,Sam,17,D17:15,0,0.0000,1,0.00,brief comment,,conv-49_b09,R1
+conv-49,329,Evan,17,D17:16,0,0.0000,1,0.00,platitude only,,conv-49_b09,R1
+conv-49,330,Sam,17,D17:17,0,0.0000,1,0.00,question only,,conv-49_b09,R1
+conv-49,331,Evan,17,D17:18,354,0.1041,2,0.25,island where he grew up,,conv-49_b09,R1
+conv-49,332,Sam,17,D17:19,0,0.0000,1,0.00,comment only,,conv-49_b09,R1
+conv-49,333,Evan,17,D17:20,0,0.0000,1,0.00,feeling comment,,conv-49_b09,R1
+conv-49,334,Sam,17,D17:21,0,0.0000,1,0.00,comment only,,conv-49_b09,R1
+conv-49,335,Evan,17,D17:22,0,0.0000,1,0.00,comment only,,conv-49_b09,R1
+conv-49,336,Sam,17,D17:23,0,0.0000,1,0.00,reaction only,,conv-49_b09,R1
+conv-49,337,Evan,17,D17:24,0,0.0000,1,0.00,feeling comment,,conv-49_b09,R1
+conv-49,338,Sam,17,D17:25,0,0.0000,1,0.00,thanks only,,conv-49_b09,R1
+conv-49,339,Evan,17,D17:26,0,0.0000,1,0.00,farewell only,,conv-49_b09,R1
+conv-49,340,Sam,17,D17:27,0,0.0000,1,0.00,farewell only,,conv-49_b09,R1
+conv-49,341,Evan,17,D17:28,0,0.0000,1,0.00,support only,,conv-49_b09,R1
+conv-49,342,Evan,18,D18:1,664,0.1952,3,0.50,new Prius broke down,,conv-49_b09,R1
+conv-49,343,Sam,18,D18:2,165,0.0485,1,0.00,sympathy comment,,conv-49_b09,R1
+conv-49,344,Evan,18,D18:3,328,0.0964,1,0.00,venting only,,conv-49_b09,R1
+conv-49,345,Sam,18,D18:4,0,0.0000,1,0.00,platitude only,,conv-49_b09,R1
+conv-49,346,Evan,18,D18:5,162,0.0476,1,0.00,reflection only,,conv-49_b09,R1
+conv-49,347,Sam,18,D18:6,322,0.0947,2,0.25,attended Weight Watchers meeting,,conv-49_b09,R1
+conv-49,348,Evan,18,D18:7,160,0.0470,2,0.25,thinking about trying yoga,,conv-49_b09,R1
+conv-49,349,Sam,18,D18:8,318,0.0935,1,0.00,recommendation only,,conv-49_b09,R1
+conv-49,350,Evan,18,D18:9,0,0.0000,1,0.00,thanks only,,conv-49_b09,R1
+conv-49,351,Sam,18,D18:10,157,0.0461,1,0.00,offer only,,conv-49_b09,R1
+conv-49,352,Evan,18,D18:11,0,0.0000,1,0.00,thanks only,,conv-49_b09,R1
+conv-49,353,Sam,18,D18:12,0,0.0000,1,0.00,platitude only,,conv-49_b09,R1
+conv-49,354,Evan,18,D18:13,0,0.0000,1,0.00,platitude only,,conv-49_b09,R1
+conv-49,355,Sam,18,D18:14,0,0.0000,1,0.00,farewell only,,conv-49_b09,R1
+conv-49,356,Evan,18,D18:15,0,0.0000,1,0.00,thanks only,,conv-49_b09,R1
+conv-49,357,Evan,19,D19:1,453,0.1332,5,1.00,partner is pregnant,,conv-49_b09,R1
+conv-49,358,Sam,19,D19:2,0,0.0000,1,0.00,congrats plus question,,conv-49_b09,R1
+conv-49,359,Evan,19,D19:3,149,0.0438,3,0.50,excited about parenthood again,,conv-49_b09,R1

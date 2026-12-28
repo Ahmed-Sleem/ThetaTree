@@ -79,3 +79,12 @@ rubric reread: yes — 2026-12-28T00:26:13Z
 - A columns from the worksheet print (292 216/0.0635, 299 836/0.2457, 305 203/0.0597, 306 202/0.0594, 307 201/0.0591, 309 199/0.0585, 312 392/0.1152, 313 195/0.0573, 315 193/0.0567, 316 192/0.0564). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 299 at **4** (the vintage guitar plus the job loss) and 315 at **4** (the hospital false-alarm scare); 290 at 3 (becoming a Weight Watchers coach), 301 at 3 (company downsizing), 316 at 3 (discomfort limiting movement); 281/309/313/319 at 2; 305–307 and 312 carry citations yet stay 1
+
+## conv-49_b09 — msg_index 320–359 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:26:28Z
+
+- Rows written: 40. Level distribution: L1 33, L2 4, L3 2, L4 0, L5 1
+- A columns from the worksheet print (331 354/0.1041, 342 664/0.1952, 343 165/0.0485, 344 328/0.0964, 346 162/0.0476, 347 322/0.0947, 348 160/0.0470, 349 318/0.0935, 351 157/0.0461, 357 453/0.1332, 359 149/0.0438). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 357 at **5** — the first L5 of the conversation: his partner's pregnancy is session-headline life news that reframes the whole thread. 342 at 3 (the new Prius breaking down) and 359 at 3 (looking forward to parenthood); 327/331/347/348 at 2; 349/351 carry citations yet stay 1
