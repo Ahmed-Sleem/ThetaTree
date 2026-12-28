@@ -1,0 +1,630 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-42,0,Nate,1,D1:1,0,0.0000,1,0.00,greeting only,,conv-42_b01,R1
+conv-42,1,Joanna,1,D1:2,0,0.0000,2,0.25,vague project mention,,conv-42_b01,R1
+conv-42,2,Nate,1,D1:3,1878,0.6219,4,0.75,won first video game tournament,,conv-42_b01,R1
+conv-42,3,Joanna,1,D1:4,0,0.0000,1,0.00,congrats plus question,,conv-42_b01,R1
+conv-42,4,Nate,1,D1:5,0,0.0000,2,0.25,game genre detail,,conv-42_b01,R1
+conv-42,5,Joanna,1,D1:6,0,0.0000,1,0.00,praise plus question,,conv-42_b01,R1
+conv-42,6,Nate,1,D1:7,1244,0.4119,3,0.50,names the game and team,,conv-42_b01,R1
+conv-42,7,Joanna,1,D1:8,0,0.0000,1,0.00,reaction only,,conv-42_b01,R1
+conv-42,8,Nate,1,D1:9,0,0.0000,1,0.00,reaction plus question,,conv-42_b01,R1
+conv-42,9,Joanna,1,D1:10,1238,0.4099,4,0.75,writing reading movies nature,,conv-42_b01,R1
+conv-42,10,Nate,1,D1:11,618,0.2046,3,0.50,gaming and movies as hobbies,,conv-42_b01,R1
+conv-42,11,Joanna,1,D1:12,617,0.2043,1,0.00,pleasantry plus question,,conv-42_b01,R1
+conv-42,12,Nate,1,D1:13,1232,0.4079,2,0.25,loves action and sci-fi,,conv-42_b01,R1
+conv-42,13,Joanna,1,D1:14,0,0.0000,2,0.25,prefers dramas and romcoms,,conv-42_b01,R1
+conv-42,14,Nate,1,D1:15,0,0.0000,1,0.00,reaction plus question,,conv-42_b01,R1
+conv-42,15,Joanna,1,D1:16,613,0.2030,1,0.00,recommendation only,,conv-42_b01,R1
+conv-42,16,Nate,1,D1:17,0,0.0000,1,0.00,reaction only,,conv-42_b01,R1
+conv-42,17,Joanna,1,D1:18,1222,0.4046,3,0.50,watched it 3 years ago owns copy,,conv-42_b01,R1
+conv-42,18,Nate,1,D1:19,0,0.0000,1,0.00,question only,,conv-42_b01,R1
+conv-42,19,Joanna,1,D1:20,609,0.2017,2,0.25,one of her favorite movies,,conv-42_b01,R1
+conv-42,20,Nate,1,D1:21,0,0.0000,1,0.00,thanks only,,conv-42_b01,R1
+conv-42,21,Joanna,1,D1:22,0,0.0000,1,0.00,pleasantry only,,conv-42_b01,R1
+conv-42,22,Joanna,2,D2:1,0,0.0000,1,0.00,tease only,,conv-42_b01,R1
+conv-42,23,Nate,2,D2:2,0,0.0000,1,0.00,greeting plus question,,conv-42_b01,R1
+conv-42,24,Joanna,2,D2:3,3020,1.0000,5,1.00,finished first screenplay last Friday,,conv-42_b01,R1
+conv-42,25,Nate,2,D2:4,0,0.0000,1,0.00,reaction plus question,,conv-42_b01,R1
+conv-42,26,Joanna,2,D2:5,1204,0.3987,2,0.25,drama and romance mix,,conv-42_b01,R1
+conv-42,27,Nate,2,D2:6,0,0.0000,1,0.00,reaction plus question,,conv-42_b01,R1
+conv-42,28,Joanna,2,D2:7,3000,0.9934,4,0.75,feelings plus film festival plan,,conv-42_b01,R1
+conv-42,29,Nate,2,D2:8,0,0.0000,1,0.00,congrats only,,conv-42_b01,R1
+conv-42,30,Joanna,2,D2:9,0,0.0000,1,0.00,thanks only,,conv-42_b01,R1
+conv-42,31,Nate,2,D2:10,0,0.0000,2,0.25,pets keep him calm,,conv-42_b01,R1
+conv-42,32,Joanna,2,D2:11,0,0.0000,1,0.00,question only,,conv-42_b01,R1
+conv-42,33,Nate,2,D2:12,2380,0.7881,3,0.50,had pets 3 years brings joy,,conv-42_b01,R1
+conv-42,34,Joanna,2,D2:13,0,0.0000,1,0.00,reaction only,,conv-42_b01,R1
+conv-42,35,Nate,2,D2:14,593,0.1964,3,0.50,turtles with big personalities,,conv-42_b01,R1
+conv-42,36,Joanna,2,D2:15,0,0.0000,3,0.50,allergic so no pets yet,,conv-42_b01,R1
+conv-42,37,Nate,2,D2:16,0,0.0000,3,0.50,new friends outside his circle,,conv-42_b01,R1
+conv-42,38,Joanna,2,D2:17,0,0.0000,1,0.00,reaction plus question,,conv-42_b01,R1
+conv-42,39,Nate,2,D2:18,0,0.0000,2,0.25,prefers the chill people,,conv-42_b01,R1
+conv-42,40,Joanna,2,D2:19,0,0.0000,1,0.00,question only,,conv-42_b02,R1
+conv-42,41,Nate,2,D2:20,0,0.0000,2,0.25,plays just for fun,,conv-42_b02,R1
+conv-42,42,Joanna,2,D2:21,0,0.0000,3,0.50,face puffs up around animals,,conv-42_b02,R1
+conv-42,43,Nate,2,D2:22,0,0.0000,1,0.00,sympathy plus question,,conv-42_b02,R1
+conv-42,44,Joanna,2,D2:23,1752,0.5801,3,0.50,allergic to reptiles and fur,,conv-42_b02,R1
+conv-42,45,Nate,2,D2:24,0,0.0000,1,0.00,question only,,conv-42_b02,R1
+conv-42,46,Joanna,2,D2:25,582,0.1927,3,0.50,writing and hanging with friends,,conv-42_b02,R1
+conv-42,47,Nate,2,D2:26,0,0.0000,1,0.00,reaction only,,conv-42_b02,R1
+conv-42,48,Joanna,2,D2:27,0,0.0000,2,0.25,loves writing for expression,,conv-42_b02,R1
+conv-42,49,Nate,2,D2:28,0,0.0000,1,0.00,encouragement only,,conv-42_b02,R1
+conv-42,50,Joanna,2,D2:29,0,0.0000,3,0.50,will keep pursuing writing,,conv-42_b02,R1
+conv-42,51,Joanna,3,D3:1,1154,0.3821,4,0.75,anxious wait on festival entry,,conv-42_b02,R1
+conv-42,52,Nate,3,D3:2,0,0.0000,1,0.00,support only,,conv-42_b02,R1
+conv-42,53,Joanna,3,D3:3,0,0.0000,2,0.25,thanks and effort mention,,conv-42_b02,R1
+conv-42,54,Nate,3,D3:4,1722,0.5702,3,0.50,learned to make coconut icecream,,conv-42_b02,R1
+conv-42,55,Joanna,3,D3:5,0,0.0000,1,0.00,reaction plus question,,conv-42_b02,R1
+conv-42,56,Nate,3,D3:6,1144,0.3788,2,0.25,new favorite snack,,conv-42_b02,R1
+conv-42,57,Joanna,3,D3:7,0,0.0000,1,0.00,reaction plus question,,conv-42_b02,R1
+conv-42,58,Nate,3,D3:8,0,0.0000,2,0.25,might try new flavors,,conv-42_b02,R1
+conv-42,59,Joanna,3,D3:9,0,0.0000,1,0.00,question only,,conv-42_b02,R1
+conv-42,60,Nate,3,D3:10,1136,0.3762,2,0.25,likes chocolate and berry flavors,,conv-42_b02,R1
+conv-42,61,Joanna,3,D3:11,0,0.0000,1,0.00,reaction only,,conv-42_b02,R1
+conv-42,62,Nate,3,D3:12,566,0.1874,3,0.50,made dairy-free chocolate cake,,conv-42_b02,R1
+conv-42,63,Joanna,3,D3:13,0,0.0000,1,0.00,praise only,,conv-42_b02,R1
+conv-42,64,Nate,3,D3:14,0,0.0000,2,0.25,enjoys kitchen experimenting,,conv-42_b02,R1
+conv-42,65,Joanna,3,D3:15,0,0.0000,1,0.00,praise plus question,,conv-42_b02,R1
+conv-42,66,Nate,3,D3:16,0,0.0000,1,0.00,answer plus question,,conv-42_b02,R1
+conv-42,67,Joanna,3,D3:17,2805,0.9288,2,0.25,just watched Little Women,,conv-42_b02,R1
+conv-42,68,Nate,3,D3:18,0,0.0000,1,0.00,reaction only,,conv-42_b02,R1
+conv-42,69,Joanna,3,D3:19,0,0.0000,2,0.25,always gives recommendations,,conv-42_b02,R1
+conv-42,70,Nate,3,D3:20,0,0.0000,1,0.00,pleasantry only,,conv-42_b02,R1
+conv-42,71,Joanna,3,D3:21,0,0.0000,1,0.00,pleasantry only,,conv-42_b02,R1
+conv-42,72,Nate,3,D3:22,0,0.0000,1,0.00,pleasantry only,,conv-42_b02,R1
+conv-42,73,Joanna,3,D3:23,0,0.0000,1,0.00,pleasantry only,,conv-42_b02,R1
+conv-42,74,Nate,3,D3:24,0,0.0000,1,0.00,farewell only,,conv-42_b02,R1
+conv-42,75,Joanna,3,D3:25,0,0.0000,1,0.00,farewell only,,conv-42_b02,R1
+conv-42,76,Nate,4,D4:1,0,0.0000,3,0.50,made friend ice cream,,conv-42_b02,R1
+conv-42,77,Joanna,4,D4:2,0,0.0000,1,0.00,question only,,conv-42_b02,R1
+conv-42,78,Nate,4,D4:3,1650,0.5464,3,0.50,chocolate vanilla swirl made,,conv-42_b02,R1
+conv-42,79,Joanna,4,D4:4,549,0.1818,3,0.50,cannot have dairy,,conv-42_b02,R1
+conv-42,80,Nate,4,D4:5,0,0.0000,2,0.25,knows a coconut recipe,,conv-42_b03,R1
+conv-42,81,Joanna,4,D4:6,547,0.1811,2,0.25,keen to try the recipe,,conv-42_b03,R1
+conv-42,82,Nate,4,D4:7,0,0.0000,2,0.25,all about these desserts,,conv-42_b03,R1
+conv-42,83,Joanna,4,D4:8,0,0.0000,1,0.00,praise only,,conv-42_b03,R1
+conv-42,84,Nate,4,D4:9,544,0.1801,2,0.25,glad she enjoys his baking,,conv-42_b03,R1
+conv-42,85,Joanna,4,D4:10,543,0.1798,3,0.50,started writing another screenplay,,conv-42_b03,R1
+conv-42,86,Nate,4,D4:11,0,0.0000,1,0.00,question only,,conv-42_b03,R1
+conv-42,87,Joanna,4,D4:12,0,0.0000,3,0.50,new script about self-discovery,,conv-42_b03,R1
+conv-42,88,Nate,4,D4:13,0,0.0000,1,0.00,reaction only,,conv-42_b03,R1
+conv-42,89,Joanna,4,D4:14,0,0.0000,3,0.50,story mirrors her own loss,,conv-42_b03,R1
+conv-42,90,Nate,4,D4:15,0,0.0000,1,0.00,praise plus question,,conv-42_b03,R1
+conv-42,91,Joanna,4,D4:16,537,0.1778,3,0.50,inspired by her own journey,,conv-42_b03,R1
+conv-42,92,Nate,4,D4:17,0,0.0000,1,0.00,praise only,,conv-42_b03,R1
+conv-42,93,Joanna,4,D4:18,0,0.0000,1,0.00,thanks and hope,,conv-42_b03,R1
+conv-42,94,Nate,4,D4:19,0,0.0000,1,0.00,good luck only,,conv-42_b03,R1
+conv-42,95,Joanna,5,D5:1,533,0.1765,4,0.75,finished second script mixed feelings,,conv-42_b03,R1
+conv-42,96,Nate,5,D5:2,0,0.0000,1,0.00,congrats only,,conv-42_b03,R1
+conv-42,97,Joanna,5,D5:3,0,0.0000,2,0.25,decompressing but hard to switch off,,conv-42_b03,R1
+conv-42,98,Nate,5,D5:4,530,0.1755,2,0.25,encouragement plus turtle mention,,conv-42_b03,R1
+conv-42,99,Joanna,5,D5:5,0,0.0000,1,0.00,reaction plus question,,conv-42_b03,R1
+conv-42,100,Nate,5,D5:6,1056,0.3497,3,0.50,drawn to turtles low maintenance,,conv-42_b03,R1
+conv-42,101,Joanna,5,D5:7,0,0.0000,1,0.00,reaction plus question,,conv-42_b03,R1
+conv-42,102,Nate,5,D5:8,1052,0.3483,2,0.25,simple turtle care routine,,conv-42_b03,R1
+conv-42,103,Joanna,5,D5:9,0,0.0000,1,0.00,comment only,,conv-42_b03,R1
+conv-42,104,Nate,5,D5:10,0,0.0000,1,0.00,pets bring joy platitude,,conv-42_b03,R1
+conv-42,105,Joanna,5,D5:11,1046,0.3464,3,0.50,also allergic to cockroaches,,conv-42_b03,R1
+conv-42,106,Nate,5,D5:12,0,0.0000,1,0.00,sympathy plus offer,,conv-42_b03,R1
+conv-42,107,Joanna,5,D5:13,0,0.0000,1,0.00,excitement only,,conv-42_b03,R1
+conv-42,108,Nate,5,D5:14,0,0.0000,1,0.00,question only,,conv-42_b03,R1
+conv-42,109,Joanna,5,D5:15,0,0.0000,3,0.50,researching and networking for script,,conv-42_b03,R1
+conv-42,110,Nate,5,D5:16,0,0.0000,1,0.00,encouragement only,,conv-42_b03,R1
+conv-42,111,Joanna,5,D5:17,0,0.0000,1,0.00,thanks only,,conv-42_b03,R1
+conv-42,112,Nate,5,D5:18,0,0.0000,1,0.00,encouragement only,,conv-42_b03,R1
+conv-42,113,Joanna,5,D5:19,0,0.0000,2,0.25,support gives her motivation,,conv-42_b03,R1
+conv-42,114,Nate,5,D5:20,0,0.0000,1,0.00,support only,,conv-42_b03,R1
+conv-42,115,Joanna,5,D5:21,0,0.0000,1,0.00,farewell only,,conv-42_b03,R1
+conv-42,116,Nate,6,D6:1,0,0.0000,1,0.00,greeting only,,conv-42_b03,R1
+conv-42,117,Joanna,6,D6:2,1533,0.5076,4,0.75,audition for writing gig yesterday,,conv-42_b03,R1
+conv-42,118,Nate,6,D6:3,0,0.0000,1,0.00,congrats plus questions,,conv-42_b03,R1
+conv-42,119,Joanna,6,D6:4,0,0.0000,2,0.25,mixed emotions about audition,,conv-42_b03,R1
+conv-42,120,Nate,6,D6:5,0,0.0000,1,0.00,encouragement only,,conv-42_b04,R1
+conv-42,121,Joanna,6,D6:6,0,0.0000,1,0.00,thanks plus question,,conv-42_b04,R1
+conv-42,122,Nate,6,D6:7,506,0.1675,3,0.50,in another video game tournament,,conv-42_b04,R1
+conv-42,123,Joanna,6,D6:8,0,0.0000,2,0.25,go-to place for inspiration,,conv-42_b04,R1
+conv-42,124,Nate,6,D6:9,0,0.0000,2,0.25,wants to pursue writing,,conv-42_b04,R1
+conv-42,125,Joanna,6,D6:10,0,0.0000,2,0.25,advice only,,conv-42_b04,R1
+conv-42,126,Nate,6,D6:11,0,0.0000,3,0.50,will keep working on writing,,conv-42_b04,R1
+conv-42,127,Joanna,6,D6:12,0,0.0000,1,0.00,thanks and farewell,,conv-42_b04,R1
+conv-42,128,Nate,6,D6:13,0,0.0000,1,0.00,farewell only,,conv-42_b04,R1
+conv-42,129,Nate,7,D7:1,2495,0.8262,3,0.50,dyed his hair last week,,conv-42_b04,R1
+conv-42,130,Joanna,7,D7:2,0,0.0000,1,0.00,reaction plus questions,,conv-42_b04,R1
+conv-42,131,Nate,7,D7:3,1491,0.4937,2,0.25,stoked about the hair,,conv-42_b04,R1
+conv-42,132,Joanna,7,D7:4,0,0.0000,1,0.00,praise plus question,,conv-42_b04,R1
+conv-42,133,Nate,7,D7:5,990,0.3278,2,0.25,chose bold hair color,,conv-42_b04,R1
+conv-42,134,Joanna,7,D7:6,988,0.3272,3,0.50,sunset on her hike inspired her,,conv-42_b04,R1
+conv-42,135,Nate,7,D7:7,0,0.0000,1,0.00,reaction plus question,,conv-42_b04,R1
+conv-42,136,Joanna,7,D7:8,0,0.0000,3,0.50,writing consumes her no vacation,,conv-42_b04,R1
+conv-42,137,Nate,7,D7:9,0,0.0000,1,0.00,support only,,conv-42_b04,R1
+conv-42,138,Joanna,7,D7:10,0,0.0000,1,0.00,thanks only,,conv-42_b04,R1
+conv-42,139,Nate,7,D7:11,0,0.0000,1,0.00,pleasantry only,,conv-42_b04,R1
+conv-42,140,Joanna,7,D7:12,0,0.0000,1,0.00,farewell only,,conv-42_b04,R1
+conv-42,141,Nate,7,D7:13,0,0.0000,1,0.00,farewell only,,conv-42_b04,R1
+conv-42,142,Nate,8,D8:1,0,0.0000,1,0.00,greeting plus question,,conv-42_b04,R1
+conv-42,143,Joanna,8,D8:2,0,0.0000,2,0.25,reading a lot this week,,conv-42_b04,R1
+conv-42,144,Nate,8,D8:3,968,0.3205,2,0.25,has unread books at home,,conv-42_b04,R1
+conv-42,145,Joanna,8,D8:4,483,0.1599,3,0.50,found hiking trail in hometown,,conv-42_b04,R1
+conv-42,146,Nate,8,D8:5,0,0.0000,2,0.25,not into hiking knows trail,,conv-42_b04,R1
+conv-42,147,Joanna,8,D8:6,0,0.0000,1,0.00,invitation only,,conv-42_b04,R1
+conv-42,148,Nate,8,D8:7,0,0.0000,2,0.25,does like nature,,conv-42_b04,R1
+conv-42,149,Joanna,8,D8:8,0,0.0000,2,0.25,huge fan of nature,,conv-42_b04,R1
+conv-42,150,Nate,8,D8:9,0,0.0000,1,0.00,agreement only,,conv-42_b04,R1
+conv-42,151,Joanna,8,D8:10,0,0.0000,2,0.25,nature is her haven,,conv-42_b04,R1
+conv-42,152,Nate,8,D8:11,0,0.0000,2,0.25,pets and hobbies help him reset,,conv-42_b04,R1
+conv-42,153,Joanna,8,D8:12,0,0.0000,1,0.00,reflection only,,conv-42_b04,R1
+conv-42,154,Nate,8,D8:13,0,0.0000,1,0.00,one-liner only,,conv-42_b04,R1
+conv-42,155,Joanna,8,D8:14,0,0.0000,1,0.00,compliment only,,conv-42_b04,R1
+conv-42,156,Nate,8,D8:15,0,0.0000,2,0.25,brings turtles into kitchen,,conv-42_b04,R1
+conv-42,157,Joanna,8,D8:16,0,0.0000,1,0.00,compliment only,,conv-42_b04,R1
+conv-42,158,Nate,8,D8:17,0,0.0000,2,0.25,dairy-free recipe offer,,conv-42_b04,R1
+conv-42,159,Joanna,8,D8:18,0,0.0000,3,0.50,lactose intolerant needs dairy-free,,conv-42_b04,R1
+conv-42,160,Nate,8,D8:19,936,0.3099,2,0.25,coconut icecream recipe steps,,conv-42_b05,R1
+conv-42,161,Joanna,8,D8:20,0,0.0000,2,0.25,will try recipe tonight,,conv-42_b05,R1
+conv-42,162,Nate,8,D8:21,0,0.0000,1,0.00,offer only,,conv-42_b05,R1
+conv-42,163,Joanna,8,D8:22,0,0.0000,1,0.00,acknowledgement only,,conv-42_b05,R1
+conv-42,164,Joanna,9,D9:1,0,0.0000,4,0.75,joined writers group feels motivated,,conv-42_b05,R1
+conv-42,165,Nate,9,D9:2,0,0.0000,1,0.00,reaction plus question,,conv-42_b05,R1
+conv-42,166,Joanna,9,D9:3,924,0.3060,3,0.50,script Finding Home with group,,conv-42_b05,R1
+conv-42,167,Nate,9,D9:4,0,0.0000,3,0.50,tournament next month his fourth,,conv-42_b05,R1
+conv-42,168,Joanna,9,D9:5,0,0.0000,3,0.50,forgot lines in first play,,conv-42_b05,R1
+conv-42,169,Nate,9,D9:6,0,0.0000,1,0.00,reaction plus question,,conv-42_b05,R1
+conv-42,170,Joanna,9,D9:7,0,0.0000,3,0.50,acting was her first passion,,conv-42_b05,R1
+conv-42,171,Nate,9,D9:8,0,0.0000,1,0.00,encouragement only,,conv-42_b05,R1
+conv-42,172,Joanna,9,D9:9,456,0.1510,2,0.25,enjoys dramas and emotional films,,conv-42_b05,R1
+conv-42,173,Nate,9,D9:10,1365,0.4520,2,0.25,loves fantasy and sci-fi movies,,conv-42_b05,R1
+conv-42,174,Joanna,9,D9:11,0,0.0000,1,0.00,reaction plus question,,conv-42_b05,R1
+conv-42,175,Nate,9,D9:12,1359,0.4500,2,0.25,trilogy is one of his faves,,conv-42_b05,R1
+conv-42,176,Joanna,9,D9:13,0,0.0000,1,0.00,question only,,conv-42_b05,R1
+conv-42,177,Nate,9,D9:14,1804,0.5974,2,0.25,loves a fantasy book series,,conv-42_b05,R1
+conv-42,178,Joanna,9,D9:15,0,0.0000,1,0.00,thanks only,,conv-42_b05,R1
+conv-42,179,Nate,9,D9:16,0,0.0000,1,0.00,pleasantry only,,conv-42_b05,R1
+conv-42,180,Joanna,9,D9:17,0,0.0000,1,0.00,thanks and farewell,,conv-42_b05,R1
+conv-42,181,Nate,9,D9:18,0,0.0000,1,0.00,farewell only,,conv-42_b05,R1
+conv-42,182,Joanna,10,D10:1,892,0.2954,2,0.25,watched the trilogy last night,,conv-42_b05,R1
+conv-42,183,Nate,10,D10:2,890,0.2947,2,0.25,calls it greatest trilogy,,conv-42_b05,R1
+conv-42,184,Joanna,10,D10:3,0,0.0000,1,0.00,praise plus question,,conv-42_b05,R1
+conv-42,185,Nate,10,D10:4,2215,0.7334,4,0.75,won his second tournament last week,,conv-42_b05,R1
+conv-42,186,Joanna,10,D10:5,0,0.0000,1,0.00,congrats plus question,,conv-42_b05,R1
+conv-42,187,Nate,10,D10:6,1323,0.4381,3,0.50,tried Street Fighter and won,,conv-42_b05,R1
+conv-42,188,Joanna,10,D10:7,0,0.0000,1,0.00,reaction plus question,,conv-42_b05,R1
+conv-42,189,Nate,10,D10:8,0,0.0000,2,0.25,adrenaline and handshake,,conv-42_b05,R1
+conv-42,190,Joanna,10,D10:9,876,0.2901,3,0.50,testing dairy-free dessert recipes,,conv-42_b05,R1
+conv-42,191,Nate,10,D10:10,0,0.0000,1,0.00,praise only,,conv-42_b05,R1
+conv-42,192,Joanna,10,D10:11,2180,0.7219,2,0.25,cake flavors dairy-free vanilla,,conv-42_b05,R1
+conv-42,193,Nate,10,D10:12,0,0.0000,1,0.00,praise only,,conv-42_b05,R1
+conv-42,194,Joanna,10,D10:13,0,0.0000,2,0.25,cooking as creative outlet,,conv-42_b05,R1
+conv-42,195,Nate,10,D10:14,0,0.0000,1,0.00,encouragement only,,conv-42_b05,R1
+conv-42,196,Joanna,10,D10:15,0,0.0000,1,0.00,thanks and farewell,,conv-42_b05,R1
+conv-42,197,Nate,10,D10:16,0,0.0000,1,0.00,farewell only,,conv-42_b05,R1
+conv-42,198,Joanna,11,D11:1,0,0.0000,1,0.00,tease only,,conv-42_b05,R1
+conv-42,199,Nate,11,D11:2,0,0.0000,1,0.00,question only,,conv-42_b05,R1
+conv-42,200,Joanna,11,D11:3,428,0.1417,3,0.50,found more trails hiking,,conv-42_b06,R1
+conv-42,201,Nate,11,D11:4,0,0.0000,1,0.00,reaction plus question,,conv-42_b06,R1
+conv-42,202,Joanna,11,D11:5,426,0.1411,2,0.25,liked the water spot,,conv-42_b06,R1
+conv-42,203,Nate,11,D11:6,0,0.0000,1,0.00,reaction plus question,,conv-42_b06,R1
+conv-42,204,Joanna,11,D11:7,424,0.1404,3,0.50,photo taken at Whispering Falls,,conv-42_b06,R1
+conv-42,205,Nate,11,D11:8,0,0.0000,1,0.00,wish only,,conv-42_b06,R1
+conv-42,206,Joanna,11,D11:9,422,0.1397,2,0.25,nature made her calm,,conv-42_b06,R1
+conv-42,207,Nate,11,D11:10,0,0.0000,1,0.00,reaction only,,conv-42_b06,R1
+conv-42,208,Joanna,11,D11:11,420,0.1391,3,0.50,hiking changed how she feels,,conv-42_b06,R1
+conv-42,209,Nate,11,D11:12,0,0.0000,1,0.00,reaction only,,conv-42_b06,R1
+conv-42,210,Joanna,11,D11:13,418,0.1384,2,0.25,nature sparks movie ideas,,conv-42_b06,R1
+conv-42,211,Nate,11,D11:14,0,0.0000,2,0.25,thinks about recipes outdoors,,conv-42_b06,R1
+conv-42,212,Joanna,11,D11:15,0,0.0000,2,0.25,trails made her think drama,,conv-42_b06,R1
+conv-42,213,Nate,11,D11:16,415,0.1374,2,0.25,suggests hiking together,,conv-42_b06,R1
+conv-42,214,Joanna,11,D11:17,414,0.1371,1,0.00,invitation only,,conv-42_b06,R1
+conv-42,215,Nate,11,D11:18,0,0.0000,1,0.00,pleasantry only,,conv-42_b06,R1
+conv-42,216,Joanna,11,D11:19,0,0.0000,1,0.00,farewell only,,conv-42_b06,R1
+conv-42,217,Nate,11,D11:20,0,0.0000,1,0.00,farewell only,,conv-42_b06,R1
+conv-42,218,Nate,12,D12:1,0,0.0000,1,0.00,greeting only,,conv-42_b06,R1
+conv-42,219,Joanna,12,D12:2,0,0.0000,1,0.00,tease only,,conv-42_b06,R1
+conv-42,220,Nate,12,D12:3,1224,0.4053,4,0.75,adopted a new pet Max,,conv-42_b06,R1
+conv-42,221,Joanna,12,D12:4,0,0.0000,1,0.00,reaction plus question,,conv-42_b06,R1
+conv-42,222,Nate,12,D12:5,0,0.0000,3,0.50,Max adopted and energetic,,conv-42_b06,R1
+conv-42,223,Joanna,12,D12:6,0,0.0000,1,0.00,platitude only,,conv-42_b06,R1
+conv-42,224,Nate,12,D12:7,0,0.0000,1,0.00,question only,,conv-42_b06,R1
+conv-42,225,Joanna,12,D12:8,0,0.0000,2,0.25,allergies stop her getting pets,,conv-42_b06,R1
+conv-42,226,Nate,12,D12:9,0,0.0000,1,0.00,question only,,conv-42_b06,R1
+conv-42,227,Joanna,12,D12:10,0,0.0000,2,0.25,writing gets her through,,conv-42_b06,R1
+conv-42,228,Nate,12,D12:11,0,0.0000,1,0.00,reaction only,,conv-42_b06,R1
+conv-42,229,Joanna,12,D12:12,0,0.0000,3,0.50,shares what she has been working on,,conv-42_b06,R1
+conv-42,230,Nate,12,D12:13,1592,0.5272,1,0.00,question only,,conv-42_b06,R1
+conv-42,231,Joanna,12,D12:14,1588,0.5258,4,0.75,third script personal loss identity,,conv-42_b06,R1
+conv-42,232,Nate,12,D12:15,0,0.0000,1,0.00,observation only,,conv-42_b06,R1
+conv-42,233,Joanna,12,D12:16,0,0.0000,2,0.25,writes best being vulnerable,,conv-42_b06,R1
+conv-42,234,Nate,12,D12:17,0,0.0000,1,0.00,praise only,,conv-42_b06,R1
+conv-42,235,Joanna,12,D12:18,0,0.0000,1,0.00,thanks only,,conv-42_b06,R1
+conv-42,236,Nate,12,D12:19,0,0.0000,1,0.00,encouragement only,,conv-42_b06,R1
+conv-42,237,Nate,13,D13:1,0,0.0000,4,0.75,met couple and set playdates,,conv-42_b06,R1
+conv-42,238,Joanna,13,D13:2,0,0.0000,1,0.00,reaction only,,conv-42_b06,R1
+conv-42,239,Nate,13,D13:3,0,0.0000,2,0.25,walking buddy for Max,,conv-42_b06,R1
+conv-42,240,Joanna,13,D13:4,0,0.0000,1,0.00,questions only,,conv-42_b07,R1
+conv-42,241,Nate,13,D13:5,0,0.0000,2,0.25,share only love of animals,,conv-42_b07,R1
+conv-42,242,Joanna,13,D13:6,0,0.0000,1,0.00,encouragement only,,conv-42_b07,R1
+conv-42,243,Nate,13,D13:7,0,0.0000,2,0.25,enjoys watching pets play,,conv-42_b07,R1
+conv-42,244,Joanna,13,D13:8,0,0.0000,1,0.00,reflection only,,conv-42_b07,R1
+conv-42,245,Nate,13,D13:9,1149,0.3805,3,0.50,gift for her new pup,,conv-42_b07,R1
+conv-42,246,Joanna,13,D13:10,0,0.0000,1,0.00,reaction only,,conv-42_b07,R1
+conv-42,247,Nate,13,D13:11,381,0.1262,2,0.25,stuffed animal gift idea,,conv-42_b07,R1
+conv-42,248,Joanna,13,D13:12,0,0.0000,1,0.00,appreciation only,,conv-42_b07,R1
+conv-42,249,Nate,13,D13:13,0,0.0000,1,0.00,platitude only,,conv-42_b07,R1
+conv-42,250,Joanna,13,D13:14,0,0.0000,1,0.00,appreciation only,,conv-42_b07,R1
+conv-42,251,Nate,13,D13:15,0,0.0000,1,0.00,platitude only,,conv-42_b07,R1
+conv-42,252,Joanna,13,D13:16,0,0.0000,1,0.00,platitude only,,conv-42_b07,R1
+conv-42,253,Nate,13,D13:17,0,0.0000,1,0.00,platitude only,,conv-42_b07,R1
+conv-42,254,Joanna,13,D13:18,0,0.0000,2,0.25,tough times finishing screenplay,,conv-42_b07,R1
+conv-42,255,Nate,13,D13:19,0,0.0000,1,0.00,platitude only,,conv-42_b07,R1
+conv-42,256,Joanna,13,D13:20,0,0.0000,1,0.00,anticipation only,,conv-42_b07,R1
+conv-42,257,Nate,13,D13:21,0,0.0000,1,0.00,support only,,conv-42_b07,R1
+conv-42,258,Joanna,13,D13:22,0,0.0000,1,0.00,thanks only,,conv-42_b07,R1
+conv-42,259,Nate,13,D13:23,0,0.0000,1,0.00,encouragement only,,conv-42_b07,R1
+conv-42,260,Joanna,14,D14:1,1104,0.3656,4,0.75,rejection letter from company,,conv-42_b07,R1
+conv-42,261,Nate,14,D14:2,0,0.0000,1,0.00,sympathy only,,conv-42_b07,R1
+conv-42,262,Joanna,14,D14:3,0,0.0000,2,0.25,feels like a step back,,conv-42_b07,R1
+conv-42,263,Nate,14,D14:4,0,0.0000,1,0.00,encouragement plus question,,conv-42_b07,R1
+conv-42,264,Joanna,14,D14:5,0,0.0000,3,0.50,generic letter no feedback,,conv-42_b07,R1
+conv-42,265,Nate,14,D14:6,0,0.0000,1,0.00,sympathy only,,conv-42_b07,R1
+conv-42,266,Joanna,14,D14:7,0,0.0000,1,0.00,resolve plus question,,conv-42_b07,R1
+conv-42,267,Nate,14,D14:8,1444,0.4781,4,0.75,won another regional tournament,,conv-42_b07,R1
+conv-42,268,Joanna,14,D14:9,0,0.0000,1,0.00,congrats only,,conv-42_b07,R1
+conv-42,269,Nate,14,D14:10,0,0.0000,2,0.25,win gave confidence boost,,conv-42_b07,R1
+conv-42,270,Joanna,14,D14:11,0,0.0000,1,0.00,praise only,,conv-42_b07,R1
+conv-42,271,Nate,14,D14:12,0,0.0000,1,0.00,comment only,,conv-42_b07,R1
+conv-42,272,Joanna,14,D14:13,0,0.0000,1,0.00,support only,,conv-42_b07,R1
+conv-42,273,Nate,14,D14:14,0,0.0000,3,0.50,gamers want to hang out later,,conv-42_b07,R1
+conv-42,274,Joanna,14,D14:15,0,0.0000,1,0.00,reaction only,,conv-42_b07,R1
+conv-42,275,Nate,14,D14:16,353,0.1169,3,0.50,offers to coach their gameplay,,conv-42_b07,R1
+conv-42,276,Joanna,14,D14:17,0,0.0000,1,0.00,praise only,,conv-42_b07,R1
+conv-42,277,Nate,14,D14:18,0,0.0000,1,0.00,question only,,conv-42_b07,R1
+conv-42,278,Joanna,14,D14:19,350,0.1159,3,0.50,hiking new trail this weekend,,conv-42_b07,R1
+conv-42,279,Nate,14,D14:20,698,0.2311,3,0.50,organizing a gaming party,,conv-42_b07,R1
+conv-42,280,Joanna,14,D14:21,348,0.1152,1,0.00,question only,,conv-42_b08,R1
+conv-42,281,Nate,14,D14:22,694,0.2298,2,0.25,invites old friends too,,conv-42_b08,R1
+conv-42,282,Joanna,14,D14:23,0,0.0000,1,0.00,well wishes only,,conv-42_b08,R1
+conv-42,283,Nate,14,D14:24,690,0.2285,3,0.50,custom controller decorations,,conv-42_b08,R1
+conv-42,284,Joanna,14,D14:25,0,0.0000,1,0.00,reaction only,,conv-42_b08,R1
+conv-42,285,Nate,14,D14:26,0,0.0000,1,0.00,well wishes only,,conv-42_b08,R1
+conv-42,286,Joanna,14,D14:27,0,0.0000,1,0.00,farewell only,,conv-42_b08,R1
+conv-42,287,Joanna,15,D15:1,682,0.2258,5,1.00,her words appeared on big screen,,conv-42_b08,R1
+conv-42,288,Nate,15,D15:2,0,0.0000,1,0.00,congrats plus question,,conv-42_b08,R1
+conv-42,289,Joanna,15,D15:3,678,0.2245,2,0.25,Spider-Man long time favorite,,conv-42_b08,R1
+conv-42,290,Nate,15,D15:4,676,0.2238,2,0.25,Iron Man is his top pick,,conv-42_b08,R1
+conv-42,291,Joanna,15,D15:5,0,0.0000,1,0.00,reaction plus question,,conv-42_b08,R1
+conv-42,292,Nate,15,D15:6,0,0.0000,2,0.25,figure reminds him of goals,,conv-42_b08,R1
+conv-42,293,Joanna,15,D15:7,335,0.1109,2,0.25,cork board of quotes,,conv-42_b08,R1
+conv-42,294,Nate,15,D15:8,0,0.0000,1,0.00,request only,,conv-42_b08,R1
+conv-42,295,Joanna,15,D15:9,333,0.1103,2,0.25,board has quotes and keepsakes,,conv-42_b08,R1
+conv-42,296,Nate,15,D15:10,0,0.0000,1,0.00,comment plus question,,conv-42_b08,R1
+conv-42,297,Joanna,15,D15:11,331,0.1096,2,0.25,family photo keeps her going,,conv-42_b08,R1
+conv-42,298,Nate,15,D15:12,0,0.0000,1,0.00,comment only,,conv-42_b08,R1
+conv-42,299,Joanna,15,D15:13,0,0.0000,1,0.00,agreement only,,conv-42_b08,R1
+conv-42,300,Nate,15,D15:14,328,0.1086,1,0.00,musing about a cork board,,conv-42_b08,R1
+conv-42,301,Joanna,15,D15:15,327,0.1083,1,0.00,recommendation only,,conv-42_b08,R1
+conv-42,302,Nate,15,D15:16,0,0.0000,1,0.00,farewell only,,conv-42_b08,R1
+conv-42,303,Joanna,15,D15:17,0,0.0000,1,0.00,farewell only,,conv-42_b08,R1
+conv-42,304,Joanna,16,D16:1,324,0.1073,4,0.75,submitted screenplay to contest,,conv-42_b08,R1
+conv-42,305,Nate,16,D16:2,323,0.1070,3,0.50,gaming party succeeded chess after,,conv-42_b08,R1
+conv-42,306,Joanna,16,D16:3,0,0.0000,1,0.00,question only,,conv-42_b08,R1
+conv-42,307,Nate,16,D16:4,0,0.0000,1,0.00,answer only,,conv-42_b08,R1
+conv-42,308,Joanna,16,D16:5,0,0.0000,1,0.00,platitude plus question,,conv-42_b08,R1
+conv-42,309,Nate,16,D16:6,638,0.2113,2,0.25,seven attended six want more,,conv-42_b08,R1
+conv-42,310,Joanna,16,D16:7,0,0.0000,1,0.00,congrats only,,conv-42_b08,R1
+conv-42,311,Nate,16,D16:8,951,0.3149,3,0.50,made vegan icecream for group,,conv-42_b08,R1
+conv-42,312,Joanna,16,D16:9,0,0.0000,1,0.00,recipe request,,conv-42_b08,R1
+conv-42,313,Nate,16,D16:10,315,0.1043,1,0.00,will send tomorrow,,conv-42_b08,R1
+conv-42,314,Joanna,16,D16:11,628,0.2079,2,0.25,will make it for family,,conv-42_b08,R1
+conv-42,315,Nate,16,D16:12,0,0.0000,1,0.00,well wishes only,,conv-42_b08,R1
+conv-42,316,Joanna,16,D16:13,0,0.0000,1,0.00,comment only,,conv-42_b08,R1
+conv-42,317,Nate,16,D16:14,0,0.0000,1,0.00,reassurance only,,conv-42_b08,R1
+conv-42,318,Joanna,16,D16:15,0,0.0000,1,0.00,thanks only,,conv-42_b08,R1
+conv-42,319,Nate,16,D16:16,0,0.0000,1,0.00,farewell only,,conv-42_b08,R1
+conv-42,320,Nate,17,D17:1,1540,0.5099,4,0.75,won fourth tournament on Friday,,conv-42_b09,R1
+conv-42,321,Joanna,17,D17:2,307,0.1017,3,0.50,road trip for movie research,,conv-42_b09,R1
+conv-42,322,Nate,17,D17:3,0,0.0000,1,0.00,reaction plus questions,,conv-42_b09,R1
+conv-42,323,Joanna,17,D17:4,1525,0.5050,3,0.50,went to Woodhaven for scenery,,conv-42_b09,R1
+conv-42,324,Nate,17,D17:5,0,0.0000,1,0.00,question only,,conv-42_b09,R1
+conv-42,325,Joanna,17,D17:6,0,0.0000,2,0.25,found book from the 1900s,,conv-42_b09,R1
+conv-42,326,Nate,17,D17:7,0,0.0000,1,0.00,question only,,conv-42_b09,R1
+conv-42,327,Joanna,17,D17:8,301,0.0997,2,0.25,Woodhaven history sparked ideas,,conv-42_b09,R1
+conv-42,328,Nate,17,D17:9,0,0.0000,1,0.00,comment only,,conv-42_b09,R1
+conv-42,329,Joanna,17,D17:10,0,0.0000,2,0.25,stoked about new script,,conv-42_b09,R1
+conv-42,330,Nate,17,D17:11,0,0.0000,1,0.00,encouragement only,,conv-42_b09,R1
+conv-42,331,Joanna,17,D17:12,0,0.0000,1,0.00,thanks only,,conv-42_b09,R1
+conv-42,332,Nate,17,D17:13,0,0.0000,1,0.00,support only,,conv-42_b09,R1
+conv-42,333,Joanna,17,D17:14,590,0.1954,4,0.75,started a book after movie,,conv-42_b09,R1
+conv-42,334,Nate,17,D17:15,0,0.0000,1,0.00,question only,,conv-42_b09,R1
+conv-42,335,Joanna,17,D17:16,586,0.1940,3,0.50,book touches loss and forgiveness,,conv-42_b09,R1
+conv-42,336,Nate,17,D17:17,0,0.0000,1,0.00,praise only,,conv-42_b09,R1
+conv-42,337,Joanna,17,D17:18,0,0.0000,3,0.50,may try publishing a book,,conv-42_b09,R1
+conv-42,338,Nate,17,D17:19,0,0.0000,1,0.00,good luck only,,conv-42_b09,R1
+conv-42,339,Joanna,17,D17:20,0,0.0000,1,0.00,thanks only,,conv-42_b09,R1
+conv-42,340,Nate,17,D17:21,0,0.0000,1,0.00,support only,,conv-42_b09,R1
+conv-42,341,Joanna,18,D18:1,287,0.0950,3,0.50,busy with writing projects,,conv-42_b09,R1
+conv-42,342,Nate,18,D18:2,0,0.0000,1,0.00,reaction plus question,,conv-42_b09,R1
+conv-42,343,Joanna,18,D18:3,0,0.0000,2,0.25,writing is her escape,,conv-42_b09,R1
+conv-42,344,Nate,18,D18:4,0,0.0000,1,0.00,comment plus question,,conv-42_b09,R1
+conv-42,345,Joanna,18,D18:5,1698,0.5623,4,0.75,reader letter about her blog,,conv-42_b09,R1
+conv-42,346,Nate,18,D18:6,0,0.0000,1,0.00,praise only,,conv-42_b09,R1
+conv-42,347,Joanna,18,D18:7,843,0.2791,2,0.25,writing that matters keeps her going,,conv-42_b09,R1
+conv-42,348,Nate,18,D18:8,560,0.1854,3,0.50,teaching others dairy-free desserts,,conv-42_b09,R1
+conv-42,349,Joanna,18,D18:9,279,0.0924,1,0.00,compliment only,,conv-42_b09,R1
+conv-42,350,Nate,18,D18:10,0,0.0000,2,0.25,new recipe he is into,,conv-42_b09,R1
+conv-42,351,Joanna,18,D18:11,0,0.0000,1,0.00,acceptance only,,conv-42_b09,R1
+conv-42,352,Nate,18,D18:12,276,0.0914,1,0.00,sending recipe note,,conv-42_b09,R1
+conv-42,353,Joanna,18,D18:13,0,0.0000,1,0.00,anticipation only,,conv-42_b09,R1
+conv-42,354,Nate,18,D18:14,0,0.0000,1,0.00,well wishes only,,conv-42_b09,R1
+conv-42,355,Joanna,18,D18:15,0,0.0000,1,0.00,thanks and farewell,,conv-42_b09,R1
+conv-42,356,Nate,18,D18:16,0,0.0000,1,0.00,farewell only,,conv-42_b09,R1
+conv-42,357,Nate,19,D19:1,813,0.2692,5,1.00,won international tournament making living,,conv-42_b09,R1
+conv-42,358,Joanna,19,D19:2,0,0.0000,1,0.00,congrats only,,conv-42_b09,R1
+conv-42,359,Nate,19,D19:3,269,0.0891,3,0.50,turtles got a new tank,,conv-42_b09,R1
+conv-42,360,Joanna,19,D19:4,0,0.0000,1,0.00,reaction only,,conv-42_b10,R1
+conv-42,361,Nate,19,D19:5,0,0.0000,2,0.25,turtles calm him after gaming,,conv-42_b10,R1
+conv-42,362,Joanna,19,D19:6,798,0.2642,4,0.75,shared book with writers group,,conv-42_b10,R1
+conv-42,363,Nate,19,D19:7,0,0.0000,1,0.00,praise plus question,,conv-42_b10,R1
+conv-42,364,Joanna,19,D19:8,792,0.2623,2,0.25,celebrated by making a treat,,conv-42_b10,R1
+conv-42,365,Nate,19,D19:9,789,0.2613,2,0.25,taking weekend off with pets,,conv-42_b10,R1
+conv-42,366,Joanna,19,D19:10,0,0.0000,2,0.25,weekend walks and reading,,conv-42_b10,R1
+conv-42,367,Nate,19,D19:11,0,0.0000,1,0.00,comment only,,conv-42_b10,R1
+conv-42,368,Joanna,19,D19:12,0,0.0000,2,0.25,breaks help her mental health,,conv-42_b10,R1
+conv-42,369,Nate,19,D19:13,0,0.0000,1,0.00,comment plus question,,conv-42_b10,R1
+conv-42,370,Joanna,19,D19:14,258,0.0854,2,0.25,recommends a fantasy series,,conv-42_b10,R1
+conv-42,371,Nate,19,D19:15,257,0.0851,1,0.00,question only,,conv-42_b10,R1
+conv-42,372,Joanna,19,D19:16,512,0.1695,1,0.00,endorsement only,,conv-42_b10,R1
+conv-42,373,Nate,19,D19:17,255,0.0844,2,0.25,recommends series with battles,,conv-42_b10,R1
+conv-42,374,Joanna,19,D19:18,0,0.0000,1,0.00,reaction only,,conv-42_b10,R1
+conv-42,375,Nate,19,D19:19,0,0.0000,2,0.25,action scenes are awesome,,conv-42_b10,R1
+conv-42,376,Joanna,19,D19:20,0,0.0000,1,0.00,thanks only,,conv-42_b10,R1
+conv-42,377,Nate,19,D19:21,0,0.0000,1,0.00,farewell only,,conv-42_b10,R1
+conv-42,378,Joanna,19,D19:22,0,0.0000,1,0.00,farewell only,,conv-42_b10,R1
+conv-42,379,Nate,20,D20:1,498,0.1649,4,0.75,letdown at a video game tourney,,conv-42_b10,R1
+conv-42,380,Joanna,20,D20:2,496,0.1642,2,0.25,revised one of her old recipes,,conv-42_b10,R1
+conv-42,381,Nate,20,D20:3,0,0.0000,1,0.00,comment plus question,,conv-42_b10,R1
+conv-42,382,Joanna,20,D20:4,0,0.0000,2,0.25,tinkering with recipes for comfort,,conv-42_b10,R1
+conv-42,383,Nate,20,D20:5,0,0.0000,1,0.00,question only,,conv-42_b10,R1
+conv-42,384,Joanna,20,D20:6,0,0.0000,2,0.25,tweaking a dessert recipe,,conv-42_b10,R1
+conv-42,385,Nate,20,D20:7,0,0.0000,1,0.00,question only,,conv-42_b10,R1
+conv-42,386,Joanna,20,D20:8,0,0.0000,2,0.25,experimenting with flavors,,conv-42_b10,R1
+conv-42,387,Nate,20,D20:9,0,0.0000,1,0.00,question only,,conv-42_b10,R1
+conv-42,388,Joanna,20,D20:10,480,0.1589,3,0.50,made dairy-free cupcakes for all,,conv-42_b10,R1
+conv-42,389,Nate,20,D20:11,0,0.0000,1,0.00,praise plus question,,conv-42_b10,R1
+conv-42,390,Joanna,20,D20:12,0,0.0000,2,0.25,makes desserts for every diet,,conv-42_b10,R1
+conv-42,391,Nate,20,D20:13,0,0.0000,1,0.00,request only,,conv-42_b10,R1
+conv-42,392,Joanna,20,D20:14,0,0.0000,1,0.00,question only,,conv-42_b10,R1
+conv-42,393,Nate,20,D20:15,470,0.1556,2,0.25,dairy-free baking tips shared,,conv-42_b10,R1
+conv-42,394,Joanna,20,D20:16,0,0.0000,1,0.00,thanks only,,conv-42_b10,R1
+conv-42,395,Nate,20,D20:17,0,0.0000,1,0.00,offer only,,conv-42_b10,R1
+conv-42,396,Joanna,20,D20:18,0,0.0000,1,0.00,farewell only,,conv-42_b10,R1
+conv-42,397,Nate,20,D20:19,0,0.0000,1,0.00,farewell only,,conv-42_b10,R1
+conv-42,398,Joanna,21,D21:1,460,0.1523,4,0.75,laptop crashed lost all her work,,conv-42_b10,R1
+conv-42,399,Nate,21,D21:2,0,0.0000,1,0.00,sympathy plus questions,,conv-42_b10,R1
+conv-42,400,Joanna,21,D21:3,228,0.0755,3,0.50,bought external drive for backups,,conv-42_b11,R1
+conv-42,401,Nate,21,D21:4,908,0.3007,4,0.75,taught on his own cooking show,,conv-42_b11,R1
+conv-42,402,Joanna,21,D21:5,0,0.0000,1,0.00,congrats plus question,,conv-42_b11,R1
+conv-42,403,Nate,21,D21:6,450,0.1490,2,0.25,coconut icecream top of list,,conv-42_b11,R1
+conv-42,404,Joanna,21,D21:7,0,0.0000,1,0.00,praise plus request,,conv-42_b11,R1
+conv-42,405,Nate,21,D21:8,0,0.0000,1,0.00,agreement only,,conv-42_b11,R1
+conv-42,406,Joanna,21,D21:9,222,0.0735,2,0.25,made almond milk dessert,,conv-42_b11,R1
+conv-42,407,Nate,21,D21:10,442,0.1464,2,0.25,loves chocolate mousse,,conv-42_b11,R1
+conv-42,408,Joanna,21,D21:11,660,0.2185,2,0.25,chocolate raspberry tart favorite,,conv-42_b11,R1
+conv-42,409,Nate,21,D21:12,0,0.0000,1,0.00,praise plus question,,conv-42_b11,R1
+conv-42,410,Joanna,21,D21:13,218,0.0722,2,0.25,loves making chocolate cake,,conv-42_b11,R1
+conv-42,411,Nate,21,D21:14,0,0.0000,1,0.00,praise plus question,,conv-42_b11,R1
+conv-42,412,Joanna,21,D21:15,0,0.0000,2,0.25,cake uses almond flour,,conv-42_b11,R1
+conv-42,413,Nate,21,D21:16,0,0.0000,1,0.00,question only,,conv-42_b11,R1
+conv-42,414,Joanna,21,D21:17,642,0.2126,2,0.25,blueberry coconut dessert recipe,,conv-42_b11,R1
+conv-42,415,Nate,21,D21:18,0,0.0000,1,0.00,thanks only,,conv-42_b11,R1
+conv-42,416,Joanna,21,D21:19,0,0.0000,1,0.00,pleasantry only,,conv-42_b11,R1
+conv-42,417,Nate,21,D21:20,0,0.0000,1,0.00,farewell only,,conv-42_b11,R1
+conv-42,418,Joanna,22,D22:1,420,0.1391,2,0.25,new recipe won with family,,conv-42_b11,R1
+conv-42,419,Nate,22,D22:2,836,0.2768,4,0.75,won big tournament made money,,conv-42_b11,R1
+conv-42,420,Joanna,22,D22:3,0,0.0000,1,0.00,congrats plus question,,conv-42_b11,R1
+conv-42,421,Nate,22,D22:4,0,0.0000,2,0.25,saved cash no big plans,,conv-42_b11,R1
+conv-42,422,Joanna,22,D22:5,0,0.0000,1,0.00,comment only,,conv-42_b11,R1
+conv-42,423,Nate,22,D22:6,0,0.0000,2,0.25,no longer stressed about money,,conv-42_b11,R1
+conv-42,424,Joanna,22,D22:7,0,0.0000,1,0.00,comment plus question,,conv-42_b11,R1
+conv-42,425,Nate,22,D22:8,609,0.2017,2,0.25,watched Little Women recently,,conv-42_b11,R1
+conv-42,426,Joanna,22,D22:9,404,0.1338,4,0.75,finished writing her book last week,,conv-42_b11,R1
+conv-42,427,Nate,22,D22:10,0,0.0000,1,0.00,congrats only,,conv-42_b11,R1
+conv-42,428,Joanna,22,D22:11,0,0.0000,1,0.00,thanks and reflection,,conv-42_b11,R1
+conv-42,429,Nate,22,D22:12,0,0.0000,1,0.00,support only,,conv-42_b11,R1
+conv-42,430,Joanna,22,D22:13,0,0.0000,1,0.00,thanks only,,conv-42_b11,R1
+conv-42,431,Nate,22,D22:14,0,0.0000,2,0.25,made her a gift,,conv-42_b11,R1
+conv-42,432,Joanna,22,D22:15,0,0.0000,1,0.00,question only,,conv-42_b11,R1
+conv-42,433,Nate,22,D22:16,0,0.0000,2,0.25,made gift for encouragement,,conv-42_b11,R1
+conv-42,434,Joanna,22,D22:17,0,0.0000,1,0.00,appreciation only,,conv-42_b11,R1
+conv-42,435,Nate,22,D22:18,0,0.0000,2,0.25,encouragement drove his career,,conv-42_b11,R1
+conv-42,436,Joanna,22,D22:19,384,0.1272,2,0.25,made bookmark for friend,,conv-42_b11,R1
+conv-42,437,Nate,22,D22:20,0,0.0000,1,0.00,compliment only,,conv-42_b11,R1
+conv-42,438,Joanna,22,D22:21,0,0.0000,2,0.25,loves DIY projects,,conv-42_b11,R1
+conv-42,439,Nate,22,D22:22,0,0.0000,1,0.00,well wishes only,,conv-42_b11,R1
+conv-42,440,Joanna,22,D22:23,0,0.0000,1,0.00,farewell only,,conv-42_b12,R1
+conv-42,441,Nate,23,D23:1,374,0.1238,4,0.75,went to game convention met people,,conv-42_b12,R1
+conv-42,442,Joanna,23,D23:2,0,0.0000,1,0.00,reaction only,,conv-42_b12,R1
+conv-42,443,Nate,23,D23:3,0,0.0000,3,0.50,planned gaming session with friends,,conv-42_b12,R1
+conv-42,444,Joanna,23,D23:4,0,0.0000,1,0.00,reaction only,,conv-42_b12,R1
+conv-42,445,Nate,23,D23:5,0,0.0000,2,0.25,joined boardgame with strangers,,conv-42_b12,R1
+conv-42,446,Joanna,23,D23:6,0,0.0000,1,0.00,reflection plus question,,conv-42_b12,R1
+conv-42,447,Nate,23,D23:7,362,0.1199,2,0.25,played Catan and loves it,,conv-42_b12,R1
+conv-42,448,Joanna,23,D23:8,0,0.0000,1,0.00,question only,,conv-42_b12,R1
+conv-42,449,Nate,23,D23:9,0,0.0000,1,0.00,answer only,,conv-42_b12,R1
+conv-42,450,Joanna,23,D23:10,0,0.0000,1,0.00,comment only,,conv-42_b12,R1
+conv-42,451,Nate,23,D23:11,0,0.0000,2,0.25,games are his escape,,conv-42_b12,R1
+conv-42,452,Joanna,23,D23:12,0,0.0000,1,0.00,encouragement only,,conv-42_b12,R1
+conv-42,453,Nate,23,D23:13,0,0.0000,1,0.00,suggestion only,,conv-42_b12,R1
+conv-42,454,Joanna,23,D23:14,0,0.0000,1,0.00,musing plus question,,conv-42_b12,R1
+conv-42,455,Nate,23,D23:15,173,0.0573,2,0.25,games and movies to unwind,,conv-42_b12,R1
+conv-42,456,Joanna,23,D23:16,0,0.0000,1,0.00,question only,,conv-42_b12,R1
+conv-42,457,Nate,23,D23:17,684,0.2265,2,0.25,saw Inception playing Cyberpunk,,conv-42_b12,R1
+conv-42,458,Joanna,23,D23:18,340,0.1126,2,0.25,watched a classic movie,,conv-42_b12,R1
+conv-42,459,Nate,23,D23:19,0,0.0000,1,0.00,question only,,conv-42_b12,R1
+conv-42,460,Joanna,23,D23:20,0,0.0000,1,0.00,rating only,,conv-42_b12,R1
+conv-42,461,Nate,23,D23:21,0,0.0000,1,0.00,platitude only,,conv-42_b12,R1
+conv-42,462,Joanna,23,D23:22,0,0.0000,1,0.00,comment only,,conv-42_b12,R1
+conv-42,463,Nate,23,D23:23,0,0.0000,1,0.00,comment only,,conv-42_b12,R1
+conv-42,464,Joanna,23,D23:24,0,0.0000,2,0.25,comfy couch brings peace,,conv-42_b12,R1
+conv-42,465,Nate,23,D23:25,0,0.0000,1,0.00,question only,,conv-42_b12,R1
+conv-42,466,Joanna,23,D23:26,486,0.1609,2,0.25,couch blanket dimmer tips,,conv-42_b12,R1
+conv-42,467,Nate,23,D23:27,0,0.0000,1,0.00,comment only,,conv-42_b12,R1
+conv-42,468,Joanna,23,D23:28,0,0.0000,2,0.25,invested in little home things,,conv-42_b12,R1
+conv-42,469,Nate,23,D23:29,0,0.0000,1,0.00,thanks and farewell,,conv-42_b12,R1
+conv-42,470,Joanna,23,D23:30,0,0.0000,1,0.00,farewell only,,conv-42_b12,R1
+conv-42,471,Nate,24,D24:1,0,0.0000,1,0.00,greeting plus question,,conv-42_b12,R1
+conv-42,472,Joanna,24,D24:2,312,0.1033,2,0.25,revised recipe turned out tasty,,conv-42_b12,R1
+conv-42,473,Nate,24,D24:3,310,0.1026,3,0.50,stressed by tournament competition,,conv-42_b12,R1
+conv-42,474,Joanna,24,D24:4,308,0.1020,3,0.50,named stuffed dog Tilly,,conv-42_b12,R1
+conv-42,475,Nate,24,D24:5,0,0.0000,1,0.00,question only,,conv-42_b12,R1
+conv-42,476,Joanna,24,D24:6,456,0.1510,4,0.75,childhood dog named Tilly lost,,conv-42_b12,R1
+conv-42,477,Nate,24,D24:7,0,0.0000,1,0.00,comment only,,conv-42_b12,R1
+conv-42,478,Joanna,24,D24:8,300,0.0993,2,0.25,Tilly keeps her focused,,conv-42_b12,R1
+conv-42,479,Nate,24,D24:9,0,0.0000,1,0.00,comment only,,conv-42_b12,R1
+conv-42,480,Joanna,24,D24:10,0,0.0000,1,0.00,question only,,conv-42_b13,R1
+conv-42,481,Nate,24,D24:11,0,0.0000,2,0.25,practicing for next tournament,,conv-42_b13,R1
+conv-42,482,Joanna,24,D24:12,292,0.0967,4,0.75,another rejection from production company,,conv-42_b13,R1
+conv-42,483,Nate,24,D24:13,290,0.0960,1,0.00,sympathy plus question,,conv-42_b13,R1
+conv-42,484,Joanna,24,D24:14,288,0.0954,2,0.25,won't let setback slow her,,conv-42_b13,R1
+conv-42,485,Nate,24,D24:15,143,0.0474,1,0.00,respect comment only,,conv-42_b13,R1
+conv-42,486,Joanna,24,D24:16,0,0.0000,1,0.00,thanks only,,conv-42_b13,R1
+conv-42,487,Nate,24,D24:17,0,0.0000,1,0.00,encouragement only,,conv-42_b13,R1
+conv-42,488,Joanna,24,D24:18,0,0.0000,1,0.00,farewell only,,conv-42_b13,R1
+conv-42,489,Nate,24,D24:19,0,0.0000,1,0.00,farewell only,,conv-42_b13,R1
+conv-42,490,Nate,25,D25:1,138,0.0457,1,0.00,greeting plus question,,conv-42_b13,R1
+conv-42,491,Joanna,25,D25:2,274,0.0907,5,1.00,her script on big screen again,,conv-42_b13,R1
+conv-42,492,Nate,25,D25:3,0,0.0000,1,0.00,congrats plus question,,conv-42_b13,R1
+conv-42,493,Joanna,25,D25:4,0,0.0000,2,0.25,third time on the big screen,,conv-42_b13,R1
+conv-42,494,Nate,25,D25:5,0,0.0000,1,0.00,question only,,conv-42_b13,R1
+conv-42,495,Joanna,25,D25:6,133,0.0440,2,0.25,characters coming alive favorite part,,conv-42_b13,R1
+conv-42,496,Nate,25,D25:7,0,0.0000,1,0.00,praise plus question,,conv-42_b13,R1
+conv-42,497,Joanna,25,D25:8,262,0.0868,2,0.25,draws character visuals,,conv-42_b13,R1
+conv-42,498,Nate,25,D25:9,0,0.0000,1,0.00,question only,,conv-42_b13,R1
+conv-42,499,Joanna,25,D25:10,258,0.0854,2,0.25,ideas from people she knows,,conv-42_b13,R1
+conv-42,500,Nate,25,D25:11,0,0.0000,1,0.00,praise plus question,,conv-42_b13,R1
+conv-42,501,Joanna,25,D25:12,0,0.0000,1,0.00,playful refusal,,conv-42_b13,R1
+conv-42,502,Nate,25,D25:13,0,0.0000,1,0.00,intent only,,conv-42_b13,R1
+conv-42,503,Joanna,25,D25:14,0,0.0000,1,0.00,question only,,conv-42_b13,R1
+conv-42,504,Nate,25,D25:15,124,0.0411,2,0.25,took turtles for a walk,,conv-42_b13,R1
+conv-42,505,Joanna,25,D25:16,0,0.0000,1,0.00,question only,,conv-42_b13,R1
+conv-42,506,Nate,25,D25:17,0,0.0000,1,0.00,comment only,,conv-42_b13,R1
+conv-42,507,Joanna,25,D25:18,0,0.0000,1,0.00,question only,,conv-42_b13,R1
+conv-42,508,Nate,25,D25:19,360,0.1192,2,0.25,turtles eat varied diet,,conv-42_b13,R1
+conv-42,509,Joanna,25,D25:20,0,0.0000,1,0.00,comment plus question,,conv-42_b13,R1
+conv-42,510,Nate,25,D25:21,118,0.0391,1,0.00,comment only,,conv-42_b13,R1
+conv-42,511,Joanna,25,D25:22,0,0.0000,1,0.00,comment only,,conv-42_b13,R1
+conv-42,512,Nate,25,D25:23,116,0.0384,1,0.00,likes holding them,,conv-42_b13,R1
+conv-42,513,Joanna,25,D25:24,0,0.0000,1,0.00,question only,,conv-42_b13,R1
+conv-42,514,Nate,25,D25:25,0,0.0000,2,0.25,turtles have different personalities,,conv-42_b13,R1
+conv-42,515,Joanna,25,D25:26,0,0.0000,1,0.00,comment only,,conv-42_b13,R1
+conv-42,516,Nate,25,D25:27,0,0.0000,2,0.25,liked turtles since boyhood,,conv-42_b13,R1
+conv-42,517,Joanna,25,D25:28,0,0.0000,1,0.00,request only,,conv-42_b13,R1
+conv-42,518,Nate,25,D25:29,0,0.0000,1,0.00,farewell only,,conv-42_b13,R1
+conv-42,519,Joanna,26,D26:1,0,0.0000,5,1.00,set up meetings with producers,,conv-42_b13,R1
+conv-42,520,Nate,26,D26:2,0,0.0000,1,0.00,praise plus question,,conv-42_b14,R1
+conv-42,521,Joanna,26,D26:3,107,0.0354,4,0.75,producer meetings went well,,conv-42_b14,R1
+conv-42,522,Nate,26,D26:4,0,0.0000,1,0.00,praise and comparison,,conv-42_b14,R1
+conv-42,523,Joanna,26,D26:5,210,0.0695,3,0.50,found old notebooks of writings,,conv-42_b14,R1
+conv-42,524,Nate,26,D26:6,0,0.0000,1,0.00,reaction plus question,,conv-42_b14,R1
+conv-42,525,Joanna,26,D26:7,103,0.0341,3,0.50,story she wrote at age 10,,conv-42_b14,R1
+conv-42,526,Nate,26,D26:8,0,0.0000,1,0.00,encouragement only,,conv-42_b14,R1
+conv-42,527,Joanna,26,D26:9,101,0.0334,2,0.25,turtles mean perseverance to her,,conv-42_b14,R1
+conv-42,528,Nate,26,D26:10,0,0.0000,1,0.00,comment plus question,,conv-42_b14,R1
+conv-42,529,Joanna,26,D26:11,0,0.0000,2,0.25,working on a challenging project,,conv-42_b14,R1
+conv-42,530,Nate,26,D26:12,98,0.0325,2,0.25,helping friends beat high scores,,conv-42_b14,R1
+conv-42,531,Joanna,26,D26:13,0,0.0000,1,0.00,praise only,,conv-42_b14,R1
+conv-42,532,Nate,26,D26:14,0,0.0000,1,0.00,comment only,,conv-42_b14,R1
+conv-42,533,Joanna,26,D26:15,0,0.0000,1,0.00,agreement only,,conv-42_b14,R1
+conv-42,534,Nate,26,D26:16,0,0.0000,1,0.00,invitation only,,conv-42_b14,R1
+conv-42,535,Joanna,26,D26:17,0,0.0000,1,0.00,question only,,conv-42_b14,R1
+conv-42,536,Nate,26,D26:18,92,0.0305,1,0.00,answer only,,conv-42_b14,R1
+conv-42,537,Joanna,26,D26:19,91,0.0301,2,0.25,will visit tomorrow,,conv-42_b14,R1
+conv-42,538,Nate,26,D26:20,0,0.0000,1,0.00,confirmation only,,conv-42_b14,R1
+conv-42,539,Joanna,26,D26:21,0,0.0000,2,0.25,will bring her recipes,,conv-42_b14,R1
+conv-42,540,Nate,26,D26:22,0,0.0000,1,0.00,comment only,,conv-42_b14,R1
+conv-42,541,Joanna,26,D26:23,0,0.0000,1,0.00,farewell only,,conv-42_b14,R1
+conv-42,542,Nate,26,D26:24,0,0.0000,1,0.00,farewell only,,conv-42_b14,R1
+conv-42,543,Nate,27,D27:1,425,0.1407,4,0.75,won Valorant tournament final,,conv-42_b14,R1
+conv-42,544,Joanna,27,D27:2,0,0.0000,3,0.50,finished producers presentation,,conv-42_b14,R1
+conv-42,545,Nate,27,D27:3,0,0.0000,2,0.25,preparing for other tournaments,,conv-42_b14,R1
+conv-42,546,Joanna,27,D27:4,0,0.0000,1,0.00,support only,,conv-42_b14,R1
+conv-42,547,Nate,27,D27:5,0,0.0000,2,0.25,grateful for a job he enjoys,,conv-42_b14,R1
+conv-42,548,Joanna,27,D27:6,0,0.0000,3,0.50,writing another movie script,,conv-42_b14,R1
+conv-42,549,Nate,27,D27:7,0,0.0000,1,0.00,praise plus question,,conv-42_b14,R1
+conv-42,550,Joanna,27,D27:8,0,0.0000,2,0.25,script idea came from a dream,,conv-42_b14,R1
+conv-42,551,Nate,27,D27:9,0,0.0000,2,0.25,grown fond of the turtles,,conv-42_b14,R1
+conv-42,552,Joanna,27,D27:10,0,0.0000,2,0.25,stories give her fulfillment,,conv-42_b14,R1
+conv-42,553,Nate,27,D27:11,0,0.0000,1,0.00,question only,,conv-42_b14,R1
+conv-42,554,Joanna,27,D27:12,0,0.0000,3,0.50,submitted a few more scripts,,conv-42_b14,R1
+conv-42,555,Nate,27,D27:13,0,0.0000,1,0.00,encouragement only,,conv-42_b14,R1
+conv-42,556,Joanna,27,D27:14,0,0.0000,1,0.00,thanks only,,conv-42_b14,R1
+conv-42,557,Nate,27,D27:15,71,0.0235,2,0.25,upgraded his home equipment,,conv-42_b14,R1
+conv-42,558,Joanna,27,D27:16,0,0.0000,1,0.00,question only,,conv-42_b14,R1
+conv-42,559,Nate,27,D27:17,0,0.0000,2,0.25,practices and competes there,,conv-42_b14,R1
+conv-42,560,Joanna,27,D27:18,0,0.0000,1,0.00,comment only,,conv-42_b15,R1
+conv-42,561,Nate,27,D27:19,0,0.0000,2,0.25,setup is his little haven,,conv-42_b15,R1
+conv-42,562,Joanna,27,D27:20,0,0.0000,1,0.00,comment only,,conv-42_b15,R1
+conv-42,563,Nate,27,D27:21,65,0.0215,2,0.25,setup matters for his career,,conv-42_b15,R1
+conv-42,564,Joanna,27,D27:22,64,0.0212,1,0.00,question only,,conv-42_b15,R1
+conv-42,565,Nate,27,D27:23,504,0.1669,2,0.25,playing Xenoblade Chronicles,,conv-42_b15,R1
+conv-42,566,Joanna,27,D27:24,0,0.0000,1,0.00,questions only,,conv-42_b15,R1
+conv-42,567,Nate,27,D27:25,0,0.0000,2,0.25,big fan of Nintendo games,,conv-42_b15,R1
+conv-42,568,Joanna,27,D27:26,0,0.0000,1,0.00,comment only,,conv-42_b15,R1
+conv-42,569,Nate,27,D27:27,0,0.0000,1,0.00,comment only,,conv-42_b15,R1
+conv-42,570,Joanna,27,D27:28,0,0.0000,3,0.50,finished intro to next script,,conv-42_b15,R1
+conv-42,571,Nate,27,D27:29,114,0.0377,1,0.00,praise plus question,,conv-42_b15,R1
+conv-42,572,Joanna,27,D27:30,0,0.0000,3,0.50,brother wrote her childhood notes,,conv-42_b15,R1
+conv-42,573,Nate,27,D27:31,0,0.0000,1,0.00,comment only,,conv-42_b15,R1
+conv-42,574,Joanna,27,D27:32,0,0.0000,1,0.00,reflection only,,conv-42_b15,R1
+conv-42,575,Nate,27,D27:33,0,0.0000,3,0.50,took pets to the park,,conv-42_b15,R1
+conv-42,576,Joanna,27,D27:34,52,0.0172,2,0.25,writes down favorite memories,,conv-42_b15,R1
+conv-42,577,Nate,27,D27:35,0,0.0000,1,0.00,praise only,,conv-42_b15,R1
+conv-42,578,Joanna,27,D27:36,0,0.0000,1,0.00,encouragement only,,conv-42_b15,R1
+conv-42,579,Nate,27,D27:37,0,0.0000,1,0.00,intent only,,conv-42_b15,R1
+conv-42,580,Joanna,27,D27:38,0,0.0000,1,0.00,platitude only,,conv-42_b15,R1
+conv-42,581,Nate,28,D28:1,47,0.0156,3,0.50,tournament pushed back tried cooking,,conv-42_b15,R1
+conv-42,582,Joanna,28,D28:2,0,0.0000,1,0.00,comment plus question,,conv-42_b15,R1
+conv-42,583,Nate,28,D28:3,0,0.0000,3,0.50,did not make the finals,,conv-42_b15,R1
+conv-42,584,Joanna,28,D28:4,0,0.0000,1,0.00,sympathy plus question,,conv-42_b15,R1
+conv-42,585,Nate,28,D28:5,0,0.0000,4,0.75,thinking of joining new team,,conv-42_b15,R1
+conv-42,586,Joanna,28,D28:6,0,0.0000,1,0.00,support only,,conv-42_b15,R1
+conv-42,587,Nate,28,D28:7,0,0.0000,1,0.00,thanks plus question,,conv-42_b15,R1
+conv-42,588,Joanna,28,D28:8,0,0.0000,4,0.75,pitched script producers liked it,,conv-42_b15,R1
+conv-42,589,Nate,28,D28:9,0,0.0000,1,0.00,congrats only,,conv-42_b15,R1
+conv-42,590,Joanna,28,D28:10,0,0.0000,1,0.00,thanks only,,conv-42_b15,R1
+conv-42,591,Nate,28,D28:11,0,0.0000,1,0.00,question only,,conv-42_b15,R1
+conv-42,592,Joanna,28,D28:12,72,0.0238,3,0.50,thriller set in Midwest town,,conv-42_b15,R1
+conv-42,593,Nate,28,D28:13,140,0.0464,3,0.50,creating YouTube gaming content,,conv-42_b15,R1
+conv-42,594,Joanna,28,D28:14,0,0.0000,1,0.00,praise plus question,,conv-42_b15,R1
+conv-42,595,Nate,28,D28:15,66,0.0219,2,0.25,big fan of gaming videos,,conv-42_b15,R1
+conv-42,596,Joanna,28,D28:16,0,0.0000,1,0.00,praise only,,conv-42_b15,R1
+conv-42,597,Nate,28,D28:17,0,0.0000,1,0.00,thanks only,,conv-42_b15,R1
+conv-42,598,Joanna,28,D28:18,30,0.0099,1,0.00,advice only,,conv-42_b15,R1
+conv-42,599,Nate,28,D28:19,0,0.0000,1,0.00,acknowledgement only,,conv-42_b15,R1
+conv-42,600,Joanna,28,D28:20,0,0.0000,1,0.00,shares a photo,,conv-42_b16,R1
+conv-42,601,Nate,28,D28:21,0,0.0000,1,0.00,praise plus question,,conv-42_b16,R1
+conv-42,602,Joanna,28,D28:22,130,0.0430,3,0.50,photo from hike near Fort Wayne,,conv-42_b16,R1
+conv-42,603,Nate,28,D28:23,75,0.0248,3,0.50,got the turtles a new friend,,conv-42_b16,R1
+conv-42,604,Joanna,28,D28:24,0,0.0000,1,0.00,question only,,conv-42_b16,R1
+conv-42,605,Nate,28,D28:25,69,0.0228,3,0.50,bought a third turtle,,conv-42_b16,R1
+conv-42,606,Joanna,28,D28:26,0,0.0000,1,0.00,comment only,,conv-42_b16,R1
+conv-42,607,Nate,28,D28:27,0,0.0000,1,0.00,comment only,,conv-42_b16,R1
+conv-42,608,Joanna,28,D28:28,0,0.0000,1,0.00,request only,,conv-42_b16,R1
+conv-42,609,Nate,28,D28:29,19,0.0063,1,0.00,invitation only,,conv-42_b16,R1
+conv-42,610,Joanna,28,D28:30,0,0.0000,1,0.00,agreement only,,conv-42_b16,R1
+conv-42,611,Nate,28,D28:31,17,0.0056,1,0.00,plan detail only,,conv-42_b16,R1
+conv-42,612,Joanna,28,D28:32,16,0.0053,1,0.00,farewell only,,conv-42_b16,R1
+conv-42,613,Nate,28,D28:33,0,0.0000,1,0.00,farewell only,,conv-42_b16,R1
+conv-42,614,Joanna,29,D29:1,14,0.0046,5,1.00,filming her own movie now,,conv-42_b16,R1
+conv-42,615,Nate,29,D29:2,0,0.0000,1,0.00,congrats only,,conv-42_b16,R1
+conv-42,616,Joanna,29,D29:3,0,0.0000,2,0.25,every day on set is awesome,,conv-42_b16,R1
+conv-42,617,Nate,29,D29:4,0,0.0000,1,0.00,question only,,conv-42_b16,R1
+conv-42,618,Joanna,29,D29:5,0,0.0000,3,0.50,actor praised her script,,conv-42_b16,R1
+conv-42,619,Nate,29,D29:6,36,0.0119,3,0.50,took turtles to Tampa beach,,conv-42_b16,R1
+conv-42,620,Joanna,29,D29:7,0,0.0000,1,0.00,praise plus question,,conv-42_b16,R1
+conv-42,621,Nate,29,D29:8,14,0.0046,2,0.25,loves having turtles around,,conv-42_b16,R1
+conv-42,622,Joanna,29,D29:9,0,0.0000,1,0.00,comment only,,conv-42_b16,R1
+conv-42,623,Nate,29,D29:10,5,0.0017,2,0.25,turtles remind him to slow down,,conv-42_b16,R1
+conv-42,624,Joanna,29,D29:11,0,0.0000,1,0.00,compliment only,,conv-42_b16,R1
+conv-42,625,Nate,29,D29:12,0,0.0000,1,0.00,offer only,,conv-42_b16,R1
+conv-42,626,Joanna,29,D29:13,0,0.0000,1,0.00,thanks only,,conv-42_b16,R1
+conv-42,627,Nate,29,D29:14,0,0.0000,1,0.00,well wishes only,,conv-42_b16,R1
+conv-42,628,Joanna,29,D29:15,0,0.0000,1,0.00,farewell only,,conv-42_b16,R1

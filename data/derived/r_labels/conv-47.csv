@@ -1,0 +1,690 @@
+sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-47,0,John,1,D1:1,0,0.0000,1,0.00,greeting plus question,,conv-47_b01,R1
+conv-47,1,James,1,D1:2,0,0.0000,1,0.00,vague motivation statement,,conv-47_b01,R1
+conv-47,2,John,1,D1:3,0,0.0000,1,0.00,comment plus question,,conv-47_b01,R1
+conv-47,3,James,1,D1:4,685,0.1308,2,0.25,playing Witcher 3 right now,,conv-47_b01,R1
+conv-47,4,John,1,D1:5,0,0.0000,2,0.25,signed up for a programming class,,conv-47_b01,R1
+conv-47,5,James,1,D1:6,0,0.0000,2,0.25,tried programming in college,,conv-47_b01,R1
+conv-47,6,John,1,D1:7,0,0.0000,2,0.25,some HTML and CSS years ago,,conv-47_b01,R1
+conv-47,7,James,1,D1:8,681,0.1300,3,0.50,works in Python and C++,,conv-47_b01,R1
+conv-47,8,John,1,D1:9,0,0.0000,1,0.00,comment plus question,,conv-47_b01,R1
+conv-47,9,James,1,D1:10,0,0.0000,1,0.00,no other languages yet,,conv-47_b01,R1
+conv-47,10,John,1,D1:11,0,0.0000,1,0.00,question only,,conv-47_b01,R1
+conv-47,11,James,1,D1:12,1354,0.2585,2,0.25,dog app idea and his dogs,,conv-47_b01,R1
+conv-47,12,John,1,D1:13,0,0.0000,1,0.00,comment plus questions,,conv-47_b01,R1
+conv-47,13,James,1,D1:14,2025,0.3866,3,0.50,dogs Max and Daisy plus app plan,,conv-47_b01,R1
+conv-47,14,John,1,D1:15,0,0.0000,1,0.00,comment plus question,,conv-47_b01,R1
+conv-47,15,James,1,D1:16,673,0.1285,1,0.00,personal touch claim,,conv-47_b01,R1
+conv-47,16,John,1,D1:17,0,0.0000,1,0.00,question only,,conv-47_b01,R1
+conv-47,17,James,1,D1:18,0,0.0000,2,0.25,goal notebook habit,,conv-47_b01,R1
+conv-47,18,John,1,D1:19,0,0.0000,1,0.00,question only,,conv-47_b01,R1
+conv-47,19,James,1,D1:20,0,0.0000,3,0.50,childhood game project backstory,,conv-47_b01,R1
+conv-47,20,John,1,D1:21,0,0.0000,1,0.00,question only,,conv-47_b01,R1
+conv-47,21,James,1,D1:22,0,0.0000,1,0.00,opinion only,,conv-47_b01,R1
+conv-47,22,John,1,D1:23,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,23,James,1,D1:24,0,0.0000,1,0.00,promise only,,conv-47_b01,R1
+conv-47,24,John,1,D1:25,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,25,James,1,D1:26,663,0.1266,2,0.25,bowling two strikes yesterday,,conv-47_b01,R1
+conv-47,26,John,1,D1:27,662,0.1264,2,0.25,fingers too big for bowling,,conv-47_b01,R1
+conv-47,27,James,1,D1:28,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,28,John,1,D1:29,0,0.0000,1,0.00,suggestion only,,conv-47_b01,R1
+conv-47,29,James,1,D1:30,0,0.0000,2,0.25,wallet stolen at slot machines,,conv-47_b01,R1
+conv-47,30,John,1,D1:31,0,0.0000,1,0.00,sympathy only,,conv-47_b01,R1
+conv-47,31,James,1,D1:32,0,0.0000,1,0.00,question only,,conv-47_b01,R1
+conv-47,32,John,1,D1:33,0,0.0000,1,0.00,suggestion only,,conv-47_b01,R1
+conv-47,33,James,1,D1:34,0,0.0000,1,0.00,comment plus question,,conv-47_b01,R1
+conv-47,34,John,1,D1:35,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,35,James,1,D1:36,653,0.1247,1,0.00,next Saturday agreement,,conv-47_b01,R1
+conv-47,36,John,1,D1:37,0,0.0000,1,0.00,agreement only,,conv-47_b01,R1
+conv-47,37,James,2,D2:1,0,0.0000,3,0.50,made avatar joined new platform,,conv-47_b01,R1
+conv-47,38,John,2,D2:2,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,39,James,2,D2:3,0,0.0000,1,0.00,comment only,,conv-47_b01,R1
+conv-47,40,John,2,D2:4,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
+conv-47,41,James,2,D2:5,0,0.0000,1,0.00,feeling comment,,conv-47_b02,R1
+conv-47,42,John,2,D2:6,0,0.0000,1,0.00,feeling comment,,conv-47_b02,R1
+conv-47,43,James,2,D2:7,0,0.0000,1,0.00,feeling comment,,conv-47_b02,R1
+conv-47,44,John,2,D2:8,0,0.0000,1,0.00,comment plus question,,conv-47_b02,R1
+conv-47,45,James,2,D2:9,0,0.0000,1,0.00,vague hobby mention,,conv-47_b02,R1
+conv-47,46,John,2,D2:10,0,0.0000,2,0.25,bought a metal detector,,conv-47_b02,R1
+conv-47,47,James,2,D2:11,0,0.0000,1,0.00,question only,,conv-47_b02,R1
+conv-47,48,John,2,D2:12,640,0.1222,2,0.25,found caps coins and gold ring,,conv-47_b02,R1
+conv-47,49,James,2,D2:13,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
+conv-47,50,John,2,D2:14,0,0.0000,1,0.00,question only,,conv-47_b02,R1
+conv-47,51,James,2,D2:15,0,0.0000,1,0.00,photo comment,,conv-47_b02,R1
+conv-47,52,John,2,D2:16,0,0.0000,1,0.00,comment plus question,,conv-47_b02,R1
+conv-47,53,James,2,D2:17,635,0.1212,2,0.25,dogs know sit stay paw rollover,,conv-47_b02,R1
+conv-47,54,John,2,D2:18,634,0.1210,1,0.00,wants a pet someday,,conv-47_b02,R1
+conv-47,55,James,2,D2:19,633,0.1208,1,0.00,offer only,,conv-47_b02,R1
+conv-47,56,John,2,D2:20,0,0.0000,1,0.00,thanks only,,conv-47_b02,R1
+conv-47,57,James,2,D2:21,0,0.0000,1,0.00,offer only,,conv-47_b02,R1
+conv-47,58,John,3,D3:1,0,0.0000,2,0.25,level up win last week,,conv-47_b02,R1
+conv-47,59,James,3,D3:2,629,0.1201,2,0.25,learning an instrument,,conv-47_b02,R1
+conv-47,60,John,3,D3:3,628,0.1199,2,0.25,plays drums too,,conv-47_b02,R1
+conv-47,61,James,3,D3:4,0,0.0000,1,0.00,question only,,conv-47_b02,R1
+conv-47,62,John,3,D3:5,1252,0.2390,1,0.00,one month of drumming,,conv-47_b02,R1
+conv-47,63,James,3,D3:6,0,0.0000,1,0.00,started days ago,,conv-47_b02,R1
+conv-47,64,John,3,D3:7,0,0.0000,1,0.00,comment plus question,,conv-47_b02,R1
+conv-47,65,James,3,D3:8,0,0.0000,2,0.25,got a new gaming system,,conv-47_b02,R1
+conv-47,66,John,3,D3:9,0,0.0000,3,0.50,went to a gaming convention,,conv-47_b02,R1
+conv-47,67,James,3,D3:10,0,0.0000,1,0.00,question only,,conv-47_b02,R1
+conv-47,68,John,3,D3:11,1240,0.2367,2,0.25,played CS:GO in a tournament,,conv-47_b02,R1
+conv-47,69,James,3,D3:12,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
+conv-47,70,John,3,D3:13,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
+conv-47,71,James,3,D3:14,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
+conv-47,72,John,3,D3:15,0,0.0000,1,0.00,comment plus question,,conv-47_b02,R1
+conv-47,73,James,3,D3:16,0,0.0000,1,0.00,motivation tip only,,conv-47_b02,R1
+conv-47,74,John,3,D3:17,0,0.0000,1,0.00,comment plus question,,conv-47_b02,R1
+conv-47,75,James,3,D3:18,0,0.0000,1,0.00,genre interest only,,conv-47_b02,R1
+conv-47,76,John,3,D3:19,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
+conv-47,77,James,3,D3:20,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
+conv-47,78,John,3,D3:21,0,0.0000,1,0.00,comment only,,conv-47_b02,R1
+conv-47,79,James,3,D3:22,0,0.0000,1,0.00,farewell only,,conv-47_b02,R1
+conv-47,80,John,3,D3:23,0,0.0000,1,0.00,farewell only,,conv-47_b03,R1
+conv-47,81,John,4,D4:1,0,0.0000,1,0.00,greeting plus question,,conv-47_b03,R1
+conv-47,82,James,4,D4:2,0,0.0000,2,0.25,joined an online tournament,,conv-47_b03,R1
+conv-47,83,John,4,D4:3,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,84,James,4,D4:4,0,0.0000,2,0.25,made semis and won rounds,,conv-47_b03,R1
+conv-47,85,John,4,D4:5,0,0.0000,1,0.00,congrats plus question,,conv-47_b03,R1
+conv-47,86,James,4,D4:6,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,87,John,4,D4:7,0,0.0000,1,0.00,question only,,conv-47_b03,R1
+conv-47,88,James,4,D4:8,0,0.0000,2,0.25,met the team got tips,,conv-47_b03,R1
+conv-47,89,John,4,D4:9,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,90,James,4,D4:10,0,0.0000,1,0.00,autographs comment,,conv-47_b03,R1
+conv-47,91,John,4,D4:11,0,0.0000,1,0.00,question only,,conv-47_b03,R1
+conv-47,92,James,4,D4:12,596,0.1138,2,0.25,team communication advice,,conv-47_b03,R1
+conv-47,93,John,4,D4:13,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,94,James,4,D4:14,594,0.1134,1,0.00,voice chat answer,,conv-47_b03,R1
+conv-47,95,John,4,D4:15,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,96,James,4,D4:16,1184,0.2260,2,0.25,plays Apex Legends with team,,conv-47_b03,R1
+conv-47,97,John,4,D4:17,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,98,James,4,D4:18,0,0.0000,1,0.00,opinion only,,conv-47_b03,R1
+conv-47,99,John,4,D4:19,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,100,James,4,D4:20,0,0.0000,1,0.00,vague genre interest,,conv-47_b03,R1
+conv-47,101,John,4,D4:21,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,102,James,4,D4:22,0,0.0000,1,0.00,promise only,,conv-47_b03,R1
+conv-47,103,John,4,D4:23,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,104,James,4,D4:24,0,0.0000,1,0.00,farewell only,,conv-47_b03,R1
+conv-47,105,John,4,D4:25,0,0.0000,1,0.00,farewell only,,conv-47_b03,R1
+conv-47,106,James,5,D5:1,5238,1.0000,4,0.75,adopted shelter pup named Ned,,conv-47_b03,R1
+conv-47,107,John,5,D5:2,0,0.0000,2,0.25,busy with work no gaming,,conv-47_b03,R1
+conv-47,108,James,5,D5:3,0,0.0000,1,0.00,comment plus question,,conv-47_b03,R1
+conv-47,109,John,5,D5:4,579,0.1105,2,0.25,playing a story driven RPG,,conv-47_b03,R1
+conv-47,110,James,5,D5:5,0,0.0000,1,0.00,question only,,conv-47_b03,R1
+conv-47,111,John,5,D5:6,0,0.0000,1,0.00,comment about bugs,,conv-47_b03,R1
+conv-47,112,James,5,D5:7,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,113,John,5,D5:8,0,0.0000,1,0.00,recommendation only,,conv-47_b03,R1
+conv-47,114,James,5,D5:9,0,0.0000,1,0.00,agreement only,,conv-47_b03,R1
+conv-47,115,John,5,D5:10,0,0.0000,1,0.00,promise only,,conv-47_b03,R1
+conv-47,116,James,5,D5:11,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,117,John,5,D5:12,0,0.0000,1,0.00,comment only,,conv-47_b03,R1
+conv-47,118,James,5,D5:13,0,0.0000,1,0.00,farewell only,,conv-47_b03,R1
+conv-47,119,John,5,D5:14,0,0.0000,1,0.00,farewell only,,conv-47_b03,R1
+conv-47,120,James,5,D5:15,0,0.0000,1,0.00,farewell only,,conv-47_b04,R1
+conv-47,121,John,5,D5:16,0,0.0000,1,0.00,farewell only,,conv-47_b04,R1
+conv-47,122,John,6,D6:1,566,0.1081,3,0.50,met three friends in coding class,,conv-47_b04,R1
+conv-47,123,James,6,D6:2,0,0.0000,3,0.50,built virtual world with a pal,,conv-47_b04,R1
+conv-47,124,John,6,D6:3,0,0.0000,1,0.00,comment plus question,,conv-47_b04,R1
+conv-47,125,James,6,D6:4,0,0.0000,2,0.25,created a game character,,conv-47_b04,R1
+conv-47,126,John,6,D6:5,0,0.0000,1,0.00,comment plus question,,conv-47_b04,R1
+conv-47,127,James,6,D6:6,2244,0.4284,4,0.75,stranger inspired love at first sight,,conv-47_b04,R1
+conv-47,128,John,6,D6:7,560,0.1069,2,0.25,found a canyon two days ago,,conv-47_b04,R1
+conv-47,129,James,6,D6:8,0,0.0000,1,0.00,comment only,,conv-47_b04,R1
+conv-47,130,John,6,D6:9,0,0.0000,1,0.00,feeling comment,,conv-47_b04,R1
+conv-47,131,James,6,D6:10,0,0.0000,1,0.00,question only,,conv-47_b04,R1
+conv-47,132,John,6,D6:11,0,0.0000,1,0.00,principle statement,,conv-47_b04,R1
+conv-47,133,James,6,D6:12,2220,0.4238,3,0.50,visited Italy last year,,conv-47_b04,R1
+conv-47,134,John,6,D6:13,0,0.0000,1,0.00,wish plus question,,conv-47_b04,R1
+conv-47,135,James,6,D6:14,553,0.1056,2,0.25,also visited Turkey and Mexico,,conv-47_b04,R1
+conv-47,136,John,6,D6:15,552,0.1054,3,0.50,last country was Japan,,conv-47_b04,R1
+conv-47,137,James,6,D6:16,0,0.0000,1,0.00,suggestion only,,conv-47_b04,R1
+conv-47,138,John,6,D6:17,0,0.0000,1,0.00,hope only,,conv-47_b04,R1
+conv-47,139,James,6,D6:18,0,0.0000,1,0.00,intention only,,conv-47_b04,R1
+conv-47,140,John,6,D6:19,0,0.0000,1,0.00,request only,,conv-47_b04,R1
+conv-47,141,John,7,D7:1,0,0.0000,1,0.00,greeting only,,conv-47_b04,R1
+conv-47,142,James,7,D7:2,0,0.0000,3,0.50,took dogs hiking last Thursday,,conv-47_b04,R1
+conv-47,143,John,7,D7:3,0,0.0000,1,0.00,comment plus question,,conv-47_b04,R1
+conv-47,144,James,7,D7:4,0,0.0000,1,0.00,comment only,,conv-47_b04,R1
+conv-47,145,John,7,D7:5,0,0.0000,1,0.00,comment plus question,,conv-47_b04,R1
+conv-47,146,James,7,D7:6,0,0.0000,1,0.00,reason comment,,conv-47_b04,R1
+conv-47,147,John,7,D7:7,0,0.0000,1,0.00,wish only,,conv-47_b04,R1
+conv-47,148,James,7,D7:8,0,0.0000,1,0.00,feeling comment,,conv-47_b04,R1
+conv-47,149,John,7,D7:9,0,0.0000,1,0.00,feeling comment,,conv-47_b04,R1
+conv-47,150,James,7,D7:10,0,0.0000,1,0.00,offer only,,conv-47_b04,R1
+conv-47,151,John,7,D7:11,0,0.0000,2,0.25,busy with work deadlines,,conv-47_b04,R1
+conv-47,152,James,7,D7:12,0,0.0000,1,0.00,question only,,conv-47_b04,R1
+conv-47,153,John,7,D7:13,1070,0.2043,2,0.25,stuck on a coding assignment,,conv-47_b04,R1
+conv-47,154,James,7,D7:14,0,0.0000,1,0.00,question plus offer,,conv-47_b04,R1
+conv-47,155,John,7,D7:15,0,0.0000,1,0.00,frustration comment,,conv-47_b04,R1
+conv-47,156,James,7,D7:16,0,0.0000,1,0.00,question only,,conv-47_b04,R1
+conv-47,157,John,7,D7:17,0,0.0000,1,0.00,algorithm trouble,,conv-47_b04,R1
+conv-47,158,James,7,D7:18,0,0.0000,2,0.25,break it into smaller steps,,conv-47_b04,R1
+conv-47,159,John,7,D7:19,0,0.0000,1,0.00,thanks only,,conv-47_b04,R1
+conv-47,160,James,7,D7:20,0,0.0000,1,0.00,encouragement only,,conv-47_b05,R1
+conv-47,161,John,7,D7:21,0,0.0000,1,0.00,thanks only,,conv-47_b05,R1
+conv-47,162,James,8,D8:1,0,0.0000,1,0.00,greeting plus question,,conv-47_b05,R1
+conv-47,163,John,8,D8:2,0,0.0000,3,0.50,taking on freelance programming,,conv-47_b05,R1
+conv-47,164,James,8,D8:3,0,0.0000,1,0.00,comment plus question,,conv-47_b05,R1
+conv-47,165,John,8,D8:4,0,0.0000,3,0.50,first paid website for a business,,conv-47_b05,R1
+conv-47,166,James,8,D8:5,0,0.0000,1,0.00,congrats plus question,,conv-47_b05,R1
+conv-47,167,John,8,D8:6,0,0.0000,1,0.00,progress comment,,conv-47_b05,R1
+conv-47,168,James,8,D8:7,0,0.0000,1,0.00,encouragement only,,conv-47_b05,R1
+conv-47,169,John,8,D8:8,0,0.0000,1,0.00,resolve only,,conv-47_b05,R1
+conv-47,170,James,8,D8:9,0,0.0000,1,0.00,question only,,conv-47_b05,R1
+conv-47,171,John,8,D8:10,0,0.0000,2,0.25,payment setup was the hard part,,conv-47_b05,R1
+conv-47,172,James,8,D8:11,516,0.0985,2,0.25,bought a fantasy adventure book,,conv-47_b05,R1
+conv-47,173,John,8,D8:12,0,0.0000,1,0.00,comment only,,conv-47_b05,R1
+conv-47,174,James,8,D8:13,0,0.0000,1,0.00,question only,,conv-47_b05,R1
+conv-47,175,John,8,D8:14,513,0.0979,1,0.00,book recommendation,,conv-47_b05,R1
+conv-47,176,James,8,D8:15,0,0.0000,1,0.00,thanks only,,conv-47_b05,R1
+conv-47,177,John,8,D8:16,0,0.0000,1,0.00,comment only,,conv-47_b05,R1
+conv-47,178,James,8,D8:17,0,0.0000,1,0.00,photo comment,,conv-47_b05,R1
+conv-47,179,John,8,D8:18,0,0.0000,1,0.00,comment plus question,,conv-47_b05,R1
+conv-47,180,James,8,D8:19,0,0.0000,1,0.00,comment plus question,,conv-47_b05,R1
+conv-47,181,John,8,D8:20,507,0.0968,1,0.00,playing AC Valhalla,,conv-47_b05,R1
+conv-47,182,James,8,D8:21,0,0.0000,1,0.00,comment only,,conv-47_b05,R1
+conv-47,183,John,8,D8:22,0,0.0000,1,0.00,question only,,conv-47_b05,R1
+conv-47,184,James,8,D8:23,0,0.0000,1,0.00,game description,,conv-47_b05,R1
+conv-47,185,John,8,D8:24,0,0.0000,1,0.00,comment plus question,,conv-47_b05,R1
+conv-47,186,James,8,D8:25,0,0.0000,1,0.00,game mechanics answer,,conv-47_b05,R1
+conv-47,187,John,8,D8:26,0,0.0000,1,0.00,comment plus question,,conv-47_b05,R1
+conv-47,188,James,8,D8:27,0,0.0000,1,0.00,comment only,,conv-47_b05,R1
+conv-47,189,John,8,D8:28,0,0.0000,1,0.00,comment plus question,,conv-47_b05,R1
+conv-47,190,James,8,D8:29,498,0.0951,1,0.00,one month of play,,conv-47_b05,R1
+conv-47,191,John,8,D8:30,0,0.0000,2,0.25,played a board game two days ago,,conv-47_b05,R1
+conv-47,192,James,8,D8:31,0,0.0000,1,0.00,comment only,,conv-47_b05,R1
+conv-47,193,John,8,D8:32,0,0.0000,1,0.00,comment only,,conv-47_b05,R1
+conv-47,194,James,8,D8:33,0,0.0000,1,0.00,question only,,conv-47_b05,R1
+conv-47,195,John,8,D8:34,493,0.0941,2,0.25,describes a card game played,,conv-47_b05,R1
+conv-47,196,James,8,D8:35,0,0.0000,1,0.00,question only,,conv-47_b05,R1
+conv-47,197,John,8,D8:36,491,0.0937,1,0.00,impostor game mention,,conv-47_b05,R1
+conv-47,198,James,8,D8:37,0,0.0000,1,0.00,comment only,,conv-47_b05,R1
+conv-47,199,John,8,D8:38,0,0.0000,1,0.00,advice only,,conv-47_b05,R1
+conv-47,200,James,8,D8:39,0,0.0000,1,0.00,agreement only,,conv-47_b06,R1
+conv-47,201,John,8,D8:40,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,202,John,9,D9:1,0,0.0000,1,0.00,greeting only,,conv-47_b06,R1
+conv-47,203,James,9,D9:2,0,0.0000,3,0.50,project snag last Friday,,conv-47_b06,R1
+conv-47,204,John,9,D9:3,0,0.0000,1,0.00,sympathy plus question,,conv-47_b06,R1
+conv-47,205,James,9,D9:4,0,0.0000,2,0.25,code bug broke game mechanics,,conv-47_b06,R1
+conv-47,206,John,9,D9:5,0,0.0000,1,0.00,question only,,conv-47_b06,R1
+conv-47,207,James,9,D9:6,0,0.0000,2,0.25,friends helped fix the bug,,conv-47_b06,R1
+conv-47,208,John,9,D9:7,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,209,James,9,D9:8,0,0.0000,1,0.00,comment plus question,,conv-47_b06,R1
+conv-47,210,John,9,D9:9,0,0.0000,2,0.25,hosted movie night with friends,,conv-47_b06,R1
+conv-47,211,James,9,D9:10,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,212,John,9,D9:11,0,0.0000,1,0.00,comment plus question,,conv-47_b06,R1
+conv-47,213,James,9,D9:12,475,0.0907,3,0.50,Daisy is a Labrador who loves food,,conv-47_b06,R1
+conv-47,214,John,9,D9:13,0,0.0000,1,0.00,question only,,conv-47_b06,R1
+conv-47,215,James,9,D9:14,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,216,John,9,D9:15,0,0.0000,1,0.00,comment plus question,,conv-47_b06,R1
+conv-47,217,James,9,D9:16,471,0.0899,1,0.00,happiness list,,conv-47_b06,R1
+conv-47,218,John,9,D9:17,0,0.0000,1,0.00,question only,,conv-47_b06,R1
+conv-47,219,James,9,D9:18,469,0.0895,1,0.00,pepperoni answer,,conv-47_b06,R1
+conv-47,220,John,9,D9:19,468,0.0893,1,0.00,Hawaiian pizza preference,,conv-47_b06,R1
+conv-47,221,James,9,D9:20,0,0.0000,1,0.00,pizza list,,conv-47_b06,R1
+conv-47,222,John,9,D9:21,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,223,James,9,D9:22,0,0.0000,1,0.00,recommendation only,,conv-47_b06,R1
+conv-47,224,John,9,D9:23,0,0.0000,1,0.00,thanks only,,conv-47_b06,R1
+conv-47,225,James,9,D9:24,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,226,John,9,D9:25,0,0.0000,1,0.00,farewell only,,conv-47_b06,R1
+conv-47,227,James,10,D10:1,0,0.0000,1,0.00,greeting plus question,,conv-47_b06,R1
+conv-47,228,John,10,D10:2,920,0.1756,2,0.25,organized something with friends,,conv-47_b06,R1
+conv-47,229,James,10,D10:3,0,0.0000,1,0.00,guess only,,conv-47_b06,R1
+conv-47,230,John,10,D10:4,916,0.1749,4,0.75,ran a CS:GO charity tournament,,conv-47_b06,R1
+conv-47,231,James,10,D10:5,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,232,John,10,D10:6,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,233,James,10,D10:7,0,0.0000,1,0.00,question only,,conv-47_b06,R1
+conv-47,234,John,10,D10:8,0,0.0000,1,0.00,intention only,,conv-47_b06,R1
+conv-47,235,James,10,D10:9,0,0.0000,1,0.00,question only,,conv-47_b06,R1
+conv-47,236,John,10,D10:10,1356,0.2589,3,0.50,raised money for a dog shelter,,conv-47_b06,R1
+conv-47,237,James,10,D10:11,0,0.0000,1,0.00,comment only,,conv-47_b06,R1
+conv-47,238,John,10,D10:12,1350,0.2577,3,0.50,bought groceries for the homeless,,conv-47_b06,R1
+conv-47,239,James,10,D10:13,0,0.0000,1,0.00,praise only,,conv-47_b06,R1
+conv-47,240,John,10,D10:14,0,0.0000,1,0.00,intention only,,conv-47_b07,R1
+conv-47,241,James,10,D10:15,0,0.0000,1,0.00,praise only,,conv-47_b07,R1
+conv-47,242,John,11,D11:1,0,0.0000,4,0.75,built software for a charity,,conv-47_b07,R1
+conv-47,243,James,11,D11:2,0,0.0000,1,0.00,comment only,,conv-47_b07,R1
+conv-47,244,John,11,D11:3,888,0.1695,3,0.50,replaced paper inventory with app,,conv-47_b07,R1
+conv-47,245,James,11,D11:4,0,0.0000,1,0.00,comment plus request,,conv-47_b07,R1
+conv-47,246,John,11,D11:5,884,0.1688,2,0.25,inventory tracking and reports,,conv-47_b07,R1
+conv-47,247,James,11,D11:6,0,0.0000,1,0.00,question only,,conv-47_b07,R1
+conv-47,248,John,11,D11:7,0,0.0000,1,0.00,motivation comment,,conv-47_b07,R1
+conv-47,249,James,11,D11:8,0,0.0000,1,0.00,question only,,conv-47_b07,R1
+conv-47,250,John,11,D11:9,0,0.0000,1,0.00,feeling comment,,conv-47_b07,R1
+conv-47,251,James,11,D11:10,0,0.0000,1,0.00,question only,,conv-47_b07,R1
+conv-47,252,John,11,D11:11,0,0.0000,2,0.25,considering non-profit career,,conv-47_b07,R1
+conv-47,253,James,11,D11:12,0,0.0000,1,0.00,question only,,conv-47_b07,R1
+conv-47,254,John,11,D11:13,0,0.0000,1,0.00,status answer,,conv-47_b07,R1
+conv-47,255,James,11,D11:14,0,0.0000,1,0.00,encouragement only,,conv-47_b07,R1
+conv-47,256,John,11,D11:15,0,0.0000,1,0.00,hope only,,conv-47_b07,R1
+conv-47,257,James,11,D11:16,0,0.0000,1,0.00,encouragement only,,conv-47_b07,R1
+conv-47,258,John,11,D11:17,0,0.0000,1,0.00,thanks only,,conv-47_b07,R1
+conv-47,259,James,11,D11:18,0,0.0000,1,0.00,comment only,,conv-47_b07,R1
+conv-47,260,John,11,D11:19,0,0.0000,1,0.00,farewell only,,conv-47_b07,R1
+conv-47,261,James,12,D12:1,0,0.0000,3,0.50,amusement park weekend outing,,conv-47_b07,R1
+conv-47,262,John,12,D12:2,0,0.0000,1,0.00,comment plus question,,conv-47_b07,R1
+conv-47,263,James,12,D12:3,0,0.0000,2,0.25,rode ferris wheel and buggies,,conv-47_b07,R1
+conv-47,264,John,12,D12:4,0,0.0000,3,0.50,second place at local tournament,,conv-47_b07,R1
+conv-47,265,James,12,D12:5,423,0.0808,1,0.00,congrats plus question,,conv-47_b07,R1
+conv-47,266,John,12,D12:6,422,0.0806,2,0.25,got prize money for second,,conv-47_b07,R1
+conv-47,267,James,12,D12:7,0,0.0000,1,0.00,comment only,,conv-47_b07,R1
+conv-47,268,John,12,D12:8,0,0.0000,2,0.25,got a trophy for second place,,conv-47_b07,R1
+conv-47,269,James,12,D12:9,0,0.0000,2,0.25,personal milestone last month,,conv-47_b07,R1
+conv-47,270,John,12,D12:10,0,0.0000,1,0.00,questions only,,conv-47_b07,R1
+conv-47,271,James,12,D12:11,0,0.0000,3,0.50,finished months-long project,,conv-47_b07,R1
+conv-47,272,John,12,D12:12,0,0.0000,1,0.00,praise only,,conv-47_b07,R1
+conv-47,273,James,12,D12:13,0,0.0000,1,0.00,thanks only,,conv-47_b07,R1
+conv-47,274,John,12,D12:14,0,0.0000,1,0.00,comment only,,conv-47_b07,R1
+conv-47,275,John,13,D13:1,0,0.0000,1,0.00,tease only,,conv-47_b07,R1
+conv-47,276,James,13,D13:2,0,0.0000,1,0.00,comment only,,conv-47_b07,R1
+conv-47,277,John,13,D13:3,0,0.0000,4,0.75,landed his dream job,,conv-47_b07,R1
+conv-47,278,James,13,D13:4,0,0.0000,1,0.00,congrats plus question,,conv-47_b07,R1
+conv-47,279,John,13,D13:5,409,0.0781,2,0.25,starts the job next month,,conv-47_b07,R1
+conv-47,280,James,13,D13:6,408,0.0779,3,0.50,started gaming programming course,,conv-47_b08,R1
+conv-47,281,John,13,D13:7,407,0.0777,1,0.00,comment plus question,,conv-47_b08,R1
+conv-47,282,James,13,D13:8,406,0.0775,2,0.25,building a football simulator part,,conv-47_b08,R1
+conv-47,283,John,13,D13:9,0,0.0000,1,0.00,question only,,conv-47_b08,R1
+conv-47,284,James,13,D13:10,0,0.0000,1,0.00,reason comment,,conv-47_b08,R1
+conv-47,285,John,13,D13:11,0,0.0000,1,0.00,question only,,conv-47_b08,R1
+conv-47,286,James,13,D13:12,1206,0.2302,2,0.25,Liverpool fan never misses matches,,conv-47_b08,R1
+conv-47,287,John,13,D13:13,0,0.0000,1,0.00,comment only,,conv-47_b08,R1
+conv-47,288,James,13,D13:14,0,0.0000,1,0.00,hope only,,conv-47_b08,R1
+conv-47,289,John,13,D13:15,1197,0.2285,2,0.25,Manchester City fan rivalry,,conv-47_b08,R1
+conv-47,290,James,13,D13:16,0,0.0000,1,0.00,banter only,,conv-47_b08,R1
+conv-47,291,John,13,D13:17,0,0.0000,1,0.00,comment only,,conv-47_b08,R1
+conv-47,292,James,13,D13:18,0,0.0000,1,0.00,banter only,,conv-47_b08,R1
+conv-47,293,John,13,D13:19,0,0.0000,1,0.00,comment only,,conv-47_b08,R1
+conv-47,294,James,13,D13:20,0,0.0000,1,0.00,agreement only,,conv-47_b08,R1
+conv-47,295,James,14,D14:1,0,0.0000,2,0.25,rough patch with two supporters,,conv-47_b08,R1
+conv-47,296,John,14,D14:2,0,0.0000,3,0.50,started a coding blog last week,,conv-47_b08,R1
+conv-47,297,James,14,D14:3,0,0.0000,1,0.00,comment plus question,,conv-47_b08,R1
+conv-47,298,John,14,D14:4,0,0.0000,1,0.00,feeling comment,,conv-47_b08,R1
+conv-47,299,James,14,D14:5,0,0.0000,1,0.00,question only,,conv-47_b08,R1
+conv-47,300,John,14,D14:6,0,0.0000,2,0.25,bought books filled the bookcase,,conv-47_b08,R1
+conv-47,301,James,14,D14:7,0,0.0000,1,0.00,question only,,conv-47_b08,R1
+conv-47,302,John,14,D14:8,0,0.0000,1,0.00,genre preference,,conv-47_b08,R1
+conv-47,303,James,14,D14:9,0,0.0000,1,0.00,question only,,conv-47_b08,R1
+conv-47,304,John,14,D14:10,384,0.0733,2,0.25,favorite fantasy series named,,conv-47_b08,R1
+conv-47,305,James,14,D14:11,0,0.0000,1,0.00,thanks plus question,,conv-47_b08,R1
+conv-47,306,John,14,D14:12,0,0.0000,1,0.00,comment plus question,,conv-47_b08,R1
+conv-47,307,James,14,D14:13,0,0.0000,2,0.25,Max described as lovable,,conv-47_b08,R1
+conv-47,308,John,14,D14:14,0,0.0000,1,0.00,comment only,,conv-47_b08,R1
+conv-47,309,James,14,D14:15,0,0.0000,1,0.00,comment only,,conv-47_b08,R1
+conv-47,310,John,14,D14:16,0,0.0000,1,0.00,question only,,conv-47_b08,R1
+conv-47,311,James,14,D14:17,377,0.0720,2,0.25,Max swims at beach and lake,,conv-47_b08,R1
+conv-47,312,John,14,D14:18,0,0.0000,1,0.00,comment only,,conv-47_b08,R1
+conv-47,313,James,14,D14:19,0,0.0000,1,0.00,comment only,,conv-47_b08,R1
+conv-47,314,John,14,D14:20,0,0.0000,1,0.00,comment only,,conv-47_b08,R1
+conv-47,315,James,14,D14:21,0,0.0000,1,0.00,thanks only,,conv-47_b08,R1
+conv-47,316,John,14,D14:22,0,0.0000,1,0.00,question only,,conv-47_b08,R1
+conv-47,317,James,14,D14:23,1113,0.2125,2,0.25,Max catches frisbees in midair,,conv-47_b08,R1
+conv-47,318,John,14,D14:24,0,0.0000,1,0.00,comment plus question,,conv-47_b08,R1
+conv-47,319,James,14,D14:25,0,0.0000,1,0.00,photo only,,conv-47_b08,R1
+conv-47,320,John,14,D14:26,0,0.0000,1,0.00,question only,,conv-47_b09,R1
+conv-47,321,James,14,D14:27,0,0.0000,2,0.25,one mile trail near his house,,conv-47_b09,R1
+conv-47,322,John,14,D14:28,0,0.0000,1,0.00,comment plus question,,conv-47_b09,R1
+conv-47,323,James,14,D14:29,0,0.0000,1,0.00,feeling comment,,conv-47_b09,R1
+conv-47,324,John,14,D14:30,0,0.0000,1,0.00,question only,,conv-47_b09,R1
+conv-47,325,James,14,D14:31,0,0.0000,1,0.00,reading at the park,,conv-47_b09,R1
+conv-47,326,John,14,D14:32,0,0.0000,1,0.00,comment only,,conv-47_b09,R1
+conv-47,327,James,14,D14:33,0,0.0000,1,0.00,thanks only,,conv-47_b09,R1
+conv-47,328,John,14,D14:34,0,0.0000,1,0.00,comment only,,conv-47_b09,R1
+conv-47,329,James,15,D15:1,0,0.0000,3,0.50,introducing Ned to Max and Daisy,,conv-47_b09,R1
+conv-47,330,John,15,D15:2,0,0.0000,1,0.00,comment plus request,,conv-47_b09,R1
+conv-47,331,James,15,D15:3,0,0.0000,1,0.00,photo only,,conv-47_b09,R1
+conv-47,332,John,15,D15:4,0,0.0000,1,0.00,comment only,,conv-47_b09,R1
+conv-47,333,James,15,D15:5,0,0.0000,1,0.00,question only,,conv-47_b09,R1
+conv-47,334,John,15,D15:6,0,0.0000,1,0.00,career musing,,conv-47_b09,R1
+conv-47,335,James,15,D15:7,0,0.0000,1,0.00,question only,,conv-47_b09,R1
+conv-47,336,John,15,D15:8,0,0.0000,2,0.25,looking into non-profit work,,conv-47_b09,R1
+conv-47,337,James,15,D15:9,351,0.0670,2,0.25,volunteered last month with gifts,,conv-47_b09,R1
+conv-47,338,John,15,D15:10,0,0.0000,1,0.00,comment plus question,,conv-47_b09,R1
+conv-47,339,James,15,D15:11,349,0.0666,2,0.25,organization gives necessities to needy,,conv-47_b09,R1
+conv-47,340,John,15,D15:12,0,0.0000,1,0.00,request only,,conv-47_b09,R1
+conv-47,341,James,15,D15:13,0,0.0000,1,0.00,agreement only,,conv-47_b09,R1
+conv-47,342,John,15,D15:14,0,0.0000,1,0.00,question only,,conv-47_b09,R1
+conv-47,343,James,15,D15:15,690,0.1317,1,0.00,interview not needed,,conv-47_b09,R1
+conv-47,344,John,15,D15:16,0,0.0000,1,0.00,thanks only,,conv-47_b09,R1
+conv-47,345,James,15,D15:17,0,0.0000,1,0.00,comment only,,conv-47_b09,R1
+conv-47,346,John,15,D15:18,0,0.0000,1,0.00,thanks only,,conv-47_b09,R1
+conv-47,347,James,15,D15:19,0,0.0000,1,0.00,encouragement only,,conv-47_b09,R1
+conv-47,348,James,16,D16:1,0,0.0000,3,0.50,won an online gaming tournament,,conv-47_b09,R1
+conv-47,349,John,16,D16:2,0,0.0000,1,0.00,congrats only,,conv-47_b09,R1
+conv-47,350,James,16,D16:3,0,0.0000,1,0.00,thanks only,,conv-47_b09,R1
+conv-47,351,John,16,D16:4,0,0.0000,2,0.25,work life balance struggle,,conv-47_b09,R1
+conv-47,352,James,16,D16:5,672,0.1283,3,0.50,rope jumping from 150 meters,,conv-47_b09,R1
+conv-47,353,John,16,D16:6,0,0.0000,1,0.00,comment plus question,,conv-47_b09,R1
+conv-47,354,James,16,D16:7,0,0.0000,2,0.25,went surfing three days ago,,conv-47_b09,R1
+conv-47,355,John,16,D16:8,666,0.1271,1,0.00,relaxes by reading,,conv-47_b09,R1
+conv-47,356,James,16,D16:9,2324,0.4437,4,0.75,flights booked to Toronto in two days,,conv-47_b09,R1
+conv-47,357,John,16,D16:10,0,0.0000,1,0.00,comment plus question,,conv-47_b09,R1
+conv-47,358,James,16,D16:11,660,0.1260,2,0.25,plans to visit Vancouver too,,conv-47_b09,R1
+conv-47,359,John,16,D16:12,0,0.0000,1,0.00,question only,,conv-47_b09,R1
+conv-47,360,James,16,D16:13,984,0.1879,2,0.25,returns July 20 with a souvenir,,conv-47_b10,R1
+conv-47,361,John,16,D16:14,0,0.0000,1,0.00,farewell only,,conv-47_b10,R1
+conv-47,362,James,16,D16:15,0,0.0000,1,0.00,thanks only,,conv-47_b10,R1
+conv-47,363,John,16,D16:16,0,0.0000,1,0.00,farewell only,,conv-47_b10,R1
+conv-47,364,John,17,D17:1,648,0.1237,2,0.25,started playing chess for strategy,,conv-47_b10,R1
+conv-47,365,James,17,D17:2,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,366,John,17,D17:3,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,367,James,17,D17:4,0,0.0000,1,0.00,question only,,conv-47_b10,R1
+conv-47,368,John,17,D17:5,0,0.0000,2,0.25,joined a chess club,,conv-47_b10,R1
+conv-47,369,James,17,D17:6,0,0.0000,1,0.00,question only,,conv-47_b10,R1
+conv-47,370,John,17,D17:7,0,0.0000,1,0.00,reason comment,,conv-47_b10,R1
+conv-47,371,James,17,D17:8,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,372,John,17,D17:9,0,0.0000,1,0.00,thanks plus question,,conv-47_b10,R1
+conv-47,373,James,17,D17:10,0,0.0000,2,0.25,chess opening study advice,,conv-47_b10,R1
+conv-47,374,John,17,D17:11,0,0.0000,1,0.00,thanks only,,conv-47_b10,R1
+conv-47,375,James,17,D17:12,0,0.0000,1,0.00,offer only,,conv-47_b10,R1
+conv-47,376,John,17,D17:13,312,0.0596,1,0.00,thanks plus photo,,conv-47_b10,R1
+conv-47,377,James,17,D17:14,0,0.0000,1,0.00,question only,,conv-47_b10,R1
+conv-47,378,John,17,D17:15,0,0.0000,3,0.50,childhood skateboarding group memory,,conv-47_b10,R1
+conv-47,379,James,17,D17:16,309,0.0590,3,0.50,remembered skateboarding and class,,conv-47_b10,R1
+conv-47,380,John,17,D17:17,0,0.0000,1,0.00,question only,,conv-47_b10,R1
+conv-47,381,James,17,D17:18,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,382,John,17,D17:19,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,383,James,17,D17:20,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,384,John,17,D17:21,0,0.0000,1,0.00,comment plus question,,conv-47_b10,R1
+conv-47,385,James,17,D17:22,909,0.1735,3,0.50,added Nuuk and another country,,conv-47_b10,R1
+conv-47,386,John,17,D17:23,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,387,James,17,D17:24,301,0.0575,2,0.25,brought souvenirs for John and Jill,,conv-47_b10,R1
+conv-47,388,John,17,D17:25,0,0.0000,1,0.00,thanks only,,conv-47_b10,R1
+conv-47,389,James,17,D17:26,0,0.0000,1,0.00,photo only,,conv-47_b10,R1
+conv-47,390,John,17,D17:27,0,0.0000,1,0.00,question only,,conv-47_b10,R1
+conv-47,391,James,17,D17:28,594,0.1134,2,0.25,sister and dogs visited yesterday,,conv-47_b10,R1
+conv-47,392,John,17,D17:29,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,393,James,17,D17:30,0,0.0000,1,0.00,feeling comment,,conv-47_b10,R1
+conv-47,394,John,17,D17:31,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,395,James,17,D17:32,0,0.0000,2,0.25,ocean sunset with his sister,,conv-47_b10,R1
+conv-47,396,John,17,D17:33,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,397,James,17,D17:34,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,398,John,17,D17:35,0,0.0000,1,0.00,comment only,,conv-47_b10,R1
+conv-47,399,James,17,D17:36,0,0.0000,1,0.00,farewell only,,conv-47_b10,R1
+conv-47,400,John,17,D17:37,0,0.0000,1,0.00,farewell only,,conv-47_b11,R1
+conv-47,401,John,18,D18:1,574,0.1096,4,0.75,left IT job after three years,,conv-47_b11,R1
+conv-47,402,James,18,D18:2,0,0.0000,1,0.00,question only,,conv-47_b11,R1
+conv-47,403,John,18,D18:3,570,0.1088,2,0.25,scary but needed a change,,conv-47_b11,R1
+conv-47,404,James,18,D18:4,0,0.0000,1,0.00,comment only,,conv-47_b11,R1
+conv-47,405,John,18,D18:5,0,0.0000,1,0.00,comment only,,conv-47_b11,R1
+conv-47,406,James,18,D18:6,0,0.0000,1,0.00,praise only,,conv-47_b11,R1
+conv-47,407,John,18,D18:7,281,0.0536,3,0.50,wants to organize game tournaments,,conv-47_b11,R1
+conv-47,408,James,18,D18:8,0,0.0000,1,0.00,questions only,,conv-47_b11,R1
+conv-47,409,John,18,D18:9,558,0.1065,3,0.50,fortnite events and connections made,,conv-47_b11,R1
+conv-47,410,James,18,D18:10,0,0.0000,1,0.00,comment only,,conv-47_b11,R1
+conv-47,411,John,18,D18:11,0,0.0000,1,0.00,thanks only,,conv-47_b11,R1
+conv-47,412,James,18,D18:12,0,0.0000,1,0.00,offer only,,conv-47_b11,R1
+conv-47,413,John,18,D18:13,0,0.0000,1,0.00,thanks plus question,,conv-47_b11,R1
+conv-47,414,James,18,D18:14,0,0.0000,2,0.25,puppy clinic visit yesterday,,conv-47_b11,R1
+conv-47,415,John,18,D18:15,0,0.0000,1,0.00,concern question,,conv-47_b11,R1
+conv-47,416,James,18,D18:16,544,0.1039,2,0.25,routine exam and vaccination,,conv-47_b11,R1
+conv-47,417,John,18,D18:17,0,0.0000,1,0.00,comment only,,conv-47_b11,R1
+conv-47,418,James,18,D18:18,0,0.0000,1,0.00,comment only,,conv-47_b11,R1
+conv-47,419,John,18,D18:19,0,0.0000,1,0.00,farewell only,,conv-47_b11,R1
+conv-47,420,James,18,D18:20,0,0.0000,1,0.00,farewell only,,conv-47_b11,R1
+conv-47,421,John,19,D19:1,0,0.0000,1,0.00,thanks only,,conv-47_b11,R1
+conv-47,422,James,19,D19:2,0,0.0000,1,0.00,question only,,conv-47_b11,R1
+conv-47,423,John,19,D19:3,265,0.0506,2,0.25,trying strategy and RPG genres,,conv-47_b11,R1
+conv-47,424,James,19,D19:4,0,0.0000,1,0.00,comment plus question,,conv-47_b11,R1
+conv-47,425,John,19,D19:5,0,0.0000,1,0.00,comment only,,conv-47_b11,R1
+conv-47,426,James,19,D19:6,0,0.0000,1,0.00,questions only,,conv-47_b11,R1
+conv-47,427,John,19,D19:7,1044,0.1993,2,0.25,hooked on The Witcher 3,,conv-47_b11,R1
+conv-47,428,James,19,D19:8,0,0.0000,1,0.00,comment only,,conv-47_b11,R1
+conv-47,429,John,19,D19:9,0,0.0000,1,0.00,workspace photo,,conv-47_b11,R1
+conv-47,430,James,19,D19:10,0,0.0000,1,0.00,comment only,,conv-47_b11,R1
+conv-47,431,John,19,D19:11,0,0.0000,1,0.00,question only,,conv-47_b11,R1
+conv-47,432,James,19,D19:12,512,0.0977,3,0.50,beach outing with three dogs,,conv-47_b11,R1
+conv-47,433,John,19,D19:13,0,0.0000,1,0.00,comment only,,conv-47_b11,R1
+conv-47,434,James,19,D19:14,1016,0.1940,4,0.75,met Samantha at the beach,,conv-47_b11,R1
+conv-47,435,John,19,D19:15,0,0.0000,1,0.00,comment plus question,,conv-47_b11,R1
+conv-47,436,James,19,D19:16,0,0.0000,1,0.00,name answer only,,conv-47_b11,R1
+conv-47,437,John,19,D19:17,0,0.0000,1,0.00,encouragement only,,conv-47_b11,R1
+conv-47,438,John,20,D20:1,0,0.0000,3,0.50,joined an online coding group,,conv-47_b11,R1
+conv-47,439,James,20,D20:2,0,0.0000,1,0.00,comment plus question,,conv-47_b11,R1
+conv-47,440,John,20,D20:3,0,0.0000,2,0.25,exchanged contacts in coding group,,conv-47_b12,R1
+conv-47,441,James,20,D20:4,0,0.0000,1,0.00,comment plus question,,conv-47_b12,R1
+conv-47,442,John,20,D20:5,0,0.0000,2,0.25,collaborated on group project,,conv-47_b12,R1
+conv-47,443,James,20,D20:6,0,0.0000,1,0.00,comment plus question,,conv-47_b12,R1
+conv-47,444,John,20,D20:7,0,0.0000,1,0.00,intention only,,conv-47_b12,R1
+conv-47,445,James,20,D20:8,0,0.0000,2,0.25,gaming group that streams sessions,,conv-47_b12,R1
+conv-47,446,John,20,D20:9,242,0.0462,2,0.25,new devices and gaming desk,,conv-47_b12,R1
+conv-47,447,James,20,D20:10,0,0.0000,1,0.00,question plus comment,,conv-47_b12,R1
+conv-47,448,John,20,D20:11,0,0.0000,2,0.25,describes his gaming setup,,conv-47_b12,R1
+conv-47,449,James,20,D20:12,0,0.0000,2,0.25,hosted an all night gaming marathon,,conv-47_b12,R1
+conv-47,450,John,20,D20:13,0,0.0000,2,0.25,siblings gaming night as kids,,conv-47_b12,R1
+conv-47,451,James,20,D20:14,0,0.0000,1,0.00,question only,,conv-47_b12,R1
+conv-47,452,John,20,D20:15,0,0.0000,1,0.00,comment only,,conv-47_b12,R1
+conv-47,453,James,20,D20:16,0,0.0000,1,0.00,question only,,conv-47_b12,R1
+conv-47,454,John,20,D20:17,468,0.0893,2,0.25,gaming night with siblings next month,,conv-47_b12,R1
+conv-47,455,James,20,D20:18,0,0.0000,1,0.00,comment only,,conv-47_b12,R1
+conv-47,456,John,20,D20:19,0,0.0000,1,0.00,thanks only,,conv-47_b12,R1
+conv-47,457,James,20,D20:20,0,0.0000,1,0.00,comment only,,conv-47_b12,R1
+conv-47,458,John,20,D20:21,0,0.0000,1,0.00,thanks only,,conv-47_b12,R1
+conv-47,459,James,20,D20:22,0,0.0000,1,0.00,farewell only,,conv-47_b12,R1
+conv-47,460,James,21,D21:1,0,0.0000,1,0.00,photo comment,,conv-47_b12,R1
+conv-47,461,John,21,D21:2,0,0.0000,2,0.25,helping siblings with programming,,conv-47_b12,R1
+conv-47,462,James,21,D21:3,0,0.0000,1,0.00,comment only,,conv-47_b12,R1
+conv-47,463,John,21,D21:4,0,0.0000,1,0.00,comment only,,conv-47_b12,R1
+conv-47,464,James,21,D21:5,0,0.0000,1,0.00,question only,,conv-47_b12,R1
+conv-47,465,John,21,D21:6,0,0.0000,2,0.25,coding a game with siblings,,conv-47_b12,R1
+conv-47,466,James,21,D21:7,0,0.0000,1,0.00,comment plus question,,conv-47_b12,R1
+conv-47,467,John,21,D21:8,0,0.0000,1,0.00,game description,,conv-47_b12,R1
+conv-47,468,James,21,D21:9,0,0.0000,2,0.25,wants to build a strategy game,,conv-47_b12,R1
+conv-47,469,John,21,D21:10,0,0.0000,1,0.00,comment only,,conv-47_b12,R1
+conv-47,470,James,21,D21:11,0,0.0000,1,0.00,question only,,conv-47_b12,R1
+conv-47,471,John,21,D21:12,217,0.0414,1,0.00,day off answer,,conv-47_b12,R1
+conv-47,472,James,21,D21:13,0,0.0000,1,0.00,suggestion only,,conv-47_b12,R1
+conv-47,473,John,21,D21:14,215,0.0410,1,0.00,venue preference,,conv-47_b12,R1
+conv-47,474,James,21,D21:15,428,0.0817,1,0.00,proposes McGees pub,,conv-47_b12,R1
+conv-47,475,John,21,D21:16,213,0.0407,1,0.00,dislikes dark beer,,conv-47_b12,R1
+conv-47,476,James,21,D21:17,212,0.0405,1,0.00,light beer option,,conv-47_b12,R1
+conv-47,477,John,21,D21:18,211,0.0403,1,0.00,agrees on meetup,,conv-47_b12,R1
+conv-47,478,James,21,D21:19,0,0.0000,1,0.00,farewell only,,conv-47_b12,R1
+conv-47,479,James,22,D22:1,0,0.0000,4,0.75,unity strategy game finished,,conv-47_b12,R1
+conv-47,480,John,22,D22:2,0,0.0000,1,0.00,congrats plus question,,conv-47_b13,R1
+conv-47,481,James,22,D22:3,0,0.0000,1,0.00,screenshot only,,conv-47_b13,R1
+conv-47,482,John,22,D22:4,0,0.0000,1,0.00,question only,,conv-47_b13,R1
+conv-47,483,James,22,D22:5,0,0.0000,1,0.00,inspiration comment,,conv-47_b13,R1
+conv-47,484,John,22,D22:6,0,0.0000,1,0.00,comment plus question,,conv-47_b13,R1
+conv-47,485,James,22,D22:7,203,0.0388,2,0.25,balancing game mechanics was hard,,conv-47_b13,R1
+conv-47,486,John,22,D22:8,0,0.0000,1,0.00,comment plus question,,conv-47_b13,R1
+conv-47,487,James,22,D22:9,0,0.0000,1,0.00,lessons comment,,conv-47_b13,R1
+conv-47,488,John,22,D22:10,400,0.0764,3,0.50,teaching siblings coding at home,,conv-47_b13,R1
+conv-47,489,James,22,D22:11,0,0.0000,1,0.00,question only,,conv-47_b13,R1
+conv-47,490,John,22,D22:12,198,0.0378,1,0.00,comment only,,conv-47_b13,R1
+conv-47,491,James,22,D22:13,0,0.0000,1,0.00,comment only,,conv-47_b13,R1
+conv-47,492,John,22,D22:14,0,0.0000,1,0.00,comment only,,conv-47_b13,R1
+conv-47,493,James,22,D22:15,0,0.0000,1,0.00,comment only,,conv-47_b13,R1
+conv-47,494,John,22,D22:16,0,0.0000,1,0.00,thanks only,,conv-47_b13,R1
+conv-47,495,James,22,D22:17,0,0.0000,1,0.00,comment only,,conv-47_b13,R1
+conv-47,496,John,22,D22:18,0,0.0000,1,0.00,feeling comment,,conv-47_b13,R1
+conv-47,497,James,22,D22:19,0,0.0000,1,0.00,support only,,conv-47_b13,R1
+conv-47,498,James,23,D23:1,190,0.0363,4,0.75,asked Samantha to be his girlfriend,,conv-47_b13,R1
+conv-47,499,John,23,D23:2,0,0.0000,3,0.50,parents learning coding from him,,conv-47_b13,R1
+conv-47,500,James,23,D23:3,376,0.0718,2,0.25,McGees bar with Samantha,,conv-47_b13,R1
+conv-47,501,John,23,D23:4,0,0.0000,1,0.00,comment only,,conv-47_b13,R1
+conv-47,502,James,23,D23:5,372,0.0710,2,0.25,baseball game next Sunday,,conv-47_b13,R1
+conv-47,503,John,23,D23:6,370,0.0706,1,0.00,agreement only,,conv-47_b13,R1
+conv-47,504,James,23,D23:7,0,0.0000,1,0.00,question only,,conv-47_b13,R1
+conv-47,505,John,23,D23:8,183,0.0349,2,0.25,bought new gaming headphones,,conv-47_b13,R1
+conv-47,506,James,23,D23:9,0,0.0000,1,0.00,question only,,conv-47_b13,R1
+conv-47,507,John,23,D23:10,362,0.0691,2,0.25,Sennheiser headphones and Logitech mouse,,conv-47_b13,R1
+conv-47,508,James,23,D23:11,0,0.0000,1,0.00,comment only,,conv-47_b13,R1
+conv-47,509,John,23,D23:12,0,0.0000,1,0.00,comment plus question,,conv-47_b13,R1
+conv-47,510,James,23,D23:13,1068,0.2039,3,0.50,signed up for a cooking class,,conv-47_b13,R1
+conv-47,511,John,23,D23:14,0,0.0000,1,0.00,comment plus questions,,conv-47_b13,R1
+conv-47,512,James,23,D23:15,704,0.1344,2,0.25,ten dollar classes and meringue,,conv-47_b13,R1
+conv-47,513,John,23,D23:16,0,0.0000,1,0.00,comment only,,conv-47_b13,R1
+conv-47,514,James,23,D23:17,0,0.0000,1,0.00,thanks only,,conv-47_b13,R1
+conv-47,515,John,23,D23:18,0,0.0000,1,0.00,encouragement only,,conv-47_b13,R1
+conv-47,516,James,23,D23:19,0,0.0000,1,0.00,comment only,,conv-47_b13,R1
+conv-47,517,John,23,D23:20,0,0.0000,1,0.00,farewell only,,conv-47_b13,R1
+conv-47,518,James,23,D23:21,0,0.0000,1,0.00,farewell only,,conv-47_b13,R1
+conv-47,519,John,24,D24:1,169,0.0323,2,0.25,got into board games last week,,conv-47_b13,R1
+conv-47,520,James,24,D24:2,0,0.0000,2,0.25,started writing tasks in a notebook,,conv-47_b14,R1
+conv-47,521,John,24,D24:3,501,0.0956,2,0.25,board game dungeons of the dragon,,conv-47_b14,R1
+conv-47,522,James,24,D24:4,332,0.0634,1,0.00,ideas from books and dreams,,conv-47_b14,R1
+conv-47,523,John,24,D24:5,0,0.0000,1,0.00,question only,,conv-47_b14,R1
+conv-47,524,James,24,D24:6,0,0.0000,2,0.25,vivid dream sparked ideas,,conv-47_b14,R1
+conv-47,525,John,24,D24:7,0,0.0000,1,0.00,question only,,conv-47_b14,R1
+conv-47,526,James,24,D24:8,162,0.0309,2,0.25,castle labyrinth dream details,,conv-47_b14,R1
+conv-47,527,John,24,D24:9,0,0.0000,1,0.00,comment plus request,,conv-47_b14,R1
+conv-47,528,James,24,D24:10,0,0.0000,1,0.00,sketches only,,conv-47_b14,R1
+conv-47,529,John,24,D24:11,0,0.0000,1,0.00,question only,,conv-47_b14,R1
+conv-47,530,James,24,D24:12,0,0.0000,1,0.00,comment plus question,,conv-47_b14,R1
+conv-47,531,John,24,D24:13,157,0.0300,2,0.25,into rock music played drums before,,conv-47_b14,R1
+conv-47,532,James,24,D24:14,156,0.0298,2,0.25,used to play guitar,,conv-47_b14,R1
+conv-47,533,John,24,D24:15,310,0.0592,1,0.00,comment plus photo,,conv-47_b14,R1
+conv-47,534,James,24,D24:16,0,0.0000,1,0.00,question only,,conv-47_b14,R1
+conv-47,535,John,24,D24:17,0,0.0000,1,0.00,comment only,,conv-47_b14,R1
+conv-47,536,James,24,D24:18,0,0.0000,1,0.00,question only,,conv-47_b14,R1
+conv-47,537,John,24,D24:19,0,0.0000,1,0.00,comment only,,conv-47_b14,R1
+conv-47,538,James,24,D24:20,0,0.0000,2,0.25,started streaming games,,conv-47_b14,R1
+conv-47,539,John,24,D24:21,0,0.0000,1,0.00,encouragement only,,conv-47_b14,R1
+conv-47,540,John,25,D25:1,0,0.0000,1,0.00,tease only,,conv-47_b14,R1
+conv-47,541,James,25,D25:2,0,0.0000,1,0.00,question only,,conv-47_b14,R1
+conv-47,542,John,25,D25:3,0,0.0000,3,0.50,started portable smoker startup,,conv-47_b14,R1
+conv-47,543,James,25,D25:4,0,0.0000,2,0.25,streamed a game with nice comments,,conv-47_b14,R1
+conv-47,544,John,25,D25:5,0,0.0000,1,0.00,congrats only,,conv-47_b14,R1
+conv-47,545,James,25,D25:6,0,0.0000,1,0.00,thanks plus question,,conv-47_b14,R1
+conv-47,546,John,25,D25:7,142,0.0271,4,0.75,first mobile game launching next month,,conv-47_b14,R1
+conv-47,547,James,25,D25:8,0,0.0000,1,0.00,congrats plus questions,,conv-47_b14,R1
+conv-47,548,John,25,D25:9,280,0.0535,3,0.50,2D puzzle adventure game details,,conv-47_b14,R1
+conv-47,549,James,25,D25:10,0,0.0000,1,0.00,comment plus request,,conv-47_b14,R1
+conv-47,550,John,25,D25:11,0,0.0000,1,0.00,thanks plus photo,,conv-47_b14,R1
+conv-47,551,James,25,D25:12,0,0.0000,1,0.00,question only,,conv-47_b14,R1
+conv-47,552,John,25,D25:13,272,0.0519,1,0.00,tutorials and forums tip,,conv-47_b14,R1
+conv-47,553,James,25,D25:14,0,0.0000,1,0.00,comment plus advice,,conv-47_b14,R1
+conv-47,554,John,25,D25:15,0,0.0000,1,0.00,comment only,,conv-47_b14,R1
+conv-47,555,James,25,D25:16,0,0.0000,1,0.00,comment only,,conv-47_b14,R1
+conv-47,556,John,25,D25:17,0,0.0000,1,0.00,question only,,conv-47_b14,R1
+conv-47,557,James,25,D25:18,0,0.0000,1,0.00,comment only,,conv-47_b14,R1
+conv-47,558,John,25,D25:19,0,0.0000,1,0.00,comment plus question,,conv-47_b14,R1
+conv-47,559,James,25,D25:20,0,0.0000,1,0.00,status comment,,conv-47_b14,R1
+conv-47,560,John,25,D25:21,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,561,James,25,D25:22,0,0.0000,1,0.00,support only,,conv-47_b15,R1
+conv-47,562,John,25,D25:23,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,563,James,25,D25:24,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,564,John,25,D25:25,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,565,John,26,D26:1,0,0.0000,3,0.50,volunteer gig at game dev non-profit,,conv-47_b15,R1
+conv-47,566,James,26,D26:2,0,0.0000,1,0.00,comment plus question,,conv-47_b15,R1
+conv-47,567,John,26,D26:3,242,0.0462,3,0.50,mentor for game developers,,conv-47_b15,R1
+conv-47,568,James,26,D26:4,0,0.0000,1,0.00,comment plus question,,conv-47_b15,R1
+conv-47,569,John,26,D26:5,238,0.0454,1,0.00,feeling comment,,conv-47_b15,R1
+conv-47,570,James,26,D26:6,0,0.0000,1,0.00,encouragement only,,conv-47_b15,R1
+conv-47,571,John,26,D26:7,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,572,James,26,D26:8,0,0.0000,2,0.25,bought a new video card,,conv-47_b15,R1
+conv-47,573,John,26,D26:9,0,0.0000,1,0.00,question only,,conv-47_b15,R1
+conv-47,574,James,26,D26:10,114,0.0218,1,0.00,asks about Cyberpunk 2077,,conv-47_b15,R1
+conv-47,575,John,26,D26:11,0,0.0000,1,0.00,opinion only,,conv-47_b15,R1
+conv-47,576,James,26,D26:12,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,577,John,26,D26:13,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,578,James,26,D26:14,0,0.0000,1,0.00,farewell only,,conv-47_b15,R1
+conv-47,579,John,26,D26:15,0,0.0000,1,0.00,farewell only,,conv-47_b15,R1
+conv-47,580,John,27,D27:1,216,0.0412,3,0.50,organized an online coding comp,,conv-47_b15,R1
+conv-47,581,James,27,D27:2,214,0.0409,4,0.75,released his first game,,conv-47_b15,R1
+conv-47,582,John,27,D27:3,0,0.0000,1,0.00,congrats plus question,,conv-47_b15,R1
+conv-47,583,James,27,D27:4,0,0.0000,1,0.00,feeling comment,,conv-47_b15,R1
+conv-47,584,John,27,D27:5,0,0.0000,1,0.00,question only,,conv-47_b15,R1
+conv-47,585,James,27,D27:6,206,0.0393,2,0.25,Witcher 3 inspired his game,,conv-47_b15,R1
+conv-47,586,John,27,D27:7,0,0.0000,1,0.00,comment plus question,,conv-47_b15,R1
+conv-47,587,James,27,D27:8,0,0.0000,1,0.00,intention only,,conv-47_b15,R1
+conv-47,588,John,27,D27:9,0,0.0000,1,0.00,encouragement only,,conv-47_b15,R1
+conv-47,589,James,27,D27:10,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,590,John,27,D27:11,0,0.0000,1,0.00,offer only,,conv-47_b15,R1
+conv-47,591,James,27,D27:12,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,592,John,27,D27:13,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,593,James,27,D27:14,0,0.0000,1,0.00,thanks only,,conv-47_b15,R1
+conv-47,594,James,28,D28:1,0,0.0000,1,0.00,tease only,,conv-47_b15,R1
+conv-47,595,John,28,D28:2,0,0.0000,1,0.00,question only,,conv-47_b15,R1
+conv-47,596,James,28,D28:3,92,0.0176,2,0.25,power outage during a game,,conv-47_b15,R1
+conv-47,597,John,28,D28:4,0,0.0000,1,0.00,comment plus question,,conv-47_b15,R1
+conv-47,598,James,28,D28:5,0,0.0000,1,0.00,comment only,,conv-47_b15,R1
+conv-47,599,John,28,D28:6,89,0.0170,3,0.50,organized the programming seminar,,conv-47_b15,R1
+conv-47,600,James,28,D28:7,0,0.0000,1,0.00,question only,,conv-47_b16,R1
+conv-47,601,John,28,D28:8,0,0.0000,1,0.00,comment only,,conv-47_b16,R1
+conv-47,602,James,28,D28:9,0,0.0000,1,0.00,comment plus question,,conv-47_b16,R1
+conv-47,603,John,28,D28:10,0,0.0000,1,0.00,comment only,,conv-47_b16,R1
+conv-47,604,James,28,D28:11,0,0.0000,1,0.00,question only,,conv-47_b16,R1
+conv-47,605,John,28,D28:12,0,0.0000,1,0.00,comment only,,conv-47_b16,R1
+conv-47,606,James,28,D28:13,0,0.0000,1,0.00,comment plus question,,conv-47_b16,R1
+conv-47,607,John,28,D28:14,0,0.0000,1,0.00,comment only,,conv-47_b16,R1
+conv-47,608,James,28,D28:15,0,0.0000,1,0.00,comment plus question,,conv-47_b16,R1
+conv-47,609,John,28,D28:16,0,0.0000,1,0.00,offer only,,conv-47_b16,R1
+conv-47,610,James,28,D28:17,0,0.0000,1,0.00,thanks only,,conv-47_b16,R1
+conv-47,611,John,28,D28:18,0,0.0000,1,0.00,comment only,,conv-47_b16,R1
+conv-47,612,James,28,D28:19,152,0.0290,2,0.25,mother visited with army friend,,conv-47_b16,R1
+conv-47,613,John,28,D28:20,0,0.0000,1,0.00,question only,,conv-47_b16,R1
+conv-47,614,James,28,D28:21,0,0.0000,2,0.25,army stories and old console photo,,conv-47_b16,R1
+conv-47,615,John,28,D28:22,0,0.0000,1,0.00,request only,,conv-47_b16,R1
+conv-47,616,James,28,D28:23,0,0.0000,1,0.00,photo only,,conv-47_b16,R1
+conv-47,617,John,28,D28:24,0,0.0000,1,0.00,question only,,conv-47_b16,R1
+conv-47,618,James,28,D28:25,70,0.0134,2,0.25,first console and Mario memories,,conv-47_b16,R1
+conv-47,619,John,28,D28:26,0,0.0000,1,0.00,comment only,,conv-47_b16,R1
+conv-47,620,James,28,D28:27,68,0.0130,1,0.00,tried Cyberpunk yesterday,,conv-47_b16,R1
+conv-47,621,John,28,D28:28,0,0.0000,1,0.00,comment only,,conv-47_b16,R1
+conv-47,622,James,28,D28:29,0,0.0000,1,0.00,question only,,conv-47_b16,R1
+conv-47,623,John,28,D28:30,0,0.0000,1,0.00,game advice only,,conv-47_b16,R1
+conv-47,624,James,28,D28:31,0,0.0000,1,0.00,thanks only,,conv-47_b16,R1
+conv-47,625,John,28,D28:32,0,0.0000,1,0.00,hint only,,conv-47_b16,R1
+conv-47,626,James,28,D28:33,0,0.0000,1,0.00,thanks only,,conv-47_b16,R1
+conv-47,627,John,28,D28:34,0,0.0000,1,0.00,farewell only,,conv-47_b16,R1
+conv-47,628,James,28,D28:35,0,0.0000,1,0.00,farewell only,,conv-47_b16,R1
+conv-47,629,John,29,D29:1,472,0.0901,4,0.75,tourney raised money for hospital,,conv-47_b16,R1
+conv-47,630,James,29,D29:2,0,0.0000,1,0.00,comment plus request,,conv-47_b16,R1
+conv-47,631,John,29,D29:3,285,0.0544,3,0.50,overwatch and apex for charity,,conv-47_b16,R1
+conv-47,632,James,29,D29:4,0,0.0000,1,0.00,comment plus question,,conv-47_b16,R1
+conv-47,633,John,29,D29:5,0,0.0000,1,0.00,photo only,,conv-47_b16,R1
+conv-47,634,James,29,D29:6,0,0.0000,1,0.00,comment only,,conv-47_b16,R1
+conv-47,635,John,29,D29:7,0,0.0000,1,0.00,thanks plus question,,conv-47_b16,R1
+conv-47,636,James,29,D29:8,208,0.0397,4,0.75,moving in with Samantha,,conv-47_b16,R1
+conv-47,637,John,29,D29:9,0,0.0000,1,0.00,comment plus question,,conv-47_b16,R1
+conv-47,638,James,29,D29:10,300,0.0573,3,0.50,rented flat near McGees bar,,conv-47_b16,R1
+conv-47,639,John,29,D29:11,0,0.0000,1,0.00,question only,,conv-47_b16,R1
+conv-47,640,James,29,D29:12,96,0.0183,1,0.00,bar criterion comment,,conv-47_b17,R1
+conv-47,641,John,29,D29:13,0,0.0000,1,0.00,encouragement only,,conv-47_b17,R1
+conv-47,642,James,29,D29:14,0,0.0000,1,0.00,thanks only,,conv-47_b17,R1
+conv-47,643,John,29,D29:15,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
+conv-47,644,James,29,D29:16,0,0.0000,1,0.00,thanks only,,conv-47_b17,R1
+conv-47,645,James,30,D30:1,43,0.0082,3,0.50,road trip with family and dogs,,conv-47_b17,R1
+conv-47,646,John,30,D30:2,42,0.0080,2,0.25,teases a Tuesday accomplishment,,conv-47_b17,R1
+conv-47,647,James,30,D30:3,0,0.0000,1,0.00,question only,,conv-47_b17,R1
+conv-47,648,John,30,D30:4,40,0.0076,3,0.50,won the regional chess tournament,,conv-47_b17,R1
+conv-47,649,James,30,D30:5,0,0.0000,1,0.00,congrats plus question,,conv-47_b17,R1
+conv-47,650,John,30,D30:6,0,0.0000,1,0.00,feeling comment,,conv-47_b17,R1
+conv-47,651,James,30,D30:7,0,0.0000,1,0.00,questions only,,conv-47_b17,R1
+conv-47,652,John,30,D30:8,0,0.0000,1,0.00,strategy comment,,conv-47_b17,R1
+conv-47,653,James,30,D30:9,0,0.0000,1,0.00,comment plus question,,conv-47_b17,R1
+conv-47,654,John,30,D30:10,0,0.0000,1,0.00,chess advice only,,conv-47_b17,R1
+conv-47,655,James,30,D30:11,0,0.0000,1,0.00,thanks only,,conv-47_b17,R1
+conv-47,656,John,30,D30:12,0,0.0000,1,0.00,resource offer,,conv-47_b17,R1
+conv-47,657,James,30,D30:13,0,0.0000,1,0.00,thanks plus question,,conv-47_b17,R1
+conv-47,658,John,30,D30:14,90,0.0172,1,0.00,hooked on FIFA 23,,conv-47_b17,R1
+conv-47,659,James,30,D30:15,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
+conv-47,660,John,30,D30:16,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
+conv-47,661,James,30,D30:17,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
+conv-47,662,John,30,D30:18,26,0.0050,1,0.00,gamepad timing tip,,conv-47_b17,R1
+conv-47,663,James,30,D30:19,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
+conv-47,664,James,31,D31:1,24,0.0046,3,0.50,on road trip visiting Josh and Mark,,conv-47_b17,R1
+conv-47,665,John,31,D31:2,23,0.0044,3,0.50,worked with a game developer,,conv-47_b17,R1
+conv-47,666,James,31,D31:3,0,0.0000,1,0.00,question only,,conv-47_b17,R1
+conv-47,667,John,31,D31:4,42,0.0080,2,0.25,built an online board game,,conv-47_b17,R1
+conv-47,668,James,31,D31:5,0,0.0000,1,0.00,comment plus question,,conv-47_b17,R1
+conv-47,669,John,31,D31:6,0,0.0000,1,0.00,release plan only,,conv-47_b17,R1
+conv-47,670,James,31,D31:7,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
+conv-47,671,John,31,D31:8,0,0.0000,1,0.00,thanks only,,conv-47_b17,R1
+conv-47,672,James,31,D31:9,0,0.0000,1,0.00,tease only,,conv-47_b17,R1
+conv-47,673,John,31,D31:10,0,0.0000,1,0.00,question only,,conv-47_b17,R1
+conv-47,674,James,31,D31:11,0,0.0000,2,0.25,visited an animal sanctuary,,conv-47_b17,R1
+conv-47,675,John,31,D31:12,0,0.0000,1,0.00,comment plus question,,conv-47_b17,R1
+conv-47,676,James,31,D31:13,0,0.0000,2,0.25,three dogs already enough,,conv-47_b17,R1
+conv-47,677,John,31,D31:14,0,0.0000,1,0.00,wants a dog someday,,conv-47_b17,R1
+conv-47,678,James,31,D31:15,0,0.0000,1,0.00,platitude only,,conv-47_b17,R1
+conv-47,679,John,31,D31:16,0,0.0000,1,0.00,platitude only,,conv-47_b17,R1
+conv-47,680,James,31,D31:17,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
+conv-47,681,John,31,D31:18,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
+conv-47,682,James,31,D31:19,0,0.0000,1,0.00,platitude only,,conv-47_b17,R1
+conv-47,683,John,31,D31:20,0,0.0000,1,0.00,comment plus photo,,conv-47_b17,R1
+conv-47,684,James,31,D31:21,0,0.0000,1,0.00,question only,,conv-47_b17,R1
+conv-47,685,John,31,D31:22,6,0.0011,1,0.00,name answer only,,conv-47_b17,R1
+conv-47,686,James,31,D31:23,0,0.0000,1,0.00,comment only,,conv-47_b17,R1
+conv-47,687,John,31,D31:24,0,0.0000,1,0.00,farewell only,,conv-47_b17,R1
+conv-47,688,James,31,D31:25,0,0.0000,1,0.00,farewell only,,conv-47_b17,R1
