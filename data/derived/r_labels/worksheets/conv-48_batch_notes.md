@@ -68,3 +68,12 @@ rubric reread: yes — 2026-12-28T00:21:08Z
 - A columns from the worksheet print (291 389/0.0761, 292 388/0.0759, 294 1544/0.3020, 303 754/0.1475, 312 1104/0.2160, 314 732/0.1432). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 289 (yoga retreat with buddies) and 312 (running group with Anna) at 3; 285 advice, 291 pose, 292 aquarium purchase, 294 the snake, 300 breakthrough, 313 workout schedule, 314 group motivation, 317 partner support at 2; 303 pose photo and 306/308 retreat musings stay 1
+
+## conv-48_b09 — msg_index 320–359 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:21:26Z
+
+- Rows written: 40. Level distribution: L1 32, L2 4, L3 4, L4 0, L5 0
+- A columns from the worksheet print (321 718/0.1405, 322 358/0.0700, 329 702/0.1373, 331 349/0.0683, 336 344/0.0673, 338 684/0.1338, 340 340/0.0665, 352 328/0.0642, 354 326/0.0638, 356 1620/0.3169). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 331 (snake adventure memory), 351 (community cleanup project), 352 (project setback), 356 (adopting Susie) at 3; 322/324/329/338 at 2; 321 favourite game and 336 cat-not-dog fact stay 1 as preferences
