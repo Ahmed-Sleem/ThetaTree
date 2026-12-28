@@ -1,1 +1,41 @@
 sample_id,msg_index,speaker,session,dia_id,A_raw,A_norm,B_level,B_score,B_reason,notes,batch_id,rubric_version
+conv-49,0,Sam,1,D1:1,0,0.0000,1,0.00,greeting plus question,,conv-49_b01,R1
+conv-49,1,Evan,1,D1:2,3042,0.8942,3,0.50,family trip in new Prius,,conv-49_b01,R1
+conv-49,2,Sam,1,D1:3,0,0.0000,1,0.00,questions only,,conv-49_b01,R1
+conv-49,3,Evan,1,D1:4,2525,0.7422,3,0.50,old Prius sold then Rockies trip,,conv-49_b01,R1
+conv-49,4,Sam,1,D1:5,0,0.0000,1,0.00,comment plus question,,conv-49_b01,R1
+conv-49,5,Evan,1,D1:6,503,0.1479,2,0.25,hiked trails last week,,conv-49_b01,R1
+conv-49,6,Sam,1,D1:7,0,0.0000,3,0.50,hiked with dad aged ten,,conv-49_b01,R1
+conv-49,7,Evan,1,D1:8,0,0.0000,1,0.00,comment plus question,,conv-49_b01,R1
+conv-49,8,Sam,1,D1:9,0,0.0000,1,0.00,brief memory comment,,conv-49_b01,R1
+conv-49,9,Evan,1,D1:10,0,0.0000,1,0.00,question only,,conv-49_b01,R1
+conv-49,10,Sam,1,D1:11,996,0.2928,2,0.25,thinking about trying painting,,conv-49_b01,R1
+conv-49,11,Evan,1,D1:12,0,0.0000,1,0.00,comment plus question,,conv-49_b01,R1
+conv-49,12,Sam,1,D1:13,0,0.0000,1,0.00,interest comment,,conv-49_b01,R1
+conv-49,13,Evan,1,D1:14,2970,0.8730,1,0.00,brief stress buster remark,,conv-49_b01,R1
+conv-49,14,Sam,1,D1:15,494,0.1452,1,0.00,praise plus question,,conv-49_b01,R1
+conv-49,15,Evan,1,D1:16,1972,0.5797,2,0.25,friend introduced watercolour,,conv-49_b01,R1
+conv-49,16,Sam,1,D1:17,0,0.0000,1,0.00,admiration comment,,conv-49_b01,R1
+conv-49,17,Evan,1,D1:18,491,0.1443,1,0.00,encouragement only,,conv-49_b01,R1
+conv-49,18,Sam,1,D1:19,0,0.0000,1,0.00,thanks only,,conv-49_b01,R1
+conv-49,19,Evan,1,D1:20,0,0.0000,1,0.00,sign-off only,,conv-49_b01,R1
+conv-49,20,Sam,1,D1:21,0,0.0000,1,0.00,farewell only,,conv-49_b01,R1
+conv-49,21,Evan,1,D1:22,0,0.0000,1,0.00,farewell only,,conv-49_b01,R1
+conv-49,22,Evan,2,D2:1,3402,1.0000,4,0.75,family road trip to Jasper,,conv-49_b01,R1
+conv-49,23,Sam,2,D2:2,0,0.0000,1,0.00,comment plus request,,conv-49_b01,R1
+conv-49,24,Evan,2,D2:3,1452,0.4268,2,0.25,cozy cabin retreat description,,conv-49_b01,R1
+conv-49,25,Sam,2,D2:4,0,0.0000,1,0.00,platitude plus aside,,conv-49_b01,R1
+conv-49,26,Evan,2,D2:5,0,0.0000,1,0.00,sympathy plus offer,,conv-49_b01,R1
+conv-49,27,Sam,2,D2:6,2405,0.7069,3,0.50,doctor check-up weight concern,,conv-49_b01,R1
+conv-49,28,Evan,2,D2:7,0,0.0000,1,0.00,sympathy plus question,,conv-49_b01,R1
+conv-49,29,Sam,2,D2:8,0,0.0000,1,0.00,question only,,conv-49_b01,R1
+conv-49,30,Evan,2,D2:9,478,0.1405,2,0.25,enjoys his fitness routine,,conv-49_b01,R1
+conv-49,31,Sam,2,D2:10,954,0.2804,2,0.25,seeking hobby to stay motivated,,conv-49_b01,R1
+conv-49,32,Evan,2,D2:11,476,0.1399,1,0.00,painting praise plus aside,,conv-49_b01,R1
+conv-49,33,Sam,2,D2:12,0,0.0000,1,0.00,thanks only,,conv-49_b01,R1
+conv-49,34,Evan,2,D2:13,0,0.0000,1,0.00,encouragement only,,conv-49_b01,R1
+conv-49,35,Sam,2,D2:14,473,0.1390,1,0.00,light agreement,,conv-49_b01,R1
+conv-49,36,Evan,2,D2:15,0,0.0000,1,0.00,sign-off only,,conv-49_b01,R1
+conv-49,37,Sam,2,D2:16,0,0.0000,1,0.00,farewell only,,conv-49_b01,R1
+conv-49,38,Evan,2,D2:17,0,0.0000,1,0.00,farewell only,,conv-49_b01,R1
+conv-49,39,Evan,3,D3:1,1876,0.5514,4,0.75,heart palpitation health scare,,conv-49_b01,R1
