@@ -128,3 +128,38 @@ Stages, each a separate function so variants can be tried and compared:
 - `EXPERIMENT_CODE_MASTER_RULES.md` §2.2 is out of date (still lists P100). Not edited here; to be fixed when the rules file is next changed.
 - Status: active.
 
+## D23 · 2026-12-28 · Resolutions of D15–D21 (user answers)
+- **D15 (tests location): DECIDED.** Same repo, organized: `thetatree/` (package), `tests/` (tests that import `thetatree` only), `kaggle/` (the one-cell runner), `results/` (run output).
+- **D16 (one-cell rule): DECIDED, rule changed.** All experiment code lives with Kaggle. The one cell imports the package and the tests and runs them; only parameters are edited at the top of the cell. `EXPERIMENT_CODE_MASTER_RULES.md` §1 is amended to match. Open detail: see D26 (how the code reaches Kaggle).
+- **D17 (reader and judge): DECIDED, no models.** Tests are numeric only. No LLM answers, no LLM judge. Approach chosen: retrieval recall of the evidence message inside a fixed budget window, measured against evidence age, plus correlations on the dataset labels. Reasons and alternatives: `BUILD_PLAN_THETATREE.md` §3.
+- **D18 (pass marks): OPEN.** The user asked for a plain explanation first (given in the chat, and in `BUILD_PLAN_THETATREE.md` §4). Concrete numbers still need confirmation.
+- **D19 (credits file): DECIDED.** `ATTRIBUTIONS.md` at repo root lists every reused item. Policy: reuse anything useful from GitHub, with credit, as much as needed.
+- **D20 (stable-sphere): PARTLY DECIDED.** Use only the relevant parts of the user's own paper (listed in `BUILD_PLAN_THETATREE.md` §3 and `SOURCE_PAPER_NOTES.md` §3, §5, §6). Source for those parts is the notes file, because the PDF was deleted after extraction and the repo link returns 404. Still needed: the correct repo link or the PDF, to re-check numbers and reuse code.
+- **D21 (accept the limit): DECIDED.** No knowledge-update, stale-memory or conflict tests on LoCoMo. Accepted.
+
+## D24 · 2026-12-28 · New idea: the radius is the distance from the origin (PROPOSED)
+- Each message becomes a vector `v` in R^d (the embedder output, before normalising).
+- Direction `θ = v / |v|` = topic (on the sphere).
+- Radius `r = f(|v|)` = how important/useful the message is later. `f` maps the length into [0, 1].
+- Training (train split only): direction pairs from shared evidence, with the temperature rule of the stable-sphere paper; the length is trained to predict usefulness (target A2, the age-free score of v2).
+- Open: the mapping `f` (decision D27) and which target to train on (A2 is age-free; A keeps age).
+- Status: proposed. Nothing built.
+
+## D25 · 2026-12-28 · Rival without an LLM (OPEN)
+- RAPTOR builds its summaries with an LLM. Numeric-only tests cannot use an LLM. Options: (a) drop RAPTOR and compare with recency and flat similarity search only; (b) RAPTOR's clustering tree with an extractive summary (no model); (c) RAPTOR's clustering tree with the leaves only.
+- Status: open, user to choose.
+
+## D26 · 2026-12-28 · How the code gets onto Kaggle (OPEN)
+- The sandbox cannot reach kaggle.com (allowed hosts: GitHub, npm, PyPI). So the code cannot be uploaded to Kaggle from here.
+- Option A: the Kaggle cell pulls the package from GitHub at run time (one source, public). Needs internet on in Kaggle.
+- Option B: the user attaches a Kaggle Dataset holding the code (manual upload).
+- Recommendation: A. Status: open, user to choose.
+
+## D27 · 2026-12-28 · Mapping from vector length to radius (OPEN)
+- Options: min-max over the train split (simple, fixed after training); a fixed squash such as `1 - exp(-|v|)`; or the rank of |v| among train messages.
+- Status: open, user to choose.
+
+## D28 · 2026-12-28 · Word budget instead of a tokenizer (PROPOSED)
+- Budgets are counted in words (whitespace split), so no tokenizer model is needed. Tokens can be added later if needed.
+- Status: proposed.
+

@@ -18,6 +18,11 @@ Companion file for paper-revision workflow in general: `PAPER_REVISION_MASTER_RU
 ============================================================
 ## 1. DELIVERY FORMAT — ONE CELL, ONE SHOT
 ============================================================
+> **AMENDED for the ThetaTree project (2026-12-28, user decision D16 in `research/DECISIONS.md`):**
+> - All experiment code lives with Kaggle. The one cell imports the `thetatree` package and the `tests/` code (from Kaggle or GitHub, see D26) and runs them.
+> - Only parameters are edited at the top of the cell. The rest of the cell is not edited by the user.
+> - The tests are numeric only: no LLM reader, no LLM judge (D17).
+> - §2.2 platform fact: the P100 was retired on 2026-09-15; the only free GPU is T4 × 2.
 1.1 **All code in ONE cell.** The deliverable is a single self-contained script that the user
     pastes into ONE Kaggle notebook cell and runs directly. No multi-file projects, no imports
     of user-side modules, no "run this first, then that".
