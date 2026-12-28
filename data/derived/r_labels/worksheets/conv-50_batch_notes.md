@@ -16,3 +16,12 @@ rubric reread: yes — 2026-12-28T00:28:09Z
 - A columns from the worksheet print (1 566/0.2100, 2 565/0.2096, 14 553/0.2052, 15 552/0.2048, 19 1096/0.4067, 28 2695/1.0000). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 2 at **5** (the new mansion, announced as "a big life change"); 19 at **4** (the luxury car, a dream come true); 1/14/26/35 at 3; 8/12/30 at 2; 28 is the max-A row in the whole conversation and still rates 1 — it is only "my favourite band is Aerosmith"
+
+## conv-50_b02 — msg_index 40–79 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:28:23Z
+
+- Rows written: 40. Level distribution: L1 31, L2 5, L3 3, L4 0, L5 1
+- A columns from the worksheet print (40 1581/0.5866, 46 1042/0.3866, 48 519/0.1926, 49 518/0.1922, 51 1548/0.5744, 58 1527/0.5666, 62 2020/0.7495, 64 503/0.1866, 74 493/0.1829, 76 982/0.3644). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 58 at **5** (opened his own car maintenance shop — his stated dream, the session's headline); 40 (Tokyo music festival), 48 (world-tour dream plus Boston), 51 (car show and auto engineering) at 3; 42/46/62/64/76 at 2; 49 and 74 carry weight yet stay 1

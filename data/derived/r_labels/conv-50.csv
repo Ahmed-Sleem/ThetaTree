@@ -39,3 +39,43 @@ conv-50,36,Dave,2,D2:18,0,0.0000,1,0.00,encouragement only,,conv-50_b01,R1
 conv-50,37,Calvin,2,D2:19,0,0.0000,1,0.00,reply only,,conv-50_b01,R1
 conv-50,38,Dave,2,D2:20,0,0.0000,1,0.00,farewell only,,conv-50_b01,R1
 conv-50,39,Calvin,2,D2:21,0,0.0000,1,0.00,farewell only,,conv-50_b01,R1
+conv-50,40,Calvin,3,D3:1,1581,0.5866,3,0.50,music festival in Tokyo,,conv-50_b02,R1
+conv-50,41,Dave,3,D3:2,0,0.0000,1,0.00,greeting plus question,,conv-50_b02,R1
+conv-50,42,Calvin,3,D3:3,0,0.0000,2,0.25,met artists and industry people,,conv-50_b02,R1
+conv-50,43,Dave,3,D3:4,0,0.0000,1,0.00,praise plus question,,conv-50_b02,R1
+conv-50,44,Calvin,3,D3:5,0,0.0000,1,0.00,general comment,,conv-50_b02,R1
+conv-50,45,Dave,3,D3:6,0,0.0000,1,0.00,comment plus question,,conv-50_b02,R1
+conv-50,46,Calvin,3,D3:7,1042,0.3866,2,0.25,producer advice shaped his music,,conv-50_b02,R1
+conv-50,47,Dave,3,D3:8,0,0.0000,1,0.00,comment plus question,,conv-50_b02,R1
+conv-50,48,Calvin,3,D3:9,519,0.1926,3,0.50,world tour dream and Boston trip,,conv-50_b02,R1
+conv-50,49,Dave,3,D3:10,518,0.1922,1,0.00,comment plus photo aside,,conv-50_b02,R1
+conv-50,50,Calvin,3,D3:11,0,0.0000,1,0.00,thanks only,,conv-50_b02,R1
+conv-50,51,Dave,3,D3:12,1548,0.5744,3,0.50,car show and auto engineering love,,conv-50_b02,R1
+conv-50,52,Calvin,3,D3:13,0,0.0000,1,0.00,comment only,,conv-50_b02,R1
+conv-50,53,Dave,3,D3:14,0,0.0000,1,0.00,comment plus question,,conv-50_b02,R1
+conv-50,54,Calvin,3,D3:15,0,0.0000,1,0.00,status plus suggestion,,conv-50_b02,R1
+conv-50,55,Dave,3,D3:16,0,0.0000,1,0.00,agreement only,,conv-50_b02,R1
+conv-50,56,Calvin,3,D3:17,0,0.0000,1,0.00,enthusiasm only,,conv-50_b02,R1
+conv-50,57,Dave,3,D3:18,0,0.0000,1,0.00,farewell only,,conv-50_b02,R1
+conv-50,58,Dave,4,D4:1,1527,0.5666,5,1.00,opened his own repair shop,,conv-50_b02,R1
+conv-50,59,Calvin,4,D4:2,0,0.0000,1,0.00,congrats only,,conv-50_b02,R1
+conv-50,60,Dave,4,D4:3,0,0.0000,1,0.00,thanks plus comment,,conv-50_b02,R1
+conv-50,61,Calvin,4,D4:4,0,0.0000,1,0.00,praise only,,conv-50_b02,R1
+conv-50,62,Dave,4,D4:5,2020,0.7495,2,0.25,classic cars as next dream,,conv-50_b02,R1
+conv-50,63,Calvin,4,D4:6,0,0.0000,1,0.00,praise only,,conv-50_b02,R1
+conv-50,64,Dave,4,D4:7,503,0.1866,2,0.25,restored a classic car last year,,conv-50_b02,R1
+conv-50,65,Calvin,4,D4:8,0,0.0000,1,0.00,praise only,,conv-50_b02,R1
+conv-50,66,Dave,4,D4:9,0,0.0000,1,0.00,thanks only,,conv-50_b02,R1
+conv-50,67,Calvin,4,D4:10,0,0.0000,1,0.00,platitude only,,conv-50_b02,R1
+conv-50,68,Dave,4,D4:11,0,0.0000,1,0.00,platitude only,,conv-50_b02,R1
+conv-50,69,Calvin,4,D4:12,0,0.0000,1,0.00,platitude only,,conv-50_b02,R1
+conv-50,70,Dave,4,D4:13,0,0.0000,1,0.00,platitude only,,conv-50_b02,R1
+conv-50,71,Calvin,4,D4:14,0,0.0000,1,0.00,platitude only,,conv-50_b02,R1
+conv-50,72,Dave,4,D4:15,0,0.0000,1,0.00,platitude only,,conv-50_b02,R1
+conv-50,73,Calvin,4,D4:16,0,0.0000,1,0.00,encouragement only,,conv-50_b02,R1
+conv-50,74,Dave,4,D4:17,493,0.1829,1,0.00,shop photo invitation,,conv-50_b02,R1
+conv-50,75,Calvin,4,D4:18,0,0.0000,1,0.00,praise plus question,,conv-50_b02,R1
+conv-50,76,Dave,4,D4:19,982,0.3644,2,0.25,works on all kinds of cars,,conv-50_b02,R1
+conv-50,77,Calvin,4,D4:20,0,0.0000,1,0.00,comment only,,conv-50_b02,R1
+conv-50,78,Dave,4,D4:21,0,0.0000,1,0.00,passion comment,,conv-50_b02,R1
+conv-50,79,Calvin,4,D4:22,0,0.0000,1,0.00,praise only,,conv-50_b02,R1
