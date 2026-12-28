@@ -122,3 +122,12 @@ rubric reread: yes — 2026-12-28T00:22:32Z
 - A columns from the worksheet print (526 462/0.0904, 530 150/0.0293, 531 298/0.0583, 534 292/0.0571, 535 725/0.1418, 537 143/0.0280, 539 282/0.0552, 543 137/0.0268, 545 135/0.0264, 549 131/0.0256). Reconciliation clean.
 - UNSURE total: 0 (0.0%); evidence problems: none
 - Judgment calls: 534 (mum as biggest fan), 535 (parents started her gaming at ten), 545 (meditation course signup) at 3; 530/531/532/537/543 at 2; 526 plant and 539 favourite game stay 1
+
+## conv-48_b15 — msg_index 560–599 (40 rows)
+
+rubric reread: yes — 2026-12-28T00:22:50Z
+
+- Rows written: 40. Level distribution: L1 31, L2 6, L3 3, L4 0, L5 0
+- A columns from the worksheet print (570 110/0.0215, 574 212/0.0415, 576 208/0.0407, 579 101/0.0198, 586 376/0.0736, 590 90/0.0176, 594 86/0.0168, 597 166/0.0325). Reconciliation clean.
+- UNSURE total: 0 (0.0%); evidence problems: none
+- Judgment calls: 565 (storm cancelled the getaway), 586 (weeks in Phuket at a retreat), 599 (reconnected with her mom's old friends) at 3; 567/568/570/574/588/590 at 2; the whole 574–585 scheduling exchange stays 1 apart from the initial proposal
