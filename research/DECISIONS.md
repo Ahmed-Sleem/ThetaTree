@@ -168,3 +168,11 @@ Stages, each a separate function so variants can be tried and compared:
 - **D18 pass marks, scope: PARTLY DECIDED.** The user wants pass marks for the **rival test** and, maybe, the **seed-stability** test. Numbers still to confirm (proposals in D18 chat text and `BUILD_PLAN_THETATREE.md` §4).
 - **D25 (rival without an LLM): OPEN.** Candidate evidence: NavTree (arXiv 2610.06902) is a leaves-only, zero-LLM tree retriever that beats an extractive RAPTOR re-implementation at matched cost. It is a candidate for option (c) or as an extra rival.
 - Status: recorded. Nothing built.
+## D30 · 2026-12-23 · Stable-sphere source found (corrects D20)
+- The repo is `Ahmed-Sleem/stable-sphere-embeddings-` (note the trailing hyphen). It is reachable and public. Earlier 404s were from the name without the hyphen.
+- The paper PDF was attached by the user (`stable_sphere.pdf`, 18 pages, "Pricing the temperature"). The earlier note "PDF deleted" is now stale.
+- Licence: MIT (repo LICENSE). Package `spex` (numpy only). Relevant parts for us, as the user asked: PIP metric and replay floor (`spex/metrics.py`, floor about 1.5e-6); matched-drift comparison (`spex/recipe.py`, `matched`); temperature selector (`spex/select.py`); optional effective-negatives price (`spex/harmony.py`, `neff`).
+- Embedder used by the paper: `all-MiniLM-L6-v2`, the same model our plan uses.
+- Not yet done: no code copied, no numbers re-run. Tests of the repo (48) not run here.
+- Kaggle connector: not available (`list_connector_tools` says unsupported). Tokens: not requested and not stored. Plan: the user keeps any Kaggle token in Kaggle's own secrets store.
+- Status: recorded. Open D25, D26, D27 unchanged.
