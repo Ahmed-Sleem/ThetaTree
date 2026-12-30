@@ -250,3 +250,11 @@ Stages, each a separate function so variants can be tried and compared:
 ## D41 · 2026-12-30 · Output mapping: sigmoid, no percentile (PROPOSED, awaiting user yes)
 - The length head is trained to predict the target; output through sigmoid to (0, 1). Percentile mapping (old D27 option A) withdrawn: it forces a flat spread.
 - Status: awaiting user yes.
+
+## D42 · 2026-12-30 · Relative radius: research done; recommended causal z-score (PROPOSED, not approved)
+- Radius is computed within each conversation from messages written so far, stored at write time, never recomputed. Percentile/CDF rejected as a radius because it forces a flat spread; kept as a dev comparator.
+- Recommended: z-score of the raw length-head score against the conversation's own past (shrunk to a train prior for the first n0 messages), then sigmoid(a z + b).
+- Imbalance: DenseWeight per conversation (alpha on dev); LDS as fallback.
+- New tests proposed: T2b relativity (per-conversation Spearman), T2c causality (exact equality), T2d prior sensitivity, T2e balance.
+- Sources and reasoning: `research/RELATIVE_RADIUS_NOTE.md` §9–§12.
+- Status: awaiting user decision on two questions in RELATIVE_RADIUS_NOTE §12. Nothing built.
