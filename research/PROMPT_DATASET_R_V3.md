@@ -34,9 +34,20 @@ Also do NOT look at the `qa` list of the raw LoCoMo file. The helper scripts kee
 Run these from the repository root `/home/user/ThetaTree`:
 
 ```bash
+cd /home/user/ThetaTree
+git fetch origin
+git checkout arena/2d59beb7-thetatree || git checkout -b arena/2d59beb7-thetatree origin/arena/2d59beb7-thetatree
+git pull --ff-only origin arena/2d59beb7-thetatree
 git branch --show-current          # must print: arena/2d59beb7-thetatree
+ls research/PROMPT_DATASET_R_V3.md scripts/make_r_v3_worksheet.py scripts/merge_r_v3.py scripts/check_r_v3.py scripts/recheck_r_v3.py
 bash scripts/fetch_datasets.sh locomo
 ```
+
+Setup must show all five files listed by `ls`. If any is missing after `git pull`, stop and report (section 9). Do NOT create the scripts yourself.
+
+If `git checkout` fails with "pathspec did not match", the fetch did not work: check the network to GitHub, run `git fetch origin` again, and retry once. If it still fails, stop and report.
+
+The folder `datasets/thetatree-locomo-r-v3/` does NOT exist yet. That is expected. The helper scripts create it when needed. Do not treat its absence as a problem.
 
 Do NOT run `make_r_v3_worksheet.py` yet. It creates files that must be created exactly once, in step 5.1 of each conversation.
 
@@ -189,13 +200,16 @@ Do not edit the v1 or v2 folders. They stay as they are.
 
 ## 9. Stop conditions (stop, write the problem, and report)
 
+Not stop conditions (do not stop for these): the folder `datasets/thetatree-locomo-r-v3/` not existing yet; finishing one conversation (go straight on to the next); reaching the end of a batch (go straight on to the next batch). Keep working until all 10 conversations are done and the final files are pushed.
+
+
 Stop and report if any of these happens:
 - The worksheet message count differs from section 6.
 - A batch cannot be written with valid rows after two tries.
 - The UNSURE share for a conversation is above 10%.
 - The merge or check fails and you cannot fix it.
 - A rule in this file or in the rubric seems wrong or contradicts the data.
-- You are on any branch other than `arena/2d59beb7-thetatree`, or a push fails twice.
+- You are on any branch other than `arena/2d59beb7-thetatree` after the setup in section 3, or a push fails twice. Do not commit or push to any other branch. If you already committed a report to another branch, leave it there and mention it in your report.
 - You are tempted to use citation counts, questions, or the old v1 labels to set r. Do not. Stop.
 
 To report a problem, write it in `research/SCORING_ISSUES_V3.md` (section, conversation, batch, what happened, what you did), commit it, and push it. Then report in your final message.
