@@ -1,0 +1,61 @@
+name: kaggle-baselines
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/2d59beb7-thetatree]
+    paths: [".github/workflows/kaggle-baselines.yml", "kaggle/baselines_dev/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  baselines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Kaggle CLI
+        run: pip install -U kaggle
+      - name: Check secret is present (value is never printed)
+        run: |
+          if [ -z "$KAGGLE_API_TOKEN" ]; then echo "KAGGLE_API_TOKEN secret is missing"; exit 1; fi
+          echo "token present"
+      - name: Push kernel (CPU, internet on, 40-minute cap)
+        run: kaggle kernels push -p kaggle/baselines_dev -t 2400
+      - name: Wait for the run to finish (max 45 min)
+        run: |
+          mkdir -p results/kaggle-baselines
+          : > results/kaggle-baselines/status.txt
+          for i in $(seq 1 90); do
+            st=$(kaggle kernels status a7medsleem/thetatree-baselines 2>&1 || true)
+            echo "$(date -u +%T) $st" | tee -a results/kaggle-baselines/status.txt
+            if echo "$st" | grep -qiE 'complete|error|cancel'; then break; fi
+            sleep 30
+          done
+      - name: Download output and check
+        run: |
+          mkdir -p out
+          kaggle kernels output a7medsleem/thetatree-baselines -p out -o || true
+          {
+            echo "# Kaggle baselines run (workflow run ${GITHUB_RUN_ID})"
+            echo "## status lines"; cat results/kaggle-baselines/status.txt
+            if [ -f out/results.txt ]; then cat out/results.txt; else echo "NO results.txt"; fi
+            echo
+            echo "## kernel log tail"
+            if [ -f out/thetatree-baselines.log ]; then tail -c 3000 out/thetatree-baselines.log; fi
+          } > results/kaggle-baselines/latest.md
+          if grep -q "^pytest: exit 0" results/kaggle-baselines/latest.md && grep -q "^## M2 minus" results/kaggle-baselines/latest.md; then echo "RESULT: RUN_OK" >> results/kaggle-baselines/latest.md; else echo "RESULT: FAILED" >> results/kaggle-baselines/latest.md; fi
+      - name: Commit result file back to the branch
+        if: always()
+        run: |
+          git config user.name "kaggle-baselines-bot"
+          git config user.email "kaggle-baselines-bot@users.noreply.github.com"
+          git add results/kaggle-baselines
+          git commit -m "Kaggle baselines result (run ${GITHUB_RUN_ID})" || echo "nothing to commit"
+          git push origin HEAD:${GITHUB_REF_NAME} || echo "push failed"
