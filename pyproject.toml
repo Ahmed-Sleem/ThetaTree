@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thetatree"
+version = "0.1.0"
+description = "Conversation-relative radius memory for agents: budgeted retrieval with causal radius scores."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["thetatree"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
