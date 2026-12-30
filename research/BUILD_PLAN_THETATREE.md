@@ -1,3 +1,5 @@
+> SUPERSEDED on 2026-12-30 by `research/PHASE_PLAN.md` and `research/CONTRACT_V3.md`. Kept for history.
+
 # ThetaTree — build plan (v2, step by step)
 
 Status: **plan, decisions D15–D28 in `DECISIONS.md`**. Written 2026-12-28. Nothing built yet.

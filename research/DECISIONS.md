@@ -214,3 +214,20 @@ Stages, each a separate function so variants can be tried and compared:
   - Alternatives: min-max on train (outliers stretch the scale); fixed squash (needs a scale we would have to guess).
   - Size constraints: keep the embedder at MiniLM-L6 (22.7M parameters, as in the stable-sphere paper). Training runs of about 150 steps at batch 32 take minutes on a T4. Numeric tests run on CPU in Actions. Set run caps (`-t`) to keep each Kaggle job under about 30 minutes.
 - Status: D18, D25, D26 decided. D27 recommended, awaiting the user's yes.
+
+## D36 · 2026-12-30 · Age bins, seed margin, and budget grid fixed before test (PROPOSED)
+- Age bins: edges [0, 100, 200, 300, 400, 600, inf) on oldest-evidence age. Chosen from train + dev quantiles only; test counts all at least 40 probes.
+- Seed margin: 2 x |seed1 - seed2| of flat-similarity Recall@100 on dev, floor 0.01. Measured once before test.
+- Budget grid: 50, 100, 200, 400 words. Set in CONTRACT_V3 §5.
+- Status: proposed in CONTRACT_V3 (v3). Awaiting user yes with the plan.
+
+## D37 · 2026-12-30 · NavTree rival re-implemented from the paper (D25 follow-through)
+- GitHub search for NavTree code (`gh search repos`) returned no repositories. arXiv:2610.06902 describes the method fully enough to re-implement (balanced segment tree, routing-only internal nodes, hybrid frontier walk, leaves-only emission, flat tail-fill).
+- The code will be written from the paper and credited. No code is copied.
+- Status: recorded. Implementation in P3.
+
+## D38 · 2026-12-30 · Planning artifacts: contract v3 and phase plan (written)
+- `research/CONTRACT_V3.md` (contract, pass marks from D35, metrics, tests, gates) and `research/PHASE_PLAN.md` (phases P0–P9 in the §9 card format, gates G0–G3) are the current plan. v2 files are marked superseded.
+- The publication law's rules are applied: fixed metrics before test, one test-split run, claims limited to passed gates, claim-evidence matrix in P9.
+- Still OPEN: D27 (length to radius; recommendation rank among train messages), public repo name, and licence for our code (MIT proposed).
+- Status: written. Not yet approved by the user.

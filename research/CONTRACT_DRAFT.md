@@ -1,3 +1,5 @@
+> SUPERSEDED on 2026-12-30 by `research/CONTRACT_V3.md`. Kept for history.
+
 # ThetaTree — contract (v2, DRAFT for user review)
 
 Status: **draft**. Nothing built. Decisions behind it: D15–D17, D24, D26–D28 in `DECISIONS.md`. Pass marks (D18) are in `BUILD_PLAN_THETATREE.md` §4 and not yet confirmed.
