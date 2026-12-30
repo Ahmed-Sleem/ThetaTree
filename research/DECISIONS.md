@@ -283,3 +283,12 @@ Stages, each a separate function so variants can be tried and compared:
 - **Combination: user asked for a new complex combination, not an average.** Research (RELATIVE_RADIUS_NOTE §16): combine losses, not labels. Label aggregation may not be Pareto optimal (arXiv 2504.11284). Weights from UW-SO (arXiv 2408.07985): softmax of inverse losses with one temperature T, set on dev. Kendall UW overfits (IJCV 2025). Label-model weak supervision needs ≥3 sources, so not usable with 2 labels.
 - Rule: use the learned combined head only if it beats both single-target heads on dev; else use the best single target. Fixed now.
 - Status: proposed; user to confirm.
+
+## D47 · 2026-12-30 · Pilot numbers on real data (research only; not the planned test)
+- Data: LoCoMo text via GitHub API (CC BY-NC, not stored). TF-IDF + ridge (fit on train; dev chooses; test once). Full table: `research/pilot/RESULTS_PILOT.md`.
+- Key numbers (test, 302 probes): Recall@100: flat cosine 0.252; radius A 0.305; radius C 0.301; length-only control 0.258. Radius C minus length control: +0.043 [0.010, 0.080] (paired bootstrap).
+- Labels are sparse: 81% of messages have usefulness 0 on test; 65% overview level 1.
+- Relativity advantage only for overview (B: causal 0.573 vs global 0.540, test pooled); none for usefulness (A: 0.364 vs 0.366).
+- Combined target C does not beat A on dev Recall@100 (0.304 vs 0.314); by the D46 rule, default = usefulness (A) alone. UW-SO inverse-loss weights collapse onto B (wB ≈ 0.96–1.00); not used.
+- Cold start M0: 5 and 10 equal on dev; 10 kept.
+- Status: pilot done. Planned test still needs the NavTree rival and MiniLM. Nothing in the public repo changed.
