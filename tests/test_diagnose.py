@@ -80,3 +80,34 @@ def test_residual_head_shapes_and_finite():
     ctx["arr"]["c2"] = dict(ctx["arr"]["c1"])
     out = diagnose.fit_residual_head(ctx, ["c1"], ["c2"], alpha=1.0)
     assert len(out["c2"]) == 40 and np.all(np.isfinite(out["c2"]))
+
+
+def _two_conv_ctx():
+    """Two conversations, 40 messages of 50 words each; budget 100 fits two messages.
+    Evidence is messages 3 and 17. Cosine is flat, so only the radius can pick the evidence."""
+    rng = np.random.default_rng(1)
+    ctx = {"arr": {}, "probes": [], "cos": []}
+    for k, s in enumerate(["c1", "c2"]):
+        ctx["arr"][s] = {"V": rng.normal(size=(40, 4)), "words": [50] * 40,
+                         "sess": sorted([1] * 20 + [2] * 20), "a2": rng.uniform(0, 1, 40)}
+        ctx["probes"].append({"sample_id": s, "evidence_idx": [3, 17], "qvec": None})
+        ctx["cos"].append([0.0] * 40)
+    return ctx
+
+
+# Q7: the lambda rule picks the radius weight that finds the evidence when cosine cannot.
+def test_choose_lambda_uses_the_radius_when_cosine_is_flat():
+    from thetatree import m3
+    ctx = _two_conv_ctx()
+    # radius = 1 on evidence, 0 elsewhere, for any conversation set (no learning involved)
+    def fn(tr, ev):
+        return {s: [1.0 if i in (3, 17) else 0.0 for i in range(40)] for s in ev}
+    best, table = diagnose.choose_lambda(ctx, ["c1"], [("c1", "c2")], fn, lambdas=[0.0, 0.5], budget=100)
+    assert best == 0.5 and table[0.5] > table[0.0]
+
+
+# Q8: a constant difference has a zero-width bootstrap interval.
+def test_paired_bootstrap_constant_difference():
+    out = diagnose.paired_bootstrap([0.5, 1.0, 0.0, 1.0], [0.25, 0.75, -0.25, 0.75], n=200, seed=0)
+    assert abs(out["diff"] - 0.25) < 1e-12
+    assert abs(out["ci"][0] - 0.25) < 1e-12 and abs(out["ci"][1] - 0.25) < 1e-12

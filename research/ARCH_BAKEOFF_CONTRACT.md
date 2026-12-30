@@ -108,3 +108,18 @@ Stacked second layer, time-updating r, forgetting distance, ablations, graphs of
 - Budget 150 minutes between jobs; diagnostics start only if within budget plus 30 minutes.
 - Result log committed to results/kaggle-bakeoff/latest.md.
 
+
+## 8. Why follow-up (v1.2, 2026-12-30)
+Question. Why does NavTree beat M3 at 200 and 400 words, why is the radius so close to length, and does
+removing the length part of the target help? Test: recall at the same word budget (50, 100, 200, 400) for
+four radius candidates and the two rivals. Each radius gets its own lambda, chosen on inner data by the
+M3 rule (mean inner Recall@100). Held-out differences use paired bootstrap over probes.
+- Candidates: M3_ridge (the M3 pipeline), MLP (the bake-off winner; per fold the config it chose on inner
+  data, mean raw score over 5 seeds), residual (length removed from the target before a ridge on V), and
+  length (control: radius from log word count). Rivals: M1 flat, M2 NavTree.
+- Diagnostics printed: selection stats (sessions covered, evidence session covered), length profile of each
+  radius, evidence percentile by word count and by A2.
+- Dropped for this run: transformer (worst overfit gap 0.42) and gnn (gap 0.20). Both failed the v1.1
+  gap rule in the bake-off; the full bake-off log is kept in results/kaggle-bakeoff/latest.md.
+- Kaggle GPU kernel a7medsleem/thetatree-why, manual or push trigger on kaggle/why/**; log committed to
+  results/kaggle-why/latest.md.

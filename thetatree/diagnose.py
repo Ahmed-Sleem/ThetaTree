@@ -210,3 +210,110 @@ def fold_diagnostics(ctx, train_sids, held_sids, inner_pairs, neural_radii=None,
     }
     radii_out = {"M3_radius": radii, "residual_head": resid_held}
     return out, radii_out
+
+
+def choose_lambda(ctx, train_sids, inner_pairs, radii_fn, lambdas=None, budget=100):
+    """Same rule as M3 (contract 13.2): the lambda with the highest mean inner Recall@budget,
+    averaged over the inner pairs (leave one pair out). Ties: first in grid order."""
+    lambdas = list(m3.LAMBDAS if lambdas is None else lambdas)
+    train_sids = list(train_sids)
+    sums = {lam: 0.0 for lam in lambdas}
+    for pair in inner_pairs:
+        inner_train = [s for s in train_sids if s not in pair]
+        radii = radii_fn(inner_train, list(pair))
+        idxs = m3.probes_of(ctx, list(pair))
+        for lam in lambdas:
+            rows = m3.recall_on(ctx, idxs, radii, lam, budget)
+            sums[lam] += sum(r[0] for r in rows) / max(1, len(rows))
+    best = None
+    for lam in lambdas:
+        if best is None or sums[lam] / len(inner_pairs) > sums[best] / len(inner_pairs):
+            best = lam
+    return best, {lam: sums[lam] / len(inner_pairs) for lam in lambdas}
+
+
+def paired_bootstrap(a, b, n=1000, seed=0):
+    """Mean of (a - b) over probes with a percentile 95% bootstrap interval."""
+    a = np.asarray(a, dtype=float)
+    b = np.asarray(b, dtype=float)
+    d = a - b
+    rng = np.random.default_rng(seed)
+    idx = rng.integers(0, len(d), size=(n, len(d)))
+    means = d[idx].mean(axis=1)
+    return {"diff": float(d.mean()), "ci": [float(np.quantile(means, 0.025)), float(np.quantile(means, 0.975))],
+            "n": int(len(d))}
+
+
+def ridge_radii_fn(ctx, alpha, balance):
+    def fn(tr, ev):
+        return m3.radii_for(ctx, m3.train_head(ctx, tr, alpha, balance), ev)
+    return fn
+
+
+def mlp_radii_fn(ctx, cfg, seeds):
+    """Mean raw score over seeds (an ensemble of the same config), then the causal radius rule."""
+    from thetatree import archs
+
+    def fn(tr, ev):
+        acc = None
+        for sd in seeds:
+            raw = archs.fit_predict("mlp", cfg, ctx, tr, ev, sd)["eval"]
+            acc = raw if acc is None else {s: [a + b for a, b in zip(acc[s], raw[s])] for s in ev}
+        mean_raw = {s: [v / len(seeds) for v in acc[s]] for s in ev}
+        return archs.radii_from_raw(ctx, mean_raw)
+    return fn
+
+
+def residual_radii_fn(ctx, alpha):
+    from thetatree import archs
+
+    def fn(tr, ev):
+        return archs.radii_from_raw(ctx, fit_residual_head(ctx, tr, ev, alpha))
+    return fn
+
+
+def length_radii_fn(ctx):
+    from thetatree import archs
+
+    def fn(tr, ev):
+        raw = {s: np.log1p(np.asarray(ctx["arr"][s]["words"], dtype=float)).tolist() for s in ev}
+        return archs.radii_from_raw(ctx, raw)
+    return fn
+
+
+def followup_fold(ctx, fold_name, held_sids, train_sids, inner_pairs, mlp_cfg, mlp_seeds,
+                  budgets=BUDGETS_DIAG):
+    """Recall of each candidate radius at the same word budget, lambda chosen on inner data only.
+    Candidates: ridge (M3), mlp (bake-off winner config), residual (length removed from target),
+    length (control). Flat (M1) and NavTree (M2) are the rivals. Returns per-probe hits and radii."""
+    from thetatree import evaluate
+    held_sids, train_sids = list(held_sids), list(train_sids)
+    m3.check_disjoint(train_sids, held_sids)
+    best, _ = m3.select_m3(ctx, train_sids, inner_pairs)      # M3 nested choice of alpha and balance
+    alpha, balance = best["alpha"], best["balance"]
+    fns = {
+        "M3_ridge": ridge_radii_fn(ctx, alpha, balance),
+        "MLP": mlp_radii_fn(ctx, mlp_cfg, mlp_seeds),
+        "residual": residual_radii_fn(ctx, alpha),
+        "length": length_radii_fn(ctx),
+    }
+    idxs = m3.probes_of(ctx, held_sids)
+    lam, radii_held, hits, inner_scores = {}, {}, {}, {}
+    for name, fn in fns.items():
+        lam[name], inner_scores[name] = choose_lambda(ctx, train_sids, inner_pairs, fn)
+        radii_held[name] = fn(train_sids, held_sids)
+    for B in budgets:
+        for name in fns:
+            rows = m3.recall_on(ctx, idxs, radii_held[name], lam[name], B)
+            hits.setdefault(name, {})[B] = [r[0] for r in rows]
+        for rival in ["M1_flat", "M2_navtree"]:
+            cache = {}
+            vals = []
+            for pi in idxs:
+                p = ctx["probes"][pi]
+                sel = set(evaluate.select(rival, ctx, p, B, cache))
+                vals.append(float(any(e in sel for e in p["evidence_idx"])))
+            hits.setdefault(rival, {})[B] = vals
+    return {"fold": fold_name, "probe_ids": idxs, "alpha": alpha, "balance": balance,
+            "lambda": lam, "inner_lambda_scores": inner_scores, "hits": hits,
+            "radii": radii_held, "held": held_sids}
