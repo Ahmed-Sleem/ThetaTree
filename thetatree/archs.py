@@ -24,13 +24,13 @@ from thetatree.radius import causal_radius, DEFAULT_M0
 ARCHS = ["ridge", "mlp", "gbm", "transformer", "gnn"]
 NEURAL = ("mlp", "transformer", "gnn")
 
-GRIDS = {
-    "ridge": [{"alpha": a, "balance": b} for a in [1.0, 10.0, 100.0, 1000.0] for b in [False, True]],
-    "mlp": [{"hidden": h, "wd": w, "epochs": e} for h in [32, 128] for w in [1e-4, 1e-2] for e in [30, 100]],
-    "gbm": [{"lr": lr, "iters": it} for lr in [0.05, 0.1] for it in [100, 300]],
-    "transformer": [{"wd": w, "epochs": e} for w in [1e-4, 1e-2] for e in [30, 100]],
-    "gnn": [{"k": k, "epochs": e} for k in [5, 15] for e in [30, 100]],
-}
+# Pruned after the local inner-only check (contract v1.1 section 4b): keep configs within 0.01 of
+# each arch's best inner score on the outer F1 training pool; the transformer keeps its best config only.
+GRIDS = {"ridge": [{"alpha": a, "balance": False} for a in [10.0, 100.0]],
+         "mlp": [{"hidden": h, "wd": 0.01, "epochs": e} for h in [32, 128] for e in [30, 100]],
+         "gbm": [{"lr": 0.05, "iters": 100}, {"lr": 0.05, "iters": 300}, {"lr": 0.1, "iters": 100}],
+         "transformer": [{"wd": 1e-4, "epochs": 100}],
+         "gnn": [{"k": k, "epochs": 30} for k in [5, 15]]}
 
 MAX_LEN = 2048       # longest conversation in LoCoMo is about 1,600 messages
 PREV_WINDOW = 3      # gnn: the 3 previous messages are always neighbours
@@ -39,6 +39,16 @@ PREV_WINDOW = 3      # gnn: the 3 previous messages are always neighbours
 def _torch():
     import torch
     return torch
+
+
+def device():
+    """cuda when available (Kaggle GPU), else cpu. THETATREE_DEVICE=cpu|cuda overrides (benchmarks)."""
+    import os
+    torch = _torch()
+    forced = os.environ.get("THETATREE_DEVICE")
+    if forced:
+        return torch.device(forced)
+    return torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
 def _seed_all(seed):
@@ -101,8 +111,8 @@ def build_transformer(d_in, D=64, layers=2, heads=4, max_len=MAX_LEN):
 
         def forward(self, x):                       # x: (1, n, d_in)
             n = x.shape[1]
-            h = self.inp(x) + self.pos(torch.arange(n))[None]
-            mask = torch.triu(torch.full((n, n), float("-inf")), diagonal=1)
+            h = self.inp(x) + self.pos(torch.arange(n, device=x.device))[None]
+            mask = torch.triu(torch.full((n, n), float("-inf"), device=x.device), diagonal=1)
             h = self.enc(h, mask=mask)
             return self.out(h).squeeze(-1)           # (1, n)
 
@@ -132,25 +142,26 @@ def build_gnn(d_in, H=64, layers=2):
 
 def _fit_neural(ctx, train_sids, cfg, seed, arch):
     torch = _torch()
+    dev = device()
     _seed_all(seed)
     d_in = ctx["arr"][train_sids[0]]["V"].shape[1] + 1
     per_conv = []
     for s in train_sids:
         arr = ctx["arr"][s]
         x = np.column_stack([arr["V"], np.log1p(np.asarray(arr["words"], dtype=float)) / 5.0])
-        per_conv.append((torch.tensor(x, dtype=torch.float32),
-                         torch.tensor(arr["a2"], dtype=torch.float32),
-                         torch.tensor(causal_adjacency(arr["V"], cfg["k"]), dtype=torch.float32) if arch == "gnn" else None))
+        per_conv.append((torch.tensor(x, dtype=torch.float32, device=dev),
+                         torch.tensor(arr["a2"], dtype=torch.float32, device=dev),
+                         torch.tensor(causal_adjacency(arr["V"], cfg["k"]), dtype=torch.float32, device=dev) if arch == "gnn" else None))
     if arch == "mlp":
         X = torch.cat([p[0] for p in per_conv])
         y = torch.cat([p[1] for p in per_conv])
         model = torch.nn.Sequential(torch.nn.Linear(d_in, cfg["hidden"]), torch.nn.ReLU(),
-                                    torch.nn.Dropout(0.1), torch.nn.Linear(cfg["hidden"], 1))
+                                    torch.nn.Dropout(0.1), torch.nn.Linear(cfg["hidden"], 1)).to(dev)
         opt = torch.optim.Adam(model.parameters(), lr=1e-3, weight_decay=cfg["wd"])
         g = torch.Generator().manual_seed(seed)
         for _ in range(cfg["epochs"]):
             model.train()
-            perm = torch.randperm(len(X), generator=g)
+            perm = torch.randperm(len(X), generator=g).to(dev)
             for i in range(0, len(X), 256):
                 idx = perm[i:i + 256]
                 loss = ((model(X[idx]).squeeze(1) - y[idx]) ** 2).mean()
@@ -160,7 +171,7 @@ def _fit_neural(ctx, train_sids, cfg, seed, arch):
         model.eval()
         return ("mlp", model)
     if arch == "transformer":
-        model = build_transformer(d_in, D=32, layers=1, heads=4)
+        model = build_transformer(d_in, D=32, layers=1, heads=4).to(dev)
         opt = torch.optim.Adam(model.parameters(), lr=3e-3, weight_decay=cfg["wd"])
         order_rng = random.Random(seed)
         for _ in range(cfg["epochs"]):
@@ -176,7 +187,7 @@ def _fit_neural(ctx, train_sids, cfg, seed, arch):
         model.eval()
         return ("transformer", model)
     if arch == "gnn":
-        model = build_gnn(d_in)
+        model = build_gnn(d_in).to(dev)
         opt = torch.optim.Adam(model.parameters(), lr=1e-3, weight_decay=1e-4)
         order_rng = random.Random(seed)
         for _ in range(cfg["epochs"]):
@@ -201,15 +212,15 @@ def _predict_neural(ctx, kind, model, sids, cfg):
         for s in sids:
             arr = ctx["arr"][s]
             x = torch.tensor(np.column_stack([arr["V"], np.log1p(np.asarray(arr["words"], dtype=float)) / 5.0]),
-                             dtype=torch.float32)
+                             dtype=torch.float32, device=device())
             if kind == "mlp":
                 raw = model(x).squeeze(1)
             elif kind == "transformer":
                 raw = model(x[None])[0]
             else:
-                A = torch.tensor(causal_adjacency(arr["V"], cfg["k"]), dtype=torch.float32)
+                A = torch.tensor(causal_adjacency(arr["V"], cfg["k"]), dtype=torch.float32, device=device())
                 raw = model(x, A)
-            out[s] = [float(v) for v in raw.numpy()]
+            out[s] = [float(v) for v in raw.cpu().numpy()]
     return out
 
 

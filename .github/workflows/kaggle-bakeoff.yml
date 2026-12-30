@@ -1,0 +1,78 @@
+name: kaggle-bakeoff
+
+# Architecture bake-off and 'why' diagnostics on Kaggle (contract v1.1). Manual trigger only,
+# so a push never starts a second paid run. GPU kernel (enable_gpu in kaggle/bakeoff/kernel-metadata.json);
+# the cell times cpu vs gpu and uses the faster one. Result log is committed back to results/kaggle-bakeoff.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bakeoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Kaggle CLI
+        run: pip install -U kaggle
+      - name: Check secret is present (value is never printed)
+        run: |
+          if [ -z "$KAGGLE_API_TOKEN" ]; then echo "KAGGLE_API_TOKEN secret is missing"; exit 1; fi
+          echo "token present"
+      - name: Push kernel (GPU, internet on, 200-minute hard cap)
+        run: kaggle kernels push -p kaggle/bakeoff -t 12000
+      - name: Wait for the run to finish (max 200 min)
+        run: |
+          mkdir -p results/kaggle-bakeoff
+          : > results/kaggle-bakeoff/status.txt
+          for i in $(seq 1 400); do
+            st=$(kaggle kernels status a7medsleem/thetatree-bakeoff 2>&1 || true)
+            echo "$(date -u +%T) $st" | tee -a results/kaggle-bakeoff/status.txt
+            if echo "$st" | grep -qiE 'complete|error|cancel'; then break; fi
+            sleep 30
+          done
+      - name: Download output and write the result file
+        run: |
+          mkdir -p out
+          kaggle kernels output a7medsleem/thetatree-bakeoff -p out -o || true
+          {
+            echo "# Kaggle bake-off run (workflow run ${GITHUB_RUN_ID}, commit ${GITHUB_SHA})"
+            echo "## status lines"; cat results/kaggle-bakeoff/status.txt
+            echo "## output files"; ls -la out
+            for f in out/*.log; do
+              [ -f "$f" ] || continue
+              echo "## kernel stdout ($f, decoded)"
+              python3 scripts/decode_kaggle_log.py "$f"
+              echo
+            done
+          } > results/kaggle-bakeoff/latest.md
+          if grep -q "ALL_JOBS_COMPLETE\|BUDGET_STOP" results/kaggle-bakeoff/latest.md; then
+            if grep -q "\[JOB FAILED\]" results/kaggle-bakeoff/latest.md; then
+              echo "RESULT: RUN_WITH_JOB_ERRORS" | tee -a results/kaggle-bakeoff/latest.md
+            else
+              echo "RESULT: RUN_OK" | tee -a results/kaggle-bakeoff/latest.md
+            fi
+          else
+            echo "RESULT: FAILED" | tee -a results/kaggle-bakeoff/latest.md
+          fi
+      - name: Commit result file back to the branch
+        if: always()
+        run: |
+          git config user.name "kaggle-bakeoff-bot"
+          git config user.email "kaggle-bakeoff-bot@users.noreply.github.com"
+          git add results/kaggle-bakeoff
+          git commit -m "Kaggle bake-off result (run ${GITHUB_RUN_ID})" || echo "nothing to commit"
+          for attempt in 1 2 3; do
+            git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin HEAD:"${GITHUB_REF_NAME}" && break
+            echo "push attempt ${attempt} failed; retrying"; sleep 5
+          done

@@ -1,0 +1,10 @@
+{
+  "id": "a7medsleem/thetatree-bakeoff",
+  "title": "thetatree bakeoff",
+  "code_file": "bakeoff.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true
+}

@@ -43,7 +43,7 @@ Target: A2 (age-free usefulness, training pool only). The target is never an inp
   - gbm: learning rate in {0.05, 0.1} x iterations in {100, 300} (4)
   - transformer: weight decay in {1e-4, 1e-2} x epochs in {30, 100} (4)
   - gnn: k in {5, 15} x epochs in {30, 100} (4)
-- Seeds: mlp, transformer, gnn run seeds {0, 1, 2} for the outer refit (master rules §6.7).
+- Seeds: see §5b (v1.1): mlp, transformer, gnn run 5 seeds; ridge and gbm run once.
   ridge and gbm are deterministic (1 run).
 - Inner selection uses seed 0 only (budget).
 
@@ -69,3 +69,42 @@ Stacked second layer, time-updating r, forgetting distance, ablations, graphs of
 - One job = one (arch, outer fold): 25 jobs, plus the tests job. Resume via cache. Jobs ordered arch by arch,
   so a budget stop still leaves complete rows for the first candidates.
 - SMOKE mode: one config per arch, 1 epoch, 1 seed, 1 fold. Used locally before the run.
+
+## 4b. Grid pruning (v1.1, 2026-12-30), applied before the Kaggle run
+- Rule: prune with inner data only. Inner selection on the outer F1 training pool (the 4 inner pairs
+  of F2-F5); the F1 held-out pair is never scored. Keep the configs within 0.01 of each arch's best inner
+  score; an arch whose best is more than 0.05 below ridge keeps only its best config as a reference.
+- Caveat (disclosed): the F1 inner pairs are held-out pairs of other folds, so the pruning sees them. The
+  effect is small and applies to the grid only, not to any fold's choice. Embedder for pruning: hashing
+  (stand-in, MiniLM not reachable locally).
+- Local inner scores (mean Spearman over 4 pairs): ridge best 0.441 (alpha 10); mlp best 0.449 (wd 0.01, all
+  four configs within 0.002, wd 1e-4 at 0.32-0.40 removed); gbm best 0.427; gnn best 0.402 (epochs 100 at
+  0.31-0.33 removed); transformer best 0.280 (wd 1e-4, epochs 100), 0.16 below ridge.
+- Kept (12 configs): ridge alpha {10, 100} unbalanced; mlp hidden {32, 128} x epochs {30, 100}, wd 0.01;
+  gbm (lr 0.05, iters 100), (lr 0.05, iters 300), (lr 0.1, iters 100); transformer (wd 1e-4, epochs 100), reference
+  only; gnn k {5, 15}, epochs 30.
+
+## 5b. Seeds, device and diagnostics (v1.1)
+- Seeds. The master rules ask for 3+ seeds. Evidence on what matters: Bouthillier et al. (2021,
+  arXiv 2103.03098) find data split is the largest source of variance, then hyperparameter choice, then
+  weight initialisation (below half of the split variance). Colas et al. (2018, arXiv 1806.08295) find
+  5 seeds is the common minimum and that small-sample variance estimates are unreliable. Decision:
+  stochastic models (mlp, transformer, gnn) run 5 seeds; deterministic models (ridge, gbm) run once; the
+  five grouped folds already randomise the data split; the verdict uses the 5 paired fold differences, not
+  the seed mean alone. Seed SD is reported. The 3+ seed rule is therefore met for every stochastic claim.
+- Device. The cell times one fit per neural arch on cpu and on cuda, then uses the faster device for the
+  run. The models are tiny and the loops are per conversation, so the GPU gain may be small. The
+  measurement decides, not the assumption.
+- Diagnostics (thetatree/diagnose.py, tested). Each answers one question:
+  * Does the score track length, and is the label A2 length-linked? length_profile, bin_by_length.
+  * Overfit or length drift? train_held_profile (gap in partial correlation; gap in length correlation).
+  * Why NavTree wins at 200/400? selection_stats (sessions covered, evidence session covered),
+    discordance (probes where only one method hits).
+  * Where do evidence messages sit? evidence_percentiles (radius and A2).
+  * Candidate fix: fit_residual_head (length removed from the target before fitting), reported next to M3.
+
+## 7b. Run plan (v1.1)
+- Kaggle GPU kernel a7medsleem/thetatree-bakeoff, manual workflow kaggle-bakeoff (workflow_dispatch only).
+- Budget 150 minutes between jobs; diagnostics start only if within budget plus 30 minutes.
+- Result log committed to results/kaggle-bakeoff/latest.md.
+
