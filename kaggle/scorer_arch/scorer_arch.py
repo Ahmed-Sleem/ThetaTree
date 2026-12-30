@@ -18,7 +18,7 @@ REF = "arena/2d59beb7-thetatree"                 # branch, tag or commit
 LOCAL_REPO = ""                                  # local checkout to use instead of cloning (tests only)
 LOCOMO_TGZ = "https://codeload.github.com/snap-research/locomo/tar.gz/refs/heads/main"
 EMBEDDER = "minilm"                              # "minilm" (real, Kaggle) or "hashing" (smoke only)
-SMOKE = True                                     # True: 1 seed, 1 grid config, 3 epochs, 20 bootstrap resamples
+SMOKE = False                                    # True: 1 seed, 1 grid config, 3 epochs, 20 bootstrap resamples
 RUN_TESTS = True                                 # run tests/ first
 SEEDS = [0, 1, 2, 3, 4]                          # 5 seeds for learned arms (master rules)
 ARMS = ["length_only", "ridge_A2", "mlp_A2", "mlp_A2_wtd", "mlp_bce_wtd", "gru_A2_wtd"]
@@ -30,7 +30,7 @@ MAX_EPOCHS = 60
 PATIENCE = 5
 N_BOOT = 1000                                    # paired cluster bootstrap resamples (over conversations)
 SAVE_MODELS = True                               # save each learned head, trained on all 10 conversations
-BUDGET_MINUTES = 90                              # hard stop between jobs
+BUDGET_MINUTES = 110                             # hard stop between jobs
 CACHE_DIR = "/kaggle/working/cache"              # resume aid only
 MODELS_DIR = "/kaggle/working/models"
 # ----------------------------------------------------------------------------
@@ -378,6 +378,8 @@ for arm in ARMS:
             "accuracy_at_cut", "balanced_accuracy_at_cut", "precision_at_cut", "recall_at_cut", "majority_accuracy"]
     line = {"arm": arm, "seeds": len(seeds_ok)}
     for k in keys:
+        if arm == "length_only" and k.startswith("partial"):
+            continue  # length has no part left after removing length
         vals = [p[1][k] for p in per_seed]
         line[k] = f"{np.mean(vals):.4f} (sd {np.std(vals):.4f})"
     line["ap_baseline"] = f"{per_seed[0][1]['ap_baseline']:.4f}"

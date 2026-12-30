@@ -246,38 +246,51 @@ def build_gru(d_in, hidden=32, dropout=0.2):
     return CausalGRU()
 
 
+def _pad_batch(items):
+    """Pad a list of (X, y, w) conversations to one batch. Padding has weight 0 and sits at the end,
+    so the causal GRU's outputs for real messages are unchanged."""
+    torch = _torch()
+    T = max(x.shape[0] for x, _, _ in items)
+    d = items[0][0].shape[1]
+    Xb = np.zeros((len(items), T, d), dtype=np.float32)
+    yb = np.zeros((len(items), T), dtype=np.float32)
+    wb = np.zeros((len(items), T), dtype=np.float32)
+    for i, (x, y, w) in enumerate(items):
+        n = x.shape[0]
+        Xb[i, :n] = x
+        yb[i, :n] = y
+        wb[i, :n] = w
+    return torch.tensor(Xb), torch.tensor(yb), torch.tensor(wb)
+
+
 def fit_gru(seqs, dev_seqs=None, *, hidden=32, dropout=0.2, weight_decay=1e-3, lr=1e-3,
-            max_epochs=60, patience=5, seed=0):
+            max_epochs=60, patience=5, seed=0, batch_convs=2):
     """seqs: list of dicts with X (T, d), y (T,), w (T,), one per conversation, in message order.
-    Weighted MSE on the continuous target. Early stopping on dev_seqs (same format)."""
+    Weighted MSE on the continuous target. Conversations are trained in small padded batches
+    (batch_convs). Early stopping on dev_seqs (same format), best weights restored."""
     torch = _torch()
     torch.manual_seed(seed)
     rng = np.random.default_rng(seed)
     model = build_gru(seqs[0]["X"].shape[1], hidden, dropout)
     opt = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=weight_decay)
-
-    def tens(s):
-        return (torch.tensor(np.asarray(s["X"], dtype=np.float32))[None],
-                torch.tensor(np.asarray(s["y"], dtype=np.float32)),
-                torch.tensor(np.asarray(s["w"], dtype=np.float32)))
-
-    train_t = [tens(s) for s in seqs]
-    dev_t = [tens(s) for s in dev_seqs] if dev_seqs else None
+    items = [(s["X"], s["y"], s["w"]) for s in seqs]
+    dev_batch = _pad_batch([(s["X"], s["y"], s["w"]) for s in dev_seqs]) if dev_seqs else None
     best = (float("inf"), None, -1)
     curve, stale = [], 0
     for epoch in range(max_epochs):
         model.train()
-        for k in rng.permutation(len(train_t)):
-            X, y, w = train_t[k]
+        perm = rng.permutation(len(items))
+        for i in range(0, len(items), batch_convs):
+            Xb, yb, wb = _pad_batch([items[k] for k in perm[i:i + batch_convs]])
             opt.zero_grad()
-            loss = _mlp_loss(model(X)[0], y, w, "wmse")
+            loss = _mlp_loss(model(Xb).reshape(-1), yb.reshape(-1), wb.reshape(-1), "wmse")
             loss.backward()
             opt.step()
         model.eval()
-        if dev_t:
+        if dev_batch is not None:
             with torch.no_grad():
-                tot = sum(float(_mlp_loss(model(X)[0], y, w, "wmse") * w.sum()) for X, y, w in dev_t)
-                dl = tot / sum(float(w.sum()) for _, _, w in dev_t)
+                Xd, yd, wd = dev_batch
+                dl = float(_mlp_loss(model(Xd).reshape(-1), yd.reshape(-1), wd.reshape(-1), "wmse"))
         else:
             dl = 0.0
         curve.append(dl)
@@ -286,9 +299,9 @@ def fit_gru(seqs, dev_seqs=None, *, hidden=32, dropout=0.2, weight_decay=1e-3, l
             stale = 0
         else:
             stale += 1
-            if dev_t and stale >= patience:
+            if dev_batch is not None and stale >= patience:
                 break
-    if dev_t and best[1] is not None:
+    if dev_batch is not None and best[1] is not None:
         model.load_state_dict(best[1])
         best_epoch = best[2]
     else:

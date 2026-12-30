@@ -15,7 +15,7 @@ permissions:
 jobs:
   scorer:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     env:
       KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
     steps:
@@ -29,13 +29,13 @@ jobs:
         run: |
           if [ -z "$KAGGLE_API_TOKEN" ]; then echo "KAGGLE_API_TOKEN secret is missing"; exit 1; fi
           echo "token present"
-      - name: Push kernel (CPU, internet on, 100-minute hard cap)
-        run: kaggle kernels push -p kaggle/scorer_arch -t 6000
-      - name: Wait for the run to finish (max 100 min)
+      - name: Push kernel (CPU, internet on, 120-minute hard cap)
+        run: kaggle kernels push -p kaggle/scorer_arch -t 7200
+      - name: Wait for the run to finish (max 130 min)
         run: |
           mkdir -p results/kaggle-scorer
           : > results/kaggle-scorer/status.txt
-          for i in $(seq 1 200); do
+          for i in $(seq 1 260); do
             st=$(kaggle kernels status a7medsleem/thetatree-scorer 2>&1 || true)
             echo "$(date -u +%T) $st" | tee -a results/kaggle-scorer/status.txt
             if echo "$st" | grep -qiE 'complete|error|cancel'; then break; fi
