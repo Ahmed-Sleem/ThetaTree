@@ -46,7 +46,7 @@ jobs:
             echo "# Kaggle eval run (workflow run ${GITHUB_RUN_ID})"
             echo "## status lines"; cat results/kaggle-eval/status.txt
             echo "## output files"; ls -la out
-            find out -type f | sort | while read -r f; do echo "### $f"; cat "$f"; echo; done
+            find out -maxdepth 1 -type f \( -name "*.txt" -o -name "*.log" \) | sort | while read -r f; do echo "### $f"; head -c 200000 "$f"; echo; done
           } > results/kaggle-eval/latest.md
           if grep -q "pytest: exit 0" results/kaggle-eval/latest.md; then echo "RESULT: TESTS_PASSED" | tee -a results/kaggle-eval/latest.md; else echo "RESULT: FAILED" | tee -a results/kaggle-eval/latest.md; fi
       - name: Commit result file back to the branch

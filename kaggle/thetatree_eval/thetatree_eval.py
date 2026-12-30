@@ -12,7 +12,7 @@ PYTEST_ARGS = ["-q"]               # extra pytest flags
 OUT_DIR = "/kaggle/working"        # where results are saved
 # ----------------------------------------------------------------------------
 
-REPO_DIR = os.path.join(OUT_DIR, "ThetaTree")
+REPO_DIR = os.path.join("/tmp", "ThetaTree")   # clone outside the output folder
 results = []
 
 
