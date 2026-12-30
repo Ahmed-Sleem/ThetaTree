@@ -7,7 +7,7 @@ Standing rules for every phase (reread before each phase, publication law §7 an
 - Tests import and call the package. They never re-implement it.
 - Functions 40–60 lines, files 300–400 lines (minimal-code playbook). Reuse before writing.
 - No charts in code. Output is numbers. Figures come later in LaTeX.
-- Test split is touched only in P8 and P9, once each.
+- Evaluation is grouped CV over 10 conversations (CONTRACT_V3 §13, v3.2). Hyperparameters are chosen only inside each outer training pool. No held-out pair is used for selection.
 - Each decision goes to `research/DECISIONS.md` the same turn.
 
 Decided before P4: radius = usefulness only (D49), sigmoid mapping (D41), session-end causal rule (D44), session 1 within-session history (D45), neutral 0.5 cold start (D44). Repo and licence decided (D39).
@@ -80,18 +80,18 @@ Decided before P4: radius = usefulness only (D49), sigmoid mapping (D41), sessio
 **Exit gate and permanent record:** frozen manifest with hash; training log; DECISIONS entry; push. G1 check on dev (M3 vs M1 at B=100 against the seed margin, dev only).
 
 ### P5 — Dev-only checks of M3 and the seed margin
-**Purpose:** decide whether M3 is worth a test run (G1), and fix the seed margin from dev only.
+**Purpose:** decide whether M3 is worth the full grouped run (G1), and fix the seed margin from inner dev only.
 **Entry gate:** P4 exit.
 **Required reread:** CONTRACT_V3 §7 (T4 margin rule), §9 (G1 no-go text).
 **Build only:**
-- `tests/test_dev_gate.py`: runs M1 and M3 on dev at B = 50, 100, 200, 400; runs M1 twice with seeds 1 and 2 for the margin.
+- `tests/test_dev_gate.py`: runs M1 and M3 on the inner dev split of fold 1 at B = 50, 100, 200, 400 (nested selection as §13.2); runs M3 twice with seeds 1 and 2 for the margin.
 - Output: numbers with CIs in `results/dev/p5.json`.
-**Must not build:** any test-split call; any new tuning (λ is frozen).
+**Must not build:** any call on an outer held-out pair; any tuning outside the nested inner selection.
 **Automated proof:** the test imports the package and asserts the output keys and numeric ranges; it does not re-implement scoring.
 **Manual proof:** read the printed numbers; compare with the G1 text in the contract.
 **Exit gate and permanent record:** G1 decision (GO or NO-GO/PIVOT) recorded with the numbers. If NO-GO, the claim narrows and the plan stops before P6 (user decides the pivot).
 
-### P6 — Test run T1–T3 (once)
+### P6 — Grouped CV run T1–T3
 **Purpose:** the main results: recall inside the budget, the radius correlation, and the rival comparison, pooled over the 5 grouped folds of CONTRACT_V3 §13 (v3.2).
 **Entry gate:** P5 GO; user yes to run the grouped evaluation.
 **Required reread:** CONTRACT_V3 §4–§7, §9 (G2); D29, D35 (pass marks); `RESEARCH_DISCOVERY_VALIDATION_AND_PUBLICATION_LAW.md` §5.2 (failure condition).
@@ -104,11 +104,11 @@ Decided before P4: radius = usefulness only (D49), sigmoid mapping (D41), sessio
 **Exit gate and permanent record:** results in `results/kaggle/test_main.json` and `.md`; pass or fail per T1–T3 stated with numbers; DECISIONS entry. The claim is limited to what passed.
 
 ### P7 — Seed stability (T4)
-**Purpose:** show that the test result does not depend on the seed.
+**Purpose:** show that the pooled result does not depend on the seed.
 **Entry gate:** P6 exit.
 **Required reread:** CONTRACT_V3 §7 (T4 margin), §9 (G3).
 **Build only:**
-- `tests/test_seed.py`: retrain M3 with a second seed on train only; run T1 at B = 100 on test with both seeds; report the difference against the dev margin.
+- `tests/test_seed.py`: retrain M3 with a second seed inside each outer fold (training pool only); run T1 at B = 100 pooled with both seeds; report the difference against the dev margin.
 **Must not build:** more seeds than two (unless the user asks); any change to the frozen rule.
 **Automated proof:** the test asserts that the two seed runs use the same data split and pool hashes (parity), and that the difference is compared to the margin file.
 **Manual proof:** Kaggle GPU run for the second training seed; log saved.
@@ -132,7 +132,7 @@ Decided before P4: radius = usefulness only (D49), sigmoid mapping (D41), sessio
 **Required reread:** `RESEARCH_DISCOVERY_VALIDATION_AND_PUBLICATION_LAW.md` §10.1 (claim-evidence matrix), §10.2 (manuscript rules); `FIGURE_MASTER_RULES.md` (for later LaTeX tables and figures; not built now); CONTRACT_V3 §10.
 **Build only:**
 - `research/RESULTS.md`: claim-evidence matrix (each claim → file → number). Results tables as Markdown, generated from the JSON by a script in `tests/` or `thetatree/report.py`.
-- Limits: LoCoMo only (two test conversations); NavTree re-implemented from the paper; embedder MiniLM-L6; no LLM reader; no knowledge updates (D21).
+- Limits: LoCoMo only (10 conversations, grouped CV; pilot numbers on conv-41/47 are a disclosed first look); NavTree re-implemented from the paper; embedder MiniLM-L6; no LLM reader; no knowledge updates (D21).
 **Must not build:** figures in code; any claim above the highest passed gate; any new run.
 **Automated proof:** a script checks every number in `RESULTS.md` matches the JSON.
 **Manual proof:** read the claims against the matrix; remove any claim without a row.
@@ -146,8 +146,8 @@ Decided before P4: radius = usefulness only (D49), sigmoid mapping (D41), sessio
 |---|---|---|---|
 | G0 | T0 mechanics (P0–P3) | all pass | fix before P4 |
 | G1 | dev: M3 vs M1 at B = 100 | M3 beats M1 by more than the seed margin | report flat result; drop the radius claim |
-| G2 | test T1–T3 | pass marks of CONTRACT_V3 §7 | narrow the claim to what passed |
-| G3 | test T4 | two seeds within margin | report instability; no stability claim |
+| G2 | grouped CV T1–T3 (v3.2) | pass marks of CONTRACT_V3 §13.4 | narrow the claim to what passed |
+| G3 | grouped CV T4 | two seeds within margin | report instability; no stability claim |
 
 ## Rereads summary
 Every phase rereads CONTRACT_V3 and this plan's card before starting. Each chunk is re-checked before the next one starts (chunking law §4.3–§4.5).
