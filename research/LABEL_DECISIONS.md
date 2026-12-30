@@ -200,3 +200,70 @@ Question 2 (main target): binary cited ≥ 1 (proposed), A2 continuous, or B2 ru
 Open, not decided: whether old r values should be re-ranked as new messages arrive (the user's "update all r" rule). Causal percentile fixes old values; a running re-rank changes them. Needs a decision before the build.
 
 Not yet built: the head, the Kaggle SMOKE run, and the model save step.
+
+---
+
+## I. Overfitting and imbalance: options (round 3)
+
+### What overfitting looks like here (evidence so far)
+- Local proxy (TF-IDF, not MiniLM), binary label: train AUC 0.946 vs test 0.830 at normal regularization. At strong regularization the gap shrinks (0.813 vs 0.754), but test scores fall too. (`results/label-check/fix_tests_output.txt`)
+- Kaggle SMOKE (3 epochs): gaps are not meaningful. The full run will show the real gaps, reported as "OVERFIT" lines.
+
+### Options, best first
+1. **Early stopping on an inner dev split (built).** Training stops when a held-out set of conversations stops improving; best weights are restored. Cheapest and most effective. Chosen.
+2. **Weight decay and hidden size chosen by inner folds (built).** Grid: hidden 32 or 64, weight decay 1e-3 or 1e-2. Chosen on inner conversation pairs only, never on the test pair.
+3. **Dropout 0.2 on the hidden layer (built).**
+4. **Average over 5 seeds (built, reported).** Reduces variance; the seed spread is reported as sd.
+5. **Fewer input dimensions (PCA to about 64), not built.** Use only if the full run still shows a large gap (over 0.10) with no gain on test.
+6. **Stronger regularization fixed in advance (not chosen).** Shown in the proxy to close the gap but lower test scores. Only if inner folds pick it.
+7. **Fine-tuning MiniLM (ablation, not default).** Adds many more parameters; the risk of overfitting is larger.
+
+Proposed rule (to confirm): the overfit gap (train ρ minus test ρ with A2) should be below 0.10 on average. This is my proposal, not in the contract; it is printed but not applied as a pass rule in the cell.
+
+### Does imbalance still matter? (evidence so far)
+- Local proxy, binary label: at normal regularization, class weighting changes AUC by +0.002. At strong regularization it helps: AUC +0.036 and AP +0.056. So its effect depends on how regularized the model is.
+- Kaggle SMOKE (not a result): weighted vs unweighted differences are noise at 3 epochs.
+- The full run compares `mlp_A2_wtd` against `mlp_A2` with a paired cluster bootstrap over conversations, and reports AP and ρ(A2) differences with CIs. That answer decides whether weighting stays.
+
+### Options for the imbalance on the continuous A2 target
+- (a) Weighted squared error on A2, positives weighted by negatives/positives (built as `mlp_A2_wtd`).
+- (b) Binary cross-entropy with class weights on cited ≥ 1, scored against A2 (built as `mlp_bce_wtd`; sensitivity arm).
+- (c) Two-part "hurdle" model: probability of being cited times expected A2 if cited. Not built; consider only if (a) and (b) disagree.
+- (d) Oversampling positives: not built. Buda et al. (2018) found oversampling dominant for CNNs, but repeating 1,430 positives risks memorizing them on a small head. Revisit only if weighting fails.
+
+## J. Architecture as built (round 3)
+Layers, in order, for the MLP arms (`thetatree/scorer.py`, `build_mlp`):
+1. Input: 384 MiniLM mean-pooled numbers + 1 log-length number = 385 inputs. Frozen encoder, output layer removed.
+2. Linear 385 → hidden (32 or 64), chosen by inner folds.
+3. ReLU.
+4. Dropout 0.2.
+5. Linear hidden → 1.
+Output: one score per message. Trained with AdamW (learning rate 1e-3), weight decay from the inner grid, batch 256, up to 60 epochs, early stopping with patience 5.
+
+For the causal GRU arm: input 385 → GRU (hidden 32, one layer) → dropout 0.2 → Linear → 1. The GRU reads each conversation in message order; its output at message t depends only on messages up to t. Trained in padded batches of 2 conversations.
+
+Per-conversation step (applied to any arm's output): causal percentile, the share of earlier-or-same messages in the same conversation with a score at or below this message's score.
+
+## K. Results of the architecture run (full, Kaggle run 52853789511) and what they mean
+
+Pass or fail, stated before any architecture change: **FAIL for every learned arm.** Under the proposed T2 rule (margin ≥ 0.05 over the best control, paired CI above 0, at least 3 of 5 folds, partial correlation given length above 0), none of the MLP or GRU arms passes. The best control is ridge with length as input (ρ(A2) 0.426). All MLP arms are slightly below it (margin −0.016 to −0.029), and the GRU is far below (ρ 0.07, unstable across seeds, sd 0.12).
+
+Plain-language meaning:
+- The MiniLM-based scorer does carry real signal. Its correlation stays positive after length is removed (0.26–0.29). So it is not just length.
+- But a simple ridge on the same inputs does at least as well. The extra layers add no gain, and they overfit more: the MLP's train-minus-test gap is 0.14, above the 0.10 I proposed. Ridge's gap is 0.065.
+- Class weighting makes the A2 result slightly worse (−0.013). So the imbalance weighting does not help on this target. Accuracy looks fine (0.757) only because the majority guess also gets 0.757. The balanced accuracy (0.67 for the MLP, 0.69 for ridge) is the honest measure.
+- The causal percentile helps a little (+0.004 to +0.009). It is cheap and I keep it, but it is not the fix.
+- The earlier "MLP beats ridge" from the bake-off was most likely the length input. Ridge now has length too, and it wins.
+- Frozen MiniLM is not better than simple word features on this label: the local TF-IDF ridge reached ρ(A2) 0.473, against 0.426 for MiniLM ridge (section 13.7 caveats apply).
+
+### Options (best first), for the next round
+1. **Reduce overfitting in the head (cheap, my recommendation for the next test):** PCA of the 384 MiniLM numbers to 32 or 64 dimensions, then ridge and a small MLP. Tests whether the head is simply too flexible for 10 conversations.
+2. **Stronger weight decay in the MLP grid (cheap):** add 0.1 to the grid. The grid chose 1e-3 or 1e-2 and the gap stayed large.
+3. **Drop class weighting for the A2 target (decided by evidence):** keep the unweighted MLP as the MLP baseline. Keep the binary weighted arm only as a sensitivity check.
+4. **Change the encoder (project-wide, needs your yes/no):** use word features (TF-IDF) instead of frozen MiniLM. Better on this label in the local check. This departs from your MiniLM choice, so I will not do it without your decision.
+5. **Unfreeze the top MiniLM layer (ablation, heavier):** only if options 1 and 4 still leave the scorer behind ridge. Costly, and the overfitting already seen argues against it on 10 conversations.
+6. **Stop tuning and keep ridge as the scorer for now (project-wide):** ridge is simple, has the smallest gap, and is the strongest measured arm. Move to retrieval tests while the scorer question stays open.
+
+Saved heads (models/scorer/) are for reuse only. They are not validated as better than ridge. Do not use them as the scorer until the next decision.
+
+Retrieval is not tested in this round, as you asked. Its metrics (recall at budget, precision of the retrieved set, evidence yield, redundancy, old-evidence recall by age) are planned for a separate round.

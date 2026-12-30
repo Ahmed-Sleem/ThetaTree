@@ -65,3 +65,16 @@ Read this before every task. Add to it whenever the user states a rule, a decisi
 ## 9. Open items (not yet decided)
 - Whether old scores should be re-ranked as the conversation grows (the "update all r" rule). Current working answer: yes, through the causal percentile over the growing window.
 - Whether to test an unfrozen top MiniLM layer (ablation only if the frozen head shows signal).
+
+## 10. Added 2026-12-23 (round 3, from the user's latest messages)
+- "Write and save each decision, vision, or style you can get from my writing, every message, so you are ready and always understand my way of doing things." -> this file is updated every round. Keep it current.
+- "Remove the MiniLM output layer entirely before adding our layers." -> the encoder is loaded as the bare encoder (AutoModel, no MLM or classifier head), frozen, mean-pooled to 384 numbers. Our layers are added on top.
+- "Now the architecture: what are our layers?" -> answered in research/LABEL_DECISIONS.md section E and in the scorer code. Layers are listed explicitly in each arm.
+- "Retest on Kaggle multiple archs to know the best. Make sure to have all metrics: accuracy and so on." -> arms compared on Kaggle with 5 seeds, all metrics printed (correlations, AUC, AP, accuracy at the prevalence cut, balanced accuracy, precision, recall, overfit gap, partial correlation given length, length control).
+- "Now we only test the scorer." -> retrieval is NOT tested in this round. Retrieval gets its own metrics later.
+- "Overfitting: fix this, and check whether imbalance still has an effect. Give me the best options." -> options are given in research/LABEL_DECISIONS.md section I (added this round), with measured effects in the results.
+- "Length: I am afraid of not taking length as input." -> length is an input to every head. Each result also shows the length-only control and the partial correlation given length.
+- "Scorer must take all current messages until now and produce new r for each; the next message updates all r." -> scoring is causal: each r uses only messages up to its time. The causal percentile is recomputed as the conversation grows (old values can change only through the window, never through the future).
+- "Save the model from Kaggle to the repo so later tasks load it." -> the heads are saved to models/scorer/ through the workflow. The MiniLM weights are not saved.
+- Process rule the user confirmed: SMOKE first, check the SMOKE output, then the full run. The SMOKE run for this round passed on Kaggle (commit af321ae, run 52852878405, RESULT: RUN_OK).
+- The user prefers explanation in plain words: avoid unexplained terms like "frozen", "partial", "PR-AUC" without a one-line meaning.

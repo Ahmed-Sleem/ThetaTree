@@ -251,3 +251,81 @@ Reading: the per-conversation scale issue is small for this proxy. Causal percen
 - Trained persistent memory for frozen decoder-only LLMs: https://arxiv.org/html/2603.22329v1
 - Buda, Maki, Mazurowski (2018), class imbalance in CNNs (oversampling dominant; undersampling discards data): https://arxiv.org/abs/1710.05381
 - Practice notes on weighting vs focal loss (informal sources; used only for "validate on natural distribution" and "do not stack weights with oversampling"): https://blog.vguerra.net/notes/class-imbalance/ and https://datarekha.com/interview/deep-learning/class-imbalance-in-deep-learning/
+
+---
+
+## 13. Scorer architecture run on Kaggle (round 3, full run)
+
+Runs: SMOKE `52851896595` (commit `af321ae`, RESULT: RUN_OK, 3.5 min, 3 epochs, numbers not results). FULL `52853789511` (commit `e542852`, 26.6 min, ALL JOBS COMPLETE, RESULT: RUN_OK). Full log: `results/kaggle-scorer/latest.md`. Heads: `models/scorer/`.
+Earlier cancelled run `52851728496` (SMOKE off, pushed by mistake before SMOKE was checked): cancelled in GitHub; the Kaggle kernel may have been pushed under the same name, but the later pushes replaced it. Its output is not used anywhere.
+
+Setup: frozen all-MiniLM-L6-v2, output layer removed (bare encoder, mean pooling, 384 numbers) + log(1+words)/5 = 385 inputs. Five fixed fold pairs (contract §13.2). Test = every message scored by a model that never saw its conversation; 5,882 messages in total, 10 conversations.
+Seeds: 5 for MLP and GRU arms; 1 run for ridge and length (deterministic). Inner selection on 4 inner conversation pairs inside each training pool (grid: ridge alpha 1 or 10; MLP hidden 32 or 64, weight decay 1e-3 or 1e-2; GRU hidden 32).
+Pooled numbers are means over seeds; sd = standard deviation over seeds.
+
+### 13.1 Pooled metrics (all 5 folds)
+| Arm | ρ(A2) same-source | sd | ρ(B2) independent | sd | ρ(A2) given length | AUC cited≥1 | AP cited≥1 (random = 0.243) | Accuracy at cut | Balanced accuracy at cut | Majority accuracy |
+|---|---|---|---|---|---|---|---|---|---|---|
+| length_only (control) | 0.3480 | — | 0.5208 | — | n/a | 0.7279 | 0.4595 | 0.7402 | 0.6471 | 0.7569 |
+| ridge_A2 (control, 1 run) | 0.4262 | — | 0.5503 | — | 0.2704 | 0.7809 | 0.5176 | 0.7698 | 0.6873 | 0.7569 |
+| mlp_A2 (unweighted) | 0.4015 | 0.0118 | 0.4870 | 0.0044 | 0.2780 | 0.7652 | 0.4945 | 0.7570 | 0.6698 | 0.7569 |
+| mlp_A2_wtd (class-weighted) | 0.3911 | 0.0052 | 0.4905 | 0.0115 | 0.2643 | 0.7584 | 0.4890 | 0.7537 | 0.6654 | 0.7569 |
+| mlp_bce_wtd (binary target, weighted) | 0.4075 | 0.0045 | 0.4984 | 0.0079 | 0.2748 | 0.7690 | 0.4951 | 0.7591 | 0.6727 | 0.7569 |
+| gru_A2_wtd (causal GRU) | 0.0725 | 0.1220 | 0.1216 | 0.1437 | 0.0258 | 0.5473 | 0.2827 | 0.6526 | 0.5280 | 0.7569 |
+
+Reading the cut columns: "accuracy at cut" predicts the top 24.3% of messages as cited. Plain accuracy only looks good because 75.7% of messages are never cited (majority accuracy). Balanced accuracy averages the hit rate on cited and uncited messages; 0.50 is chance.
+
+### 13.2 Causal percentile (same models, percentile among earlier messages of the same conversation)
+| Arm | ρ(A2) global | ρ(A2) percentile | Change | ρ(B2) percentile |
+|---|---|---|---|---|
+| length_only | 0.3480 | 0.3563 | +0.008 | 0.5176 |
+| ridge_A2 | 0.4262 | 0.4321 | +0.006 | 0.5617 |
+| mlp_A2 | 0.4015 | 0.4101 | +0.009 | 0.5135 |
+| mlp_A2_wtd | 0.3911 | 0.3955 | +0.004 | 0.5048 |
+| mlp_bce_wtd | 0.4075 | 0.4120 | +0.005 | 0.5097 |
+| gru_A2_wtd | 0.0725 | 0.0899 | +0.017 | 0.1344 |
+
+### 13.3 Overfitting (ρ(A2): train pool vs held-out pair, mean over folds and seeds)
+| Arm | Train ρ | Test ρ | Gap (mean) | Gap (max over folds/seeds) |
+|---|---|---|---|---|
+| length_only | 0.3480 | 0.3478 | 0.0002 | 0.0534 |
+| ridge_A2 | 0.4954 | 0.4304 | 0.0650 | 0.1130 |
+| mlp_A2 | 0.5522 | 0.4107 | 0.1415 | 0.2008 |
+| mlp_A2_wtd | 0.5101 | 0.3962 | 0.1139 | 0.1709 |
+| mlp_bce_wtd | 0.5219 | 0.4117 | 0.1101 | 0.1726 |
+| gru_A2_wtd | 0.1059 | 0.0785 | 0.0274 | 0.1587 |
+
+### 13.4 Paired tests (cluster bootstrap over the 10 conversations, N_BOOT = 1000; margin vs best control = ridge_A2)
+| Arm | Margin ρ(A2) | 95% CI | Folds at or above control | Partial ρ(A2 given length) | Partial CI | Proposed T2 verdict |
+|---|---|---|---|---|---|---|
+| mlp_A2 | −0.0163 | −0.0296 to −0.0063 | 1 of 5 | 0.2855 | 0.2336 to 0.3335 | FAIL |
+| mlp_A2_wtd | −0.0292 | −0.0417 to −0.0214 | 0 of 5 | 0.2695 | 0.2179 to 0.3186 | FAIL |
+| mlp_bce_wtd | −0.0166 | −0.0343 to +0.0009 | 1 of 5 | 0.2768 | 0.2303 to 0.3192 | FAIL |
+| gru_A2_wtd | −0.2524 | −0.2949 to −0.2144 | 0 of 5 | 0.0668 | 0.0288 to 0.1109 | FAIL |
+
+Note: the partial numbers in 13.4 are paired-bootstrap values from the cell (seed-averaged scores). They differ slightly from the seed means in 13.1 because they are computed on the seed-averaged scores.
+
+### 13.5 Decisions the user asked for
+| Question | Result |
+|---|---|
+| Does class weighting help the A2 target? | No. Weighted minus unweighted: ρ(A2) −0.0129 (CI −0.0195 to −0.0055); AP 0.4890 vs 0.4945. Weighting slightly hurts. |
+| Does the causal percentile help? | Slightly, +0.004 to +0.009 for the MLP and ridge arms. Small. |
+| Does the scorer carry signal beyond length? | Yes. Partial ρ(A2 given length) 0.26–0.29 for the MLP and ridge arms; the length-only partial is not applicable. |
+| Does any learned arm beat the best control? | No. None passes the proposed T2 rule. The best control, ridge_A2 (with length as input), is stronger than every learned arm. |
+
+### 13.6 Saved heads (trained on all 10 conversations; for reuse only, not a test number; not validated as better than ridge)
+| File | Architecture | Epochs | Bytes | SHA-256 (first 16) |
+|---|---|---|---|---|
+| models/scorer/mlp_A2.pt | MLP 385→64→1 | 10 | 101,331 | 1ed43b137b4fbdcf |
+| models/scorer/mlp_A2_wtd.pt | MLP 385→64→1, weighted | 10 | 101,563 | f294b1a12209232a |
+| models/scorer/mlp_bce_wtd.pt | MLP 385→64→1, binary weighted | 26 | 101,573 | 63468e7e2af569fd |
+| models/scorer/gru_A2_wtd.pt | causal GRU 385→32 | 22 | 164,089 | 4fcaa854e5ee5bda |
+
+### 13.7 Comparison with earlier numbers (for the "why")
+- Earlier bake-off (section 5): MLP ρ 0.3990 beat ridge 0.3603, but ridge there did NOT get the length input. In this round ridge gets length, and it reaches 0.4262. The earlier "MLP beats ridge" is therefore most likely the length input, not the MLP.
+- Local TF-IDF proxy (section 10.2, ridge on A2): ρ(A2) 0.473 with word features vs 0.426 with frozen MiniLM here (same ridge, same folds, same label). Frozen MiniLM does not beat simple word features on this label. Caveat: the proxy used test-pair choices for C and is not a clean selection.
+
+### 13.8 Test size and legitimacy
+- Test data: all 5,882 messages and all 10 conversations, in 5 folds. This is the whole dataset; no more labelled data exists.
+- Statistics: the bootstrap resamples the 10 conversations. Ten clusters is a thin basis for confidence intervals, so the CIs are rough. Treat them as indicative.
+- The number of answerable probes is 1,535 for the retrieval tests (not part of this round).
