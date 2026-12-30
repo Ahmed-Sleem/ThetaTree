@@ -1,11 +1,14 @@
 name: kaggle-bakeoff
 
-# Architecture bake-off and 'why' diagnostics on Kaggle (contract v1.1). Manual trigger only,
-# so a push never starts a second paid run. GPU kernel (enable_gpu in kaggle/bakeoff/kernel-metadata.json);
+# Architecture bake-off and 'why' diagnostics on Kaggle (contract v1.1). Starts on a push that
+# changes kaggle/bakeoff/** (same pattern as kaggle-main), or manually. GPU kernel (enable_gpu in kaggle/bakeoff/kernel-metadata.json);
 # the cell times cpu vs gpu and uses the faster one. Result log is committed back to results/kaggle-bakeoff.
 
 on:
   workflow_dispatch:
+  push:
+    branches: [arena/2d59beb7-thetatree]
+    paths: [".github/workflows/kaggle-bakeoff.yml", "kaggle/bakeoff/**"]
 
 permissions:
   contents: write
