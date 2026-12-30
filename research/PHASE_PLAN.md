@@ -92,11 +92,11 @@ Decided before P4: radius = usefulness only (D49), sigmoid mapping (D41), sessio
 **Exit gate and permanent record:** G1 decision (GO or NO-GO/PIVOT) recorded with the numbers. If NO-GO, the claim narrows and the plan stops before P6 (user decides the pivot).
 
 ### P6 — Test run T1–T3 (once)
-**Purpose:** the main results: recall inside the budget, the radius correlation, and the rival comparison, all on the test split, run once.
-**Entry gate:** P5 GO; user yes to run the test.
+**Purpose:** the main results: recall inside the budget, the radius correlation, and the rival comparison, pooled over the 5 grouped folds of CONTRACT_V3 §13 (v3.2).
+**Entry gate:** P5 GO; user yes to run the grouped evaluation.
 **Required reread:** CONTRACT_V3 §4–§7, §9 (G2); D29, D35 (pass marks); `RESEARCH_DISCOVERY_VALIDATION_AND_PUBLICATION_LAW.md` §5.2 (failure condition).
 **Build only:**
-- `tests/test_main.py`: T1 Recall@B for M0–M3 and the matched-drift control at B = 50, 100, 200, 400, with CIs and per-age-bin numbers; T2 Spearman ρ(r, A2) for M3 and the three controls (age, length, shuffled), with CIs; T3 rival margin at each B.
+- `tests/test_main.py` (v3.2: run per outer fold, pooled; nested selection per §13.2): T1 Recall@B for M0–M3 and the matched-drift control at B = 50, 100, 200, 400, with CIs and per-age-bin numbers; T2 Spearman ρ(r, A2) for M3 and the three controls (age, length, shuffled), with CIs; T3 rival margin at each B.
 - `thetatree/runner.py`: one entry point that runs T0–T4 and prints every number as JSON and Markdown.
 **Must not build:** any change to the frozen model, λ, or the budget grid after this point. Any re-run with a different setting is a new test and must be declared in DECISIONS.
 **Automated proof:** the test imports `thetatree` and asserts the pass/fail rules of CONTRACT_V3 §7 on the computed numbers; it does not re-implement them.

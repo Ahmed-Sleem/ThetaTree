@@ -311,3 +311,9 @@ Stages, each a separate function so variants can be tried and compared:
 - Test split already read in pilot and sweep. P6 is not a first look. Options: (a) keep test as main claim with disclosure; (b) grouped cross-validation over 10 conversations as main evidence (recommended).
 - M2 rival spec must be fixed before P3 (CONTRACT §12.4).
 - Status: contract v3.1 written; awaiting user approval and the D50 choice.
+
+## D51 · 2026-12-30 · Evaluation: grouped cross-validation over 10 conversations (DECIDED by user, D50 option A)
+- Five fixed pairs of conversations; nested selection of lambda, alpha, balancing inside each outer training pool (leave-one-pair-out). Pooled metrics with probe-level bootstrap; pass marks in CONTRACT_V3 §13.4.
+- Pilot numbers on conv-41/47 are a disclosed first look, not evidence.
+- M2 rival spec fixed (CONTRACT §13.6).
+- Status: decided. Contract v3.2 written; plan P5/P6 updated.

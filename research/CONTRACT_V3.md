@@ -1,6 +1,6 @@
 # ThetaTree — Contract v3 (pre-registered)
 
-Status: v3.1, DRAFT for approval (not yet approved by the user). Supersedes `CONTRACT_DRAFT.md` (v2). Pilot numbers exist (research/pilot); no planned test has been run. See §12 for the test-contamination issue.
+Status: v3.2, DRAFT for approval. Main evidence = grouped cross-validation (D51). Supersedes `CONTRACT_DRAFT.md` (v2). Pilot numbers exist (research/pilot); no planned test has been run. See §12 for the test-contamination issue.
 Date: 2026-12-30. Owner decisions are in `DECISIONS.md` (D18, D24–D29, D35, D36–D49). Items still needing a decision are in §12.
 
 ## 1. Research question
@@ -179,15 +179,55 @@ Pass/fail is reported as a number with its CI. No test is "passed" by eye.
 - Repo: public `thetatree`, MIT (D39, decided).
 - Score rule M3: `score = cos(query, message) + λ · radius`, λ on dev (P3), then frozen (D35 pass marks apply to this rule).
 
-## 12. Items still needing a decision before the build (v3.1)
+## 12. Decisions taken after v3.1
 
-1. **Test contamination (D50, needs user decision).** The held-out test split (conv-41, conv-47; 302 answerable probes) was read in the pilot, and again for the sweep (D48) and the winner check. The planned P6 test is therefore no longer a first look. Options:
-   - (a) Keep the test as the main claim, and state the second look in the paper (weaker).
-   - (b) Use grouped cross-validation over all 10 conversations (leave-two-conversations-out, 5 folds) as the main evidence, with the rule fixed here; the old test stays as a reported second look. Stronger, a few more runs.
-   - Recommendation: (b).
-2. **Pass mark for T2 with the length confound (proposed in §7).** Pilot: partial ρ given log length on test = 0.24 (usefulness head) — positive; CI to be measured in P6.
-3. **Pool and probe time (proposed in §5).** Whole conversation, probes after the end. Intermediate probe times are not tested.
-4. **M2 rival (NavTree-style) spec.** Must be fixed before P3: leaves = messages in session order; balanced binary tree; anchors = top-K leaves by dense+BM25; Steiner mask of root-to-anchor paths; hybrid frontier walk; emit leaves only; fill the rest with a flat top-k tail. K and mixing weight set on dev.
+1. **Test contamination (D50): DECIDED (user chose grouped CV).** See §13.
+2. **Pass mark for T2 with the length confound (in §7).** Pilot: partial ρ given log length on test = 0.24 (usefulness head) — positive; CI to be measured in P6.
+3. **Pool and probe time (in §5).** Whole conversation, probes after the end. Intermediate probe times are not tested.
+4. **M2 rival spec: DECIDED in §13.**
 
 Everything else in v3.1 is decided (see D36–D49).
+
+## 13. Evaluation design v3.2 (D51): grouped cross-validation, nested selection
+
+### 13.1 Folds (fixed now, deterministic)
+Sort the 10 conversation IDs; fold k holds the pair (ids[2k], ids[2k+1]):
+- F1 = {conv-26, conv-30}
+- F2 = {conv-41, conv-42}
+- F3 = {conv-43, conv-44}
+- F4 = {conv-47, conv-48}
+- F5 = {conv-49, conv-50}
+
+For each outer fold: the other 8 conversations are the training pool. The length head and the TF-IDF/MiniLM-based models are trained on those 8 only.
+
+### 13.2 Nested selection (no tuning on the held-out pair)
+Inside each outer training pool (8 conversations = 4 pairs), choose by leave-one-pair-out:
+- λ (score weight), ridge alpha, and any balancing option, by mean Recall@100 over the 4 inner folds.
+- M0 is fixed at 10 (not re-tuned).
+Only the chosen settings are then applied to the outer held-out pair. The held-out pair is never used for selection.
+
+### 13.3 Main metrics (pooled over the 5 outer folds)
+- Recall@B for each method, pooled over all answerable probes (adversarial excluded), with a probe-level bootstrap CI (1,000 resamples, fixed seed) and a per-fold table.
+- ρ(radius, A2_norm) pooled over all messages in the held-out pairs, per fold and pooled, with CI.
+- Partial ρ given log(words), pooled, with CI.
+- Paired bootstrap for M3 minus each control and minus M1.
+
+### 13.4 Pass marks (v3.2)
+- T1/T3 (rival): M3 beats the best of M0–M2 by at least 3 points of Recall@100, pooled, with the paired-bootstrap CI for the difference above 0. Also must hold in at least 3 of the 5 folds.
+- T2 (radius): ρ beats each control (age, length, shuffled) by at least 0.05 pooled; partial ρ given log(words) > 0 with CI excluding 0.
+- T2b (relativity): per-conversation Spearman median > 0 across the 10 conversations.
+- Seed stability (T4): as §7, using the outer-fold pooled number.
+
+### 13.5 Test split role
+conv-41 and conv-47 are now only one pair among the five folds. The pilot numbers on them (RESULTS_PILOT*.md) are a disclosed first look and are not used as evidence.
+
+### 13.6 M2 rival spec (NavTree-style, from arXiv:2610.06902, re-implemented)
+- Leaves = messages in session order (one leaf per message).
+- Balanced binary segment tree over leaves; internal nodes hold a deterministic concatenation of representative descendant text (extractive, no LLM).
+- Anchors: top-K leaves by fused score (dense cosine + BM25), K set on the inner folds.
+- Steiner-active mask = union of root-to-anchor paths.
+- Frontier walk: from the root, descend into the active children, scoring with the same fused score; emit only leaves.
+- Fill the remaining budget with a flat top-k tail over unselected leaves.
+- No LLM at any step. Indexing cost reported.
+- Credit: arXiv:2610.06902; code written from the paper, no code copied (none found, D37).
 
