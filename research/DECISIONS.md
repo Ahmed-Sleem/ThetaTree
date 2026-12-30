@@ -305,3 +305,9 @@ Stages, each a separate function so variants can be tried and compared:
 - Chosen over the rule winner of the combination sweep (D48, PROD_sigmoid). Reason: equal on test (-0.003, CI -0.027 to +0.020), simplest, answers the research question directly.
 - Contract §2.1 and PHASE_PLAN P4 updated. Combinations stay in the dev sweep as reported tables, not as the claim.
 - Status: decided. Planning items decided: repo/licence (D39), mapping (D41), session rule (D44), session 1 (D45), target (D49).
+
+## D50 · 2026-12-30 · Contract v3.1: consolidation; test contamination flagged (NEEDS USER DECISION)
+- Contract v3.1 consolidates D36–D49: sigmoid a=1, b=0 (pilot-consistent); pool = whole conversation; seed margin corrected to M3 (not M1); T2b–T2f added; T2 gets a partial-correlation requirement.
+- Test split already read in pilot and sweep. P6 is not a first look. Options: (a) keep test as main claim with disclosure; (b) grouped cross-validation over 10 conversations as main evidence (recommended).
+- M2 rival spec must be fixed before P3 (CONTRACT §12.4).
+- Status: contract v3.1 written; awaiting user approval and the D50 choice.

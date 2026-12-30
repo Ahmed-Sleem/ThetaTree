@@ -1,6 +1,6 @@
 # ThetaTree — Phase plan (v3)
 
-Status: DRAFT. Replaces `BUILD_PLAN_THETATREE.md` (v2), which is superseded. Built from `CONTRACT_V3.md`.
+Status: v3.1 DRAFT for approval. Replaces `BUILD_PLAN_THETATREE.md` (v2), which is superseded. Built from `CONTRACT_V3.md` v3.1.
 Format: phase cards per `PLAN_CREATION_PLAYBOOK.md` §9. Each phase has an exit gate. A later phase does not start before the gate of the earlier one.
 
 Standing rules for every phase (reread before each phase, publication law §7 and chunking law §4.1):
@@ -68,7 +68,7 @@ Decided before P4: radius = usefulness only (D49), sigmoid mapping (D41), sessio
 
 ### P4 — Radius model (direction pairs, length to radius)
 **Purpose:** learn the length-to-usefulness map on train only, using the stable-sphere temperature rule, then freeze it.
-**Entry gate:** P3 exit; D41 answered by the user.
+**Entry gate:** P3 exit (D41 answered: sigmoid mapping confirmed).
 **Required reread:** CONTRACT_V3 §2, §5.1, §5.2, §9 (G1); stable-sphere `spex/harmony.py` (`solve_temperature`, `neff`), `spex/select.py` (temperature selector), `spex/metrics.py` (PIP, drift); D24, D27 (rank-percentile recommendation).
 **Build only:**
 - `thetatree/radius.py`: direction = normalised embedding; length head gives raw score `s`; radius = sigmoid(a·z + b), where z is the within-conversation z-score against earlier sessions (D44), with session 1 using earlier messages of the same session (D45), neutral 0.5 before `min_periods`, stored and refreshed at session end (D44). Length head trained once on train, then frozen (no retraining per conversation). Default target: usefulness only (D49); combinations are dev-sweep reports only (D48). Targets per conversation: R-use (`A2_norm`), R-over (`B_level`/5 normalised per conversation), R-both (mean). Class-balanced sampling by radius bin within each conversation (train only).
