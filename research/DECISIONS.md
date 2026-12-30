@@ -317,3 +317,10 @@ Stages, each a separate function so variants can be tried and compared:
 - Pilot numbers on conv-41/47 are a disclosed first look, not evidence.
 - M2 rival spec fixed (CONTRACT §13.6).
 - Status: decided. Contract v3.2 written; plan P5/P6 updated.
+
+## D52 · 2026-12-30 · Main method code (core package) written and tested; ANTI_DRIFT_PLAYBOOK adopted
+- User supplied `ANTI_DRIFT_PLAYBOOK.md`: filed as `workspace/prompts/00_core/ANTI_DRIFT_PLAYBOOK.md`, added to `PROMPT_MAP.md` (mandatory-read item 4, routing row, 00_core table). From now on: MCQ-only decisions with recommendations, no mid-task reports, one final report.
+- Core package `thetatree/` (repo root, for later copy to the public repo): `radius.py` (causal session-end rule, M0=10, neutral 0.5, sigmoid(z), SD floor 1e-3), `retrieve.py` (cosine + lam * radius, greedy word budget, stops at first misfit), `memory.py` (`ThetaTreeMemory`: radius computed and stored at add time, order and duplicate checks), `metrics.py` (recall any at budget, Spearman with average ties; numbers only).
+- Tests `tests/` (question-oriented, 19 tests): causality, cold start, session-1 rule, later-session rule, unit interval and monotonicity, memory fixed radii, budget, lam=0 equals flat cosine, cosine and budget hand cases, recall hand case, Spearman (scipy only in one test). All 19 pass (`python -m pytest -q tests`).
+- Not yet: data loader (P1), NavTree rival (M2), MiniLM embedder, Kaggle run, public repo, README/pyproject, CI.
+- Status: core written and green locally. Next decisions via MCQ.
