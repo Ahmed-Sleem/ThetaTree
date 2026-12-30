@@ -67,7 +67,10 @@ jobs:
         run: |
           git config user.name "kaggle-scorer-bot"
           git config user.email "kaggle-scorer-bot@users.noreply.github.com"
-          git add results/kaggle-scorer models/scorer || true
+          # git add stops on ANY missing path, so add each path on its own (models/ exists only after a full run)
+          git add results/kaggle-scorer
+          if [ -d models/scorer ]; then git add models/scorer; fi
+          git status --short
           git commit -m "Kaggle scorer result and heads (run ${GITHUB_RUN_ID})" || echo "nothing to commit"
           for attempt in 1 2 3; do
             git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin HEAD:"${GITHUB_REF_NAME}" && break
