@@ -258,3 +258,10 @@ Stages, each a separate function so variants can be tried and compared:
 - New tests proposed: T2b relativity (per-conversation Spearman), T2c causality (exact equality), T2d prior sensitivity, T2e balance.
 - Sources and reasoning: `research/RELATIVE_RADIUS_NOTE.md` §9–§12.
 - Status: awaiting user decision on two questions in RELATIVE_RADIUS_NOTE §12. Nothing built.
+
+## D43 · 2026-12-30 · Radius storage and training: options researched (PROPOSED)
+- Q1: main design stored at write time (S-write). Batch refresh at session end (B-batch) as dev comparator. Per-probe recomputation rejected for the main claim (scores not comparable across probes).
+- Q2: confirmed: train the length head once on train conversations, freeze, apply to new messages with no retraining. Only the within-conversation z-score is applied per message (a fixed formula).
+- Cold start: every message gets a radius (no-skip rule from the user). Early messages use a train-only prior with weight n0/(n0+t); z-score is 0 with no scaling until min_periods (fix from masters_thesis #1056).
+- Precedents: LRE (arXiv 2606.20954), GATE (arXiv 2612.43628), SWN (sliding-window z-score), DenseWeight.
+- Status: researched; awaiting user yes on §15 in RELATIVE_RADIUS_NOTE.md. Nothing built.

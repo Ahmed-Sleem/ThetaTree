@@ -102,3 +102,39 @@ Comparators kept on dev (so the choice is visible): CDF within conversation (the
 
 1. Is a stored radius (set at write time, never changed) what "relative to the conversation" should mean? The alternative is to recompute radii at each probe from messages up to that probe. It is more exact, but the same message gets a different radius at different times, and it costs more to explain.
 2. Accept the causal z-score with a train prior for the first messages, or require zero global input (then the first messages get no radius until n0 messages exist)?
+
+## 13. Second search (2026-12-30): stored vs recomputed, and "train once, use directly"
+
+Sources and takeaways:
+- **LRE, "Learning What Not to Forget"** (arXiv 2606.20954). A kilobyte-scale, CPU-only, LM-free scorer, trained once and applied directly. Features: position, recency, length, digit count, question markers, TF-IDF. It does not use the future question. On LoCoMo: supervised macro-AUC 0.829, self-supervised 0.769; at a 20% budget, token-F1 0.177 against 0.100 for recency. Caveat in the paper: label rules must fit the domain (agent identifier-reuse labels did not transfer). This is the closest precedent for "train once, use directly". https://www.alphaxiv.org/abs/2606.20954
+- **GATE** (arXiv 2612.43628). Importance prior assigned at write time and stored; the memory is then gated by persistence and benefit. Training-free at inference. Supports stored (write-time) radii. https://arxiv.org/html/2612.43628
+- **Sliding-window z-score** (SWN; Tanaka et al., 2022, summarised at emergentmind). Mean and variance over the last W samples, updated in O(1) with running sums. Adapts to drift, but its values depend on the window, so a value changes as the window moves. https://www.emergentmind.com/topics/sliding-window-z-score-normalization-swn
+- **Running z-score at the first tick** (masters_thesis issue #1056, Dec 2026). With one observation the variance is zero, so the output blows up (about 50 times the difference). The fix: output 0 and no scaling until a minimum number of observations (min_periods). Directly relevant to the first messages of a conversation. https://github.com/kwojdalski/masters_thesis/issues/1056
+- **Batch-norm running statistics** (DEV, Nov 2026). Frozen running statistics are correct only while the data distribution stays close to training; if it drifts, every prediction shifts silently. Practice: freeze in evaluation mode, monitor drift. https://dev.to/umeshtharukaofficial/batch-normalization-why-normalising-activations-stabilises-training-and-what-it-actually-does-54oh
+- **Test-time adaptation for time series** (arXiv 2602.00073). Refreshing statistics as a batch is a safe default; adapting parameters on a live stream can overfit short windows. https://arxiv.org/html/2602.00073
+- **GATE / Mem0 / LoCoMo**: importance is an input prior; the LoCoMo protocol uses 1,986 questions including 446 adversarial; recall@k is judge-free. Supports keeping recall as the primary metric.
+
+## 14. Options for the user's three questions (2026-12-30)
+
+Q1 Stored at write time vs recomputed:
+- Stored (current recommendation): simplest, reproducible, matches GATE and Park et al. Each message's radius uses only the conversation up to that message.
+- Recomputed at each probe: most accurate about "the history known at recall time", but a message's radius changes between probes, so scores are not comparable across probes, and tests become harder to reproduce.
+- **Batch refresh (the middle option you suggested):** the radius is recomputed at fixed boundaries (for example, at the end of each session), stored for the whole batch, and frozen until the next boundary. Relative to the history up to that boundary; stable within a session; cost is one pass per session. Recommended as a dev-comparator variant (B-batch) alongside stored (S-write).
+
+Q2 "Train once, then use directly, no retrain": yes, this is the design. The model is trained on train conversations once, frozen, then applied to new messages with no retraining. The only per-conversation step is the z-score against the conversation's own past (a fixed formula, not a learned step). LRE shows this works for a learned scorer.
+
+Q3 Other mechanisms (cutting edge, and what each gives):
+- LRE-style amortised scorer (direct use, LM-free). Strong on LoCoMo; its labels need the domain fit.
+- GATE-style write-time prior plus utility gate. Keeps importance separate from query relevance.
+- Sliding-window z-score. Adapts to drift, but values move with the window, so it fits recomputed-batch variants only.
+- Running z-score with min_periods. Fixes the first-message blow-up.
+- Density-based sample weights (DenseWeight) for balance.
+
+Cold start (the user's instruction: no message may be skipped): every message gets a radius. The first messages use the train-only prior (weight n0 / (n0 + t)). A strictly local option (no radius for early messages) is excluded by that instruction.
+
+## 15. Proposed defaults (for the user's yes or no)
+
+- D-radius: learned raw score (the frozen length head, trained once) → within-conversation z-score with a train prior for the first messages, min_periods rule → sigmoid with frozen (a, b).
+- Stored at write time (S-write) as the main design. Batch refresh at session end (B-batch) as a dev comparator. Recompute per probe is rejected for the main claim (not reproducible across probes).
+- Balance: DenseWeight per conversation; LDS as fallback.
+- Tests: T2b relativity, T2c causality, T2d prior sensitivity, T2e balance, plus a new T2f: S-write vs B-batch on dev.
