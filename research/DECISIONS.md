@@ -369,3 +369,10 @@ Stages, each a separate function so variants can be tried and compared:
   2. Fine-tuning the embedder was not done. If wanted, it is a new method and needs its own pre-registered test with a separate held-out split.
   3. Kaggle workflow race fixed: the result push now rebases first (the first real run lost its result commit because the branch moved during the run).
 - Status: recorded. Pass marks T1/T3 and T2 failed on real data; the claim in `research/CONTRACT_V3.md` §13.4 is not supported by this run.
+
+## D35 · 2026-12-30 · Seed-stability test (T4) removed (user decision)
+- The user chose to remove the seed-stability test because it does not apply to this method (the length head is deterministic, so there was nothing to vary).
+- Removed from: `thetatree/main_run.py` (summary), `kaggle/thetatree_main/thetatree_main.py` (output section), `CONTRACT_V3.md` (§7, §12, §13.4, G3), `PHASE_PLAN.md` (P7, G3). Pass marks T1/T3, T2, T2b and G1 unchanged.
+- G1 (dev gate) keeps its threshold of 1.0 point; the label changed from "seed margin" to "fixed margin". Result unchanged.
+- The earlier results in D34 are unchanged. T4 was never measured.
+- Status: decided.

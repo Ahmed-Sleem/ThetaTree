@@ -103,7 +103,7 @@ Decided before P4: radius = usefulness only (D49), sigmoid mapping (D41), sessio
 **Manual proof:** Kaggle run of the one cell (D26 pull from GitHub at the pinned commit). Check the commit hash and internet flag in the saved output.
 **Exit gate and permanent record:** results in `results/kaggle/test_main.json` and `.md`; pass or fail per T1–T3 stated with numbers; DECISIONS entry. The claim is limited to what passed.
 
-### P7 — Seed stability (T4)
+### P7 — Seed stability (T4) — REMOVED (D35)
 **Purpose:** show that the pooled result does not depend on the seed.
 **Entry gate:** P6 exit.
 **Required reread:** CONTRACT_V3 §7 (T4 margin), §9 (G3).
@@ -147,7 +147,7 @@ Decided before P4: radius = usefulness only (D49), sigmoid mapping (D41), sessio
 | G0 | T0 mechanics (P0–P3) | all pass | fix before P4 |
 | G1 | dev: M3 vs M1 at B = 100 | M3 beats M1 by more than the seed margin | report flat result; drop the radius claim |
 | G2 | grouped CV T1–T3 (v3.2) | pass marks of CONTRACT_V3 §13.4 | narrow the claim to what passed |
-| G3 | grouped CV T4 | two seeds within margin | report instability; no stability claim |
+| G3 | removed (D35) | — | — |
 
 ## Rereads summary
 Every phase rereads CONTRACT_V3 and this plan's card before starting. Each chunk is re-checked before the next one starts (chunking law §4.3–§4.5).

@@ -34,7 +34,4 @@ def summarise(ctx, baseline_rows, fold_outputs):
         "T2": analysis.t2_radius(msgs, boot_msg),
         "T2b": analysis.t2b_per_conversation(msgs, sids),
         "G1": analysis.g1_dev(fold_outputs),
-        "T4": {"status": "not run",
-               "reason": "the length head is deterministic (closed-form ridge): two seeds would give identical "
-                         "numbers, so no seed variation exists to measure in this model"},
     }

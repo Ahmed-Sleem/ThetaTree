@@ -280,10 +280,7 @@ if summary is not None:
             for row in tab:
                 out(f"INNER {fo['fold']} {kind} lam={row['lam']} inner_recall100={100*row['inner_recall100']:.3f}")
     out("")
-    out("SECTION 9: seed stability (T4)")
-    out_json("T4", summary["T4"])
-    out("")
-    out("SECTION 10: AGG_JSON")
+    out("SECTION 9: AGG_JSON")
     out("AGG_JSON_BEGIN")
     out(json.dumps(summary, sort_keys=True, default=_plain))
     out("AGG_JSON_END")

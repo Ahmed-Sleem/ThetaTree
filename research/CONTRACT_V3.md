@@ -59,7 +59,7 @@ All of these hold:
 1. A public GitHub repo `thetatree` (package `thetatree/`, tests in `tests/`, no research notes) installs with `pip install .` and imports cleanly.
 2. Every number in the paper comes from one Kaggle run of the pinned commit, saved under `results/`.
 3. The rival test (T3) and the main tests (T1, T2) are run once on the held-out test split, with pass marks from §7.
-4. Seed stability (T4) is run, with its margin measured on dev only.
+4. ~~Seed stability (T4)~~ removed (user decision D35, 2026-12-30: not relevant to this method).
 5. Claims are limited to the highest gate that passed (publication law §5.1, §10.1).
 
 ## 4. Data (fixed)
@@ -125,7 +125,7 @@ Other parts of the stable-sphere work are not used.
 
 - **Recall@B** (primary, T1): fraction of answerable probes where at least one evidence message is in the top-B words. Also report recall-all (all evidence inside the budget). Definitions follow LongMemEval's `recall_any` / `recall_all` (MIT, credit in ATTRIBUTIONS).
 - **Spearman ρ(r, A2_norm)** (primary, T2): radius against the usefulness label on test messages.
-- **Seed noise** (T4): spread of the Recall@B difference between two seeds.
+- ~~**Seed noise** (T4)~~ removed (D35).
 - **Uncertainty**: percentile bootstrap, 1,000 resamples over probes, fixed seed, 95% CI. No p-values unless a valid paired test is documented.
 - Adversarial probes: excluded from Recall and ρ. Reported as a count.
 - Ties: stable sort by message index. Missing values: none allowed (the run fails).
@@ -143,7 +143,7 @@ Other parts of the stable-sphere work are not used.
 | T2e Balance | Share of high-radius messages in the training sample | train | reported with and without class-balanced weights | proposed (v3.1) |
 | T2f Combination sweep | Which combination wins on dev? | dev | reported (D48); the chosen default is usefulness only (D49) | done in pilot (D48), to be redone with real embedder |
 | T3 Rival | Does M3 beat the best rival at the same budget? | test | M3 beats the best of M0–M2 by at least **3 points** of Recall@B at the same B (D35) | decided (D35) |
-| T4 Seed stability | Do two seeds agree? | dev for margin, test for the run | two seeds' Recall@B differ by no more than the margin | margin rule decided (D35); value set on dev |
+| ~~T4 Seed stability~~ | removed (D35) | — | — | — |
 
 Seed margin rule (v3.1, replaces D36 wording): the radius model is trained twice on train with seeds 1 and 2. margin = 2 × |Recall@100 (M3, seed 1) − Recall@100 (M3, seed 2)| on **dev**, floor 0.01. Measured once before test; frozen then. (D36 used M1, which has no seed; this is corrected here.)
 
@@ -162,7 +162,7 @@ Pass/fail is reported as a number with its CI. No test is "passed" by eye.
 - **G0 Mechanics**: T0 passes. GO to P1.
 - **G1 Dev**: M3 beats M1 on dev Recall@100 by more than the seed margin, or the result is a no-go for the claim. NO-GO/PIVOT: report the flat-similarity result and drop the radius claim. NEXT: test run.
 - **G2 Test**: T1–T3 run once. The claim is limited to what passes.
-- **G3 Seed**: T4 run once. Reported either way.
+- ~~**G3 Seed**~~: removed (D35).
 
 ## 10. Not in scope
 
@@ -216,7 +216,7 @@ Only the chosen settings are then applied to the outer held-out pair. The held-o
 - T1/T3 (rival): M3 beats the best of M0–M2 by at least 3 points of Recall@100, pooled, with the paired-bootstrap CI for the difference above 0. Also must hold in at least 3 of the 5 folds.
 - T2 (radius): ρ beats each control (age, length, shuffled) by at least 0.05 pooled; partial ρ given log(words) > 0 with CI excluding 0.
 - T2b (relativity): per-conversation Spearman median > 0 across the 10 conversations.
-- Seed stability (T4): as §7, using the outer-fold pooled number.
+- ~~Seed stability (T4)~~: removed (D35).
 
 ### 13.5 Test split role
 conv-41 and conv-47 are now only one pair among the five folds. The pilot numbers on them (RESULTS_PILOT*.md) are a disclosed first look and are not used as evidence.

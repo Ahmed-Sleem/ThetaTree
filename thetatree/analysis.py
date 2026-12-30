@@ -183,5 +183,5 @@ def g1_dev(fold_outputs):
                      "diff_points": 100 * (ch["inner_recall100"] - m1["inner_recall100"])})
     mean_diff = mean([r["diff_points"] for r in rows])
     return {"per_fold": rows, "mean_diff_points": mean_diff,
-            "seed_margin_points": 1.0, "note": "deterministic model: margin is the 0.01 floor",
+            "margin_points": 1.0, "note": "fixed margin of 1.0 point (seed stability removed, D35)",
             "PASS_G1": mean_diff > 1.0}
