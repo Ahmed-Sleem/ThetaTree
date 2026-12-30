@@ -1,0 +1,2 @@
+02:32:14 a7medsleem/thetatree-eval has status "KernelWorkerStatus.QUEUED"
+02:32:45 a7medsleem/thetatree-eval has status "KernelWorkerStatus.COMPLETE"
