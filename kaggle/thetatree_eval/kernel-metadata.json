@@ -1,0 +1,10 @@
+{
+  "id": "a7medsleem/thetatree-eval",
+  "title": "thetatree eval",
+  "code_file": "thetatree_eval.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true
+}

@@ -87,3 +87,292 @@ Stages, each a separate function so variants can be tried and compared:
 - Independent second labeller: NOT now. The user's reply was "keet it", read as "keep it" (keep the same-agent check only).
 - Status: active.
 
+## D14 · 2026-12-28 · Build the memory package + separate tests (plan adopted, awaiting user approval)
+- Goal (user): a memory package on GitHub, installable on Kaggle; a test code that imports the package (does not contain it); run from Kaggle; repo stays public.
+- Plan, contract draft, reuse audit and protocol survey: `research/BUILD_PLAN_THETATREE.md`, `CONTRACT_DRAFT.md`, `REUSE_AUDIT.md`, `EVAL_PROTOCOLS.md`.
+- Order: plan → contract tests (fail first) → implementation → dataset-level tests (no LLM) → retrieval → embedder → forget curve on Kaggle → publish.
+- Status: proposed. No code built yet.
+
+## D15 · 2026-12-28 · Where the tests live (OPEN)
+- Options: same repo (`tests/` imports `thetatree`, proposed) or a second repo that installs `thetatree` from GitHub.
+- Status: open, user to decide.
+
+## D16 · 2026-12-28 · One-cell rule vs importing from GitHub (OPEN)
+- `EXPERIMENT_CODE_MASTER_RULES.md` §1 asks for one self-contained Kaggle cell with no imports of user modules. The request is that Kaggle imports the package from GitHub.
+- Proposal: the one cell runs `pip install` from GitHub, then runs `tests/`. No hand-copied modules.
+- Status: open, user to decide.
+
+## D17 · 2026-12-28 · Reader and judge for the forget curve (OPEN)
+- Reader answers; a different model judges (no self-grading). Both must fit Kaggle T4×2.
+- The judge's agreement with human checks must be measured before its scores are used.
+- Status: open, user to choose the models.
+
+## D18 · 2026-12-28 · Pre-registered thresholds (OPEN)
+- Proposed: M3 Spearman margin ≥ 0.05 over controls on dev; M7 G3 beats the RAPTOR-style tree by ≥ 3 accuracy points at equal budget.
+- Must be fixed before the test split is run. Status: open, user to confirm.
+
+## D19 · 2026-12-28 · Attribution file for reused MIT code (OPEN)
+- LongMemEval (MIT) metric code and RAPTOR (MIT) baseline would be reused. The reuse rules say to ask before writing an attribution file.
+- Status: open.
+
+## D20 · 2026-12-28 · Stable-sphere repo not found (OPEN)
+- `github.com/Ahmed-Sleem/stable-sphere-embeddings` returns 404 (via gh and codeload). Need the correct URL or confirmation that it is private.
+- Status: open, blocks step 6 only.
+
+## D21 · 2026-12-28 · Scope: no knowledge-update data on LoCoMo (OPEN)
+- FAMA and conflict-resolution tests need knowledge updates, which LoCoMo does not have. With "only this dataset" (D12), these tests cannot be run.
+- Status: open, user to accept the limit or revisit.
+
+## D22 · 2026-12-28 · Platform facts (recorded)
+- Kaggle: only GPU T4 × 2 (P100 retired 2026-09-15); ~30 GPU h/week; 12 h session cap; phone verification needed for GPU and internet; quota resets Saturday 00:00 UTC.
+- `EXPERIMENT_CODE_MASTER_RULES.md` §2.2 is out of date (still lists P100). Not edited here; to be fixed when the rules file is next changed.
+- Status: active.
+
+## D23 · 2026-12-28 · Resolutions of D15–D21 (user answers)
+- **D15 (tests location): DECIDED.** Same repo, organized: `thetatree/` (package), `tests/` (tests that import `thetatree` only), `kaggle/` (the one-cell runner), `results/` (run output).
+- **D16 (one-cell rule): DECIDED, rule changed.** All experiment code lives with Kaggle. The one cell imports the package and the tests and runs them; only parameters are edited at the top of the cell. `EXPERIMENT_CODE_MASTER_RULES.md` §1 is amended to match. Open detail: see D26 (how the code reaches Kaggle).
+- **D17 (reader and judge): DECIDED, no models.** Tests are numeric only. No LLM answers, no LLM judge. Approach chosen: retrieval recall of the evidence message inside a fixed budget window, measured against evidence age, plus correlations on the dataset labels. Reasons and alternatives: `BUILD_PLAN_THETATREE.md` §3.
+- **D18 (pass marks): OPEN.** The user asked for a plain explanation first (given in the chat, and in `BUILD_PLAN_THETATREE.md` §4). Concrete numbers still need confirmation.
+- **D19 (credits file): DECIDED.** `ATTRIBUTIONS.md` at repo root lists every reused item. Policy: reuse anything useful from GitHub, with credit, as much as needed.
+- **D20 (stable-sphere): PARTLY DECIDED.** Use only the relevant parts of the user's own paper (listed in `BUILD_PLAN_THETATREE.md` §3 and `SOURCE_PAPER_NOTES.md` §3, §5, §6). Source for those parts is the notes file, because the PDF was deleted after extraction and the repo link returns 404. Still needed: the correct repo link or the PDF, to re-check numbers and reuse code.
+- **D21 (accept the limit): DECIDED.** No knowledge-update, stale-memory or conflict tests on LoCoMo. Accepted.
+
+## D24 · 2026-12-28 · New idea: the radius is the distance from the origin (PROPOSED)
+- Each message becomes a vector `v` in R^d (the embedder output, before normalising).
+- Direction `θ = v / |v|` = topic (on the sphere).
+- Radius `r = f(|v|)` = how important/useful the message is later. `f` maps the length into [0, 1].
+- Training (train split only): direction pairs from shared evidence, with the temperature rule of the stable-sphere paper; the length is trained to predict usefulness (target A2, the age-free score of v2).
+- Open: the mapping `f` (decision D27) and which target to train on (A2 is age-free; A keeps age).
+- Status: proposed. Nothing built.
+
+## D25 · 2026-12-28 · Rival without an LLM (OPEN)
+- RAPTOR builds its summaries with an LLM. Numeric-only tests cannot use an LLM. Options: (a) drop RAPTOR and compare with recency and flat similarity search only; (b) RAPTOR's clustering tree with an extractive summary (no model); (c) RAPTOR's clustering tree with the leaves only.
+- Status: open, user to choose.
+
+## D26 · 2026-12-28 · How the code gets onto Kaggle (OPEN)
+- The sandbox cannot reach kaggle.com (allowed hosts: GitHub, npm, PyPI). So the code cannot be uploaded to Kaggle from here.
+- Option A: the Kaggle cell pulls the package from GitHub at run time (one source, public). Needs internet on in Kaggle.
+- Option B: the user attaches a Kaggle Dataset holding the code (manual upload).
+- Recommendation: A. Status: open, user to choose.
+
+## D27 · 2026-12-28 · Mapping from vector length to radius (OPEN)
+- Options: min-max over the train split (simple, fixed after training); a fixed squash such as `1 - exp(-|v|)`; or the rank of |v| among train messages.
+- Status: open, user to choose.
+
+## D28 · 2026-12-28 · Word budget instead of a tokenizer (PROPOSED)
+- Budgets are counted in words (whitespace split), so no tokenizer model is needed. Tokens can be added later if needed.
+- Status: proposed.
+
+## D29 · 2026-12-23 · User picks for test methods and pass marks
+- **Main tests the user likes: DECIDED.** (1) Retrieval recall of the evidence message inside the word budget. (2) Correlation with the dataset labels.
+- **D18 pass marks, scope: PARTLY DECIDED.** The user wants pass marks for the **rival test** and, maybe, the **seed-stability** test. Numbers still to confirm (proposals in D18 chat text and `BUILD_PLAN_THETATREE.md` §4).
+- **D25 (rival without an LLM): OPEN.** Candidate evidence: NavTree (arXiv 2610.06902) is a leaves-only, zero-LLM tree retriever that beats an extractive RAPTOR re-implementation at matched cost. It is a candidate for option (c) or as an extra rival.
+- Status: recorded. Nothing built.
+## D30 · 2026-12-23 · Stable-sphere source found (corrects D20)
+- The repo is `Ahmed-Sleem/stable-sphere-embeddings-` (note the trailing hyphen). It is reachable and public. Earlier 404s were from the name without the hyphen.
+- The paper PDF was attached by the user (`stable_sphere.pdf`, 18 pages, "Pricing the temperature"). The earlier note "PDF deleted" is now stale.
+- Licence: MIT (repo LICENSE). Package `spex` (numpy only). Relevant parts for us, as the user asked: PIP metric and replay floor (`spex/metrics.py`, floor about 1.5e-6); matched-drift comparison (`spex/recipe.py`, `matched`); temperature selector (`spex/select.py`); optional effective-negatives price (`spex/harmony.py`, `neff`).
+- Embedder used by the paper: `all-MiniLM-L6-v2`, the same model our plan uses.
+- Not yet done: no code copied, no numbers re-run. Tests of the repo (48) not run here.
+- Kaggle connector: not available (`list_connector_tools` says unsupported). Tokens: not requested and not stored. Plan: the user keeps any Kaggle token in Kaggle's own secrets store.
+- Status: recorded. Open D25, D26, D27 unchanged.
+## D31 · 2026-12-23 · Running tests without the user (PROPOSED, needs user yes)
+- Idea: user stores tokens as GitHub repo secrets; I write a GitHub Actions workflow that runs the numeric tests and reads the run logs and artifacts with `gh`.
+- Checked: repo is public; `gh` is logged in; no `.github/` folder yet; no workflows exist. Reading Actions settings returns 403 (token scope limited). Pushing a workflow file may need the `workflow` scope. Not yet tested.
+- Limits: free GitHub runners are CPU only. GPU fine-tuning still needs Kaggle, Modal or another GPU host.
+- Secrets: the user sets them. I never see or store values.
+- Status: proposed, waiting for user yes. Nothing pushed.
+## D32 · 2026-12-23 · Kaggle GPU from GitHub Actions (researched, NOT tested)
+- Auth: Kaggle CLI 1.8+ reads a `KGAT_` token from env `KAGGLE_API_TOKEN` (no file needed in CI). Kaggle's current docs say this is the way; legacy kaggle.json still works.
+- Run: `kaggle kernels push -p <folder> --accelerator NvidiaTeslaT4 -t <secs>`; status: `kaggle kernels status <user/slug>`; results: `kaggle kernels output <user/slug> -p <dir>`. Output is more reliable than status (community reports of status 500s).
+- Conflicts found: one community note says API push ignores accelerator/machine_shape; official docs list `--accelerator`. One note says API pushes ignore `enable_internet`. Treat both as unverified until a run shows them.
+- Internet: the Kaggle cell cannot rely on internet. Plan: the Action copies the repo into a Kaggle dataset (`kaggle datasets create`) and the kernel attaches it via `dataset_sources`. No internet needed.
+- Phone verification: needed for GPU per Kaggle staff reports. Verification status cannot be read from here. The first real run is the test.
+- Kaggle MCP server (https://www.kaggle.com/mcp, KGAT bearer) exists: an alternative to the CLI. Not chosen yet.
+- My sandbox cannot reach kaggle.com (allowed hosts: GitHub, npm, PyPI). Only the Action runner could test this.
+- Quota: about 30 GPU h/week (Kaggle says "sometimes higher"). One T4x2 hour costs one hour of quota.
+- Status: researched; waiting for user to add secret `KAGGLE_API_TOKEN` and give Kaggle username. Nothing built.
+## D33 · 2026-12-23 · Kaggle GPU smoke test: PASSED
+- Workflow `.github/workflows/kaggle-smoke.yml` (runs on push to this branch, or manually) pushed `kaggle/smoke/` to kernel `a7medsleem/thetatree-gpu-smoke` with `--accelerator NvidiaTeslaT4` and a 900 s cap.
+- Result (`results/kaggle-smoke/latest.md`): 2× Tesla T4, CUDA available, torch 2.11 (cu130), a 256×256 matmul on GPU, prints SMOKE_OK. Status went QUEUED → RUNNING → COMPLETE in about one minute.
+- The kernel is a script run, so it ends on its own. No interactive session is left open.
+- Access facts: the sandbox cannot read Action logs or artifacts (storage host blocked). Results are written back to `results/kaggle-smoke/` by the workflow instead.
+- Not verified: the user's account quota drop (GPU 30h of 30h shown by the user before the run). Secret value was never read by me.
+- Status: smoke test passed. Next: the numeric test workflow (D31) and the package.
+## D34 · 2026-12-23 · General playbook for Kaggle GPU runs through GitHub Actions (written)
+- File: `workspace/prompts/01_engineering/KAGGLE_GPU_VIA_GITHUB_ACTIONS_PLAYBOOK.md`. General, no account names. Covers setup (secrets, variables), rules, kernel folder, workflow template, agent loop, data options, cost control, failure table, done checklist.
+- Tested: the single-file GPU run (D33). UNTESTED as written: the variable-driven workflow template, multi-file packages, Kaggle dataset attach.
+- Public-repo note: the existing smoke files (`.github/workflows/kaggle-smoke.yml`, `kaggle/smoke/`, `results/kaggle-smoke/`) still contain the Kaggle username. Options: move it to a repo variable (needs the user to set it), or accept it. Not changed yet.
+- Status: written; not yet committed at time of writing (see commit).
+## D35 · 2026-12-23 · User answers to the open decisions
+- **D18 pass marks: DECIDED (accepted as proposed).** Rival test: our method beats the best rival by at least 3 points at the same word budget. Seed stability: two seeds agree within a margin set after measuring the noise on the first run. Radius correlation: beats the best simple control (age, length, shuffled) by at least 0.05.
+- **D25 rival without an LLM: DECIDED: NavTree** (arXiv 2610.06902). Leaves-only tree navigation, no summaries, no LLM. Compared against flat search and recency at the same word budget.
+- **D26 how code reaches Kaggle: DECIDED: pull from GitHub at run time.** The Kaggle run downloads the public repo. Note: needs internet on for the run, which must be verified (see D32: API pushes may ignore the internet flag). If it fails, fall back to bundling the code (D26 option 2).
+- **D27 length to radius: OPEN, recommendation below.** The user does not know which option is better, and asked for tests and model sizes that are legit but not slow on Kaggle.
+  - Recommendation: **rank among train messages** (each message's radius = its percentile of length on the train split). Reasons: no tuning, no outlier problem, cheap to compute on CPU, easy to explain ("more important than X% of messages"), and it cannot leave [0, 1].
+  - Cost of this choice: it loses how much bigger one length is than another.
+  - Alternatives: min-max on train (outliers stretch the scale); fixed squash (needs a scale we would have to guess).
+  - Size constraints: keep the embedder at MiniLM-L6 (22.7M parameters, as in the stable-sphere paper). Training runs of about 150 steps at batch 32 take minutes on a T4. Numeric tests run on CPU in Actions. Set run caps (`-t`) to keep each Kaggle job under about 30 minutes.
+- Status: D18, D25, D26 decided. D27 recommended, awaiting the user's yes.
+
+## D36 · 2026-12-30 · Age bins, seed margin, and budget grid fixed before test (PROPOSED)
+- Age bins: edges [0, 100, 200, 300, 400, 600, inf) on oldest-evidence age. Chosen from train + dev quantiles only; test counts all at least 40 probes.
+- Seed margin: 2 x |seed1 - seed2| of flat-similarity Recall@100 on dev, floor 0.01. Measured once before test.
+- Budget grid: 50, 100, 200, 400 words. Set in CONTRACT_V3 §5.
+- Status: proposed in CONTRACT_V3 (v3). Awaiting user yes with the plan.
+
+## D37 · 2026-12-30 · NavTree rival re-implemented from the paper (D25 follow-through)
+- GitHub search for NavTree code (`gh search repos`) returned no repositories. arXiv:2610.06902 describes the method fully enough to re-implement (balanced segment tree, routing-only internal nodes, hybrid frontier walk, leaves-only emission, flat tail-fill).
+- The code will be written from the paper and credited. No code is copied.
+- Status: recorded. Implementation in P3.
+
+## D38 · 2026-12-30 · Planning artifacts: contract v3 and phase plan (written)
+- `research/CONTRACT_V3.md` (contract, pass marks from D35, metrics, tests, gates) and `research/PHASE_PLAN.md` (phases P0–P9 in the §9 card format, gates G0–G3) are the current plan. v2 files are marked superseded.
+- The publication law's rules are applied: fixed metrics before test, one test-split run, claims limited to passed gates, claim-evidence matrix in P9.
+- Still OPEN: D27 (length to radius; recommendation rank among train messages), public repo name, and licence for our code (MIT proposed).
+- Status: written. Not yet approved by the user.
+
+## D39 · 2026-12-30 · User answers: repo and licence; radius meaning re-asked (D27 reopened)
+- **Repo and licence: DECIDED: option A.** Public repo `thetatree` under the user's account, MIT licence.
+- **D27 reopened.** The user's reading: radius = how overview vs detailed a message is (big = overview, small = detailed). The model is fine-tuned on dataset labels to predict it. This matches the earlier Phase 2 design and `B_level` (overview 1–5, rubric R1). D24 currently says radius = later usefulness (`A2_norm`). The two targets differ and must be chosen explicitly.
+- Caution: `B_level` is weak. 67% of messages are level 1 (README, known issue; B2 only changes the spacing).
+- Options put to the user: (A) usefulness `A2_norm` (D24, recommended for the research question); (B) overview `B2_pct` (user's reading); (C) combined.
+- Mapping question (rank percentile among train messages, D27 option A) asked again alongside.
+- Status: awaiting user answer. Nothing built.
+
+## D40 · 2026-12-30 · Radius is per conversation; target variants (PROPOSED, user reviewed the idea)
+- Radius = overview (B) or usefulness later (A), or both, normalised within each conversation. Not message length.
+- Three variants (R-use, R-over, R-both) compared on dev; the chosen one is frozen; test runs once; others reported as a table.
+- Training is class-balanced by radius bin within each conversation (train only) to counter the majority of detail messages.
+- Per-conversation normalisation at run time uses only messages before the probe (pool), never labels.
+- Status: proposed. Default variant to be confirmed by the user.
+
+## D41 · 2026-12-30 · Output mapping: sigmoid, no percentile (PROPOSED, awaiting user yes)
+- The length head is trained to predict the target; output through sigmoid to (0, 1). Percentile mapping (old D27 option A) withdrawn: it forces a flat spread.
+- Status: awaiting user yes.
+
+## D42 · 2026-12-30 · Relative radius: research done; recommended causal z-score (PROPOSED, not approved)
+- Radius is computed within each conversation from messages written so far, stored at write time, never recomputed. Percentile/CDF rejected as a radius because it forces a flat spread; kept as a dev comparator.
+- Recommended: z-score of the raw length-head score against the conversation's own past (shrunk to a train prior for the first n0 messages), then sigmoid(a z + b).
+- Imbalance: DenseWeight per conversation (alpha on dev); LDS as fallback.
+- New tests proposed: T2b relativity (per-conversation Spearman), T2c causality (exact equality), T2d prior sensitivity, T2e balance.
+- Sources and reasoning: `research/RELATIVE_RADIUS_NOTE.md` §9–§12.
+- Status: awaiting user decision on two questions in RELATIVE_RADIUS_NOTE §12. Nothing built.
+
+## D43 · 2026-12-30 · Radius storage and training: options researched (PROPOSED)
+- Q1: main design stored at write time (S-write). Batch refresh at session end (B-batch) as dev comparator. Per-probe recomputation rejected for the main claim (scores not comparable across probes).
+- Q2: confirmed: train the length head once on train conversations, freeze, apply to new messages with no retraining. Only the within-conversation z-score is applied per message (a fixed formula).
+- Cold start: every message gets a radius (no-skip rule from the user). Early messages use a train-only prior with weight n0/(n0+t); z-score is 0 with no scaling until min_periods (fix from masters_thesis #1056).
+- Precedents: LRE (arXiv 2606.20954), GATE (arXiv 2612.43628), SWN (sliding-window z-score), DenseWeight.
+- Status: researched; awaiting user yes on §15 in RELATIVE_RADIUS_NOTE.md. Nothing built.
+
+## D44 · 2026-12-30 · Radius rule: session-end refresh (B) and neutral 0.5 cold start (B) (DECIDED by user)
+- Main radius rule: refreshed at session end. Messages in session k use statistics from sessions 1..k-1 only. Stored until the next refresh. Per-probe recomputation not used.
+- Cold start: messages with too little history get neutral radius 0.5. Every message gets a radius (no-skip rule).
+- Measured consequence: session 1 = 224 messages (3.8%) but 131 of 2,359 evidence items in answerable probes (5.6%). Under this rule all of session 1 gets 0.5.
+- Status: decided. Contract §2.0 updated. Cost raised for a user decision (D45).
+
+## D45 · 2026-12-30 · Session 1 under the session-end rule (OPEN, user to choose)
+- Option X: keep as D44 (session 1 neutral; 5.6% of evidence has no radius signal).
+- Option Y: within session 1 only, use the messages earlier in the same session (still causal) once min_periods is reached; other sessions as D44.
+- Status: asked; awaiting answer.
+- **D45 DECIDED (user answer Y):** session 1 uses earlier messages of the same session once `min_periods` exists; all other sessions use the session-end rule. Contract §2.0 and PHASE_PLAN P4 updated.
+
+## D46 · 2026-12-30 · Output mapping confirmed; combined target via loss-level weighting (PROPOSED, awaiting yes)
+- **Mapping: DECIDED (user answer A):** radius = sigmoid(a·z + b), z = within-conversation z-score (D44, D45).
+- **Combination: user asked for a new complex combination, not an average.** Research (RELATIVE_RADIUS_NOTE §16): combine losses, not labels. Label aggregation may not be Pareto optimal (arXiv 2504.11284). Weights from UW-SO (arXiv 2408.07985): softmax of inverse losses with one temperature T, set on dev. Kendall UW overfits (IJCV 2025). Label-model weak supervision needs ≥3 sources, so not usable with 2 labels.
+- Rule: use the learned combined head only if it beats both single-target heads on dev; else use the best single target. Fixed now.
+- Status: proposed; user to confirm.
+
+## D47 · 2026-12-30 · Pilot numbers on real data (research only; not the planned test)
+- Data: LoCoMo text via GitHub API (CC BY-NC, not stored). TF-IDF + ridge (fit on train; dev chooses; test once). Full table: `research/pilot/RESULTS_PILOT.md`.
+- Key numbers (test, 302 probes): Recall@100: flat cosine 0.252; radius A 0.305; radius C 0.301; length-only control 0.258. Radius C minus length control: +0.043 [0.010, 0.080] (paired bootstrap).
+- Labels are sparse: 81% of messages have usefulness 0 on test; 65% overview level 1.
+- Relativity advantage only for overview (B: causal 0.573 vs global 0.540, test pooled); none for usefulness (A: 0.364 vs 0.366).
+- Combined target C does not beat A on dev Recall@100 (0.304 vs 0.314); by the D46 rule, default = usefulness (A) alone. UW-SO inverse-loss weights collapse onto B (wB ≈ 0.96–1.00); not used.
+- Cold start M0: 5 and 10 equal on dev; 10 kept.
+- Status: pilot done. Planned test still needs the NavTree rival and MiniLM. Nothing in the public repo changed.
+
+## D48 · 2026-12-30 · Combination sweep: 15 combinations, pre-registered rule (research pilot)
+- Full table and method: `research/pilot/RESULTS_PILOT_SWEEP.md`; script `research/pilot/pilot3_sweep.py`; numbers `results_pilot3_sweep.json`.
+- Rule (fixed before results): choose on DEV (Recall@100, lambda on dev, tie-break partial rho_A given log words); test once for winner and baselines.
+- DEV: top 0.3186; five combinations within 0.005 (about two probes). Winner by rule: PROD_sigmoid (sigmoid(zA) x sigmoid(zB)), lambda 0.3.
+- TEST (302 probes, Recall@100): PROD 0.3013; usefulness A 0.3046; length-only 0.2583; flat cosine 0.2517. PROD minus A: -0.0033 [-0.027, +0.020].
+- Conclusion: no combination is distinguishable from usefulness alone. The combined radius is not supported by this pilot. Usefulness alone is the simplest default; PROD is the rule's winner. User decides.
+- Status: sweep done; test used once for the winner. No further test looks for this sweep.
+
+## D49 · 2026-12-30 · Default radius target: usefulness only (DECIDED by user)
+- Chosen over the rule winner of the combination sweep (D48, PROD_sigmoid). Reason: equal on test (-0.003, CI -0.027 to +0.020), simplest, answers the research question directly.
+- Contract §2.1 and PHASE_PLAN P4 updated. Combinations stay in the dev sweep as reported tables, not as the claim.
+- Status: decided. Planning items decided: repo/licence (D39), mapping (D41), session rule (D44), session 1 (D45), target (D49).
+
+## D50 · 2026-12-30 · Contract v3.1: consolidation; test contamination flagged (NEEDS USER DECISION)
+- Contract v3.1 consolidates D36–D49: sigmoid a=1, b=0 (pilot-consistent); pool = whole conversation; seed margin corrected to M3 (not M1); T2b–T2f added; T2 gets a partial-correlation requirement.
+- Test split already read in pilot and sweep. P6 is not a first look. Options: (a) keep test as main claim with disclosure; (b) grouped cross-validation over 10 conversations as main evidence (recommended).
+- M2 rival spec must be fixed before P3 (CONTRACT §12.4).
+- Status: contract v3.1 written; awaiting user approval and the D50 choice.
+
+## D51 · 2026-12-30 · Evaluation: grouped cross-validation over 10 conversations (DECIDED by user, D50 option A)
+- Five fixed pairs of conversations; nested selection of lambda, alpha, balancing inside each outer training pool (leave-one-pair-out). Pooled metrics with probe-level bootstrap; pass marks in CONTRACT_V3 §13.4.
+- Pilot numbers on conv-41/47 are a disclosed first look, not evidence.
+- M2 rival spec fixed (CONTRACT §13.6).
+- Status: decided. Contract v3.2 written; plan P5/P6 updated.
+
+## D52 · 2026-12-30 · Main method code (core package) written and tested; ANTI_DRIFT_PLAYBOOK adopted
+- User supplied `ANTI_DRIFT_PLAYBOOK.md`: filed as `workspace/prompts/00_core/ANTI_DRIFT_PLAYBOOK.md`, added to `PROMPT_MAP.md` (mandatory-read item 4, routing row, 00_core table). From now on: MCQ-only decisions with recommendations, no mid-task reports, one final report.
+- Core package `thetatree/` (repo root, for later copy to the public repo): `radius.py` (causal session-end rule, M0=10, neutral 0.5, sigmoid(z), SD floor 1e-3), `retrieve.py` (cosine + lam * radius, greedy word budget, stops at first misfit), `memory.py` (`ThetaTreeMemory`: radius computed and stored at add time, order and duplicate checks), `metrics.py` (recall any at budget, Spearman with average ties; numbers only).
+- Tests `tests/` (question-oriented, 19 tests): causality, cold start, session-1 rule, later-session rule, unit interval and monotonicity, memory fixed radii, budget, lam=0 equals flat cosine, cosine and budget hand cases, recall hand case, Spearman (scipy only in one test). All 19 pass (`python -m pytest -q tests`).
+- Not yet: data loader (P1), NavTree rival (M2), MiniLM embedder, Kaggle run, public repo, README/pyproject, CI.
+- Status: core written and green locally. Next decisions via MCQ.
+
+## D53 · 2026-12-30 · NavTree rival (M2) and baselines M0/M1 built; D37 corrected
+- **Correction to D37.** The arXiv listing for 2610.06902 lists ancillary code files (e.g. `code/asrmb/core/segtree.py`, `retrieval/navigated_fill.py`). D37 said no code exists; that was wrong. Per CONTRACT_V3 §13.6 the rival is still written from the paper's method text, and no code was read into the module. The user should decide whether to allow reading the paper's code for checking. Licence of the ancillary code is not yet verified.
+- Built: `thetatree/navtree.py` (`NavTreeIndex`, `navtree_retrieve`) following Sec. 3 and Algorithm 1: balanced binary segment tree over messages in session order (2n−1 nodes, depth ⌈log2 n⌉ tested); Steiner-active mask (union of root-to-anchor paths); hybrid frontier walk with min–max normalised (1−α)·cos + α·BM25 over the frontier; leaves-only emission; flat tail-fill ranked by percentile fused score. Paper defaults K_leaves=10, α=0.35. Zero LLM calls.
+- Choices the paper leaves open (documented in the module): BM25 standard (k1=1.5, b=0.75) on span text with leaf IDF; internal dense vector = normalised mean of descendant leaf vectors; percentile rank = share of leaves ≤ this score; no auto-scaling of K at tight budgets; a leaf that does not fit is skipped and filling continues (paper's rule), unlike the greedy stop used for M0, M1, M3.
+- `thetatree/baselines.py`: `recency` (M0) and `flat_similarity` (M1), both on the same greedy budget as M3.
+- Tests: `tests/test_navtree.py` (tree shape, budget, determinism, full budget returns all, oversize skip, rare exact term found with zero query vector — checked to fail with α=0, invalid inputs) and `tests/test_baselines.py`. All 33 tests pass locally (`results/tests/latest.txt`).
+- Not done yet: `pool.py` (shared-pool hash), `score.py` λ grid on dev (the score rule already lives in `retrieve.py`), MiniLM embedder, data loader, the LoCoMo runs. No comparison numbers exist yet; none are claimed.
+
+## D54 · 2026-12-30 · First baseline run on LoCoMo (M0, M1, M2), grouped folds, MiniLM
+- **What ran.** Kaggle run 52669696120 (kernel `a7medsleem/thetatree-baselines`, CPU, internet on). Embedder: `sentence-transformers/all-MiniLM-L6-v2`. Pool = whole conversation; budgets 50/100/200/400 words; 1,535 answerable probes (adversarial and no-evidence excluded). All five grouped folds (F1–F5) were run, not only conv-30/44. Reason: the baselines have no fitted parameters, so the folds introduce no selection. The pair F2 and F4 still contains conv-41 and conv-47 (the disclosed test pair, D50); this is a disclosure, not a selection.
+- **Code.** `thetatree/locomo.py` (loader, dia_id alignment check that stops the run on any mismatch), `thetatree/evaluate.py` (recall any/all, percentile bootstrap, paired bootstrap), `thetatree/embed.py` (MiniLM; hashing embedder for smoke tests only), `kaggle/baselines_dev/`. Tests: 44 passing (`results/tests/latest.txt`; Kaggle report `results/kaggle-baselines/latest.md`).
+- **Results (Recall@B, any evidence, pooled, %, 95% CI).**
+
+| Budget | M0 recency | M1 flat (MiniLM) | M2 NavTree | M2 − M1 (points, CI) | M2 − M0 |
+|---|---|---|---|---|---|
+| 50 | 0.1 | 12.5 [10.9, 14.2] | 9.0 [7.6, 10.4] | −3.5 [−5.3, −1.6] | +8.9 |
+| 100 | 0.2 | 21.9 [19.9, 24.2] | 20.4 [18.5, 22.5] | −1.5 [−3.8, +0.8] | +20.2 |
+| 200 | 0.6 | 31.9 [29.5, 34.3] | 39.1 [36.6, 41.4] | +7.2 [+5.0, +9.6] | +38.5 |
+| 400 | 2.4 | 43.6 [41.2, 46.2] | 54.1 [51.7, 56.7] | +10.5 [+8.2, +12.8] | +51.7 |
+
+- **Reading.** Recency is near zero: at these budgets only the last few messages fit. NavTree is the strongest baseline at 200 and 400 words, and flat similarity is stronger at 50 words. The best rival therefore changes with budget. The contract's pass mark (M3 beats the best of M0–M2 by ≥3 points) must be checked per budget against this table. At 200 and 400 words the bar is NavTree's result.
+- **Per fold.** NavTree beats flat at 200 words in four of five folds. The exception is F3 (flat 49.5, NavTree 47.5). At 400 words NavTree wins in all five folds.
+- **Caveats.** (1) NavTree uses the paper's defaults (K_leaves=10, α=0.35) with no tuning here. The paper's tight-budget auto-scaling is not implemented. (2) Our leaves are whole messages, not 100-token chunks, so NavTree's behaviour differs from the paper's setting. (3) The MiniLM licence has not been checked on the model card. (4) These are baseline numbers only. The radius model (M3) is not built yet, so no claim about ThetaTree is made.
+- Not done: M3 (radius head, training, frozen map), the shared-pool hash in `pool.py`, the λ selection on inner folds, and the grouped-CV M3 comparison.
+
+## D34 · 2026-12-30 · First real Kaggle run of the contract tests (MiniLM, frozen): results
+- **Run:** workflow `kaggle-main` (run 52772208440, branch commit `d44cb25`), kernel `a7medsleem/thetatree-main`, CPU, internet on, 11.3 min. Result file: `results/kaggle-main/latest.md` (committed by the bot). Status: `RUN_OK`, `ALL JOBS COMPLETE`.
+- **Embedder:** `sentence-transformers/all-MiniLM-L6-v2`, frozen (no fine-tuning). Reason: the contract freezes the embedder; fine-tuning on LoCoMo would change the method after seeing data and needs its own pre-registration (see the open item below).
+- **Tests:** 60 passed on Kaggle (includes the new length-head and M3-rule tests and the SciPy cross-check).
+- **Test size:** 1,535 answerable probes (F1 231, F2 351, F3 301, F4 341, F5 311), 5,882 messages in 10 conversations, each held out once.
+- **Results (pooled Recall@100, any evidence, %):** M0 0.20, M1 flat 21.89, M2 NavTree-style 20.39, M3 24.56. M3 minus M1 = +2.67 points, CI [+1.04, +4.23].
+- **T1/T3 (rival, pass mark 3 points, in ≥3 of 5 folds): FAIL.** Pooled gain 2.67 (below 3); 0 of 5 folds reach 3. CI is above 0, so the gain is real but below the pass mark. Per fold vs best rival: F1 0.00, F2 +0.28 (vs NavTree), F3 +1.99, F4 +2.05, F5 +0.32 (vs NavTree).
+- **T2 (radius vs usefulness, margin ≥ 0.05 over best control): FAIL.** ρ = 0.358 [0.336, 0.379]. Best control = length (0.348). Margin 0.010, CI [−0.016, +0.033]. Partial ρ given log(words) = 0.239 [0.215, 0.261], which passes its own sub-condition.
+- **T2b (per-conversation median > 0): PASS.** Median 0.35, range 0.26–0.45.
+- **G1 (dev gate, M3 vs M1 at B=100, inner dev): PASS.** Mean gap +3.11 points, all five folds positive.
+- **T4 (seed stability): NOT RUN.** The length head is closed-form ridge and MiniLM inference is deterministic, so there is no seed variation to measure. The master rules ask for 3+ seeds; this is an open gap (see below).
+- **Other rows, B=100:** M3 minus length control +0.59 [−0.91, +2.21] (not significant); M3 minus age control +2.80; M3 minus shuffled control +2.87. At B=200 and B=400 NavTree-style M2 beats M3 (−3.52 and −5.28).
+- **Cross-check:** M0, M1 and M2 pooled numbers match the earlier Kaggle baselines run (`results/kaggle-baselines/latest.md`) to rounding.
+- **Stand-in:** `results/local-hashing-full/latest.md` is the same pipeline with the hashing embedder (not the contract result). Hashing gave M3 16.2 vs M1 13.6 at B=100; MiniLM gives 24.6 vs 21.9. The real embedder changes the picture; the hashing numbers should not be quoted as results.
+- **Open items (need user decision):**
+  1. T4 has no seed source. Options: (a) accept "not applicable" and record it in the contract; (b) add a seeded stochastic step (for example a seeded head initialisation, or a seeded random-projection embedder) and pre-register the margin.
+  2. Fine-tuning the embedder was not done. If wanted, it is a new method and needs its own pre-registered test with a separate held-out split.
+  3. Kaggle workflow race fixed: the result push now rebases first (the first real run lost its result commit because the branch moved during the run).
+- Status: recorded. Pass marks T1/T3 and T2 failed on real data; the claim in `research/CONTRACT_V3.md` §13.4 is not supported by this run.
+
+## D35 · 2026-12-30 · Seed-stability test (T4) removed (user decision)
+- The user chose to remove the seed-stability test because it does not apply to this method (the length head is deterministic, so there was nothing to vary).
+- Removed from: `thetatree/main_run.py` (summary), `kaggle/thetatree_main/thetatree_main.py` (output section), `CONTRACT_V3.md` (§7, §12, §13.4, G3), `PHASE_PLAN.md` (P7, G3). Pass marks T1/T3, T2, T2b and G1 unchanged.
+- G1 (dev gate) keeps its threshold of 1.0 point; the label changed from "seed margin" to "fixed margin". Result unchanged.
+- The earlier results in D34 are unchanged. T4 was never measured.
+- Status: decided.

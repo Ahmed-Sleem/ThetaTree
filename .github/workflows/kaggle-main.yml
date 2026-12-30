@@ -1,0 +1,81 @@
+name: kaggle-main
+
+# Real ThetaTree run on Kaggle: pytest, real MiniLM embeddings, baselines M0-M2,
+# M3 with controls, five grouped folds, statistics (CONTRACT_V3 section 13).
+# CPU kernel (no GPU hours needed for frozen MiniLM); internet on (GitHub clone,
+# LoCoMo download, HuggingFace model download). Result file is committed back.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/2d59beb7-thetatree]
+    paths: [".github/workflows/kaggle-main.yml", "kaggle/thetatree_main/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  main:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Kaggle CLI
+        run: pip install -U kaggle
+      - name: Check secret is present (value is never printed)
+        run: |
+          if [ -z "$KAGGLE_API_TOKEN" ]; then echo "KAGGLE_API_TOKEN secret is missing"; exit 1; fi
+          echo "token present"
+      - name: Push kernel (CPU, internet on, 75-minute hard cap)
+        run: kaggle kernels push -p kaggle/thetatree_main -t 4500
+      - name: Wait for the run to finish (max 75 min)
+        run: |
+          mkdir -p results/kaggle-main
+          : > results/kaggle-main/status.txt
+          for i in $(seq 1 150); do
+            st=$(kaggle kernels status a7medsleem/thetatree-main 2>&1 || true)
+            echo "$(date -u +%T) $st" | tee -a results/kaggle-main/status.txt
+            if echo "$st" | grep -qiE 'complete|error|cancel'; then break; fi
+            sleep 30
+          done
+      - name: Download output and write the result file
+        run: |
+          mkdir -p out
+          kaggle kernels output a7medsleem/thetatree-main -p out -o || true
+          {
+            echo "# Kaggle main run (workflow run ${GITHUB_RUN_ID}, commit ${GITHUB_SHA})"
+            echo "## status lines"; cat results/kaggle-main/status.txt
+            echo "## output files"; ls -la out
+            for f in out/*.log; do
+              [ -f "$f" ] || continue
+              echo "## kernel stdout ($f, decoded)"
+              python3 scripts/decode_kaggle_log.py "$f"
+              echo
+            done
+            for f in out/*.txt; do [ -f "$f" ] && { echo "## $f"; cat "$f"; echo; }; done
+          } > results/kaggle-main/latest.md
+          if grep -q "ALL JOBS COMPLETE" results/kaggle-main/latest.md; then
+            if grep -q '"status": "ERROR"' results/kaggle-main/latest.md; then
+              echo "RESULT: RUN_WITH_JOB_ERRORS" | tee -a results/kaggle-main/latest.md
+            else
+              echo "RESULT: RUN_OK" | tee -a results/kaggle-main/latest.md
+            fi
+          else
+            echo "RESULT: FAILED" | tee -a results/kaggle-main/latest.md
+          fi
+      - name: Commit result file back to the branch
+        if: always()
+        run: |
+          git config user.name "kaggle-main-bot"
+          git config user.email "kaggle-main-bot@users.noreply.github.com"
+          git add results/kaggle-main
+          git commit -m "Kaggle main result (run ${GITHUB_RUN_ID})" || echo "nothing to commit"
+          for attempt in 1 2 3; do
+            git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin HEAD:"${GITHUB_REF_NAME}" && break
+            echo "push attempt ${attempt} failed; retrying"; sleep 5
+          done
