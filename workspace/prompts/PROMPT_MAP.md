@@ -7,7 +7,7 @@
 | Folder | What lives here |
 |---|---|
 | `00_core/` | Mandatory reliability & chunking originals, anti-drift on-track layer, sanitized master agent rules, planning, reuse/minimal-footprint, brainstorming, prompt creation |
-| `01_engineering/` | GitHub upload law, Chrome extension, Tauri macOS, PWA, OTA-shell (+ split chapters), Passkey/WebAuthn, SEO |
+| `01_engineering/` | GitHub upload law, Kaggle-via-GitHub-Actions playbook, Chrome extension, Tauri macOS, PWA, OTA-shell (+ split chapters), Passkey/WebAuthn, SEO |
 | `02_design/` | GUI rules, UI governance contract, website/pixel style presets, SVG vectorization, logo animation, Cyrkil design system, web-design bookmarks |
 | `03_research/` | Broad research law, modular paper orchestrator, Phases 1–14 playbooks (`PAPER_BUILD_PLAYBOOK` + split chapters, figures, experiments, peer review, LaTeX revision) |
 | `04_skills/` | Ready-to-load YAML agent skills (`humanizer.md`, `academic-humanizer-q1.md`) |
@@ -45,6 +45,7 @@
 | Peer review a paper (`QUICK` 6-line or `FULL`) | `03_research/PEER_REVIEW_PROMPT.md` | Read the full manuscript first |
 | Revise a LaTeX paper after peer review | `03_research/PAPER_REVISION_PLAYBOOK.md` *(LaTeX only, append-only old results, minimal disclosure)* | `03_research/EXPERIMENT_CODE_MASTER_RULES.md` if new runs are needed |
 | Humanize prose / remove AI patterns | `04_skills/humanizer.md` *(general/blog)* **OR** `04_skills/academic-humanizer-q1.md` *(Q1 academic — never mix)* | Check target tone first |
+| Run code on Kaggle GPU/CPU from GitHub Actions (push a kernel, read results back) | `01_engineering/KAGGLE_GPU_VIA_GITHUB_ACTIONS_PLAYBOOK.md` | `03_research/EXPERIMENT_CODE_MASTER_RULES.md` (cell rules), `01_engineering/GITHUB_PROJECT_UPLOAD_LAW.md` |
 | Publish a repo to GitHub | `01_engineering/GITHUB_PROJECT_UPLOAD_LAW.md` *(generic; safe in-chat PAT push & live-URL-only override)* | `08_personal/AHMED_PREFERENCES.md` **only if explicitly requested** |
 | PWA (no app store) | `01_engineering/PWA_NO_APP_STORE_PLAYBOOK.md` | `01_engineering/GENERAL_SEO_READINESS_PLAYBOOK.md`, `01_engineering/PASSKEY_WEBAUTHN_PLAYBOOK.md`, or `06_references/WALLET_PASSES_RESEARCH.md` only if in scope |
 | OTA-shell native wrapper app | `01_engineering/OTA_SHELL_APP_ARCHITECTURE_PLAYBOOK.md` *(or `01_engineering/ota_shell_app_playbook_chapters/INDEX.md`)* | `01_engineering/PASSKEY_WEBAUTHN_PLAYBOOK.md`, `02_design/GENERAL_GUI_AGENT_RULES.md` |
@@ -82,6 +83,7 @@
 | `01_engineering/ota_shell_app_playbook_chapters/INDEX.md` | **AI-friendly split chapters** (6 lossless chapters) for loading only the needed section of the OTA playbook. |
 | `01_engineering/PASSKEY_WEBAUTHN_PLAYBOOK.md` | Passwordless WebAuthn/passkey implementation & debugging playbook. |
 | `01_engineering/GENERAL_SEO_READINESS_PLAYBOOK.md` | Platform-neutral SEO readiness, launch, and audit playbook. |
+| `01_engineering/KAGGLE_GPU_VIA_GITHUB_ACTIONS_PLAYBOOK.md` | Kaggle runs from GitHub Actions: token and variables setup (user-only), kernel folder, workflow template, read-back loop (`results/*/latest.md`), failure table. GPU smoke run passed once; the variables template is untested. |
 
 ## `02_design/` — UI Governance, Systems, Styles & Vector Craft
 
