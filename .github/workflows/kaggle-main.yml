@@ -54,15 +54,7 @@ jobs:
             for f in out/*.log; do
               [ -f "$f" ] || continue
               echo "## kernel stdout ($f, decoded)"
-              python3 - "$f" <<'PYEOF'
-import json, sys
-raw = open(sys.argv[1], encoding="utf-8", errors="replace").read()
-try:
-    for e in json.loads(raw):
-        print(e.get("data", ""), end="")
-except Exception:
-    print(raw[-200000:])
-PYEOF
+              python3 scripts/decode_kaggle_log.py "$f"
               echo
             done
             for f in out/*.txt; do [ -f "$f" ] && { echo "## $f"; cat "$f"; echo; }; done
