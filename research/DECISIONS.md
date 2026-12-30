@@ -231,3 +231,11 @@ Stages, each a separate function so variants can be tried and compared:
 - The publication law's rules are applied: fixed metrics before test, one test-split run, claims limited to passed gates, claim-evidence matrix in P9.
 - Still OPEN: D27 (length to radius; recommendation rank among train messages), public repo name, and licence for our code (MIT proposed).
 - Status: written. Not yet approved by the user.
+
+## D39 · 2026-12-30 · User answers: repo and licence; radius meaning re-asked (D27 reopened)
+- **Repo and licence: DECIDED: option A.** Public repo `thetatree` under the user's account, MIT licence.
+- **D27 reopened.** The user's reading: radius = how overview vs detailed a message is (big = overview, small = detailed). The model is fine-tuned on dataset labels to predict it. This matches the earlier Phase 2 design and `B_level` (overview 1–5, rubric R1). D24 currently says radius = later usefulness (`A2_norm`). The two targets differ and must be chosen explicitly.
+- Caution: `B_level` is weak. 67% of messages are level 1 (README, known issue; B2 only changes the spacing).
+- Options put to the user: (A) usefulness `A2_norm` (D24, recommended for the research question); (B) overview `B2_pct` (user's reading); (C) combined.
+- Mapping question (rank percentile among train messages, D27 option A) asked again alongside.
+- Status: awaiting user answer. Nothing built.
