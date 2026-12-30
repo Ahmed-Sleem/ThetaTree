@@ -276,3 +276,4 @@ Stages, each a separate function so variants can be tried and compared:
 - Option X: keep as D44 (session 1 neutral; 5.6% of evidence has no radius signal).
 - Option Y: within session 1 only, use the messages earlier in the same session (still causal) once min_periods is reached; other sessions as D44.
 - Status: asked; awaiting answer.
+- **D45 DECIDED (user answer Y):** session 1 uses earlier messages of the same session once `min_periods` exists; all other sessions use the session-end rule. Contract §2.0 and PHASE_PLAN P4 updated.

@@ -17,7 +17,7 @@ Each message gets an embedding `v` in R^d.
 - Refreshed at **session end** (B-batch). A message in session k is scored with statistics from the earlier sessions only (sessions 1..k-1), never its own session. Radius is stored and fixed until the next refresh.
 - Score: `z = (s - mu) / sd` of the raw length-head score `s` against that history. `sd` uses a floor (`min_periods`, value set on dev) so that a near-empty history gives no blow-up.
 - Messages with too little history (before `min_periods` earlier messages exist) get the **neutral radius 0.5** (cold start, D44). Every message still gets a radius; none is skipped.
-- Consequence (measured): session 1 has 224 messages (3.8%) but holds 5.6% of answerable evidence items. Under this rule all session-1 messages get 0.5. The cost is reported in T2 and in the results. Alternative for user decision in D45.
+- Session 1 (D45, decided Y): session 1 has 224 messages (3.8%) but holds 5.6% of answerable evidence items. Inside session 1 only, a message uses the earlier messages of the same session once `min_periods` exists (still causal). Sessions 2 onward follow the session-end rule. Messages before `min_periods` in session 1 get 0.5.
 
 - Radius is **relative to the conversation**, not global. Each conversation's radius targets are normalised within that conversation, so a conversation's most overview message is near 1 and its most detailed is near 0.
 - Less radius is the normal case: most messages in a task are detail. Training must not let the majority detail messages dominate: class-balanced sampling by radius bin, within each conversation, on train only.
