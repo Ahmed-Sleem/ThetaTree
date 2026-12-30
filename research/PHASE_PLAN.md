@@ -10,7 +10,7 @@ Standing rules for every phase (reread before each phase, publication law §7 an
 - Test split is touched only in P8 and P9, once each.
 - Each decision goes to `research/DECISIONS.md` the same turn.
 
-Blocking open items before P4: D40 (target variant default) and D41 (sigmoid mapping). Repo and licence are decided (D39).
+Decided before P4: radius = usefulness only (D49), sigmoid mapping (D41), session-end causal rule (D44), session 1 within-session history (D45), neutral 0.5 cold start (D44). Repo and licence decided (D39).
 
 ---
 
@@ -71,7 +71,7 @@ Blocking open items before P4: D40 (target variant default) and D41 (sigmoid map
 **Entry gate:** P3 exit; D41 answered by the user.
 **Required reread:** CONTRACT_V3 §2, §5.1, §5.2, §9 (G1); stable-sphere `spex/harmony.py` (`solve_temperature`, `neff`), `spex/select.py` (temperature selector), `spex/metrics.py` (PIP, drift); D24, D27 (rank-percentile recommendation).
 **Build only:**
-- `thetatree/radius.py`: direction = normalised embedding; length head gives raw score `s`; radius = sigmoid(a·z + b), where z is the within-conversation z-score against earlier sessions (D44), with session 1 using earlier messages of the same session (D45), neutral 0.5 before `min_periods`, stored and refreshed at session end (D44). Length head trained once on train, then frozen (no retraining per conversation). Targets per conversation: R-use (`A2_norm`), R-over (`B_level`/5 normalised per conversation), R-both (mean). Class-balanced sampling by radius bin within each conversation (train only).
+- `thetatree/radius.py`: direction = normalised embedding; length head gives raw score `s`; radius = sigmoid(a·z + b), where z is the within-conversation z-score against earlier sessions (D44), with session 1 using earlier messages of the same session (D45), neutral 0.5 before `min_periods`, stored and refreshed at session end (D44). Length head trained once on train, then frozen (no retraining per conversation). Default target: usefulness only (D49); combinations are dev-sweep reports only (D48). Targets per conversation: R-use (`A2_norm`), R-over (`B_level`/5 normalised per conversation), R-both (mean). Class-balanced sampling by radius bin within each conversation (train only).
 - `thetatree/train.py`: fine-tune the MiniLM-L6 embedder on train evidence pairs (contrastive, batch 32, about 150 steps), with the temperature from `solve_temperature`. Reports PIP and drift against the frozen base (stable-sphere metrics) and the replay floor.
 - `thetatree/freeze.py`: writes the frozen weights hash and map parameters into a manifest file.
 **Must not build:** any use of dev or test labels; any learned step after freeze.

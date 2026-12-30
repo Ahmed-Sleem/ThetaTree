@@ -300,3 +300,8 @@ Stages, each a separate function so variants can be tried and compared:
 - TEST (302 probes, Recall@100): PROD 0.3013; usefulness A 0.3046; length-only 0.2583; flat cosine 0.2517. PROD minus A: -0.0033 [-0.027, +0.020].
 - Conclusion: no combination is distinguishable from usefulness alone. The combined radius is not supported by this pilot. Usefulness alone is the simplest default; PROD is the rule's winner. User decides.
 - Status: sweep done; test used once for the winner. No further test looks for this sweep.
+
+## D49 · 2026-12-30 · Default radius target: usefulness only (DECIDED by user)
+- Chosen over the rule winner of the combination sweep (D48, PROD_sigmoid). Reason: equal on test (-0.003, CI -0.027 to +0.020), simplest, answers the research question directly.
+- Contract §2.1 and PHASE_PLAN P4 updated. Combinations stay in the dev sweep as reported tables, not as the claim.
+- Status: decided. Planning items decided: repo/licence (D39), mapping (D41), session rule (D44), session 1 (D45), target (D49).

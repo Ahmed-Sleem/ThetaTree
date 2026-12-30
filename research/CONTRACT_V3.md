@@ -22,7 +22,12 @@ Each message gets an embedding `v` in R^d.
 - Radius is **relative to the conversation**, not global. Each conversation's radius targets are normalised within that conversation, so a conversation's most overview message is near 1 and its most detailed is near 0.
 - Less radius is the normal case: most messages in a task are detail. Training must not let the majority detail messages dominate: class-balanced sampling by radius bin, within each conversation, on train only.
 
-### 2.1 Radius targets (variants, compared on dev)
+### 2.1 Radius targets (DEFAULT decided by the user, D49)
+
+Default radius = usefulness only (`A2_norm`, R-use), with the session-end causal rule (D44, D45), the neutral 0.5 cold start (M0 = 10), and the sigmoid mapping (D41).
+Combinations (R-over, R-both, and the 15 combinations of D48) stay in the dev sweep and are reported as a table; they are not the claim.
+
+### 2.1a Radius targets (variants, compared on dev)
 
 | Variant | Target (train labels, per conversation) | Source column |
 |---|---|---|
