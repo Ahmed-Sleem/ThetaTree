@@ -277,3 +277,9 @@ Stages, each a separate function so variants can be tried and compared:
 - Option Y: within session 1 only, use the messages earlier in the same session (still causal) once min_periods is reached; other sessions as D44.
 - Status: asked; awaiting answer.
 - **D45 DECIDED (user answer Y):** session 1 uses earlier messages of the same session once `min_periods` exists; all other sessions use the session-end rule. Contract §2.0 and PHASE_PLAN P4 updated.
+
+## D46 · 2026-12-30 · Output mapping confirmed; combined target via loss-level weighting (PROPOSED, awaiting yes)
+- **Mapping: DECIDED (user answer A):** radius = sigmoid(a·z + b), z = within-conversation z-score (D44, D45).
+- **Combination: user asked for a new complex combination, not an average.** Research (RELATIVE_RADIUS_NOTE §16): combine losses, not labels. Label aggregation may not be Pareto optimal (arXiv 2504.11284). Weights from UW-SO (arXiv 2408.07985): softmax of inverse losses with one temperature T, set on dev. Kendall UW overfits (IJCV 2025). Label-model weak supervision needs ≥3 sources, so not usable with 2 labels.
+- Rule: use the learned combined head only if it beats both single-target heads on dev; else use the best single target. Fixed now.
+- Status: proposed; user to confirm.

@@ -28,7 +28,7 @@ Each message gets an embedding `v` in R^d.
 |---|---|---|
 | R-use | usefulness later | `A2_norm` (already per conversation) |
 | R-over | overview | `B_level` / 5, normalised per conversation (`B2_pct` is global, not used) |
-| R-both | mean of R-use and R-over | both |
+| R-loss (default candidate) | one head trained on both targets with UW-SO weights (loss-level combination, not a label average; note §16) | both |
 
 - All variants use the same embedder, training budget, and seeds.
 - The variant is chosen on **dev** only (Recall@100 and ρ on dev). It is then frozen. Test is run once with the chosen variant. The other variants are reported on test as a table (not as a claim), so the choice is visible.

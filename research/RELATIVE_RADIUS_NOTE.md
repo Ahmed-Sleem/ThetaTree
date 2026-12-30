@@ -138,3 +138,24 @@ Cold start (the user's instruction: no message may be skipped): every message ge
 - Stored at write time (S-write) as the main design. Batch refresh at session end (B-batch) as a dev comparator. Recompute per probe is rejected for the main claim (not reproducible across probes).
 - Balance: DenseWeight per conversation; LDS as fallback.
 - Tests: T2b relativity, T2c causality, T2d prior sensitivity, T2e balance, plus a new T2f: S-write vs B-batch on dev.
+
+## 16. Combining the two signals (search 2026-12-30)
+
+Question: combine overview (B) and usefulness (A2) into one radius with a suitable, not averaged, combination.
+
+Sources and takeaways:
+- **Multi-task uncertainty weighting** (Kendall, Gal, Cipolla, CVPR 2018). Learns one weight per task from homoscedastic noise: L = Σ (1/(2σ_k²)) L_k + log σ_k. Noisy tasks get less weight automatically. https://openaccess.thecvf.com/content_cvpr_2018/papers/Kendall_Multi-Task_Learning_Using_CVPR_2018_paper.pdf
+- **UW-SO** (arXiv 2408.07985). Kendall weighting overfits and is sensitive to initialisation. The analytic optimum is weights proportional to inverse task losses, normalised by a tempered softmax with one temperature T. https://arxiv.org/html/2408.07985v1 ; critique of UW overfitting: https://link.springer.com/article/10.1007/s11263-025-02625-x
+- **Loss aggregation vs label aggregation** (arXiv 2504.11284, bipartite ranking from multiple labels). Combining losses (weighted sum) gives Pareto-optimal scorers. Combining labels into one target (sum or product) "may not always produce Pareto optimal solutions". This is the key result for our question: combine at the loss, not into a new label. https://arxiv.org/html/2504.11284v2
+- **Multi-label LTR as multi-objective optimisation** (arXiv 2207.03060). Linear scalarisation and Weighted Chebyshev give a family of trade-offs; choose one point by preference. https://arxiv.org/pdf/2207.03060
+- **Snorkel / weak-supervision label models** (Ratner et al.; uws library, ICLR 2022). Learn each source's accuracy from agreement without ground truth. Caveat for us: agreement estimation needs at least three independent sources. We have two labels, so accuracies are not identifiable from agreement. Not usable as the main method here. https://github.com/SprocketLab/universalizing-weak-supervision
+
+Conclusion: the best combination is at the loss level. One head, one radius output, trained on both targets with learned weights (UW-SO with one tempered softmax temperature T set on dev). The combined "target" then exists only as the trained behaviour, which keeps the radius a single number. The label-level average and product are rejected for the main claim.
+
+Proposed radius-training design (to be confirmed):
+- Targets per conversation (train only): t_use = A2_norm; t_over = B_level/5 normalised within conversation.
+- Loss: L = w_use · L_use + w_over · L_over, where w = UW-SO weights (softmax of inverse losses, temperature T on dev). No manual weights.
+- Output: raw score s → z-score against earlier sessions (D44, D45) → sigmoid(a z + b) (D41, confirmed).
+- Dev comparison: learned combined vs use-only vs over-only. The combined model is used only if it beats both on dev Recall@100 and on ρ with the usefulness label. Otherwise the best single target is used (decision rule fixed now).
+- Imbalance: DenseWeight per conversation (α on dev).
+- Tests: T2b relativity, T2c causality, T2d prior sensitivity, T2e balance, T2f combined-vs-single on dev.
