@@ -19,12 +19,11 @@ EMBEDDER = "minilm"                              # "minilm" (real, Kaggle) or "h
 SMOKE = False                                    # True: tiny grid, 50 bootstrap resamples, all code paths
 RUN_TESTS = True                                 # run tests/ before the experiment
 BUDGET_MINUTES = 100                             # hard stop between jobs (rules section 3)
-OUT_DIR = "/kaggle/working"
 CACHE_DIR = "/kaggle/working/cache"              # resume aid only (rules section 4)
 # ----------------------------------------------------------------------------
 
 T_START = time.time()
-PRINTED = []
+PRINTED = []  # kept for the status line only; results are printed, not written as files
 JOB_ORDER = (["tests"] if RUN_TESTS else []) + ["baselines"] + [f"fold:{n}" for n in ["F1", "F2", "F3", "F4", "F5"]]
 
 
@@ -298,6 +297,3 @@ out(f"elapsed minutes: {elapsed_min():.1f} of budget {BUDGET_MINUTES}")
 out("ALL JOBS COMPLETE" if complete and jobs_done == jobs_total and summary is not None
     else "RE-RUN THIS CELL to continue")
 
-os.makedirs(OUT_DIR, exist_ok=True)
-with open(os.path.join(OUT_DIR, "console.txt"), "w") as fh:
-    fh.write("\n".join(PRINTED) + "\n")
