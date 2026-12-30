@@ -1,0 +1,59 @@
+name: kaggle-eval
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/2d59beb7-thetatree]
+    paths: [".github/workflows/kaggle-eval.yml", "kaggle/thetatree_eval/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Kaggle CLI
+        run: pip install -U kaggle
+      - name: Check secret is present (value is never printed)
+        run: |
+          if [ -z "$KAGGLE_API_TOKEN" ]; then echo "KAGGLE_API_TOKEN secret is missing"; exit 1; fi
+          echo "token present"
+      - name: Push kernel (CPU, internet on for the git clone, 15-minute cap)
+        run: kaggle kernels push -p kaggle/thetatree_eval -t 900
+      - name: Wait for the run to finish (max 25 min)
+        run: |
+          mkdir -p results/kaggle-eval
+          : > results/kaggle-eval/status.txt
+          for i in $(seq 1 50); do
+            st=$(kaggle kernels status a7medsleem/thetatree-eval 2>&1 || true)
+            echo "$(date -u +%T) $st" | tee -a results/kaggle-eval/status.txt
+            if echo "$st" | grep -qiE 'complete|error|cancel'; then break; fi
+            sleep 30
+          done
+      - name: Download output and check
+        run: |
+          mkdir -p out
+          kaggle kernels output a7medsleem/thetatree-eval -p out -o || true
+          {
+            echo "# Kaggle eval run (workflow run ${GITHUB_RUN_ID})"
+            echo "## status lines"; cat results/kaggle-eval/status.txt
+            echo "## output files"; ls -la out
+            for f in out/*; do echo "### $f"; cat "$f"; echo; done
+          } > results/kaggle-eval/latest.md
+          if grep -q "pytest: exit 0" results/kaggle-eval/latest.md; then echo "RESULT: TESTS_PASSED" | tee -a results/kaggle-eval/latest.md; else echo "RESULT: FAILED" | tee -a results/kaggle-eval/latest.md; fi
+      - name: Commit result file back to the branch
+        if: always()
+        run: |
+          git config user.name "kaggle-eval-bot"
+          git config user.email "kaggle-eval-bot@users.noreply.github.com"
+          git add results/kaggle-eval
+          git commit -m "Kaggle eval result (run ${GITHUB_RUN_ID})" || echo "nothing to commit"
+          git push origin HEAD:${GITHUB_REF_NAME} || echo "push failed"
