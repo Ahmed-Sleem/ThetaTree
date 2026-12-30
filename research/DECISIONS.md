@@ -265,3 +265,14 @@ Stages, each a separate function so variants can be tried and compared:
 - Cold start: every message gets a radius (no-skip rule from the user). Early messages use a train-only prior with weight n0/(n0+t); z-score is 0 with no scaling until min_periods (fix from masters_thesis #1056).
 - Precedents: LRE (arXiv 2606.20954), GATE (arXiv 2612.43628), SWN (sliding-window z-score), DenseWeight.
 - Status: researched; awaiting user yes on §15 in RELATIVE_RADIUS_NOTE.md. Nothing built.
+
+## D44 · 2026-12-30 · Radius rule: session-end refresh (B) and neutral 0.5 cold start (B) (DECIDED by user)
+- Main radius rule: refreshed at session end. Messages in session k use statistics from sessions 1..k-1 only. Stored until the next refresh. Per-probe recomputation not used.
+- Cold start: messages with too little history get neutral radius 0.5. Every message gets a radius (no-skip rule).
+- Measured consequence: session 1 = 224 messages (3.8%) but 131 of 2,359 evidence items in answerable probes (5.6%). Under this rule all of session 1 gets 0.5.
+- Status: decided. Contract §2.0 updated. Cost raised for a user decision (D45).
+
+## D45 · 2026-12-30 · Session 1 under the session-end rule (OPEN, user to choose)
+- Option X: keep as D44 (session 1 neutral; 5.6% of evidence has no radius signal).
+- Option Y: within session 1 only, use the messages earlier in the same session (still causal) once min_periods is reached; other sessions as D44.
+- Status: asked; awaiting answer.

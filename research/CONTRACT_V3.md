@@ -12,6 +12,13 @@ When an agent starts a task long after a fact was said, does its memory still fi
 Each message gets an embedding `v` in R^d.
 - Direction `θ = v/|v|` = topic (on the sphere).
 - Radius `r` in [0, 1] = how overview the message is, or how useful it will be later. `r` is **not** message length. `|v|` is only the model's output that is trained to match the radius target.
+### 2.0 Radius rule (decided 2026-12-30, D44)
+
+- Refreshed at **session end** (B-batch). A message in session k is scored with statistics from the earlier sessions only (sessions 1..k-1), never its own session. Radius is stored and fixed until the next refresh.
+- Score: `z = (s - mu) / sd` of the raw length-head score `s` against that history. `sd` uses a floor (`min_periods`, value set on dev) so that a near-empty history gives no blow-up.
+- Messages with too little history (before `min_periods` earlier messages exist) get the **neutral radius 0.5** (cold start, D44). Every message still gets a radius; none is skipped.
+- Consequence (measured): session 1 has 224 messages (3.8%) but holds 5.6% of answerable evidence items. Under this rule all session-1 messages get 0.5. The cost is reported in T2 and in the results. Alternative for user decision in D45.
+
 - Radius is **relative to the conversation**, not global. Each conversation's radius targets are normalised within that conversation, so a conversation's most overview message is near 1 and its most detailed is near 0.
 - Less radius is the normal case: most messages in a task are detail. Training must not let the majority detail messages dominate: class-balanced sampling by radius bin, within each conversation, on train only.
 
