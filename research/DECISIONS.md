@@ -239,3 +239,14 @@ Stages, each a separate function so variants can be tried and compared:
 - Options put to the user: (A) usefulness `A2_norm` (D24, recommended for the research question); (B) overview `B2_pct` (user's reading); (C) combined.
 - Mapping question (rank percentile among train messages, D27 option A) asked again alongside.
 - Status: awaiting user answer. Nothing built.
+
+## D40 · 2026-12-30 · Radius is per conversation; target variants (PROPOSED, user reviewed the idea)
+- Radius = overview (B) or usefulness later (A), or both, normalised within each conversation. Not message length.
+- Three variants (R-use, R-over, R-both) compared on dev; the chosen one is frozen; test runs once; others reported as a table.
+- Training is class-balanced by radius bin within each conversation (train only) to counter the majority of detail messages.
+- Per-conversation normalisation at run time uses only messages before the probe (pool), never labels.
+- Status: proposed. Default variant to be confirmed by the user.
+
+## D41 · 2026-12-30 · Output mapping: sigmoid, no percentile (PROPOSED, awaiting user yes)
+- The length head is trained to predict the target; output through sigmoid to (0, 1). Percentile mapping (old D27 option A) withdrawn: it forces a flat spread.
+- Status: awaiting user yes.

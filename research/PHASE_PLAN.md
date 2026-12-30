@@ -10,13 +10,13 @@ Standing rules for every phase (reread before each phase, publication law §7 an
 - Test split is touched only in P8 and P9, once each.
 - Each decision goes to `research/DECISIONS.md` the same turn.
 
-Blocking open items before P0 can finish: D27 (length → radius), repo name, licence (see CONTRACT_V3 §11).
+Blocking open items before P4: D40 (target variant default) and D41 (sigmoid mapping). Repo and licence are decided (D39).
 
 ---
 
 ### P0 — Repo skeleton, licence, attribution, and CI
 **Purpose:** a public, empty but installable `thetatree` repo with licence, attribution, and CI, so every later phase has a home and a legal base.
-**Entry gate:** CONTRACT_V3 approved; open items in §11 answered by the user.
+**Entry gate:** CONTRACT_V3 approved; repo and licence decided (D39).
 **Required reread:** CONTRACT_V3 §3, §8, §11; `GITHUB_PROJECT_UPLOAD_LAW.md` (no internal docs, no dates, no session labels in the public tree); `EXPERIMENT_CODE_MASTER_RULES.md`; `ATTRIBUTIONS.md`; the sentence-transformers and all-MiniLM-L6-v2 model cards (licence check).
 **Build only:**
 - Public repo `thetatree`: `pyproject.toml`, `LICENSE`, `README.md` (how to install, how to run tests, citation placeholders), `ATTRIBUTIONS.md` (LongMemEval MIT, RAPTOR MIT not used, stable-sphere MIT, NavTree method only, LoCoMo CC BY-NC data not stored), `.github/workflows/ci.yml` running pytest on CPU.
@@ -68,10 +68,10 @@ Blocking open items before P0 can finish: D27 (length → radius), repo name, li
 
 ### P4 — Radius model (direction pairs, length to radius)
 **Purpose:** learn the length-to-usefulness map on train only, using the stable-sphere temperature rule, then freeze it.
-**Entry gate:** P3 exit; D27 answered by the user.
+**Entry gate:** P3 exit; D41 answered by the user.
 **Required reread:** CONTRACT_V3 §2, §5.1, §5.2, §9 (G1); stable-sphere `spex/harmony.py` (`solve_temperature`, `neff`), `spex/select.py` (temperature selector), `spex/metrics.py` (PIP, drift); D24, D27 (rank-percentile recommendation).
 **Build only:**
-- `thetatree/radius.py`: direction = normalised embedding; length `|v|`; mapping `f` chosen by D27 (recommended: percentile of `|v|` among **train** messages); usefulness target `A2_norm`.
+- `thetatree/radius.py`: direction = normalised embedding; length head predicts the radius target through a sigmoid (D41). Targets per conversation: R-use (`A2_norm`), R-over (`B_level`/5 normalised per conversation), R-both (mean). Class-balanced sampling by radius bin within each conversation (train only).
 - `thetatree/train.py`: fine-tune the MiniLM-L6 embedder on train evidence pairs (contrastive, batch 32, about 150 steps), with the temperature from `solve_temperature`. Reports PIP and drift against the frozen base (stable-sphere metrics) and the replay floor.
 - `thetatree/freeze.py`: writes the frozen weights hash and map parameters into a manifest file.
 **Must not build:** any use of dev or test labels; any learned step after freeze.

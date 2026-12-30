@@ -7,13 +7,37 @@ Date: 2026-12-30. Owner decisions are in `DECISIONS.md` (D18, D24–D29, D35). O
 
 When an agent starts a task long after a fact was said, does its memory still find the old, important fact, using the same word budget as simple alternatives?
 
-## 2. Idea under test (D24)
+## 2. Idea under test (D24, revised 2026-12-30 after user review)
 
 Each message gets an embedding `v` in R^d.
-- Direction `θ = v/|v|` = topic.
-- Radius `r = f(|v|)` in [0, 1] = predicted usefulness later.
-- `f` is learned on the **train split only**, then frozen before any test run.
-- Retrieval scores a message by a combination of direction match to the query and radius (the score rule is fixed in phase P3 on dev, then frozen).
+- Direction `θ = v/|v|` = topic (on the sphere).
+- Radius `r` in [0, 1] = how overview the message is, or how useful it will be later. `r` is **not** message length. `|v|` is only the model's output that is trained to match the radius target.
+- Radius is **relative to the conversation**, not global. Each conversation's radius targets are normalised within that conversation, so a conversation's most overview message is near 1 and its most detailed is near 0.
+- Less radius is the normal case: most messages in a task are detail. Training must not let the majority detail messages dominate: class-balanced sampling by radius bin, within each conversation, on train only.
+
+### 2.1 Radius targets (variants, compared on dev)
+
+| Variant | Target (train labels, per conversation) | Source column |
+|---|---|---|
+| R-use | usefulness later | `A2_norm` (already per conversation) |
+| R-over | overview | `B_level` / 5, normalised per conversation (`B2_pct` is global, not used) |
+| R-both | mean of R-use and R-over | both |
+
+- All variants use the same embedder, training budget, and seeds.
+- The variant is chosen on **dev** only (Recall@100 and ρ on dev). It is then frozen. Test is run once with the chosen variant. The other variants are reported on test as a table (not as a claim), so the choice is visible.
+- `B_level` is weak (67% of messages are level 1). Its results are reported with that caveat.
+
+### 2.2 From training output to radius (no percentile)
+
+- The length head predicts the target directly. Its output goes through a sigmoid, so it is always in (0, 1).
+- No percentile or rank mapping is used. (Percentiles force a flat spread, which contradicts "most messages are detail".)
+- At run time, the radius of a message is computed from its own output. It is **not** rescaled by any label. If a per-conversation rescale is used at inference, it uses only the messages before the probe time (the pool), never labels.
+
+### 2.3 Scoring
+
+- Retrieval score = direction match to the query + λ × radius, with λ chosen on dev (P3), then frozen.
+
+- Stable-sphere parts (§5.1) are used for direction training only.
 
 ## 3. Definition of done (for the whole project)
 
@@ -131,6 +155,7 @@ Pass/fail is reported as a number with its CI. No test is "passed" by eye.
 
 ## 11. Open items
 
-- **OPEN D27**: length to radius mapping. Recommendation: **rank among train messages** (percentile on train). Reasons in D35. Awaiting user yes.
-- **OPEN**: public repo name and licence for our code (MIT proposed, compatible with the MIT code reused).
+- **OPEN D40**: radius target variant (R-use, R-over, R-both): choose on dev in P5; the user is asked to confirm the default (R-use recommended).
+- **OPEN D41**: output mapping. Recommended: sigmoid of the length head (no percentile). Awaiting user yes.
+- Repo: public `thetatree`, MIT (D39, decided).
 - **OPEN**: score rule combining direction and radius in M3 (fixed on dev in P3).
