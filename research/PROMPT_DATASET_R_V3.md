@@ -10,12 +10,12 @@ You are building a new label dataset from the LoCoMo conversations. Work slowly 
 - Earlier we had a problem. The old test label (called A) counts how many later questions cite a message. The old training label (called B) was judged by an earlier labeller. The old scorer was trained on the citation label and tested on the same citations. That is circular, so the test is not fair.
 - Your job: make a NEW copy of the dataset, called **v3**. In v3 the training label **r** is a fresh, blind judgement of each message, made with the approved rubric R1. It must not use citations, questions, or evidence.
 - Column A (citation count) stays in v3 **only as the test target**. Never use A to set r.
-- You will label all **5,882 messages in 10 conversations**. There are about 148 batches of 40 messages.
+- You will label all **5,882 messages in 10 conversations**. There are 152 batches of 40 messages in total (see the table in section 6).
 
 ## 2. Read these files first, in this order (and only these)
 
 1. `research/RUBRIC_R1.md`. This is the ONLY rubric. Read it completely. It is short. Re-read it before every batch.
-2. `research/SCORING_INSTRUCTIONS.md`, sections 0, 1, 4 and 7. (Section 4 repeats the rubric. Section 7 is the git rules.)
+2. `research/SCORING_INSTRUCTIONS.md`, sections 0, 4 and 7 only. (Section 4 repeats the rubric. Section 7 is the git rules.) IMPORTANT: that file was written for the OLD v1 dataset. Its section 1 (columns), its output paths (`data/derived/r_labels/`), its section 3 (score A) and its section 5 (old checks) do NOT apply to v3. If anything there conflicts with this prompt, this prompt wins. Do not follow the old column list or old output paths.
 3. `research/DECISIONS.md`, entries D6, D9, D12, D13. (Background only.)
 4. This file. Re-read section 5 before each conversation.
 
@@ -36,8 +36,9 @@ Run these from the repository root `/home/user/ThetaTree`:
 ```bash
 git branch --show-current          # must print: arena/2d59beb7-thetatree
 bash scripts/fetch_datasets.sh locomo
-python3 scripts/make_r_v3_worksheet.py conv-26   # test that it runs; see section 5
 ```
+
+Do NOT run `make_r_v3_worksheet.py` yet. It creates files that must be created exactly once, in step 5.1 of each conversation.
 
 If `git branch --show-current` shows any other branch, stop (section 9). Never create, switch, or push to any other branch. Never force-push.
 
@@ -110,9 +111,14 @@ After writing each batch file, check it:
 Do not start the next batch until the current one passes these checks.
 
 **Step 5.3. Second pass (a blind recheck of some messages).** After all batches are written, and BEFORE you merge:
-- Pick every message whose `msg_index` is a multiple of 25 (0, 25, 50, ...). Do NOT open the batch files for this step.
+- Pick every message whose `msg_index` is a multiple of 25 (0, 25, 50, ...). Do NOT open the batch files for this step. Judge each picked message again from the worksheet, alone, with the rubric.
 - Re-read those messages from the worksheet and write `data/derived/r_v3_worksheets/CONV_recheck.csv` with the header `msg_index,r_level_recheck` and one row per picked message.
-- Only then compare with the batch files. Count how many levels are equal. Write the number down: "agreement X of Y". Do not change the batch files because of the recheck unless you find a clear mistake. If you do change a row, write that in the notes for the report (section 7).
+- Only then run this command, which compares the two and prints "agreement X of Y" and every disagreement:
+  ```bash
+  python3 scripts/recheck_r_v3.py CONV
+  ```
+- Write the X and Y down for the commit message and the report.
+- Do not change the batch files because of the recheck unless you find a clear mistake. If you change a row, write that change in the report (section 7). Do not change any level just to match the recheck.
 
 **Step 5.4. Merge and check.**
 ```bash
