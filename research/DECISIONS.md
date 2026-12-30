@@ -332,3 +332,20 @@ Stages, each a separate function so variants can be tried and compared:
 - `thetatree/baselines.py`: `recency` (M0) and `flat_similarity` (M1), both on the same greedy budget as M3.
 - Tests: `tests/test_navtree.py` (tree shape, budget, determinism, full budget returns all, oversize skip, rare exact term found with zero query vector — checked to fail with α=0, invalid inputs) and `tests/test_baselines.py`. All 33 tests pass locally (`results/tests/latest.txt`).
 - Not done yet: `pool.py` (shared-pool hash), `score.py` λ grid on dev (the score rule already lives in `retrieve.py`), MiniLM embedder, data loader, the LoCoMo runs. No comparison numbers exist yet; none are claimed.
+
+## D54 · 2026-12-30 · First baseline run on LoCoMo (M0, M1, M2), grouped folds, MiniLM
+- **What ran.** Kaggle run 52669696120 (kernel `a7medsleem/thetatree-baselines`, CPU, internet on). Embedder: `sentence-transformers/all-MiniLM-L6-v2`. Pool = whole conversation; budgets 50/100/200/400 words; 1,535 answerable probes (adversarial and no-evidence excluded). All five grouped folds (F1–F5) were run, not only conv-30/44. Reason: the baselines have no fitted parameters, so the folds introduce no selection. The pair F2 and F4 still contains conv-41 and conv-47 (the disclosed test pair, D50); this is a disclosure, not a selection.
+- **Code.** `thetatree/locomo.py` (loader, dia_id alignment check that stops the run on any mismatch), `thetatree/evaluate.py` (recall any/all, percentile bootstrap, paired bootstrap), `thetatree/embed.py` (MiniLM; hashing embedder for smoke tests only), `kaggle/baselines_dev/`. Tests: 44 passing (`results/tests/latest.txt`; Kaggle report `results/kaggle-baselines/latest.md`).
+- **Results (Recall@B, any evidence, pooled, %, 95% CI).**
+
+| Budget | M0 recency | M1 flat (MiniLM) | M2 NavTree | M2 − M1 (points, CI) | M2 − M0 |
+|---|---|---|---|---|---|
+| 50 | 0.1 | 12.5 [10.9, 14.2] | 9.0 [7.6, 10.4] | −3.5 [−5.3, −1.6] | +8.9 |
+| 100 | 0.2 | 21.9 [19.9, 24.2] | 20.4 [18.5, 22.5] | −1.5 [−3.8, +0.8] | +20.2 |
+| 200 | 0.6 | 31.9 [29.5, 34.3] | 39.1 [36.6, 41.4] | +7.2 [+5.0, +9.6] | +38.5 |
+| 400 | 2.4 | 43.6 [41.2, 46.2] | 54.1 [51.7, 56.7] | +10.5 [+8.2, +12.8] | +51.7 |
+
+- **Reading.** Recency is near zero: at these budgets only the last few messages fit. NavTree is the strongest baseline at 200 and 400 words, and flat similarity is stronger at 50 words. The best rival therefore changes with budget. The contract's pass mark (M3 beats the best of M0–M2 by ≥3 points) must be checked per budget against this table. At 200 and 400 words the bar is NavTree's result.
+- **Per fold.** NavTree beats flat at 200 words in four of five folds. The exception is F3 (flat 49.5, NavTree 47.5). At 400 words NavTree wins in all five folds.
+- **Caveats.** (1) NavTree uses the paper's defaults (K_leaves=10, α=0.35) with no tuning here. The paper's tight-budget auto-scaling is not implemented. (2) Our leaves are whole messages, not 100-token chunks, so NavTree's behaviour differs from the paper's setting. (3) The MiniLM licence has not been checked on the model card. (4) These are baseline numbers only. The radius model (M3) is not built yet, so no claim about ThetaTree is made.
+- Not done: M3 (radius head, training, frozen map), the shared-pool hash in `pool.py`, the λ selection on inner folds, and the grouped-CV M3 comparison.

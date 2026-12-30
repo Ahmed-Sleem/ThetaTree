@@ -13,5 +13,5 @@ This project reuses ideas, code and data from other work. Reuse policy: take any
 | "Lost in the Middle" position-sweep protocol | Liu et al., TACL 2024 (arXiv 2307.03172) | paper | Protocol idea (age sweep control) | planned |
 | MemoryAgentBench incremental feeding protocol | github.com/HUST-AI-HYZ/MemoryAgentBench (ICLR 2026) | to check before code reuse | Protocol idea only | idea only |
 | Memora / FAMA formula | github.com/geniesinc/Memora (ACL 2026 Findings) | to check before code reuse | Not used on LoCoMo (no knowledge updates) | not used |
-| sentence-transformers / MiniLM embedder | pip / Hugging Face | check model and library licence at install | Off-the-shelf baseline embedder | planned (step 3) |
+| sentence-transformers / all-MiniLM-L6-v2 embedder | pip / Hugging Face | licence not yet checked on the model card (HF blocked in sandbox); check before publishing | Off-the-shelf embedder for M1 and M2 (run on Kaggle) | used (D54) |
 | ByteRover | arXiv 2604.01599 | paper | Comparison number only (96.1% LoCoMo, their harness) | comparison only |
