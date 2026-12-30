@@ -349,3 +349,23 @@ Stages, each a separate function so variants can be tried and compared:
 - **Per fold.** NavTree beats flat at 200 words in four of five folds. The exception is F3 (flat 49.5, NavTree 47.5). At 400 words NavTree wins in all five folds.
 - **Caveats.** (1) NavTree uses the paper's defaults (K_leaves=10, α=0.35) with no tuning here. The paper's tight-budget auto-scaling is not implemented. (2) Our leaves are whole messages, not 100-token chunks, so NavTree's behaviour differs from the paper's setting. (3) The MiniLM licence has not been checked on the model card. (4) These are baseline numbers only. The radius model (M3) is not built yet, so no claim about ThetaTree is made.
 - Not done: M3 (radius head, training, frozen map), the shared-pool hash in `pool.py`, the λ selection on inner folds, and the grouped-CV M3 comparison.
+
+## D34 · 2026-12-30 · First real Kaggle run of the contract tests (MiniLM, frozen): results
+- **Run:** workflow `kaggle-main` (run 52772208440, branch commit `d44cb25`), kernel `a7medsleem/thetatree-main`, CPU, internet on, 11.3 min. Result file: `results/kaggle-main/latest.md` (committed by the bot). Status: `RUN_OK`, `ALL JOBS COMPLETE`.
+- **Embedder:** `sentence-transformers/all-MiniLM-L6-v2`, frozen (no fine-tuning). Reason: the contract freezes the embedder; fine-tuning on LoCoMo would change the method after seeing data and needs its own pre-registration (see the open item below).
+- **Tests:** 60 passed on Kaggle (includes the new length-head and M3-rule tests and the SciPy cross-check).
+- **Test size:** 1,535 answerable probes (F1 231, F2 351, F3 301, F4 341, F5 311), 5,882 messages in 10 conversations, each held out once.
+- **Results (pooled Recall@100, any evidence, %):** M0 0.20, M1 flat 21.89, M2 NavTree-style 20.39, M3 24.56. M3 minus M1 = +2.67 points, CI [+1.04, +4.23].
+- **T1/T3 (rival, pass mark 3 points, in ≥3 of 5 folds): FAIL.** Pooled gain 2.67 (below 3); 0 of 5 folds reach 3. CI is above 0, so the gain is real but below the pass mark. Per fold vs best rival: F1 0.00, F2 +0.28 (vs NavTree), F3 +1.99, F4 +2.05, F5 +0.32 (vs NavTree).
+- **T2 (radius vs usefulness, margin ≥ 0.05 over best control): FAIL.** ρ = 0.358 [0.336, 0.379]. Best control = length (0.348). Margin 0.010, CI [−0.016, +0.033]. Partial ρ given log(words) = 0.239 [0.215, 0.261], which passes its own sub-condition.
+- **T2b (per-conversation median > 0): PASS.** Median 0.35, range 0.26–0.45.
+- **G1 (dev gate, M3 vs M1 at B=100, inner dev): PASS.** Mean gap +3.11 points, all five folds positive.
+- **T4 (seed stability): NOT RUN.** The length head is closed-form ridge and MiniLM inference is deterministic, so there is no seed variation to measure. The master rules ask for 3+ seeds; this is an open gap (see below).
+- **Other rows, B=100:** M3 minus length control +0.59 [−0.91, +2.21] (not significant); M3 minus age control +2.80; M3 minus shuffled control +2.87. At B=200 and B=400 NavTree-style M2 beats M3 (−3.52 and −5.28).
+- **Cross-check:** M0, M1 and M2 pooled numbers match the earlier Kaggle baselines run (`results/kaggle-baselines/latest.md`) to rounding.
+- **Stand-in:** `results/local-hashing-full/latest.md` is the same pipeline with the hashing embedder (not the contract result). Hashing gave M3 16.2 vs M1 13.6 at B=100; MiniLM gives 24.6 vs 21.9. The real embedder changes the picture; the hashing numbers should not be quoted as results.
+- **Open items (need user decision):**
+  1. T4 has no seed source. Options: (a) accept "not applicable" and record it in the contract; (b) add a seeded stochastic step (for example a seeded head initialisation, or a seeded random-projection embedder) and pre-register the margin.
+  2. Fine-tuning the embedder was not done. If wanted, it is a new method and needs its own pre-registered test with a separate held-out split.
+  3. Kaggle workflow race fixed: the result push now rebases first (the first real run lost its result commit because the branch moved during the run).
+- Status: recorded. Pass marks T1/T3 and T2 failed on real data; the claim in `research/CONTRACT_V3.md` §13.4 is not supported by this run.
