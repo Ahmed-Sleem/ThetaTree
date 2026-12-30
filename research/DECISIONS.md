@@ -292,3 +292,11 @@ Stages, each a separate function so variants can be tried and compared:
 - Combined target C does not beat A on dev Recall@100 (0.304 vs 0.314); by the D46 rule, default = usefulness (A) alone. UW-SO inverse-loss weights collapse onto B (wB ≈ 0.96–1.00); not used.
 - Cold start M0: 5 and 10 equal on dev; 10 kept.
 - Status: pilot done. Planned test still needs the NavTree rival and MiniLM. Nothing in the public repo changed.
+
+## D48 · 2026-12-30 · Combination sweep: 15 combinations, pre-registered rule (research pilot)
+- Full table and method: `research/pilot/RESULTS_PILOT_SWEEP.md`; script `research/pilot/pilot3_sweep.py`; numbers `results_pilot3_sweep.json`.
+- Rule (fixed before results): choose on DEV (Recall@100, lambda on dev, tie-break partial rho_A given log words); test once for winner and baselines.
+- DEV: top 0.3186; five combinations within 0.005 (about two probes). Winner by rule: PROD_sigmoid (sigmoid(zA) x sigmoid(zB)), lambda 0.3.
+- TEST (302 probes, Recall@100): PROD 0.3013; usefulness A 0.3046; length-only 0.2583; flat cosine 0.2517. PROD minus A: -0.0033 [-0.027, +0.020].
+- Conclusion: no combination is distinguishable from usefulness alone. The combined radius is not supported by this pilot. Usefulness alone is the simplest default; PROD is the rule's winner. User decides.
+- Status: sweep done; test used once for the winner. No further test looks for this sweep.
