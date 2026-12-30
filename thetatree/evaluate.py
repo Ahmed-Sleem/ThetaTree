@@ -37,7 +37,32 @@ def build_context(locomo_json, dataset_dir, embed):
     dia = {sid: {m["dia_id"]: i for i, m in enumerate(text[sid]["messages"])} for sid in text}
     for p in probes:
         p["evidence_idx"] = sorted(dia[p["sample_id"]][e] for e in p["evidence"])
-    return {"texts": texts, "vecs": vecs, "probes": probes, "embedder": getattr(embed, "name", "?")}
+    arr = build_arrays(msg_rows, texts, vecs)
+    return {"texts": texts, "vecs": vecs, "probes": probes, "embedder": getattr(embed, "name", "?"),
+            "arr": arr}
+
+
+def build_arrays(msg_rows, texts, vecs):
+    """Per-conversation arrays for M3: unit vectors, session, usefulness label A2_norm,
+    age, word counts and dia_ids, all in msg_index order."""
+    import numpy as np
+    by = {}
+    for r in msg_rows:
+        by.setdefault(r["sample_id"], []).append(r)
+    out = {}
+    for sid, rows in by.items():
+        rows.sort(key=lambda r: int(r["msg_index"]))
+        V = np.asarray(vecs[sid], dtype=float)
+        V = V / np.maximum(np.linalg.norm(V, axis=1, keepdims=True), 1e-12)
+        out[sid] = {
+            "V": V,
+            "sess": [int(r["session"]) for r in rows],
+            "a2": np.asarray([float(r["A2_norm"]) for r in rows]),
+            "age": [int(r["age"]) for r in rows],
+            "words": [len(t.split()) for t in texts[sid]],
+            "ids": [r["dia_id"] for r in rows],
+        }
+    return out
 
 
 def select(method, ctx, p, budget, cache):
@@ -136,3 +161,15 @@ def paired_table(results, budgets=BUDGETS):
         lines.append(f"| {b} | {100*d1[0]:+.1f} | [{100*d1[1]:+.1f}, {100*d1[2]:+.1f}] | "
                      f"{100*d0[0]:+.1f} | [{100*d0[1]:+.1f}, {100*d0[2]:+.1f}] |")
     return "\n".join(lines)
+
+
+def attach_cosines(ctx):
+    """Precompute cosines for every probe (used by M3 and the controls)."""
+    import numpy as np
+    ctx["cos"] = []
+    for p in ctx["probes"]:
+        arr = ctx["arr"][p["sample_id"]]
+        q = np.asarray(p["qvec"], dtype=float)
+        q = q / (np.linalg.norm(q) or 1.0)
+        ctx["cos"].append((arr["V"] @ q).tolist())
+    return ctx
