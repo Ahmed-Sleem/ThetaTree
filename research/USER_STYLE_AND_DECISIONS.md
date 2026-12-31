@@ -86,3 +86,12 @@ Read this before every task. Add to it whenever the user states a rule, a decisi
 - "Which layer is removed: I don't know, do the best." -> the agent chooses. Decision in D56.
 - "Are we ready to make him make the dataset, or what? Take your time, think step by step, reread everything, document what I say."
 - Correction by the assistant: the full per-step table is 1.8 million values (sum over conversations of n(n+1)/2), not 1.6 million. Still not possible to write by hand, so the agent writes only the new values and the table is built from them (D55).
+
+## 12. Added 2026-12-30 (latest user messages). Newer decisions overwrite older ones.
+- The labeller's r must be intelligent and dynamic, not a hardcoded rule ("not systematic"). The agent decides, from its own point of view, how likely a message is to be reused in the future, and how each old message's r should change as the chat goes on.
+- Old messages can go up or down. Not only up. A topic that fades lowers the earlier messages on it.
+- Each message keeps all the r values it takes, over time, in the dataset.
+- The user asked why 1.8 million values. Recorded answer: storage is small (about 18 MB); the issue is only writing them by hand. The fix: agent writes arrival values and changes, the full history is rebuilt by code (D58).
+- r is not global. It is relative inside each conversation. Conversations do not affect each other.
+- User asked: "are we ready or not? any other misunderstanding?" Answer recorded in the audit (D58 choices awaiting user).
+- The addendum "one r per message, no per-step values" and the +1 rule are both withdrawn.
