@@ -82,8 +82,18 @@ python3 scripts/check_r_v4.py <sample> --write-gz  # after PASS: writes the traj
 | sample | steps | up | down | other | arrival rows | unsure | recheck agreement |
 |---|---|---|---|---|---|---|---|
 | conv-26 | 419 | 188 | 1880 | 0 | 419 | 0 | 2280/2315 = 98.5% |
+| conv-42 | 629 | 248 | 2892 | 0 | 629 | 0 | 2948/2973 = 99.16% |
+| conv-43 | 680 | 218 | 3158 | 0 | 680 | 0 | 3369/3396 = 99.20% |
+| conv-48 | 681 | 160 | 2884 | 0 | 681 | 0 | 3741/3745 = 99.89% |
+| conv-49 | 509 | 289 | 2452 | 0 | 509 | 0 | 2259/2260 = 99.96% |
+| conv-50 | 568 | 420 | 3109 | 0 | 568 | 0 | 2530/2533 = 99.88% |
+| conv-30 | 369 | 144 | 1689 | 0 | 369 | 0 | 2438/2440 = 99.92% |
+| conv-44 | 675 | 76 | 2790 | 0 | 675 | 0 | 3142/3142 = 100.00% |
+| conv-41 | 663 | 130 | 3097 | 0 | 663 | 0 | 2629/2629 = 100.00% |
+| conv-47 | 689 | 302 | 3285 | 0 | 689 | 0 | 3286/3286 = 100.00% |
 
-(More rows are added as each conversation finishes.)
+Totals: 5,882 steps, 29,411 change rows (up 2,175, down 27,236, other 0), 5,882 arrival
+rows.
 
 ## Known limits
 
