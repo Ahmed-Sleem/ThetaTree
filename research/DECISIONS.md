@@ -450,3 +450,11 @@ Stages, each a separate function so variants can be tried and compared:
 - Last message (no next message): assistant's choice: earlier messages keep their score; the last message gets an arrival score judged as usefulness for a natural follow-up on its own topic. Flagged in the README limits.
 - Labeller input: current scores of all old messages (decided round 7). Model input "previous score": NO for now (decided round 7).
 - Evaluation split and the labelling of the split: open (see the research note on split practice in the round-7 reply, not yet decided).
+
+## D63 · 2026-12-30 · VISION V4 round 7: MODEL ARCHITECTURE LOCKED (user decision)
+- Causal re-run attention: at each step t, a small Transformer encoder (2 layers, width 32, 2 heads) runs over messages 0..t and outputs one score per message (0 to 10). Inputs per message: MiniLM embedding, log length, age bucket relative to t. No previous score fed back. About 30k parameters.
+- Why (user reasons): output and input both grow with the conversation; each old message keeps its own identity (nothing is compressed into one state); parallel paths, one per message; causal, so nothing after step t is seen.
+- Rejected: GRU (single state, user rejected), Mamba-style block (single state), bidirectional (sees the future), graph (user: no graph), Perceiver/set models (compress old messages).
+- Technical choices (assistant, recorded): chunked training with per-chunk backward (memory on GPU); chunk size 32; pre-norm layers; age bucket edges as in D62 notes.
+- Code: `thetatree/dyn_model.py`. Tests: `tests/test_dyn_model.py` (causality, prefix equivalence, chunking, age buckets, size, gradients), `tests/test_dyn_train.py` (chunked gradient equals full gradient), `tests/test_dyn_gpu.py` (GPU, runs only with CUDA).
+- Smoke: dummy data, on Kaggle GPU via the workflow `kaggle-dyn-v4.yml` with input smoke=true. Numbers from dummy data are NOT results.

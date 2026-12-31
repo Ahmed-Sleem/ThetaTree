@@ -31,7 +31,7 @@ def test_cv_smoke_has_five_folds_and_controls(tmp_path):
                   "--out", str(out)])
     r = json.loads(out.read_text())
     assert len(r["folds"]) == 5
-    assert {f["chosen_arch"] for f in r["folds"]} == {"mamba"}
+    assert {f["chosen_arch"] for f in r["folds"]} == {"attn"}
     for f in r["folds"]:
         assert set(f["controls"]) == {"control_recency", "control_length", "control_constant"}
     assert r["best_control"] in {"control_recency", "control_length", "control_constant"}
