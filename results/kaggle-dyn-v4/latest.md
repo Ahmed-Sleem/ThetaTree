@@ -1,25 +1,25 @@
-# Kaggle v4 dynamic r run (workflow run 52884525420, commit 61347c608aea705cdcfdaaac40d860b07480b531)
+# Kaggle v4 dynamic r run (workflow run 52890184866, commit f816233e9fa848e2972095a37a3028eb1f5450cb)
 ## status lines
-02:13:12 a7medsleem/thetatree-dyn-v4 has status "KernelWorkerStatus.QUEUED"
-02:13:43 a7medsleem/thetatree-dyn-v4 has status "KernelWorkerStatus.RUNNING"
-02:14:13 a7medsleem/thetatree-dyn-v4 has status "KernelWorkerStatus.RUNNING"
-02:14:43 a7medsleem/thetatree-dyn-v4 has status "KernelWorkerStatus.COMPLETE"
+02:58:20 a7medsleem/thetatree-dyn-v4 has status "KernelWorkerStatus.QUEUED"
+02:58:50 a7medsleem/thetatree-dyn-v4 has status "KernelWorkerStatus.RUNNING"
+02:59:20 a7medsleem/thetatree-dyn-v4 has status "KernelWorkerStatus.RUNNING"
+02:59:51 a7medsleem/thetatree-dyn-v4 has status "KernelWorkerStatus.COMPLETE"
 ## output files
 total 20
-drwxr-xr-x  3 runner runner 4096 Dec 31 02:14 .
-drwxr-xr-x 15 runner runner 4096 Dec 31 02:14 ..
-drwxr-xr-x  2 runner runner 4096 Dec 31 02:14 results
--rw-r--r--  1 runner runner 6885 Dec 31 02:14 thetatree-dyn-v4.log
+drwxr-xr-x  3 runner runner 4096 Dec 31 02:59 .
+drwxr-xr-x 14 runner runner 4096 Dec 31 02:59 ..
+drwxr-xr-x  2 runner runner 4096 Dec 31 02:59 results
+-rw-r--r--  1 runner runner 6893 Dec 31 02:59 thetatree-dyn-v4.log
 ## kernel stdout (out/thetatree-dyn-v4.log, decoded)
 git clone arena/56d9b377-thetatree: exit 0
-commit: 61347c608aea705cdcfdaaac40d860b07480b531
+commit: f816233e9fa848e2972095a37a3028eb1f5450cb
 MODE: SMOKE (dummy data, hashing embedder)
 numpy 2.1.3 torch 2.11.0+cu130 python 3.13.16
 cuda available: True device: Tesla T4
 dummy data built in /tmp/dummy_v4 (10 conversations, small)
 TESTS exit=0
 ..........................................                               [100%]
-42 passed in 27.29s
+42 passed in 24.60s
 
 RUN holdout embedder=hashing seeds=2 max_epochs=3 root=/tmp/dummy_v4
 holdout: train ['conv-26', 'conv-42', 'conv-43', 'conv-48', 'conv-49', 'conv-50'] dev ['conv-30', 'conv-44'] test ['conv-41', 'conv-47']
