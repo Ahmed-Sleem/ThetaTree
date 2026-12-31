@@ -25,6 +25,7 @@ From `/home/user/ThetaTree`:
 git fetch origin
 git branch --show-current                  # must print arena/3972b9d1-thetatree
 git merge --no-edit origin/main
+git merge --no-edit origin/arena/56d9b377-thetatree   # brings the v4 prompt, checker and spec
 ls research/VISION_V4_SPEC.md research/PROMPT_DATASET_V4_USEFULNESS.md scripts/check_r_v4.py datasets/thetatree-locomo-r/messages.csv
 bash scripts/fetch_datasets.sh locomo      # creates data/locomo/data/locomo10.json (LoCoMo text)
 ```
