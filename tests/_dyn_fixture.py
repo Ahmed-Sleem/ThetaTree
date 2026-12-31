@@ -14,7 +14,7 @@ SPLIT = {"train": ["conv-26", "conv-42", "conv-43", "conv-48", "conv-49", "conv-
 def build(root, n_msgs=(12, 11, 13, 10, 12, 11, 9, 12, 10, 11), seed=0):
     rnd = random.Random(seed)
     os.makedirs(os.path.join(root, "datasets/thetatree-locomo-r/"), exist_ok=True)
-    os.makedirs(os.path.join(root, "datasets/thetatree-locomo-r-v3/trajectories"), exist_ok=True)
+    os.makedirs(os.path.join(root, "datasets/thetatree-locomo-r-v4/trajectories"), exist_ok=True)
     os.makedirs(os.path.join(root, "data/locomo/data"), exist_ok=True)
     locomo, msg_rows, split_rows = [], [], []
     for sample, n in zip(SAMPLES, n_msgs):
@@ -32,7 +32,7 @@ def build(root, n_msgs=(12, 11, 13, 10, 12, 11, 9, 12, 10, 11), seed=0):
             if sample in v:
                 split_rows.append({"sample_id": sample, "split": k, "status": "APPROVED"})
         rows = [(t, i, rnd.randint(0, 10)) for t in range(n) for i in range(t + 1)]
-        with gzip.open(os.path.join(root, "datasets/thetatree-locomo-r-v3/trajectories",
+        with gzip.open(os.path.join(root, "datasets/thetatree-locomo-r-v4/trajectories",
                                     f"{sample}_r_by_step.csv.gz"), "wt", newline="") as fh:
             w = csv.writer(fh)
             w.writerow(["step", "message_index", "r_level"])

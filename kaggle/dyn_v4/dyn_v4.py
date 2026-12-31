@@ -85,7 +85,7 @@ else:
         src = next(os.path.join("/tmp/locomo_x", d) for d in os.listdir("/tmp/locomo_x"))
         os.system(f"rm -rf {locomo_dir} && mv {src} {locomo_dir}")
     locomo_json = os.path.join(locomo_dir, "data", "locomo10.json")
-    traj = os.path.join(REPO_DIR, "datasets", "thetatree-locomo-r-v3", "trajectories")
+    traj = os.path.join(REPO_DIR, "datasets", "thetatree-locomo-r-v4", "trajectories")
     have = {f.split("_r_by_step")[0] for f in os.listdir(traj)} if os.path.isdir(traj) else set()
     missing = [s for s in LABEL_SAMPLES if s not in have]
     if missing:

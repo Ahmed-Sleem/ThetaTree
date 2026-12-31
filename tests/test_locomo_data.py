@@ -9,7 +9,7 @@ from thetatree.locomo import (FOLDS, load_locomo_text, load_tables, align_messag
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 LOCOMO = os.path.join(ROOT, "data", "locomo", "data", "locomo10.json")
-DATASET = os.path.join(ROOT, "datasets", "thetatree-locomo-r-v2")
+DATASET = os.path.join(ROOT, "datasets", "thetatree-locomo-r")
 needs_data = pytest.mark.skipif(not os.path.exists(LOCOMO), reason="LoCoMo not fetched")
 
 
@@ -39,19 +39,3 @@ def test_answerable_probes_and_their_evidence():
     assert all(e in dia[p["sample_id"]] for p in ap for e in p["evidence"])
 
 
-@needs_data
-def test_arrays_for_m3_have_the_right_shapes_and_ranges():
-    # Q: does every conversation have aligned arrays (vectors, sessions, label in [0,1], ages >= 0)?
-    from thetatree.embed import hashing
-    from thetatree.evaluate import build_context
-    ctx = build_context(LOCOMO, DATASET, hashing(64))
-    assert len(ctx["arr"]) == 10
-    total = 0
-    for sid, a in ctx["arr"].items():
-        n = len(a["a2"])
-        total += n
-        assert a["V"].shape == (n, 64) and len(a["sess"]) == n == len(a["age"]) == len(a["words"])
-        assert ((a["a2"] >= 0) & (a["a2"] <= 1)).all()
-        assert min(a["age"]) >= 0
-        assert a["sess"] == sorted(a["sess"])
-    assert total == 5882

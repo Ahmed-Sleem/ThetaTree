@@ -2,7 +2,7 @@
 
 Text comes from the original LoCoMo file (not stored in this repo; fetched by
 scripts/fetch_datasets.sh into data/locomo). Labels and splits come from
-datasets/thetatree-locomo-r-v2/ (CSV). Messages are aligned by dia_id and
+datasets/thetatree-locomo-r/ (CSV). Messages are aligned by dia_id and
 checked against messages.csv, so a mismatch stops the run.
 """
 import csv
