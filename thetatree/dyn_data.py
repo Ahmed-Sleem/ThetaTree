@@ -1,9 +1,9 @@
 """Data for the dynamic r pipeline (vision v4, research/VISION_V4_SPEC.md).
 
 Inputs (all from the repo, nothing from citations or questions):
-  datasets/thetatree-locomo-r-v3/trajectories/<sample>_r_by_step.csv.gz
+  datasets/thetatree-locomo-r-v4/trajectories/<sample>_r_by_step.csv.gz
       columns step,message_index,r_level : the carry-forward r(i, t) for every i <= t (0..10).
-  datasets/thetatree-locomo-r-v3/labels/<sample>_new_r.csv   (used only for the checks)
+  datasets/thetatree-locomo-r-v4/labels/<sample>_scores.txt   (used only for the checks)
   datasets/thetatree-locomo-r/split.csv                       (approved split)
   The message text comes from the LoCoMo file (fetched, not stored in the repo).
 
@@ -16,7 +16,7 @@ import re
 
 import numpy as np
 
-NEW_LABEL_DIR = os.path.join("datasets", "thetatree-locomo-r-v3")
+NEW_LABEL_DIR = os.path.join("datasets", "thetatree-locomo-r-v4")
 V1_MESSAGES = os.path.join("datasets", "thetatree-locomo-r", "messages.csv")
 SPLIT_CSV = os.path.join("datasets", "thetatree-locomo-r", "split.csv")
 

@@ -10,8 +10,8 @@ Plain language. If an older file disagrees with this one, this file wins.
 - No graph model (decided round 7).
 - The old labelling run (v3, context rule) is superseded. A new labelling run with the new rules is needed.
 - Test pass margin is 0.10 (approved).
-- The model architecture is UNDER DISCUSSION (research/ARCH_OPTIONS_V5.md). Sections 5 and the labeller prompt are pending the user's decision.
-- Only one model is tested. GRU was removed in round 7.
+- The model architecture is LOCKED (causal re-run attention, D63, spec §5). Only the code and smoke tests are done in round 7; the real run waits for the labels.
+- Only one model is tested (causal re-run attention). GRU and the Mamba-style block were removed in round 7.
 
 ## 1. The idea in one paragraph
 A chat grows one message at a time. At every moment, each message has a score r from 0 to 10 saying how likely it is to be reused later, given the current context. When new messages arrive, the scores of old messages can go up, go down, or stay the same, because the context changed (for example, an old topic comes back, or fades). The model learns to predict these scores one message at a time, and the scores are tested on held-out conversations. Our labels, made by our labelling agent, are the ground truth for this project.
@@ -36,16 +36,17 @@ A chat grows one message at a time. At every moment, each message has a score r 
 - Then the next conversation starts. Training and testing use the same protocol. Nothing is shared across conversations, except the model's weights (training) and the fixed rules.
 - Evaluated pairs: all (i, t) with i <= t. Primary test value: the carry-forward label at each step.
 
-## 5. The model (small, to avoid overfitting) — PENDING DECISION (round 7)
-The user's requirement: the output grows with each turn (step 1: one number; step 2: two numbers; step t: t numbers) and the input grows too. The architecture must be chosen from the options in `research/ARCH_OPTIONS_V5.md`. Until then the code keeps one provisional block (Mamba-style, state 16, width 32), and nothing in this section is final.
-Round 6 details that still apply: MiniLM frozen (run 1), log(1+words)/5, age bucket (11 buckets, edges 1,2,3,5,9,17,33,65,129,257), output 10*sigmoid, under 50k parameters, class-weighted loss.
-Superseded in round 7: the GRU candidate (removed), and the single-state assumption.
-Old round-6 text (for history): 
-- Input per message: MiniLM-L6-v2 sentence embedding (frozen in run 1), log(1 + words)/5, and the age bucket (t - i). Age buckets (round 6 choice): 0, 1, 2, 3-4, 5-8, 9-16, 32-63, 64-128, 129-256, 257+ (edges 1, 2, 3, 5, 9, 17, 33, 65, 129, 257; 11 buckets), learned embedding.
-- A small causal sequence layer over the message embeddings gives a state s_t after each message. Candidate layers: a small GRU (hidden 32) as the baseline and a small Mamba-style selective state-space block (state 16, width 32; simplified sequential version, round 6 choice). Both are trained and compared in every fold; the choice is made on the inner dev conversations (mean over 5 seeds), not on test. The chosen arch is the one reported as the model.
-- Head for every pair (i, t): input [embedding of i, s_t, age bucket, log length]. Output r_hat(i, t) = 10 * sigmoid(z), so the output is always 0 to 10.
-- Run 1: MiniLM all frozen. Run 2: MiniLM layer 6 unfrozen with a small learning rate (layers 1 to 5 frozen). Decision D56.
-- Size target: under about 50,000 trainable parameters for the head plus sequence layer.
+## 5. The model (LOCKED in round 7, decision D63)
+Causal re-run attention. The user chose this design (round 7). Code: `thetatree/dyn_model.py`.
+- Input at step t, for every message j <= t: MiniLM-L6-v2 sentence embedding (frozen in run 1, 384 numbers), log(1 + words)/5, and the AGE BUCKET of (t - j) (11 buckets, edges 1, 2, 3, 5, 9, 17, 33, 65, 129, 257; a learned embedding). The age is relative to the current step, so it changes at every step.
+- Each step is a full re-run: a small Transformer encoder (2 layers, width 32, 2 heads, feed-forward width 64, dropout 0.2, pre-norm) runs over messages 0..t. Inside 0..t, attention is full (everything there is past at step t). Messages after t are masked out.
+- Output: for every message i <= t, r_hat(i, t) = 10 * sigmoid(linear(h_i)), always 0 to 10. Step t outputs t+1 numbers; the output grows with the conversation.
+- No previous score is fed back into the model (decided round 7).
+- Parallel paths: each message's score is its own output row, all computed in one pass; the causal mask decides what each row can see.
+- Size: about 30k trainable parameters (limit 50k). The MiniLM encoder is frozen in run 1.
+- Run 2 (MiniLM top layer unfrozen, D56): not wired yet; code exists and is tested (`build_top_encoder`).
+- Training: one conversation per optimizer step, in stream order. Steps are computed in chunks of 32 and backpropagated chunk by chunk (memory). The result is the same gradient as one full backward (tested).
+- Earlier candidates (GRU, Mamba-style block, single state) are removed. See research/ARCH_OPTIONS_V5.md.
 
 ## 6. Imbalance and bias (techniques)
 - Bins of the target: 0 to 3, 4 to 6, 7 to 8, 9 to 10. Class weights per bin are computed on the TRAINING pool only (inverse frequency), and applied to the loss.

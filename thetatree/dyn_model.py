@@ -1,83 +1,83 @@
-"""The dynamic r scorer (vision v4, spec §5). Torch is imported only when a model is built.
+"""The v4 scorer: causal re-run attention (LOCKED in round 7, see research/VISION_V4_SPEC.md §5,
+research/ARCH_OPTIONS_V5.md §3A, research/DECISIONS.md D63).
 
-Structure (one model, trained end to end):
-  message i -> P_i = tanh(Linear(embedding_i))                     (small projection, 384 -> 16)
-  messages 0..t -> causal sequence layer -> state S_t, width 32   (GRU hidden 32, or Mamba-style block state 16)
-  pair (i, t):  z = w . tanh(P_i + U S_t + E_age[bucket(t-i)]) + b + wl * log_length_i
-  output r_hat(i, t) = 10 * sigmoid(z)                              (always 0..10)
+At step t the model sees messages 0..t only and outputs one score for EVERY message i <= t:
+  1. token_j (for j <= t) = Linear(MiniLM embedding_j) + w_len * log(1+words_j)/5 + AgeEmb[bucket(t - j)]
+     (the age bucket is relative to the current step t, so it changes at every step)
+  2. a small Transformer encoder (2 layers, width 32, 2 heads, FFN 64, dropout 0.2) runs over tokens 0..t.
+     Inside the prefix, attention is full (all of 0..t is past at step t). Tokens after t are masked out.
+  3. head: r_hat(i, t) = 10 * sigmoid(Linear(h_i)), always 0..10.
+No previous score is fed back (decided round 7). Each step is a full re-run, so old scores can change.
 
-Causality: S_t uses messages 0..t only; the pair (i, t) uses P_i (message i), S_t and the age t-i.
-So r_hat(i, t) never depends on a message after t. tests/test_dyn_model.py checks this.
-The whole (n, n) matrix is computed in one pass; entries with i > t are ignored by the loss.
+Causality: row t of the output uses messages 0..t only. tests/test_dyn_model.py checks this.
+Padding: for batching, several steps are computed together with a key mask; padded keys never
+affect real outputs (tests check it).
+
+Torch is imported only when a model is built. build_top_encoder (run 2, MiniLM top layer) is kept.
 """
 
+AGE_EDGES = [1, 2, 3, 5, 9, 17, 33, 65, 129, 257]  # must match thetatree/dyn_protocol.py
 
-def build_scorer(arch="mamba", d_in=384, proj=16, width=32, state=16, dropout=0.2):
-    """The single candidate sequence layer (round 7: GRU removed; the layer itself is provisional
-    until the architecture is decided, see research/ARCH_OPTIONS_V5.md).
-    arch must be 'mamba' (the Mamba-style selective block, state 16, width 32)."""
+
+def build_scorer(arch="attn", d_in=384, width=32, heads=2, ffn=64, layers=2, dropout=0.2, chunk=32):
+    """The locked model. arch must be 'attn'. chunk = number of steps computed together (memory)."""
     import torch
     import torch.nn as nn
     from thetatree.dyn_protocol import N_AGE_BUCKETS
 
-    class SelectiveBlock(nn.Module):
-        """Mamba-style selective state-space block (simplified, sequential loop; not the CUDA kernel).
-        Input x (width-dim after projection). Hidden state h_t has `state` dims. The forget gate
-        a_t depends on x_t (selective). Output y_t = C h_t * silu(z_t), width dims."""
+    if arch != "attn":
+        raise ValueError(f"unknown arch {arch}: only 'attn' is kept (locked round 7)")
 
-        def __init__(self, d_in_block, width, state):
-            super().__init__()
-            self.inp = nn.Linear(d_in_block, width)        # to width
-            self.wa = nn.Linear(width, state)              # selective gate a_t
-            self.wb = nn.Linear(width, state)              # write B x_t
-            self.wz = nn.Linear(width, width)              # output gate z_t
-            self.C = nn.Linear(state, width)               # read C h_t
-            self.state = state
-
-        def forward(self, x):  # x: (1, n, d_in_block)
-            u = self.inp(x)[0]                             # (n, width)
-            a = torch.sigmoid(self.wa(u))                  # (n, state)
-            b = self.wb(u)                                 # (n, state)
-            g = torch.nn.functional.silu(self.wz(u))       # (n, width)
-            h = u.new_zeros(self.state)
-            outs = []
-            for t in range(u.shape[0]):
-                h = a[t] * h + (1 - a[t]) * b[t]
-                outs.append(self.C(h) * g[t])
-            return torch.stack(outs, dim=0)[None]          # (1, n, width): output t uses inputs 0..t
-
-    class Scorer(nn.Module):
+    class RerunAttention(nn.Module):
         def __init__(self):
             super().__init__()
-            self.arch = arch
-            self.proj = nn.Linear(d_in, proj)
+            self.chunk = chunk
+            self.inp = nn.Linear(d_in, width)
+            self.len_w = nn.Parameter(torch.zeros(1))
+            self.age_emb = nn.Embedding(N_AGE_BUCKETS, width)
             self.drop = nn.Dropout(dropout)
-            if arch != "mamba":
-                raise ValueError(f"unknown arch {arch} (only 'mamba' is kept)")
-            self.seq = SelectiveBlock(proj + 1, width, state)           # state 16, width 32
-            self.u = nn.Linear(width, proj)
-            self.age_emb = nn.Embedding(N_AGE_BUCKETS, proj)            # age bucket input
-            self.out = nn.Linear(proj, 1)
-            self.wl = nn.Parameter(torch.zeros(1))                      # log length input
+            layer = nn.TransformerEncoderLayer(d_model=width, nhead=heads, dim_feedforward=ffn,
+                                               dropout=dropout, batch_first=True, norm_first=True)
+            self.enc = nn.TransformerEncoder(layer, num_layers=layers, enable_nested_tensor=False)
+            self.norm = nn.LayerNorm(width)
+            self.head = nn.Linear(width, 1)
+            self.register_buffer("edges", torch.tensor(AGE_EDGES, dtype=torch.float32))
 
-        def forward(self, E, L, age):
-            # E: (n, d_in) embeddings; L: (n,) log(1+words)/5; age: (n, n) long buckets, age[t, i]
-            P = self.drop(torch.tanh(self.proj(E)))            # (n, proj): message i
-            x = torch.cat([P, L[:, None]], dim=1)[None]         # (1, n, proj+1)
-            S = self.seq(x)
-            S = S[0]                                            # (n, width): state s_t
-            US = self.u(S)                                      # (n, proj), row t
-            hid = torch.tanh(P[None, :, :] + US[:, None, :] + self.age_emb(age))  # (n, n, proj)
-            z = self.out(hid).squeeze(-1) + self.wl * L[None, :]
-            return 10.0 * torch.sigmoid(z)                      # (n, n), [t, i]
+        def _steps(self, E, L, t_idx):
+            """E: (n, d_in) embeddings, L: (n,) log length, t_idx: (B,) step numbers.
+            Returns predictions (B, n) for each step; entries j > t are NaN."""
+            n = E.shape[0]
+            B = t_idx.shape[0]
+            j = torch.arange(n, device=E.device)
+            valid = j[None, :] <= t_idx[:, None]                       # (B, n): key j visible at step t
+            age = (t_idx[:, None] - j[None, :]).clamp(min=0).float()    # (B, n)
+            bucket = torch.bucketize(age, self.edges, right=True)       # 0..10, same as numpy searchsorted
+            x = self.inp(E)[None].expand(B, n, -1)                       # (B, n, width)
+            x = x + self.len_w * L[None, :, None] + self.age_emb(bucket)
+            x = self.drop(x)
+            h = self.enc(x, src_key_padding_mask=~valid)                 # (B, n, width)
+            out = 10.0 * torch.sigmoid(self.head(self.norm(h)).squeeze(-1))  # (B, n)
+            return out.masked_fill(~valid, float("nan"))
 
-    return Scorer()
+        def forward_chunks(self, E, L):
+            """Yields (t_idx, out) per chunk of steps; out is (len(t_idx), n), NaN above each diagonal.
+            Training backpropagates chunk by chunk (memory), see dyn_train.fit."""
+            n = E.shape[0]
+            for t0 in range(0, n, self.chunk):
+                t_idx = torch.arange(t0, min(t0 + self.chunk, n), device=E.device)
+                yield t_idx, self._steps(E, L, t_idx)
+
+        def forward(self, E, L):
+            """All steps at once (eval / small n): (n, n) with [t, i] = r_hat(i, t), NaN above the diagonal."""
+            return torch.cat([out for _, out in self.forward_chunks(E, L)], dim=0)
+
+    return RerunAttention()
 
 
 def build_top_encoder(name, n_frozen_layers):
     """Run 2 encoder: MiniLM with the first `n_frozen_layers` transformer layers frozen and the
-    rest trainable; mean pooling. The output layer (MLM head) is not loaded (bare encoder).
-    Heavy: needs transformers (Kaggle has it). Tested with a tiny random BERT, no download."""
+    rest trainable; mean pooling. Not wired into the runner yet (run 1 first).
+    Tested with a tiny random BERT in tests/test_dyn_encoder.py (no download)."""
     import torch
     import torch.nn as nn
     from transformers import AutoModel

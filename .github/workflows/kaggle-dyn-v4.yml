@@ -1,10 +1,15 @@
 name: kaggle-dyn-v4
 
-# v4 dynamic r scorer run on Kaggle (CPU; frozen MiniLM). Manual start only: it needs the v3 labels on the
-# branch first. Result log is committed back to the branch.
+# v4 scorer run on Kaggle GPU. Manual start only. smoke=true: dummy data, no labels needed.
+# smoke=false: real run, needs the labels on the branch. Result log is committed back to the branch.
 
 on:
   workflow_dispatch:
+    inputs:
+      smoke:
+        description: "true = dummy data smoke test on Kaggle GPU (no labels needed); false = real run"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -26,7 +31,11 @@ jobs:
         run: |
           if [ -z "$KAGGLE_API_TOKEN" ]; then echo "KAGGLE_API_TOKEN secret is missing"; exit 1; fi
           echo "token present"
-      - name: Push kernel (CPU, internet on)
+      - name: Set mode in the kernel (smoke or real)
+        run: |
+          sed -i "s/^SMOKE_DUMMY = .*/SMOKE_DUMMY = ${{ inputs.smoke && 'True' || 'False' }}/" kaggle/dyn_v4/dyn_v4.py
+          grep -n "^SMOKE_DUMMY" kaggle/dyn_v4/dyn_v4.py
+      - name: Push kernel (GPU, internet on)
         run: kaggle kernels push -p kaggle/dyn_v4 -t 7200
       - name: Wait for the run to finish (max 190 min)
         run: |
@@ -58,11 +67,12 @@ jobs:
           else
             echo "RESULT: INCOMPLETE_OR_FAILED" | tee -a results/kaggle-dyn-v4/latest.md
           fi
-      - name: Commit results back to the branch
+      - name: Commit results back to the branch (the kernel file is not committed back)
         if: always()
         run: |
           git config user.name "kaggle-dyn-v4-bot"
           git config user.email "kaggle-dyn-v4-bot@users.noreply.github.com"
+          git checkout -- kaggle/dyn_v4/dyn_v4.py 2>/dev/null || true
           git add results/kaggle-dyn-v4
           git status --short
           git commit -m "Kaggle v4 dynamic r result (run ${GITHUB_RUN_ID})" || echo "nothing to commit"

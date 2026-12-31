@@ -30,7 +30,7 @@ Cite LoCoMo as: Maharana, A., Lee, D.-H., Tulyakov, S., Bansal, M., Barbieri, F.
 | `process/` | scoring worksheets, batch notes, the completion report, and calibration items |
 | `CHANGELOG.md` | every version and every correction |
 
-**v2 is available** in `datasets/thetatree-locomo-r-v2/`. It fixes the age bias in score A and rescales score B. v1 stays unchanged.
+Round 8 cleanup: the v2 folder and the v1 labels were removed from the repo (git history keeps them). This folder keeps only the index files `messages.csv`, `split.csv`, `probes.csv`.
 
 ## Schema: `messages.csv`
 

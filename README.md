@@ -36,14 +36,13 @@ experiments). `vector` is the message embedding. The package does not embed text
 python -m pytest -q tests
 ```
 
-The tests call the package; they do not re-implement it. The Kaggle run uses the
-same tests (see `kaggle/thetatree_eval/`).
+The tests call the package; they do not re-implement it. The v4 scorer runs on Kaggle GPU
+via `.github/workflows/kaggle-dyn-v4.yml` (see `kaggle/dyn_v4/`).
 
 ## Status
 
-Early research code (v0.1.0). The pass marks, the grouped cross-validation
-protocol and the rival methods are defined in `research/CONTRACT_V3.md` and
-`research/PHASE_PLAN.md`.
+Early research code (v0.1.0). The current work is the v4 dynamic scorer: `research/VISION_V4_SPEC.md` and
+`research/DECISIONS.md` (latest decisions D60 to D63).
 
 ## Citation
 

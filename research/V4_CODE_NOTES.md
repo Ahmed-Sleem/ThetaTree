@@ -23,6 +23,12 @@ Plain words. The code implements `research/VISION_V4_SPEC.md`. Modules: `thetatr
 5. Bootstrap: 1000 paired conversation resamples for the difference from the best control. 500 for the length partial correlation.
 6. Pass rule: "best control" = the control with the highest pooled Spearman. "3 of 5 folds" = folds where the model's mean Spearman beats that control.
 
+## Round 7 update (current)
+- Model: causal re-run attention (D63), locked. GRU and Mamba-style block removed.
+- Labels: new labelling run (v4, usefulness, one step ahead) not started yet; old v3 labels are history.
+- Split: conversation-level 80/20 (5 folds, 2 conversations held out each) accepted by the user.
+- CPU timing: about 35 s per conversation per epoch at n=680 (measured). Real GPU timing comes from the Kaggle smoke run.
+
 ## Not done yet
 - Run 2 (MiniLM layer 6 unfrozen, D56): `build_top_encoder` exists and is tested on a tiny random BERT. It is NOT wired into `dyn_run.py` yet. Run 1 first.
 - Real MiniLM: the sandbox cannot reach Hugging Face. The real MiniLM run is only on Kaggle (`kaggle/dyn_v4/`, workflow `kaggle-dyn-v4.yml`, manual start). Its first step checks that all 10 label trajectories exist on the branch, and stops if any is missing.

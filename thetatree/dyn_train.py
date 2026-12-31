@@ -25,7 +25,7 @@ def bin_class_weights(train_targets):
 
 
 def predict(model, convs, embed_fn):
-    """convs: list of dict(sample, n, Y, L, age, E or ids/mask). Returns {sample: (n,n) numpy}."""
+    """convs: list of dict(sample, n, Y, L, E). Returns {sample: (n,n) numpy}, NaN above the diagonal."""
     import torch
     model.eval()
     dev = next(model.parameters()).device
@@ -33,7 +33,7 @@ def predict(model, convs, embed_fn):
     with torch.no_grad():
         for c in convs:
             E = embed_fn(c).to(dev)
-            r = model(E, c["L"].to(dev), c["age"].to(dev)).cpu().numpy()
+            r = model(E, c["L"].to(dev)).cpu().numpy()
             out[c["sample"]] = r
     return out
 
@@ -65,16 +65,21 @@ def fit(make_model, train_convs, dev_convs, embed_fn, class_w, *, seed=0, lr=1e-
         for c in train_convs:  # stream order, one conversation per step
             Y = torch.tensor(c["Y"], dtype=torch.float32, device=dev)
             n = Y.shape[0]
-            mask = torch.tril(torch.ones(n, n, dtype=torch.bool, device=dev))
+            tri = torch.tril(torch.ones(n, n, dtype=torch.bool, device=dev))
+            y_all = torch.nan_to_num(Y, nan=0.0)
+            bins = torch.bucketize(y_all, torch.tensor([3.5, 6.5, 8.5], device=dev))
+            w_all = cw.to(dev)[bins].masked_fill(~tri, 0.0)
+            W = w_all.sum()                      # total weight of this conversation's pairs
             E = embed_fn(c).to(dev)
-            pred = model(E, c["L"].to(dev), c["age"].to(dev))
-            y = torch.nan_to_num(Y, nan=0.0)
-            b = torch.bucketize(y, torch.tensor([3.5, 6.5, 8.5], device=dev))
-            w = cw.to(dev)[b]
-            err = (pred - y) ** 2
-            loss = (w * err)[mask].sum() / w[mask].sum()
+            L = c["L"].to(dev)
             opt.zero_grad()
-            loss.backward()
+            # chunk by chunk: backward per chunk (memory), gradients add up to the full loss
+            for t_idx, pred in model.forward_chunks(E, L):
+                m = tri[t_idx]
+                p = pred.masked_fill(~m, 0.0)
+                yy = y_all[t_idx]
+                loss_c = (w_all[t_idx] * (p - yy) ** 2).sum() / W
+                loss_c.backward()
             opt.step()
         dev_rho = pooled_spearman(model, dev_convs, embed_fn) if dev_convs else float("nan")
         history.append({"epoch": epoch, "dev_spearman": dev_rho})
