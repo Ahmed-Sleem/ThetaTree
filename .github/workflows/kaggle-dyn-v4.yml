@@ -1,0 +1,72 @@
+name: kaggle-dyn-v4
+
+# v4 dynamic r scorer run on Kaggle (CPU; frozen MiniLM). Manual start only: it needs the v3 labels on the
+# branch first. Result log is committed back to the branch.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  dyn_v4:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Kaggle CLI
+        run: pip install -U kaggle
+      - name: Check secret is present (value is never printed)
+        run: |
+          if [ -z "$KAGGLE_API_TOKEN" ]; then echo "KAGGLE_API_TOKEN secret is missing"; exit 1; fi
+          echo "token present"
+      - name: Push kernel (CPU, internet on)
+        run: kaggle kernels push -p kaggle/dyn_v4 -t 7200
+      - name: Wait for the run to finish (max 190 min)
+        run: |
+          mkdir -p results/kaggle-dyn-v4
+          : > results/kaggle-dyn-v4/status.txt
+          for i in $(seq 1 380); do
+            st=$(kaggle kernels status a7medsleem/thetatree-dyn-v4 2>&1 || true)
+            echo "$(date -u +%T) $st" | tee -a results/kaggle-dyn-v4/status.txt
+            if echo "$st" | grep -qiE 'complete|error|cancel'; then break; fi
+            sleep 30
+          done
+      - name: Download output and write the result file
+        run: |
+          mkdir -p out
+          kaggle kernels output a7medsleem/thetatree-dyn-v4 -p out -o || true
+          {
+            echo "# Kaggle v4 dynamic r run (workflow run ${GITHUB_RUN_ID}, commit ${GITHUB_SHA})"
+            echo "## status lines"; cat results/kaggle-dyn-v4/status.txt
+            echo "## output files"; ls -la out || true
+            for f in out/*.log; do
+              [ -f "$f" ] || continue
+              echo "## kernel stdout ($f, decoded)"
+              python3 scripts/decode_kaggle_log.py "$f"
+              echo
+            done
+          } > results/kaggle-dyn-v4/latest.md
+          if grep -q "ALL JOBS COMPLETE" results/kaggle-dyn-v4/latest.md; then
+            echo "RESULT: RUN_OK" | tee -a results/kaggle-dyn-v4/latest.md
+          else
+            echo "RESULT: INCOMPLETE_OR_FAILED" | tee -a results/kaggle-dyn-v4/latest.md
+          fi
+      - name: Commit results back to the branch
+        if: always()
+        run: |
+          git config user.name "kaggle-dyn-v4-bot"
+          git config user.email "kaggle-dyn-v4-bot@users.noreply.github.com"
+          git add results/kaggle-dyn-v4
+          git status --short
+          git commit -m "Kaggle v4 dynamic r result (run ${GITHUB_RUN_ID})" || echo "nothing to commit"
+          for attempt in 1 2 3; do
+            git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin HEAD:"${GITHUB_REF_NAME}" && break
+            echo "push attempt ${attempt} failed; retrying"; sleep 5
+          done
