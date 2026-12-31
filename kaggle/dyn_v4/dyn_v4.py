@@ -1,4 +1,4 @@
-# ThetaTree v4 dynamic r scorer (research/VISION_V4_SPEC.md). Run 1: MiniLM frozen (D56 run 2 is not wired yet).
+# ThetaTree v4 dynamic r scorer (research/VISION_V4_SPEC.md). Run 1: MiniLM frozen. Runs on Kaggle GPU (round 7).
 # Only the PARAMETERS block is edited. Everything is printed. Results are saved to /kaggle/working/results.
 import json
 import os

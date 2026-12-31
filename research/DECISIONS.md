@@ -441,3 +441,12 @@ Stages, each a separate function so variants can be tried and compared:
 - No graph model (option B dropped).
 - The old labelling run (v3, context rule) is superseded and is kept as history only. A new labelling run with new rules is required. Prompt to be written after the output format is confirmed.
 - Model input "previous score": open (asked for the labeller and the model separately).
+
+## D62 · 2026-12-30 · VISION V4 round 7 (decisions for the new labelling run; technical choices by assistant where marked)
+- New dataset version v4 (usefulness): folder `datasets/thetatree-locomo-r-v4/`. v3 (context rule) is superseded and kept as history only. Labelling restarts from zero with the new prompt `research/PROMPT_DATASET_V4_USEFULNESS.md`.
+- Labeller: one future message (t+1) per step. Every message seen so far gets a score at every step (full line per step). Scores 0 to 10, relative to the conversation.
+- Output format (assistant's technical choice, approved by the user as "write them all"): `<sample>_scores.txt` (one line per step, all scores) and `<sample>_changes.csv` (arrival rows and change rows only, with codes).
+- Reasons: fixed code list (8 codes) plus an optional note of at most 10 words; OTHER needs a note (assistant's choice, user offered classes or 10 words).
+- Last message (no next message): assistant's choice: earlier messages keep their score; the last message gets an arrival score judged as usefulness for a natural follow-up on its own topic. Flagged in the README limits.
+- Labeller input: current scores of all old messages (decided round 7). Model input "previous score": NO for now (decided round 7).
+- Evaluation split and the labelling of the split: open (see the research note on split practice in the round-7 reply, not yet decided).

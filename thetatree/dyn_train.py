@@ -10,6 +10,12 @@ from thetatree.dyn_metrics import spearman_np
 from thetatree.dyn_protocol import lower_mask, target_bin
 
 
+def device():
+    """GPU when available (Kaggle GPU), else CPU. Round 7: all runs on Kaggle GPU."""
+    import torch
+    return "cuda" if torch.cuda.is_available() else "cpu"
+
+
 def bin_class_weights(train_targets):
     """train_targets: list of (n, n) arrays (NaN above diagonal). Returns np.array of 4 weights."""
     vals = np.concatenate([y[lower_mask(y.shape[0])] for y in train_targets])
@@ -22,11 +28,12 @@ def predict(model, convs, embed_fn):
     """convs: list of dict(sample, n, Y, L, age, E or ids/mask). Returns {sample: (n,n) numpy}."""
     import torch
     model.eval()
+    dev = next(model.parameters()).device
     out = {}
     with torch.no_grad():
         for c in convs:
-            E = embed_fn(c)
-            r = model(E, c["L"], c["age"]).cpu().numpy()
+            E = embed_fn(c).to(dev)
+            r = model(E, c["L"].to(dev), c["age"].to(dev)).cpu().numpy()
             out[c["sample"]] = r
     return out
 
@@ -46,23 +53,24 @@ def fit(make_model, train_convs, dev_convs, embed_fn, class_w, *, seed=0, lr=1e-
     import torch
     torch.manual_seed(seed)
     np.random.seed(seed)
-    model = make_model()
+    dev = device()
+    model = make_model().to(dev)
     params = [p for p in model.parameters() if p.requires_grad]
     opt = torch.optim.Adam(params, lr=lr, weight_decay=weight_decay)
-    cw = torch.tensor(class_w, dtype=torch.float32)
+    cw = torch.tensor(class_w, dtype=torch.float32)  # moved to dev in the loop
     best, best_state, best_epoch, bad = -np.inf, None, -1, 0
     history = []
     for epoch in range(max_epochs):
         model.train()
         for c in train_convs:  # stream order, one conversation per step
-            Y = torch.tensor(c["Y"], dtype=torch.float32)
+            Y = torch.tensor(c["Y"], dtype=torch.float32, device=dev)
             n = Y.shape[0]
-            mask = torch.tril(torch.ones(n, n, dtype=torch.bool))
-            E = embed_fn(c)
-            pred = model(E, c["L"], c["age"])
+            mask = torch.tril(torch.ones(n, n, dtype=torch.bool, device=dev))
+            E = embed_fn(c).to(dev)
+            pred = model(E, c["L"].to(dev), c["age"].to(dev))
             y = torch.nan_to_num(Y, nan=0.0)
-            b = torch.bucketize(y, torch.tensor([3.5, 6.5, 8.5]))
-            w = cw[b]
+            b = torch.bucketize(y, torch.tensor([3.5, 6.5, 8.5], device=dev))
+            w = cw.to(dev)[b]
             err = (pred - y) ** 2
             loss = (w * err)[mask].sum() / w[mask].sum()
             opt.zero_grad()
