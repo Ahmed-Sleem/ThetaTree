@@ -62,4 +62,21 @@ message against it, one step at a time.
 - Files: `labels/conv-43_scores.txt`, `labels/conv-43_changes.csv`,
   `labels/conv-43_recheck.csv`, `labels/conv-43_worklog.md`.
 
+## conv-48 (N=681, round 8)
+
+- Method: manual judgements by reading message t+1 only, with the strict drop
+  discipline (a message is non-zero only if t+1 uses it; unused background is 0).
+  Steps 0-680 judged one at a time; spread check run after each 50-step chunk (no
+  chunk failed). Direction rechecked on a small blind sample after every chunk
+  (100% agreement each time).
+- Counts: steps 681; up 496; down 690; other 0; arrival rows 681.
+- `check_r_v4.py conv-48`: PASS.
+- Recheck: 10 steps sampled via `random.sample(range(681),10)` =
+  [135, 169, 197, 309, 323, 446, 517, 547, 561, 570]; blind second judgements written
+  to `/tmp/recheck_conv-48.txt` before opening the score file.
+- Recheck agreement: 3765/3784 = 99.50%.
+- Spread stops: none. Stops: none. Problems: none.
+- Files: `labels/conv-48_scores.txt`, `labels/conv-48_changes.csv`,
+  `labels/conv-48_recheck.csv`, `labels/conv-48_worklog.md`.
+
 (Entries are added as each conversation passes its final check.)
