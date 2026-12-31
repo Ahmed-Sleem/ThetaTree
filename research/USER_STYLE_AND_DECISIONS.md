@@ -95,3 +95,15 @@ Read this before every task. Add to it whenever the user states a rule, a decisi
 - r is not global. It is relative inside each conversation. Conversations do not affect each other.
 - User asked: "are we ready or not? any other misunderstanding?" Answer recorded in the audit (D58 choices awaiting user).
 - The addendum "one r per message, no per-step values" and the +1 rule are both withdrawn.
+
+## 13. Added 2026-12-30 (latest user messages; NEWER decisions overwrite older ones)
+- r means: how much this message is likely to be reused later, depending on the current context.
+- Everything is relative to the current context. r is relative to the conversation. The current context is NOT the whole conversation.
+- The model gives a score from 0 to 10.
+- No reproducibility requirement. The labelling is dynamic, done by the agent (not a fixed rule).
+- Training and testing: one message, then two, then three, and so on, one conversation at a time. The model predicts the current r for every message seen so far. The test compares with the current r.
+- Avoid imbalance and bias by techniques. Use a small model to avoid overfitting.
+- No ground truth from outside, and no citation count. Our dataset, with our ground truth, is what the model is tested against.
+- The repo must hold every version and type of dataset we create, so users can use them.
+- The user stopped the labelling agent mid-work to change the design. The agent must be told what changed (see the prompt, section 0).
+- User asked for: decisions updated to the vision; the full new prompt for the agent; a statement of what changed and an apology for the interruption.

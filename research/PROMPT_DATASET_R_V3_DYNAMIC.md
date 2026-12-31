@@ -1,5 +1,5 @@
 # PROMPT FOR THE DATASET AGENT: dataset v3, dynamic r labels (change log)
-Status: DRAFT, NOT SENT. Waiting for the user's yes on the four choices in `research/DECISIONS.md` D58. Do not send before that.
+SUPERSEDED (2026-12-30) by `research/PROMPT_DATASET_V4_DYNAMIC.md` (scale 0-10, current context, trajectories). Do not follow this file.
 Replaces: `research/PROMPT_DATASET_R_V3_TOPIC.md` (superseded: it used a fixed +1 rule) and the addendum "one value per message" (superseded: it removed the per-step values).
 
 ## 0. Setup (once)

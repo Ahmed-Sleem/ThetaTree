@@ -409,3 +409,18 @@ Stages, each a separate function so variants can be tried and compared:
   4. Start value: absolute content judgement at arrival, relative changes inside the conversation (proposed). Alternative: every value relative to the conversation so far from the start.
 - Files: `scripts/check_topic_r.py` (v2 rules), `scripts/build_r_trajectories.py`, prompt `research/PROMPT_DATASET_R_V3_DYNAMIC.md` (draft, not sent).
 - Test target stays the citation count (A), independent of these labels.
+
+## D59 · 2026-12-30 · VISION V4 (DECIDED by user): the single spec
+- Full spec: `research/VISION_V4_SPEC.md`. Prompt for the labelling agent: `research/PROMPT_DATASET_V4_DYNAMIC.md`.
+- r(i, t) = how likely message i is to be reused later, given the CURRENT CONTEXT at step t. Whole numbers 0 to 10. Relative inside each conversation only.
+- Current context = last 20 messages plus up to 10 open-topic messages kept by the agent. Only messages in the context may be changed by the agent.
+- Labels = the agent's arrival scores plus its changes (up or down, with reasons). Carry-forward gives the value at every step. Full history stored compressed in the repo.
+- NO citation counts and NO ground truth from outside. Our dataset is the ground truth. Stated limit: the test measures agreement with our labels, not real-world reuse.
+- Training and testing use the prefix protocol: one message at a time; after each message, the model scores every earlier message. Then the next conversation.
+- Model: small causal sequence layer (GRU baseline, small Mamba-style block), MiniLM embedding, length and age inputs; output 10*sigmoid. Under about 50k parameters. Run 1 frozen; run 2 top layer unfrozen (D56).
+- Imbalance: class weights by target bin, computed on training pool only; bias reported per bin. Small model, dropout, weight decay, early stopping.
+- Metrics: Spearman, Pearson, MAE, RMSE, exact and within-1 accuracy (with majority baseline), balanced accuracy, AUC and AP for r >= 7, bias, overfit gap, seed SD, length control and partial correlation.
+- Controls: recency, length, constant. Must be beaten.
+- Supersedes: D44, D45 (session-end rule, for the new model), D49 (target = usefulness A), D55 (+1 rule), D57 (per-message shift wording, kept as the principle), D58 (1–5 scale and choices, now answered by D59), and the citation-based test of D51 for the new model. D51 grouped CV stays as the evaluation design.
+- Retrieval: out of scope this round.
+- Pass rule: proposed in VISION_V4_SPEC §10; the margin (0.05) still awaits the user's yes.
