@@ -1,3 +1,5 @@
+> **SUPERSEDED (2026-12-30).** Replaced by `research/PROMPT_DATASET_R_V3_TOPIC.md`. Do not follow this file.
+
 # PROMPT FOR THE DATASET AGENT: build ThetaTree r-label dataset v3
 
 You are building a new label dataset from the LoCoMo conversations. Work slowly and carefully. Do the whole job. Do not stop to ask questions unless a stop condition in section 9 applies. Do not come back to the user until everything is done, or a stop condition happens.
