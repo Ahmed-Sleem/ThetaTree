@@ -1,0 +1,20 @@
+{
+  "arm": "mlp_bce_wtd",
+  "architecture": {
+    "type": "mlp",
+    "hidden": 64,
+    "d_in": 385,
+    "dropout": 0.2
+  },
+  "epochs": 26,
+  "seed": 0,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_output_layer_removed": true,
+  "features": "384 MiniLM mean-pooled dims + log(1+words)/5",
+  "target": "cited>=1 (binary)",
+  "weights": "class weights from all 10 conversations (negatives/positives)",
+  "trained_on": "all 10 conversations (for reuse; not a test number)",
+  "commit": "e54285222bfba114c56d404743bbeac7897c743b",
+  "sha256": "63468e7e2af569fdc2b4537b3de7758f2bb7d3b42572da029c0ac256178649d2",
+  "file_bytes": 101573
+}

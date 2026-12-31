@@ -6,8 +6,8 @@
 
 | Folder | What lives here |
 |---|---|
-| `00_core/` | Mandatory reliability & chunking originals, sanitized master agent rules, planning, reuse/minimal-footprint, brainstorming, prompt creation |
-| `01_engineering/` | GitHub upload law, Chrome extension, Tauri macOS, PWA, OTA-shell (+ split chapters), Passkey/WebAuthn, SEO |
+| `00_core/` | Mandatory reliability & chunking originals, anti-drift on-track layer, sanitized master agent rules, planning, reuse/minimal-footprint, brainstorming, prompt creation |
+| `01_engineering/` | GitHub upload law, Kaggle-via-GitHub-Actions playbook, Chrome extension, Tauri macOS, PWA, OTA-shell (+ split chapters), Passkey/WebAuthn, SEO |
 | `02_design/` | GUI rules, UI governance contract, website/pixel style presets, SVG vectorization, logo animation, Cyrkil design system, web-design bookmarks |
 | `03_research/` | Broad research law, modular paper orchestrator, Phases 1–14 playbooks (`PAPER_BUILD_PLAYBOOK` + split chapters, figures, experiments, peer review, LaTeX revision) |
 | `04_skills/` | Ready-to-load YAML agent skills (`humanizer.md`, `academic-humanizer-q1.md`) |
@@ -22,6 +22,7 @@
 1. **`00_core/AGENT_FAILURE_AVOIDANCE_PLAYBOOK.md`** *(untouched original)* — universal reliability, evidence, verification, risk gates, and completion standard.
 2. **`00_core/chunking mechanism.md`** *(untouched original)* — staged execution workflow (understand → plan → chunk → R-D-C-X → whole-work review → readiness).
 3. All active playbooks, rules, prompts, skills, and chapter indexes carry a concise mandatory Reliability & Chunking header block linking back to both originals.
+4. **`00_core/ANTI_DRIFT_PLAYBOOK.md`** — the on-track layer for long tasks, read on top of the task prompt: restate the goal first, decide via MCQ only (with recommendation and plain explanation), reuse before building, contract then phased plan, reread goal/contract/plan/code before every step, no mid-task reports, legit small fast tests, organized output. Applies to every task, including research and engineering; if it conflicts with a task-specific instruction, ask via MCQ.
 
 *(Reference docs, bookmarks, raw scripts, and personal preferences stay free of execution headers.)*
 
@@ -32,6 +33,7 @@
 | User task / deliverable | Read first | Add when applicable |
 |---|---|---|
 | **Every task (mandatory backbone)** | `00_core/AGENT_FAILURE_AVOIDANCE_PLAYBOOK.md` + `00_core/chunking mechanism.md` | Scale checklist & receipt ceremony to task risk/size |
+| **Long or multi-step task (on-track layer)** | `00_core/ANTI_DRIFT_PLAYBOOK.md` | Works with the mandatory backbone above; apply its §8 checklist before each step |
 | General task / software engineering | `00_core/AGENT_RULES_SANITIZED.md` *(§0.0 Quick Loop, §20 code/web-search/recovery, §21 lifecycle/deploy/handoff)* | `00_core/MINIMAL_CODE_AND_REUSE_PLAYBOOK.md`; `00_core/PLAN_CREATION_PLAYBOOK.md` for non-trivial builds |
 | Brainstorming / deep exploration | `00_core/AGENT_GENERAL_TASK_BRAINSTORMING.md` | `00_core/PLAN_CREATION_PLAYBOOK.md` once direction is chosen |
 | Author a new reusable prompt | `00_core/PROMPT_CREATOR_PROMPT.md` | `00_core/AGENT_RULES_SANITIZED.md` §0.0 |
@@ -43,6 +45,7 @@
 | Peer review a paper (`QUICK` 6-line or `FULL`) | `03_research/PEER_REVIEW_PROMPT.md` | Read the full manuscript first |
 | Revise a LaTeX paper after peer review | `03_research/PAPER_REVISION_PLAYBOOK.md` *(LaTeX only, append-only old results, minimal disclosure)* | `03_research/EXPERIMENT_CODE_MASTER_RULES.md` if new runs are needed |
 | Humanize prose / remove AI patterns | `04_skills/humanizer.md` *(general/blog)* **OR** `04_skills/academic-humanizer-q1.md` *(Q1 academic — never mix)* | Check target tone first |
+| Run code on Kaggle GPU/CPU from GitHub Actions (push a kernel, read results back) | `01_engineering/KAGGLE_GPU_VIA_GITHUB_ACTIONS_PLAYBOOK.md` | `03_research/EXPERIMENT_CODE_MASTER_RULES.md` (cell rules), `01_engineering/GITHUB_PROJECT_UPLOAD_LAW.md` |
 | Publish a repo to GitHub | `01_engineering/GITHUB_PROJECT_UPLOAD_LAW.md` *(generic; safe in-chat PAT push & live-URL-only override)* | `08_personal/AHMED_PREFERENCES.md` **only if explicitly requested** |
 | PWA (no app store) | `01_engineering/PWA_NO_APP_STORE_PLAYBOOK.md` | `01_engineering/GENERAL_SEO_READINESS_PLAYBOOK.md`, `01_engineering/PASSKEY_WEBAUTHN_PLAYBOOK.md`, or `06_references/WALLET_PASSES_RESEARCH.md` only if in scope |
 | OTA-shell native wrapper app | `01_engineering/OTA_SHELL_APP_ARCHITECTURE_PLAYBOOK.md` *(or `01_engineering/ota_shell_app_playbook_chapters/INDEX.md`)* | `01_engineering/PASSKEY_WEBAUTHN_PLAYBOOK.md`, `02_design/GENERAL_GUI_AGENT_RULES.md` |
@@ -59,6 +62,7 @@
 
 | File | Role |
 |---|---|
+| `00_core/ANTI_DRIFT_PLAYBOOK.md` | **On-track layer for long tasks (user-supplied).** Goal restated first, MCQ-only decisions with recommendations, reuse-first, contract → phased plan → build → legit tests → organized delivery, anti-drift checklist before each step, one final report. |
 | `00_core/AGENT_FAILURE_AVOIDANCE_PLAYBOOK.md` | **Mandatory first read (untouched original).** Reliability, evidence, hard/soft verification, risk gates, worker/leader discipline, and receipt format. |
 | `00_core/chunking mechanism.md` | **Mandatory execution backbone (untouched original).** Staged chunk-by-chunk workflow with R-D-C-X verification and whole-work review. |
 | `00_core/AGENT_RULES_SANITIZED.md` | Master sanitized general agent rules — consolidates sanitized rules (A2), quick task loop (§0.0), reusable non-secret rules from the legacy agent-rules lineage (§20), and development/deployment/handoff discipline (§21). All secrets/VPS details scrubbed. |
@@ -79,6 +83,7 @@
 | `01_engineering/ota_shell_app_playbook_chapters/INDEX.md` | **AI-friendly split chapters** (6 lossless chapters) for loading only the needed section of the OTA playbook. |
 | `01_engineering/PASSKEY_WEBAUTHN_PLAYBOOK.md` | Passwordless WebAuthn/passkey implementation & debugging playbook. |
 | `01_engineering/GENERAL_SEO_READINESS_PLAYBOOK.md` | Platform-neutral SEO readiness, launch, and audit playbook. |
+| `01_engineering/KAGGLE_GPU_VIA_GITHUB_ACTIONS_PLAYBOOK.md` | Kaggle runs from GitHub Actions: token and variables setup (user-only), kernel folder, workflow template, read-back loop (`results/*/latest.md`), failure table. GPU smoke run passed once; the variables template is untested. |
 
 ## `02_design/` — UI Governance, Systems, Styles & Vector Craft
 

@@ -1,0 +1,78 @@
+name: kaggle-scorer
+
+# Scorer architecture run on Kaggle (CPU; frozen MiniLM + heads), nested CV over five fold pairs.
+# Result log and trained heads are committed back to the branch.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/2d59beb7-thetatree]
+    paths: [".github/workflows/kaggle-scorer.yml", "kaggle/scorer_arch/**", "thetatree/scorer.py", "thetatree/encoder.py", "tests/test_scorer.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  scorer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Kaggle CLI
+        run: pip install -U kaggle
+      - name: Check secret is present (value is never printed)
+        run: |
+          if [ -z "$KAGGLE_API_TOKEN" ]; then echo "KAGGLE_API_TOKEN secret is missing"; exit 1; fi
+          echo "token present"
+      - name: Push kernel (CPU, internet on, 120-minute hard cap)
+        run: kaggle kernels push -p kaggle/scorer_arch -t 7200
+      - name: Wait for the run to finish (max 130 min)
+        run: |
+          mkdir -p results/kaggle-scorer
+          : > results/kaggle-scorer/status.txt
+          for i in $(seq 1 260); do
+            st=$(kaggle kernels status a7medsleem/thetatree-scorer 2>&1 || true)
+            echo "$(date -u +%T) $st" | tee -a results/kaggle-scorer/status.txt
+            if echo "$st" | grep -qiE 'complete|error|cancel'; then break; fi
+            sleep 30
+          done
+      - name: Download output and write the result file
+        run: |
+          mkdir -p out
+          kaggle kernels output a7medsleem/thetatree-scorer -p out -o || true
+          {
+            echo "# Kaggle scorer run (workflow run ${GITHUB_RUN_ID}, commit ${GITHUB_SHA})"
+            echo "## status lines"; cat results/kaggle-scorer/status.txt
+            echo "## output files"; ls -la out || true
+            for f in out/*.log; do
+              [ -f "$f" ] || continue
+              echo "## kernel stdout ($f, decoded)"
+              python3 scripts/decode_kaggle_log.py "$f"
+              echo
+            done
+          } > results/kaggle-scorer/latest.md
+          if grep -q "ALL JOBS COMPLETE" results/kaggle-scorer/latest.md; then
+            echo "RESULT: RUN_OK" | tee -a results/kaggle-scorer/latest.md
+          else
+            echo "RESULT: INCOMPLETE_OR_FAILED" | tee -a results/kaggle-scorer/latest.md
+          fi
+          if [ -d out/models ]; then mkdir -p models/scorer && cp out/models/* models/scorer/; fi
+      - name: Commit results and heads back to the branch
+        if: always()
+        run: |
+          git config user.name "kaggle-scorer-bot"
+          git config user.email "kaggle-scorer-bot@users.noreply.github.com"
+          # git add stops on ANY missing path, so add each path on its own (models/ exists only after a full run)
+          git add results/kaggle-scorer
+          if [ -d models/scorer ]; then git add models/scorer; fi
+          git status --short
+          git commit -m "Kaggle scorer result and heads (run ${GITHUB_RUN_ID})" || echo "nothing to commit"
+          for attempt in 1 2 3; do
+            git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin HEAD:"${GITHUB_REF_NAME}" && break
+            echo "push attempt ${attempt} failed; retrying"; sleep 5
+          done
