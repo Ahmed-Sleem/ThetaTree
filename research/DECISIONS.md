@@ -424,3 +424,29 @@ Stages, each a separate function so variants can be tried and compared:
 - Supersedes: D44, D45 (session-end rule, for the new model), D49 (target = usefulness A), D55 (+1 rule), D57 (per-message shift wording, kept as the principle), D58 (1–5 scale and choices, now answered by D59), and the citation-based test of D51 for the new model. D51 grouped CV stays as the evaluation design.
 - Retrieval: out of scope this round.
 - Pass rule: proposed in VISION_V4_SPEC §10; the margin (0.05) still awaits the user's yes.
+
+## D60 · 2026-12-30 · VISION V4 round 7 (DECIDED by user, partly open)
+- Supersedes parts of D59. The CONTEXT RULE (last 20 messages plus up to 10 open-topic messages, only those may change) is REMOVED. The assistant proposed it in round 6 on its own design; it was not the user's instruction.
+- Each step: ALL old messages get a new r. Nothing is frozen by topic or position. Retrieval later uses every message with every r.
+- Labeller: sees one or more FUTURE messages, then gives a usefulness score (0 to 10) to every old message, for the future message(s). Scores accumulate; each message has many scores over time (one per step). Labeller only; the model never sees the future. OPEN: how many future messages (1, or more).
+- Labeller prompt and dataset format must be rewritten for this definition. The current labelling run uses the OLD rule and must be stopped or treated as reference only (user decision pending).
+- Model: only one model is tested; GRU removed (code updated, 117 tests pass). OPEN: architecture for the growing output (options in research/ARCH_OPTIONS_V5.md). The provisional block stays in code until decided.
+- Pass margin: 0.10 Spearman (approved; my choice of value, see spec §10).
+- Small technical choices (GRU 32 removed, Mamba block state 16 width 32, age buckets with edges 1,2,3,5,9,17,33,65,129,257) are recorded in the spec.
+
+## D61 · 2026-12-30 · VISION V4 round 7 (decisions by user, part 2)
+- Labeller lookahead: ONE future message.
+- Labeller output: one score per old message per step, with a reason for each change (format detail still to confirm, see ARCH_OPTIONS_V5 §6).
+- Labeller input: current scores of all old messages (so it can change them).
+- No graph model (option B dropped).
+- The old labelling run (v3, context rule) is superseded and is kept as history only. A new labelling run with new rules is required. Prompt to be written after the output format is confirmed.
+- Model input "previous score": open (asked for the labeller and the model separately).
+
+## D62 · 2026-12-30 · VISION V4 round 7 (decisions for the new labelling run; technical choices by assistant where marked)
+- New dataset version v4 (usefulness): folder `datasets/thetatree-locomo-r-v4/`. v3 (context rule) is superseded and kept as history only. Labelling restarts from zero with the new prompt `research/PROMPT_DATASET_V4_USEFULNESS.md`.
+- Labeller: one future message (t+1) per step. Every message seen so far gets a score at every step (full line per step). Scores 0 to 10, relative to the conversation.
+- Output format (assistant's technical choice, approved by the user as "write them all"): `<sample>_scores.txt` (one line per step, all scores) and `<sample>_changes.csv` (arrival rows and change rows only, with codes).
+- Reasons: fixed code list (8 codes) plus an optional note of at most 10 words; OTHER needs a note (assistant's choice, user offered classes or 10 words).
+- Last message (no next message): assistant's choice: earlier messages keep their score; the last message gets an arrival score judged as usefulness for a natural follow-up on its own topic. Flagged in the README limits.
+- Labeller input: current scores of all old messages (decided round 7). Model input "previous score": NO for now (decided round 7).
+- Evaluation split and the labelling of the split: open (see the research note on split practice in the round-7 reply, not yet decided).
