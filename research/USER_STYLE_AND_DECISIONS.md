@@ -78,3 +78,11 @@ Read this before every task. Add to it whenever the user states a rule, a decisi
 - "Save the model from Kaggle to the repo so later tasks load it." -> the heads are saved to models/scorer/ through the workflow. The MiniLM weights are not saved.
 - Process rule the user confirmed: SMOKE first, check the SMOKE output, then the full run. The SMOKE run for this round passed on Kaggle (commit af321ae, run 52852878405, RESULT: RUN_OK).
 - The user prefers explanation in plain words: avoid unexplained terms like "frozen", "partial", "PR-AUC" without a one-line meaning.
+
+## 11. Added 2026-12-30 (round 4, latest user messages). NEWER DECISIONS OVERWRITE OLDER ONES.
+- "I have changed my mind: each message updates all rs." -> the scorer updates every earlier message's r each time a new message arrives (per-message shift). Supersedes the session-end refresh (D44, D45) for the NEW model. The session-end rule stays as a comparison arm only.
+- Training label (user's own words, kept): give the agent one message at the beginning; it gives an r by the content of that message (a hi message gets a low r, even as the first message; important information gets a bigger r). Then it takes the next message and now has two: it updates the first r depending on the second message, and gives the second message its own r. The idea: a user may talk about a topic, close it, then reopen it in a later message. The old messages on that topic then go up in that update, because the user is likely to open that topic again. These rs are the targets. They accumulate: each message has several rs over time, organised and ordered.
+- The user then asked whether the targets can train and test the model (yes, that is the plan), and whether this fits retrieval (answered in D55).
+- "Which layer is removed: I don't know, do the best." -> the agent chooses. Decision in D56.
+- "Are we ready to make him make the dataset, or what? Take your time, think step by step, reread everything, document what I say."
+- Correction by the assistant: the full per-step table is 1.8 million values (sum over conversations of n(n+1)/2), not 1.6 million. Still not possible to write by hand, so the agent writes only the new values and the table is built from them (D55).

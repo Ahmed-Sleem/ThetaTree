@@ -376,3 +376,23 @@ Stages, each a separate function so variants can be tried and compared:
 - G1 (dev gate) keeps its threshold of 1.0 point; the label changed from "seed margin" to "fixed margin". Result unchanged.
 - The earlier results in D34 are unchanged. T4 was never measured.
 - Status: decided.
+
+## D55 · 2026-12-30 · Topic-reopen labels for dataset v3 (DECIDED by user intent; format PROPOSED, awaiting one yes)
+- Supersedes D44, D45 (for the new model) and D49 (default target). D44/D45 remain as the comparison arm.
+- Target = accumulated r. Each message gets an r when it arrives (rubric R1 level, judged alone, content only). When a later message reopens an earlier topic after a gap of at least 10 messages, the earlier message's r goes up by 1 level (max 5). Levels never go down.
+- Agent writes only the new values (new_r.csv for arrivals, reopen.csv for each raised message). The full per-step table (about 1.8 million values) is built from these files by a script. The agent never writes the full table.
+- Prompt: `research/PROMPT_DATASET_R_V3_TOPIC.md` (replaces the older v3 prompt). Checker: `scripts/check_topic_r.py`. Worksheet: `scripts/make_topic_worksheet.py`.
+- Test target stays the citation count (A), which is independent of these labels. This keeps the test fair.
+- Retrieval: suitable. The r answers "which messages matter now" for every message at every step, which is what a retrieval step needs. But r does not know the question. Retrieval must combine r with the question (for example, r and query similarity) and be tested with its own metrics (Recall at word budget, nDCG, MRR). Test the r alone on the correlation and classification metrics, and retrieval separately.
+- Status: format awaiting user yes. Alternative (full per-step table by hand) rejected: about 1.8 million judgements.
+
+## D56 · 2026-12-30 · Which MiniLM layer is removed (DECIDED by the assistant, user said "do the best")
+- Remove only the masked-word output head (done since round 3). Keep all 6 transformer layers.
+- Run 1: all 6 layers frozen; the new block sits on top.
+- Run 2: layer 6 (the top layer) unfrozen with a small learning rate; layers 1 to 5 frozen.
+- Reason: the user's wording "fine-tune the top layer" only works if the top layer exists. This matches the round-3 instruction.
+- Status: decided; the user can overwrite.
+
+## D57 · 2026-12-30 · Per-message shift for the new model (DECIDED by user)
+- Each new message updates all earlier r values. The score is causal: at step t it uses messages 0..t only. Earlier values can change only through the growing window.
+- Status: decided. The model code is not yet built.
