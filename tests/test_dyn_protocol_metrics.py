@@ -30,9 +30,11 @@ def test_length_control_is_percentile_of_seen_messages_only():
     assert np.isnan(r[1, 2])                       # above the diagonal stays empty
 
 
-def test_age_is_causal_and_zero_above_diagonal():
+def test_age_bucket_is_causal_and_zero_above_diagonal():
     a = P.age_matrix(3)
-    assert a[2, 0] == 2 and a[1, 1] == 0 and a[0, 2] == 0
+    assert a[2, 0] == P.age_bucket(2) and a[1, 1] == 0 and a[0, 2] == 0
+    assert P.age_bucket(0) == 0 and P.age_bucket(1) == 1 and P.age_bucket(4) == 3
+    assert int(P.age_bucket(10_000)) == P.N_AGE_BUCKETS - 1
 
 
 def test_avg_rank_and_spearman_match_existing_implementation():

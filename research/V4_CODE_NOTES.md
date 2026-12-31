@@ -5,10 +5,15 @@ Plain words. The code implements `research/VISION_V4_SPEC.md`. Modules: `thetatr
 ## What the code does
 - Prefix protocol: the model is causal. Row t (step t) uses messages 0..t only. Tested: changing later messages does not change earlier rows, and feeding one message at a time gives the same row as the full run.
 - Output: `10 * sigmoid(z)`, always 0 to 10. Target: the carry-forward label r(i, t) from `trajectories/<conv>_r_by_step.csv.gz`.
-- Models: GRU (hidden 32) and a Mamba-style gated scan (state 16, width 32; simplified, not the CUDA kernel). About 8k params (under 50k).
+- Models: GRU (hidden 32) and a Mamba-style selective block (state 16, width 32; simplified sequential loop, not the CUDA kernel). About 8k params (under 50k).
+- Age input: bucket of (t - i), 11 buckets with edges 1, 2, 3, 5, 9, 17, 33, 65, 129, 257 (a learned embedding added in the head). Spec §5 says "age bucket" but does not give edges, so these are my choice.
 - Controls: recency, length (percentile of log length among messages 0..t), constant (training mean).
 - Metrics: all of spec §7, including majority-bin accuracy next to accuracy, AUC and AP for r >= 7, per-bin and per-conversation bias, overfit gap, 5-seed SD, length partial correlation.
 - Pass rule: spec §10, as PROPOSED. Not approved yet.
+
+## Fixed in round 6 review
+- GRU hidden was 16 and Mamba state/width were not the spec's 16/32. Now GRU 32, Mamba state 16 width 32.
+- Age was a raw number. Now a bucket, as the spec says.
 
 ## Choices the spec left open (please confirm)
 1. Loss: squared error on the 0-10 output, weighted per pair by its target bin's weight. Bin weights are inverse frequency on the training pool only: `N / (4 * count_bin)`.

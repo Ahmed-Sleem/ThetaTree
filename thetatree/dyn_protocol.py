@@ -49,11 +49,20 @@ def log_length(words):
     return np.log1p(np.asarray(words, dtype=float)) / 5.0
 
 
+AGE_EDGES = [1, 2, 3, 5, 9, 17, 33, 65, 129, 257]  # bucket k holds ages in [edge_{k-1}, edge_k)
+N_AGE_BUCKETS = len(AGE_EDGES) + 1                  # 11 buckets: 0, 1, 2, 3-4, 5-8, ... 257+
+
+
+def age_bucket(age):
+    """Bucket index of the age t - i (spec §5: 'age bucket'). Integers >= 0."""
+    return np.searchsorted(np.asarray(AGE_EDGES), np.asarray(age), side="right")
+
+
 def age_matrix(n):
-    """age(i, t) = t - i for i <= t (0 on the diagonal). Used as an input (causal)."""
+    """Age bucket of (i, t): bucket(t - i) for i <= t, 0 above the diagonal. Long ints. Causal."""
     t = np.arange(n)[:, None]
     i = np.arange(n)[None, :]
-    return np.where(i <= t, t - i, 0).astype(float)
+    return np.where(i <= t, age_bucket(np.maximum(t - i, 0)), 0).astype(np.int64)
 
 
 def constant_control(train_targets, n):

@@ -11,7 +11,8 @@ def _inputs(n, d=20, seed=0):
     L = torch.rand(n, generator=g)
     t = torch.arange(n)[:, None]
     i = torch.arange(n)[None, :]
-    age = torch.where(i <= t, (t - i).float(), torch.zeros(1)).float()
+    from thetatree.dyn_protocol import age_matrix
+    age = torch.tensor(age_matrix(n))
     return E, L, age
 
 
@@ -47,6 +48,13 @@ def test_running_one_message_at_a_time_matches_full_run(arch):
     for t in range(n):
         pref = m(E[: t + 1], L[: t + 1], age[: t + 1, : t + 1])
         assert torch.allclose(pref[t], full[t, : t + 1], atol=1e-6)
+
+
+def test_gru_hidden_is_32_and_mamba_is_state16_width32():
+    gru = MOD.build_scorer("gru", d_in=384)
+    assert gru.seq.hidden_size == 32
+    mb = MOD.build_scorer("mamba", d_in=384)
+    assert mb.seq.state == 16 and mb.seq.C.out_features == 32 and mb.seq.inp.out_features == 32
 
 
 @pytest.mark.parametrize("arch", ["gru", "mamba"])

@@ -40,7 +40,7 @@ def load_convs(root, embed, locomo_path, split_path=None):
         convs[sample] = {
             "sample": sample, "n": n, "Y": R,
             "L": torch.tensor(P.log_length(words), dtype=torch.float32),
-            "age": torch.tensor(P.age_matrix(n), dtype=torch.float32),
+            "age": torch.tensor(P.age_matrix(n), dtype=torch.long),
             "E": E, "words": words,
         }
     return convs

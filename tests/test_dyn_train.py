@@ -68,7 +68,8 @@ def _conv(n, rng, d=16):
     Y[lower_mask(n)] = vals[lower_mask(n)]
     E = torch.tensor(rng.normal(size=(n, d)), dtype=torch.float32)
     L = torch.tensor(rng.random(n), dtype=torch.float32)
-    age = torch.tensor(np.where(i <= t, t - i, 0), dtype=torch.float32)
+    from thetatree.dyn_protocol import age_matrix
+    age = torch.tensor(age_matrix(n))
     return {"sample": f"c{n}{rng.integers(1e6)}", "n": n, "Y": Y, "E": E, "L": L, "age": age}
 
 
