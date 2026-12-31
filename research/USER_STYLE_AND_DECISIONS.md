@@ -107,3 +107,13 @@ Read this before every task. Add to it whenever the user states a rule, a decisi
 - The repo must hold every version and type of dataset we create, so users can use them.
 - The user stopped the labelling agent mid-work to change the design. The agent must be told what changed (see the prompt, section 0).
 - User asked for: decisions updated to the vision; the full new prompt for the agent; a statement of what changed and an apology for the interruption.
+
+## 14. Added round 7 (user statements; these override earlier ones where they conflict)
+- Remove the GRU. Test one model. Design it properly.
+- Margin: 0.10 is good (the assistant chose the value).
+- The context rule is NOT wanted. The user asked who proposed it: the assistant did, in round 6. Remove it.
+- When a new message arrives, ALL old messages get new r values. Retrieval has all messages with all their r values to choose from.
+- Labeller: sees one message ahead or more, then gives each old message a score for the usefulness of these messages for the future message(s). Labels then have ground truth. Each message has many r values over time (accumulative). This is for the labeller only; training and inference never see the future.
+- Model: the output is not fixed. Step t produces t numbers. The input grows as well. Embeddings and scores are produced again at each step. Needs a new architecture. Search, cut the unsuitable options, come back with a discussion (done: research/ARCH_OPTIONS_V5.md).
+- Two things are open and must not be merged: (1) the dataset labelling (new prompt for the labelling agent, a new dataset version), (2) the model architecture trained on those labels.
+- Do not decide these alone. The assistant may decide only small technical details (buckets, sizes, names).

@@ -3,9 +3,8 @@
 Two modes:
   --mode cv       grouped 5-fold CV over the five fixed pairs (main evidence, D51).
                   Outer fold k: test = pair k; inner dev = pair (k+1) mod 5; inner train = the other 6.
-                  Arch (GRU vs Mamba-style) chosen on inner dev, mean over seeds.
   --mode holdout  approved split: train 6, dev conv-30/44 (arch and early stopping), test conv-41/47.
-Arms: gru, mamba (5 seeds each by default), controls: recency, length, constant (train mean).
+Arm: mamba (the single candidate; 5 seeds by default), controls: recency, length, constant (train mean).
 Writes a JSON report. The pass rule (spec §10, margin 0.10) is applied to the result.
 """
 import argparse
@@ -87,11 +86,10 @@ def run_fold(train_ids, dev_ids, test_ids, convs, seeds, log):
     train_mean = float(np.mean(np.concatenate(
         [convs[s]["Y"][P.lower_mask(convs[s]["n"])] for s in train_ids])))
     arms = {}
-    for arch in ["gru", "mamba"]:
-        arms[arch] = run_arm(arch, train_ids, dev_ids, test_ids, convs, seeds, class_w, log)
-    # choose the arch on inner dev (mean over seeds)
-    dev_mean = {a: float(np.mean([r["dev_spearman"] for r in arms[a]])) for a in arms}
-    chosen = max(dev_mean, key=lambda a: dev_mean[a] if np.isfinite(dev_mean[a]) else -9)
+    arms["mamba"] = run_arm("mamba", train_ids, dev_ids, test_ids, convs, seeds, class_w, log)
+    # round 7: one model only (GRU removed), so no arch choice is made
+    dev_mean = {"mamba": float(np.mean([r["dev_spearman"] for r in arms["mamba"]]))}
+    chosen = "mamba"
     controls = {}
     for s in test_ids:
         for k, v in control_preds(convs[s], train_mean).items():

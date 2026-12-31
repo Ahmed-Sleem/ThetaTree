@@ -78,7 +78,7 @@ def test_fit_learns_a_recency_signal_on_held_out_conversations():
     train = [_conv(14, rng) for _ in range(4)]
     dev = [_conv(14, rng) for _ in range(2)]
     class_w = T.bin_class_weights([c["Y"] for c in train])
-    model, info = T.fit(lambda: MOD.build_scorer("gru", d_in=16), train, dev, lambda c: c["E"],
+    model, info = T.fit(lambda: MOD.build_scorer("mamba", d_in=16), train, dev, lambda c: c["E"],
                         class_w, seed=0, max_epochs=60, patience=60)
     assert info["best_dev_spearman"] > 0.3
     assert len(info["history"]) >= 1

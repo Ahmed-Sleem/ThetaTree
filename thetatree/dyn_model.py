@@ -12,9 +12,10 @@ The whole (n, n) matrix is computed in one pass; entries with i > t are ignored 
 """
 
 
-def build_scorer(arch, d_in=384, proj=16, width=32, state=16, dropout=0.2):
-    """arch 'gru': GRU with hidden 32 (spec §5 baseline).
-    arch 'mamba': Mamba-style selective block, state 16, width 32 (spec §5)."""
+def build_scorer(arch="mamba", d_in=384, proj=16, width=32, state=16, dropout=0.2):
+    """The single candidate sequence layer (round 7: GRU removed; the layer itself is provisional
+    until the architecture is decided, see research/ARCH_OPTIONS_V5.md).
+    arch must be 'mamba' (the Mamba-style selective block, state 16, width 32)."""
     import torch
     import torch.nn as nn
     from thetatree.dyn_protocol import N_AGE_BUCKETS
@@ -51,12 +52,9 @@ def build_scorer(arch, d_in=384, proj=16, width=32, state=16, dropout=0.2):
             self.arch = arch
             self.proj = nn.Linear(d_in, proj)
             self.drop = nn.Dropout(dropout)
-            if arch == "gru":
-                self.seq = nn.GRU(proj + 1, width, batch_first=True)   # hidden 32
-            elif arch == "mamba":
-                self.seq = SelectiveBlock(proj + 1, width, state)       # state 16, width 32
-            else:
-                raise ValueError(f"unknown arch {arch}")
+            if arch != "mamba":
+                raise ValueError(f"unknown arch {arch} (only 'mamba' is kept)")
+            self.seq = SelectiveBlock(proj + 1, width, state)           # state 16, width 32
             self.u = nn.Linear(width, proj)
             self.age_emb = nn.Embedding(N_AGE_BUCKETS, proj)            # age bucket input
             self.out = nn.Linear(proj, 1)
@@ -66,10 +64,7 @@ def build_scorer(arch, d_in=384, proj=16, width=32, state=16, dropout=0.2):
             # E: (n, d_in) embeddings; L: (n,) log(1+words)/5; age: (n, n) long buckets, age[t, i]
             P = self.drop(torch.tanh(self.proj(E)))            # (n, proj): message i
             x = torch.cat([P, L[:, None]], dim=1)[None]         # (1, n, proj+1)
-            if self.arch == "gru":
-                S, _ = self.seq(x)
-            else:
-                S = self.seq(x)
+            S = self.seq(x)
             S = S[0]                                            # (n, width): state s_t
             US = self.u(S)                                      # (n, proj), row t
             hid = torch.tanh(P[None, :, :] + US[:, None, :] + self.age_emb(age))  # (n, n, proj)

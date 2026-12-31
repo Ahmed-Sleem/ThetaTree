@@ -1,5 +1,13 @@
-# ThetaTree vision v4: the single spec (2026-12-30). Supersedes all earlier label and test designs for the new model.
+# ThetaTree vision v4: the single spec (2026-12-30, revised in round 7). Supersedes all earlier label and test designs for the new model.
 Plain language. If an older file disagrees with this one, this file wins.
+
+**Round 7 status (user decisions, see DECISIONS D60):**
+- The context rule (last 20 messages plus 10 open-topic messages) is REMOVED. It was proposed by the assistant in round 6, not given by the user. It is not in force.
+- Each step, ALL old messages get a new r. Retrieval later has every message with every r to choose from.
+- The labeller now sees one or more FUTURE messages, so its labels are ground truth for usefulness. The model never sees future messages.
+- Test pass margin is 0.10 (approved).
+- The model architecture is UNDER DISCUSSION (research/ARCH_OPTIONS_V5.md). Sections 5 and the labeller prompt are pending the user's decision.
+- Only one model is tested. GRU was removed in round 7.
 
 ## 1. The idea in one paragraph
 A chat grows one message at a time. At every moment, each message has a score r from 0 to 10 saying how likely it is to be reused later, given the current context. When new messages arrive, the scores of old messages can go up, go down, or stay the same, because the context changed (for example, an old topic comes back, or fades). The model learns to predict these scores one message at a time, and the scores are tested on held-out conversations. Our labels, made by our labelling agent, are the ground truth for this project.
@@ -7,12 +15,13 @@ A chat grows one message at a time. At every moment, each message has a score r 
 ## 2. Definitions
 - **r(i, t)**: the score of message i after message t has arrived (t >= i). Integer 0 to 10. This is "the current r" at step t.
 - **Relative**: r is relative to the conversation. Inside one conversation, 10 means the most reusable message in that conversation so far, 0 the least. Conversations do not affect each other. Nothing is normalised across conversations.
-- **Current context** (for the labeller and the model's update rule): the last 20 messages (t-19 to t), plus up to 10 earlier messages that the labeller keeps on its live-topic list (topics still open). The labeller may only CHANGE messages in the current context. The context is not the whole conversation.
+- **Usefulness at step t (round 7, replaces the context rule)**: r(i, t) = how useful message i is for the future message(s) that come after step t, as judged by the labeller who SEES those future message(s). Whole numbers 0 to 10. Relative inside the conversation. The number of future messages the labeller sees (one, or more) is an OPEN decision (see ARCH_OPTIONS_V5 / D60).
+- **All old messages are re-scored at each step.** Nothing is frozen by topic or by position. The retrieval step later uses all messages with all their r values.
 - **Carry-forward**: r(i, t) equals the last value written for message i at or before step t. A message's value does not change unless a later step changes it.
 
 ## 3. Labels (dataset v3, dynamic)
-- At arrival (step t): the labeller writes r(t, t) in `new_r.csv`. Basis: how likely this message is to be reused later, given the current context. Whole numbers 0 to 10.
-- At later steps: the labeller may write changes for earlier messages in the current context, in `updates.csv`: step, changed_index, new_r_level (0 to 10), reason. Any number per step, up, down or same. Only with a reason.
+- PENDING (round 7): the labelling run must be redone with the new definition (future-aware, all old messages scored each step). The old v3 labels (context rule) are NOT the new definition. The labelling prompt will be rewritten after the user decides the lookahead length and the output format.
+- Old scheme (superseded, kept for history only): arrival score in `new_r.csv`, changes in `updates.csv` with a reason, limited to the context rule.
 - The full history r(i, t) for every pair is built by `scripts/build_r_trajectories.py` (carry-forward). The full history is stored compressed (gzip) under `datasets/thetatree-locomo-r-v3/trajectories/`, so anyone can use it. It is about 1.8 million (step, message) values in total across the 10 conversations.
 - No citation counts, no questions, no evidence, no old labels are used anywhere in the new labels.
 
@@ -23,7 +32,11 @@ A chat grows one message at a time. At every moment, each message has a score r 
 - Then the next conversation starts. Training and testing use the same protocol. Nothing is shared across conversations, except the model's weights (training) and the fixed rules.
 - Evaluated pairs: all (i, t) with i <= t. Primary test value: the carry-forward label at each step.
 
-## 5. The model (small, to avoid overfitting)
+## 5. The model (small, to avoid overfitting) — PENDING DECISION (round 7)
+The user's requirement: the output grows with each turn (step 1: one number; step 2: two numbers; step t: t numbers) and the input grows too. The architecture must be chosen from the options in `research/ARCH_OPTIONS_V5.md`. Until then the code keeps one provisional block (Mamba-style, state 16, width 32), and nothing in this section is final.
+Round 6 details that still apply: MiniLM frozen (run 1), log(1+words)/5, age bucket (11 buckets, edges 1,2,3,5,9,17,33,65,129,257), output 10*sigmoid, under 50k parameters, class-weighted loss.
+Superseded in round 7: the GRU candidate (removed), and the single-state assumption.
+Old round-6 text (for history): 
 - Input per message: MiniLM-L6-v2 sentence embedding (frozen in run 1), log(1 + words)/5, and the age bucket (t - i). Age buckets (round 6 choice): 0, 1, 2, 3-4, 5-8, 9-16, 32-63, 64-128, 129-256, 257+ (edges 1, 2, 3, 5, 9, 17, 33, 65, 129, 257; 11 buckets), learned embedding.
 - A small causal sequence layer over the message embeddings gives a state s_t after each message. Candidate layers: a small GRU (hidden 32) as the baseline and a small Mamba-style selective state-space block (state 16, width 32; simplified sequential version, round 6 choice). Both are trained and compared in every fold; the choice is made on the inner dev conversations (mean over 5 seeds), not on test. The chosen arch is the one reported as the model.
 - Head for every pair (i, t): input [embedding of i, s_t, age bucket, log length]. Output r_hat(i, t) = 10 * sigmoid(z), so the output is always 0 to 10.

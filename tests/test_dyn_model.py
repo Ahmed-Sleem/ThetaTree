@@ -16,14 +16,14 @@ def _inputs(n, d=20, seed=0):
     return E, L, age
 
 
-@pytest.mark.parametrize("arch", ["gru", "mamba"])
+@pytest.mark.parametrize("arch", ["mamba"])
 def test_output_is_0_to_10(arch):
     m = MOD.build_scorer(arch, d_in=20).eval()
     y = m(*_inputs(15))
     assert float(y.detach().min()) >= 0.0 and float(y.detach().max()) <= 10.0
 
 
-@pytest.mark.parametrize("arch", ["gru", "mamba"])
+@pytest.mark.parametrize("arch", ["mamba"])
 def test_prefix_protocol_row_t_ignores_later_messages(arch):
     torch.manual_seed(0)
     m = MOD.build_scorer(arch, d_in=20).eval()
@@ -37,7 +37,7 @@ def test_prefix_protocol_row_t_ignores_later_messages(arch):
     assert torch.allclose(full[:12, :12], changed[:12, :12], atol=1e-6)
 
 
-@pytest.mark.parametrize("arch", ["gru", "mamba"])
+@pytest.mark.parametrize("arch", ["mamba"])
 def test_running_one_message_at_a_time_matches_full_run(arch):
     # The spec's prefix protocol: step t sees messages 0..t only. Feeding the prefix must give row t.
     torch.manual_seed(1)
@@ -50,14 +50,14 @@ def test_running_one_message_at_a_time_matches_full_run(arch):
         assert torch.allclose(pref[t], full[t, : t + 1], atol=1e-6)
 
 
-def test_gru_hidden_is_32_and_mamba_is_state16_width32():
-    gru = MOD.build_scorer("gru", d_in=384)
-    assert gru.seq.hidden_size == 32
+def test_block_is_state16_width32_and_gru_is_gone():
+    with pytest.raises(ValueError):
+        MOD.build_scorer("gru", d_in=384)
     mb = MOD.build_scorer("mamba", d_in=384)
     assert mb.seq.state == 16 and mb.seq.C.out_features == 32 and mb.seq.inp.out_features == 32
 
 
-@pytest.mark.parametrize("arch", ["gru", "mamba"])
+@pytest.mark.parametrize("arch", ["mamba"])
 def test_model_is_small(arch):
     m = MOD.build_scorer(arch, d_in=384)
     n_params = sum(p.numel() for p in m.parameters() if p.requires_grad)
