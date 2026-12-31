@@ -1,1811 +1,1413 @@
 step,message_index,old_r,new_r,code,note
-0,0,,7,ARRIVAL,
-1,1,,8,ARRIVAL,
-1,0,7,0,DOWN_NOT_NEEDED,t+1 starts support group talk past greeting
-2,2,,9,ARRIVAL,
-2,1,8,1,DOWN_NOT_NEEDED,t+1 moves past greeting to group topic
-3,3,,8,ARRIVAL,
-3,1,1,0,DOWN_NOT_NEEDED,t+1 no longer needs i's greeting
-3,2,9,6,DOWN_SUPERSEDED,t+1 recounts group stories superseding i
-4,4,,4,ARRIVAL,
-4,3,8,1,DOWN_NOT_NEEDED,t+1 answers without i's group question
-5,5,,8,ARRIVAL,
-5,3,1,0,DOWN_NOT_NEEDED,t+1 no longer needs i's earlier question
-5,4,4,3,DOWN_SUPERSEDED,t+1 echoes group benefit superseding i
-6,6,,7,ARRIVAL,
-6,2,6,5,DOWN_SUPERSEDED,t+1 describes group effect superseding i
-6,4,3,2,DOWN_SUPERSEDED,t+1 echoes i's point superseding it
-6,5,8,2,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-7,7,,7,ARRIVAL,
-7,2,5,4,DOWN_SUPERSEDED,t+1 expands group effect superseding i
-7,4,2,1,DOWN_SUPERSEDED,t+1 moves on superseding i's point
-7,5,2,1,DOWN_SUPERSEDED,t+1 moves on superseding i's question
-7,6,7,2,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-8,8,,9,ARRIVAL,
-8,2,4,3,DOWN_SUPERSEDED,t+1 continues group talk superseding i
-8,6,2,1,DOWN_SUPERSEDED,t+1 moves to education superseding i
-8,7,7,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-9,9,,8,ARRIVAL,
-9,2,3,2,DOWN_SUPERSEDED,t+1 keeps group talk superseding i
-9,7,3,2,DOWN_SUPERSEDED,t+1 asks about jobs superseding i
-9,8,9,6,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-10,10,,7,ARRIVAL,
-10,7,2,1,DOWN_SUPERSEDED,t+1 asks about jobs superseding i
-10,8,6,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-10,9,8,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-11,11,,7,ARRIVAL,
-11,8,5,3,DOWN_SUPERSEDED,t+1 names counseling jobs superseding i
-11,9,3,1,DOWN_SUPERSEDED,t+1 moves to jobs answer superseding i
-11,10,7,2,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-12,12,,8,ARRIVAL,
-12,10,2,1,DOWN_SUPERSEDED,t+1 praises counseling choice superseding i
-12,11,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-13,13,,7,ARRIVAL,
-13,11,5,4,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-13,12,8,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-14,14,,7,ARRIVAL,
-14,11,4,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-14,12,3,2,DOWN_SUPERSEDED,t+1 asks about painting superseding i
-14,13,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-15,15,,7,ARRIVAL,
-15,13,5,4,DOWN_SUPERSEDED,t+1 confirms painting superseding i
-15,14,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-16,16,,7,ARRIVAL,
-16,8,3,2,DOWN_SUPERSEDED,t+1 moves to painting talk superseding i
-16,15,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-17,17,,2,ARRIVAL,
-17,2,2,1,DOWN_SUPERSEDED,t+1 wraps group talk superseding i
-17,8,2,1,DOWN_SUPERSEDED,t+1 wraps career talk superseding i
-17,9,1,0,DOWN_NOT_NEEDED,t+1 closes career topic dropping i
-17,10,1,4,UP_NEEDED_BY_NEXT,t+1 needs i's counseling fact for self-care talk
-17,11,3,1,DOWN_SUPERSEDED,t+1 moves to self-care superseding i
-17,12,2,1,DOWN_SUPERSEDED,t+1 moves to self-care superseding i
-17,13,4,1,DOWN_SUPERSEDED,t+1 moves to self-care superseding i
-17,14,5,1,DOWN_SUPERSEDED,t+1 moves to self-care superseding i
-17,15,5,2,DOWN_SUPERSEDED,t+1 moves to self-care superseding i
-17,16,7,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-18,18,,7,ARRIVAL,
-18,10,4,5,UP_NEEDED_BY_NEXT,t+1 charity race needs i's counseling context
-19,19,,7,ARRIVAL,
-19,15,2,4,UP_NEEDED_BY_NEXT,t+1 self-care talk needs i's painting outlet fact
-19,18,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-20,20,,7,ARRIVAL,
-20,18,5,4,DOWN_SUPERSEDED,t+1 expands race story superseding i
-20,19,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-21,21,,7,ARRIVAL,
-21,10,5,4,DOWN_SUPERSEDED,t+1 self-care talk supersedes i's counseling fact
-21,20,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-22,22,,7,ARRIVAL,
-22,20,5,4,DOWN_SUPERSEDED,t+1 expands self-care superseding i
-22,21,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-23,23,,8,ARRIVAL,
-23,10,4,2,DOWN_SUPERSEDED,t+1 self-care talk supersedes i's counseling fact
-23,15,4,1,DOWN_SUPERSEDED,t+1 moves to self-care superseding i
-23,16,3,1,DOWN_SUPERSEDED,t+1 moves to self-care superseding i
-23,17,2,1,DOWN_SUPERSEDED,t+1 moves to self-care superseding i
-23,18,4,3,DOWN_SUPERSEDED,t+1 self-care talk supersedes i
-23,19,5,4,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-23,22,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-24,24,,1,ARRIVAL,
-24,10,2,1,DOWN_SUPERSEDED,t+1 closes self-care talk superseding i
-24,18,3,1,DOWN_SUPERSEDED,t+1 closes race talk superseding i
-24,19,4,2,DOWN_SUPERSEDED,t+1 closes race talk superseding i
-24,20,4,2,DOWN_SUPERSEDED,t+1 closes self-care talk superseding i
-24,21,5,2,DOWN_SUPERSEDED,t+1 closes self-care talk superseding i
-24,22,5,2,DOWN_SUPERSEDED,t+1 closes self-care talk superseding i
-24,23,8,1,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-25,25,,8,ARRIVAL,
-25,19,2,1,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's race praise
-25,20,2,1,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's self-care
-25,21,2,1,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's self-care
-25,22,2,1,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's outlets
-25,23,1,0,DOWN_NOT_NEEDED,t+1 adoption talk drops i's praise
-25,24,1,0,DOWN_NOT_NEEDED,t+1 adoption talk drops i's summer plans
-26,26,,7,ARRIVAL,
-26,25,8,6,DOWN_SUPERSEDED,t+1 praises adoption plan superseding i
-27,27,,8,ARRIVAL,
-27,25,6,5,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's plan
-27,26,7,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-28,28,,8,ARRIVAL,
-28,25,5,4,DOWN_SUPERSEDED,t+1 agency talk supersedes i's plan
-28,26,3,6,UP_NEEDED_BY_NEXT,t+1 agency choice needs i's adoption praise
-28,27,8,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-29,29,,7,ARRIVAL,
-29,26,6,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-29,27,3,6,UP_NEEDED_BY_NEXT,t+1 agency reason needs i's agency pic fact
-29,28,8,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-30,30,,8,ARRIVAL,
-30,27,6,5,DOWN_SUPERSEDED,t+1 inclusivity talk supersedes i's agency pic
-30,28,3,6,UP_NEEDED_BY_NEXT,t+1 inclusivity needs i's agency choice
-30,29,7,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-31,31,,7,ARRIVAL,
-31,28,6,5,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's agency question
-31,29,3,6,UP_NEEDED_BY_NEXT,t+1 adoption excitement needs i's inclusivity fact
-31,30,8,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-32,32,,7,ARRIVAL,
-32,29,6,5,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's inclusivity
-32,30,3,6,UP_NEEDED_BY_NEXT,t+1 single parent talk needs i's adoption excitement
-32,31,7,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-33,33,,7,ARRIVAL,
-33,30,6,5,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's excitement
-33,31,3,6,UP_NEEDED_BY_NEXT,t+1 kids home talk needs i's single parent fact
-33,32,7,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-34,34,,2,ARRIVAL,
-34,2,1,5,UP_TOPIC_RETURNS,t+1 adoption support returns to i's group topic
-34,4,1,4,UP_TOPIC_RETURNS,t+1 adoption support returns to i's support theme
-34,5,1,4,UP_TOPIC_RETURNS,t+1 adoption support returns to i's group theme
-34,25,4,2,DOWN_SUPERSEDED,t+1 adoption praise supersedes i's plan
-34,26,5,2,DOWN_SUPERSEDED,t+1 agency talk supersedes i's praise
-34,27,5,2,DOWN_SUPERSEDED,t+1 agency talk supersedes i's agency pic
-34,28,5,2,DOWN_SUPERSEDED,t+1 agency talk supersedes i's agency question
-34,29,5,2,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's inclusivity
-34,30,5,2,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's excitement
-34,31,6,2,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's kids home
-34,32,3,2,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's single parent
-34,33,7,3,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-35,35,,8,ARRIVAL,
-36,36,,7,ARRIVAL,
-36,35,8,6,DOWN_SUPERSEDED,t+1 praises school event superseding i
-37,37,,7,ARRIVAL,
-37,36,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-38,38,,7,ARRIVAL,
-38,37,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-39,39,,7,ARRIVAL,
-39,38,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-40,40,,7,ARRIVAL,
-40,39,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-41,41,,7,ARRIVAL,
-41,40,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-42,42,,7,ARRIVAL,
-42,41,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-43,43,,7,ARRIVAL,
-43,42,7,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-44,44,,8,ARRIVAL,
-44,43,7,6,DOWN_SUPERSEDED,t+1 agrees superseding i's support words
-45,45,,8,ARRIVAL,
-46,46,,8,ARRIVAL,
-46,45,8,6,DOWN_SUPERSEDED,t+1 praises photo superseding i
-47,47,,7,ARRIVAL,
-48,48,,8,ARRIVAL,
-49,49,,8,ARRIVAL,
-50,50,,7,ARRIVAL,
-50,49,8,2,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-51,51,,7,ARRIVAL,
-51,49,2,1,DOWN_SUPERSEDED,t+1 wedding talk supersedes i's family pic question
-51,50,7,6,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-52,52,,8,ARRIVAL,
-52,51,7,6,DOWN_SUPERSEDED,t+1 asks about the day superseding i's congrats
-53,53,,7,ARRIVAL,
-53,52,8,5,DOWN_SUPERSEDED,t+1 recounts the day superseding i's thanks
-54,54,,6,ARRIVAL,
-55,55,,6,ARRIVAL,
-56,56,,6,ARRIVAL,
-57,57,,7,ARRIVAL,
-58,58,,2,ARRIVAL,
-59,59,,8,ARRIVAL,
-60,60,,8,ARRIVAL,
-61,61,,6,ARRIVAL,
-62,62,,7,ARRIVAL,
-63,63,,7,ARRIVAL,
-64,64,,6,ARRIVAL,
-65,65,,7,ARRIVAL,
-66,66,,6,ARRIVAL,
-67,67,,6,ARRIVAL,
-68,68,,7,ARRIVAL,
-69,69,,8,ARRIVAL,
-70,70,,8,ARRIVAL,
-71,71,,7,ARRIVAL,
-72,72,,7,ARRIVAL,
-73,73,,6,ARRIVAL,
-74,74,,6,ARRIVAL,
-75,75,,6,ARRIVAL,
-76,76,,8,ARRIVAL,
-77,77,,7,ARRIVAL,
-78,78,,7,ARRIVAL,
-79,79,,8,ARRIVAL,
-80,80,,7,ARRIVAL,
-81,81,,8,ARRIVAL,
-82,82,,8,ARRIVAL,
-83,83,,6,ARRIVAL,
-84,84,,7,ARRIVAL,
-85,85,,6,ARRIVAL,
-86,86,,6,ARRIVAL,
-87,87,,6,ARRIVAL,
-88,88,,8,ARRIVAL,
-89,89,,7,ARRIVAL,
-90,90,,2,ARRIVAL,
-91,91,,2,ARRIVAL,
-92,92,,2,ARRIVAL,
-93,93,,8,ARRIVAL,
-94,94,,8,ARRIVAL,
-95,95,,7,ARRIVAL,
-96,96,,8,ARRIVAL,
-97,97,,7,ARRIVAL,
-98,98,,7,ARRIVAL,
-99,99,,8,ARRIVAL,
-100,100,,10,ARRIVAL,
-100,99,8,0,DOWN_NOT_NEEDED,t+1 answers a different book question dropping i
-101,101,,10,ARRIVAL,
-101,48,8,6,DOWN_SUPERSEDED,t+1 book talk supersedes i's family pic
-101,92,2,5,UP_NEEDED_BY_NEXT,t+1 transition support talk lifts i's opener
-101,93,8,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-101,94,8,5,DOWN_SUPERSEDED,t+1 book talk supersedes i's counseling work
-101,95,7,5,DOWN_SUPERSEDED,t+1 book talk supersedes i's museum trip
-101,99,0,8,UP_NEEDED_BY_NEXT,t+1 family and picnic talk needs i's book exchange
-101,100,10,8,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-102,102,,10,ARRIVAL,
-102,48,6,8,UP_NEEDED_BY_NEXT,t+1 friends and family talk needs i's family fact
-102,92,5,3,DOWN_SUPERSEDED,t+1 book answer supersedes i's opener
-102,93,5,3,DOWN_SUPERSEDED,t+1 book answer supersedes i's question
-102,94,5,3,DOWN_SUPERSEDED,t+1 book talk supersedes i's counseling work
-102,95,5,3,DOWN_SUPERSEDED,t+1 book talk supersedes i's museum trip
-102,99,8,0,DOWN_NOT_NEEDED,t+1 moves on dropping i's library question
-102,100,8,2,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-102,101,10,1,DOWN_SUPERSEDED,t+1 moves past i's book answer superseding i
-103,103,,10,ARRIVAL,
-103,36,5,6,UP_NEEDED_BY_NEXT,t+1 transition support talk needs i's event praise
-103,37,5,6,UP_NEEDED_BY_NEXT,t+1 transition support talk needs i's journey talk
-103,38,5,6,UP_NEEDED_BY_NEXT,t+1 transition support talk needs i's inspiration talk
-103,39,5,6,UP_NEEDED_BY_NEXT,t+1 transition support talk needs i's sharing talk
-103,40,5,6,UP_NEEDED_BY_NEXT,t+1 transition support talk needs i's bond talk
-103,41,5,6,UP_NEEDED_BY_NEXT,t+1 transition support talk needs i's hope talk
-103,42,5,6,UP_NEEDED_BY_NEXT,t+1 transition support talk needs i's motivation talk
-103,48,8,7,DOWN_SUPERSEDED,t+1 support network talk supersedes i's family pic
-103,102,10,5,DOWN_SUPERSEDED,t+1 answers i's question superseding i
-104,104,,10,ARRIVAL,
-104,102,5,2,DOWN_SUPERSEDED,t+1 support talk supersedes i's book answer
-104,103,10,5,DOWN_SUPERSEDED,t+1 support talk supersedes i's photo question
-105,105,,6,ARRIVAL,
-105,35,6,7,UP_NEEDED_BY_NEXT,t+1 transition talk lifts i's event intro
-105,36,6,7,UP_NEEDED_BY_NEXT,t+1 transition talk lifts i's event praise
-105,37,6,7,UP_NEEDED_BY_NEXT,t+1 transition talk lifts i's journey talk
-105,38,6,7,UP_NEEDED_BY_NEXT,t+1 transition talk lifts i's inspiration talk
-105,39,6,7,UP_NEEDED_BY_NEXT,t+1 transition talk lifts i's sharing talk
-105,40,6,7,UP_NEEDED_BY_NEXT,t+1 transition talk lifts i's bond talk
-105,41,6,7,UP_NEEDED_BY_NEXT,t+1 transition talk lifts i's hope talk
-105,42,6,7,UP_NEEDED_BY_NEXT,t+1 transition talk lifts i's motivation talk
-105,43,6,7,UP_NEEDED_BY_NEXT,t+1 transition talk lifts i's love talk
-105,48,7,8,UP_NEEDED_BY_NEXT,t+1 support system talk needs i's family fact
-105,104,10,8,DOWN_SUPERSEDED,t+1 expands support talk superseding i
-106,106,,10,ARRIVAL,
-106,48,8,6,DOWN_SUPERSEDED,t+1 camping pic talk supersedes i's family fact
-106,63,7,6,DOWN_SUPERSEDED,t+1 camping talk supersedes i's camping intro
-106,65,7,6,DOWN_SUPERSEDED,t+1 camping talk supersedes i's campfire story
-106,104,8,3,DOWN_SUPERSEDED,t+1 camping pic supersedes i's support talk
-106,105,6,5,DOWN_SUPERSEDED,t+1 camping pic supersedes i's praise
+0,0,,4,ARRIVAL,
+1,1,,5,ARRIVAL,
+1,0,4,7,UP_NEEDED_BY_NEXT,t+1 needs good
+2,2,,6,ARRIVAL,
+2,0,7,0,DOWN_NOT_NEEDED,t+1 drops good
+2,1,5,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+3,3,,4,ARRIVAL,
+3,1,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+3,2,6,10,UP_NEEDED_BY_NEXT,t+1 needs yesterday
+4,4,,5,ARRIVAL,
+4,2,10,8,DOWN_NOT_NEEDED,t+1 drops yesterday
+4,3,4,8,UP_NEEDED_BY_NEXT,t+1 needs inspiring
+5,5,,4,ARRIVAL,
+5,3,8,0,DOWN_NOT_NEEDED,t+1 drops inspiring
+5,4,5,6,UP_NEEDED_BY_NEXT,t+1 needs transgender
+6,6,,5,ARRIVAL,
+6,4,6,5,DOWN_NOT_NEEDED,t+1 drops transgender
+6,5,4,8,UP_NEEDED_BY_NEXT,t+1 needs painting
+7,7,,4,ARRIVAL,
+7,2,8,3,DOWN_NOT_NEEDED,t+1 drops yesterday
+7,4,5,0,DOWN_NOT_NEEDED,t+1 drops transgender
+7,5,8,0,DOWN_NOT_NEEDED,t+1 drops painting
+7,6,5,8,UP_NEEDED_BY_NEXT,t+1 needs accepted
+8,8,,5,ARRIVAL,
+8,2,3,0,DOWN_NOT_NEEDED,t+1 drops yesterday
+8,6,8,2,DOWN_NOT_NEEDED,t+1 drops accepted
+8,7,4,8,UP_NEEDED_BY_NEXT,t+1 needs cool
+9,9,,4,ARRIVAL,
+9,6,2,0,DOWN_NOT_NEEDED,t+1 drops accepted
+9,7,8,0,DOWN_NOT_NEEDED,t+1 drops cool
+9,8,5,10,UP_NEEDED_BY_NEXT,t+1 needs continue
+10,10,,5,ARRIVAL,
+10,8,10,6,DOWN_NOT_NEEDED,t+1 drops continue
+10,9,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+11,11,,4,ARRIVAL,
+11,8,6,0,DOWN_NOT_NEEDED,t+1 drops continue
+11,9,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+11,10,5,8,UP_NEEDED_BY_NEXT,t+1 needs counseling
+12,12,,4,ARRIVAL,
+12,10,8,0,DOWN_NOT_NEEDED,t+1 drops counseling
+12,11,4,10,UP_NEEDED_BY_NEXT,t+1 needs understanding
+13,13,,5,ARRIVAL,
+13,11,10,6,DOWN_NOT_NEEDED,t+1 drops understanding
+13,12,4,8,UP_NEEDED_BY_NEXT,t+1 needs painting
+14,14,,5,ARRIVAL,
+14,11,6,0,DOWN_NOT_NEEDED,t+1 drops understanding
+14,12,8,0,DOWN_NOT_NEEDED,t+1 drops painting
+14,13,5,10,UP_NEEDED_BY_NEXT,t+1 needs painted
+15,15,,5,ARRIVAL,
+15,13,10,5,DOWN_NOT_NEEDED,t+1 drops painted
+15,14,5,8,UP_NEEDED_BY_NEXT,t+1 needs expressing
+16,16,,3,ARRIVAL,
+16,13,5,0,DOWN_NOT_NEEDED,t+1 drops painted
+16,14,8,0,DOWN_NOT_NEEDED,t+1 drops expressing
+16,15,5,6,UP_NEEDED_BY_NEXT,t+1 needs caroline
+17,17,,3,ARRIVAL,
+17,15,6,0,DOWN_NOT_NEEDED,t+1 drops caroline
+17,16,3,5,UP_NEEDED_BY_NEXT,t+1 needs expressing
+18,18,,6,ARRIVAL,
+18,16,5,0,DOWN_NOT_NEEDED,t+1 drops expressing
+18,17,3,2,DOWN_NOT_NEEDED,t+1 drops ourselves
+19,19,,3,ARRIVAL,
+19,17,2,0,DOWN_NOT_NEEDED,t+1 drops ourselves
+19,18,6,10,UP_NEEDED_BY_NEXT,t+1 needs happening
+20,20,,5,ARRIVAL,
+20,18,10,6,DOWN_NOT_NEEDED,t+1 drops happening
+20,19,3,5,UP_NEEDED_BY_NEXT,t+1 needs difference
+21,21,,3,ARRIVAL,
+21,18,6,0,DOWN_NOT_NEEDED,t+1 drops happening
+21,19,5,0,DOWN_NOT_NEEDED,t+1 drops difference
+21,20,5,8,UP_NEEDED_BY_NEXT,t+1 needs provoking
+22,22,,5,ARRIVAL,
+22,20,8,6,DOWN_NOT_NEEDED,t+1 drops provoking
+22,21,3,6,UP_NEEDED_BY_NEXT,t+1 needs prioritizing
+23,23,,3,ARRIVAL,
+23,20,6,0,DOWN_NOT_NEEDED,t+1 drops provoking
+23,21,6,0,DOWN_NOT_NEEDED,t+1 drops prioritizing
+23,22,5,8,UP_NEEDED_BY_NEXT,t+1 needs refreshes
+24,24,,5,ARRIVAL,
+24,22,8,0,DOWN_NOT_NEEDED,t+1 drops refreshes
+24,23,3,4,UP_NEEDED_BY_NEXT,t+1 needs important
+25,25,,6,ARRIVAL,
+25,23,4,0,DOWN_NOT_NEEDED,t+1 drops important
+25,24,5,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+26,26,,3,ARRIVAL,
+26,24,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+26,25,6,10,UP_NEEDED_BY_NEXT,t+1 needs researching
+27,27,,5,ARRIVAL,
+27,25,10,8,DOWN_NOT_NEEDED,t+1 drops researching
+27,26,3,5,UP_NEEDED_BY_NEXT,t+1 needs caroline
+28,28,,4,ARRIVAL,
+28,25,8,0,DOWN_NOT_NEEDED,t+1 drops researching
+28,26,5,0,DOWN_NOT_NEEDED,t+1 drops caroline
+28,27,5,10,UP_NEEDED_BY_NEXT,t+1 needs optimistic
+29,29,,5,ARRIVAL,
+29,27,10,6,DOWN_NOT_NEEDED,t+1 drops optimistic
+29,28,4,8,UP_NEEDED_BY_NEXT,t+1 needs agency
+30,30,,4,ARRIVAL,
+30,27,6,2,DOWN_NOT_NEEDED,t+1 drops optimistic
+30,28,8,0,DOWN_NOT_NEEDED,t+1 drops agency
+30,29,5,8,UP_NEEDED_BY_NEXT,t+1 needs inclusivity
+31,31,,5,ARRIVAL,
+31,25,0,2,UP_TOPIC_RETURNS,t+1 returns to researching
+31,27,2,3,UP_NEEDED_BY_NEXT,t+1 needs optimistic
+31,29,8,3,DOWN_NOT_NEEDED,t+1 drops inclusivity
+31,30,4,8,UP_NEEDED_BY_NEXT,t+1 needs inclusivity
+32,32,,3,ARRIVAL,
+32,25,2,0,DOWN_NOT_NEEDED,t+1 drops researching
+32,27,3,0,DOWN_NOT_NEEDED,t+1 drops optimistic
+32,29,3,0,DOWN_NOT_NEEDED,t+1 drops inclusivity
+32,30,8,0,DOWN_NOT_NEEDED,t+1 drops inclusivity
+32,31,5,10,UP_NEEDED_BY_NEXT,t+1 needs challenge
+33,33,,4,ARRIVAL,
+33,31,10,5,DOWN_NOT_NEEDED,t+1 drops challenge
+33,32,3,6,UP_NEEDED_BY_NEXT,t+1 needs something
+34,34,,3,ARRIVAL,
+34,31,5,0,DOWN_NOT_NEEDED,t+1 drops challenge
+34,32,6,0,DOWN_NOT_NEEDED,t+1 drops something
+34,33,4,8,UP_NEEDED_BY_NEXT,t+1 needs melanie
+35,35,,6,ARRIVAL,
+35,33,8,0,DOWN_NOT_NEEDED,t+1 drops melanie
+35,34,3,2,DOWN_NOT_NEEDED,t+1 drops stability
+36,36,,3,ARRIVAL,
+36,34,2,0,DOWN_NOT_NEEDED,t+1 drops stability
+36,35,6,10,UP_NEEDED_BY_NEXT,t+1 needs transitioning
+37,37,,5,ARRIVAL,
+37,35,10,8,DOWN_NOT_NEEDED,t+1 drops transitioning
+37,36,3,5,UP_NEEDED_BY_NEXT,t+1 needs transition
+38,38,,3,ARRIVAL,
+38,35,8,5,DOWN_NOT_NEEDED,t+1 drops transitioning
+38,36,5,0,DOWN_NOT_NEEDED,t+1 drops transition
+38,37,5,8,UP_NEEDED_BY_NEXT,t+1 needs conversations
+39,39,,5,ARRIVAL,
+39,35,5,0,DOWN_NOT_NEEDED,t+1 drops transitioning
+39,37,8,5,DOWN_NOT_NEEDED,t+1 drops conversations
+39,38,3,6,UP_NEEDED_BY_NEXT,t+1 needs inclusivity
+40,40,,3,ARRIVAL,
+40,37,5,4,DOWN_NOT_NEEDED,t+1 drops conversations
+40,38,6,0,DOWN_NOT_NEEDED,t+1 drops inclusivity
+40,39,5,8,UP_NEEDED_BY_NEXT,t+1 needs understanding
+41,41,,5,ARRIVAL,
+41,37,4,0,DOWN_NOT_NEEDED,t+1 drops conversations
+41,39,8,5,DOWN_NOT_NEEDED,t+1 drops understanding
+41,40,3,8,UP_NEEDED_BY_NEXT,t+1 needs encouraging
+42,42,,3,ARRIVAL,
+42,39,5,0,DOWN_NOT_NEEDED,t+1 drops understanding
+42,40,8,0,DOWN_NOT_NEEDED,t+1 drops encouraging
+42,41,5,8,UP_NEEDED_BY_NEXT,t+1 needs understanding
+43,43,,3,ARRIVAL,
+43,41,8,0,DOWN_NOT_NEEDED,t+1 drops understanding
+43,42,3,7,UP_NEEDED_BY_NEXT,t+1 needs difference
+44,44,,4,ARRIVAL,
+44,42,7,0,DOWN_NOT_NEEDED,t+1 drops difference
+44,43,3,6,UP_NEEDED_BY_NEXT,t+1 needs understanding
+45,45,,5,ARRIVAL,
+45,43,6,0,DOWN_NOT_NEEDED,t+1 drops understanding
+45,44,4,8,UP_NEEDED_BY_NEXT,t+1 needs inspiring
+46,46,,4,ARRIVAL,
+46,44,8,0,DOWN_NOT_NEEDED,t+1 drops inspiring
+46,45,5,10,UP_NEEDED_BY_NEXT,t+1 needs motivate
+47,47,,4,ARRIVAL,
+47,45,10,6,DOWN_NOT_NEEDED,t+1 drops motivate
+47,46,4,8,UP_NEEDED_BY_NEXT,t+1 needs support
+48,48,,4,ARRIVAL,
+48,45,6,0,DOWN_NOT_NEEDED,t+1 drops motivate
+48,46,8,0,DOWN_NOT_NEEDED,t+1 drops support
+48,47,4,8,UP_NEEDED_BY_NEXT,t+1 needs everything
+49,49,,4,ARRIVAL,
+49,47,8,0,DOWN_NOT_NEEDED,t+1 drops everything
+49,48,4,10,UP_NEEDED_BY_NEXT,t+1 needs motivated
+50,50,,4,ARRIVAL,
+50,48,10,0,DOWN_NOT_NEEDED,t+1 drops motivated
+50,49,4,8,UP_NEEDED_BY_NEXT,t+1 needs amazing
+51,51,,3,ARRIVAL,
+51,49,8,0,DOWN_NOT_NEEDED,t+1 drops amazing
+51,50,4,8,UP_NEEDED_BY_NEXT,t+1 needs yesterday
+52,52,,4,ARRIVAL,
+52,50,8,0,DOWN_NOT_NEEDED,t+1 drops yesterday
+52,51,3,6,UP_NEEDED_BY_NEXT,t+1 needs congrats
+53,53,,4,ARRIVAL,
+53,51,6,0,DOWN_NOT_NEEDED,t+1 drops congrats
+53,52,4,6,UP_NEEDED_BY_NEXT,t+1 needs appreciate
+54,54,,4,ARRIVAL,
+54,52,6,5,DOWN_NOT_NEEDED,t+1 drops appreciate
+54,53,4,8,UP_NEEDED_BY_NEXT,t+1 needs looks
+55,55,,3,ARRIVAL,
+55,52,5,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+55,53,8,0,DOWN_NOT_NEEDED,t+1 drops looks
+55,54,4,8,UP_NEEDED_BY_NEXT,t+1 needs together
+56,56,,4,ARRIVAL,
+56,54,8,0,DOWN_NOT_NEEDED,t+1 drops together
+56,55,3,6,UP_NEEDED_BY_NEXT,t+1 needs cherish
+57,57,,4,ARRIVAL,
+57,55,6,0,DOWN_NOT_NEEDED,t+1 drops cherish
+57,56,4,8,UP_NEEDED_BY_NEXT,t+1 needs absolutely
+58,58,,5,ARRIVAL,
+58,56,8,0,DOWN_NOT_NEEDED,t+1 drops absolutely
+58,57,4,2,DOWN_NOT_NEEDED,t+1 drops everything
+59,59,,4,ARRIVAL,
+59,57,2,0,DOWN_NOT_NEEDED,t+1 drops everything
+59,58,5,10,UP_NEEDED_BY_NEXT,t+1 needs melanie
+60,60,,5,ARRIVAL,
+60,58,10,8,DOWN_NOT_NEEDED,t+1 drops melanie
+60,59,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+61,61,,4,ARRIVAL,
+61,58,8,0,DOWN_NOT_NEEDED,t+1 drops melanie
+61,59,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+61,60,5,8,UP_NEEDED_BY_NEXT,t+1 needs necklace
+62,62,,5,ARRIVAL,
+62,60,8,5,DOWN_NOT_NEEDED,t+1 drops necklace
+62,61,4,8,UP_NEEDED_BY_NEXT,t+1 needs gorgeous
+63,63,,6,ARRIVAL,
+63,60,5,0,DOWN_NOT_NEEDED,t+1 drops necklace
+63,61,8,0,DOWN_NOT_NEEDED,t+1 drops gorgeous
+63,62,5,6,UP_NEEDED_BY_NEXT,t+1 needs sentimental
+64,64,,4,ARRIVAL,
+64,62,6,0,DOWN_NOT_NEEDED,t+1 drops sentimental
+64,63,6,10,UP_NEEDED_BY_NEXT,t+1 needs connections
+65,65,,6,ARRIVAL,
+65,63,10,6,DOWN_NOT_NEEDED,t+1 drops connections
+65,64,4,8,UP_NEEDED_BY_NEXT,t+1 needs anything
+66,66,,3,ARRIVAL,
+66,63,6,0,DOWN_NOT_NEEDED,t+1 drops connections
+66,64,8,0,DOWN_NOT_NEEDED,t+1 drops anything
+66,65,6,8,UP_NEEDED_BY_NEXT,t+1 needs marshmallows
+67,67,,4,ARRIVAL,
+67,65,8,0,DOWN_NOT_NEEDED,t+1 drops marshmallows
+67,66,3,5,UP_NEEDED_BY_NEXT,t+1 needs awesome
+68,68,,6,ARRIVAL,
+68,66,5,0,DOWN_NOT_NEEDED,t+1 drops awesome
+68,67,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+69,69,,4,ARRIVAL,
+69,67,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+69,68,6,10,UP_NEEDED_BY_NEXT,t+1 needs counseling
+70,70,,6,ARRIVAL,
+70,68,10,8,DOWN_NOT_NEEDED,t+1 drops counseling
+70,69,4,8,UP_NEEDED_BY_NEXT,t+1 needs counseling
+71,71,,4,ARRIVAL,
+71,68,8,0,DOWN_NOT_NEEDED,t+1 drops counseling
+71,69,8,0,DOWN_NOT_NEEDED,t+1 drops counseling
+71,70,6,10,UP_NEEDED_BY_NEXT,t+1 needs enlightening
+72,72,,6,ARRIVAL,
+72,70,10,6,DOWN_NOT_NEEDED,t+1 drops enlightening
+72,71,4,8,UP_NEEDED_BY_NEXT,t+1 needs impressive
+73,73,,3,ARRIVAL,
+73,70,6,0,DOWN_NOT_NEEDED,t+1 drops enlightening
+73,71,8,0,DOWN_NOT_NEEDED,t+1 drops impressive
+73,72,6,8,UP_NEEDED_BY_NEXT,t+1 needs understanding
+74,74,,3,ARRIVAL,
+74,72,8,0,DOWN_NOT_NEEDED,t+1 drops understanding
+74,73,3,6,UP_NEEDED_BY_NEXT,t+1 needs experience
+75,75,,3,ARRIVAL,
+75,72,0,6,UP_TOPIC_RETURNS,t+1 returns to understanding
+75,73,6,0,DOWN_NOT_NEEDED,t+1 drops experience
+75,74,3,0,DOWN_NOT_NEEDED,t+1 drops melanie
+76,76,,6,ARRIVAL,
+76,72,6,0,DOWN_NOT_NEEDED,t+1 drops understanding
+76,75,3,2,DOWN_NOT_NEEDED,t+1 drops congrats
+77,77,,4,ARRIVAL,
+77,75,2,0,DOWN_NOT_NEEDED,t+1 drops congrats
+77,76,6,10,UP_NEEDED_BY_NEXT,t+1 needs community
+78,78,,5,ARRIVAL,
+78,72,0,5,UP_TOPIC_RETURNS,t+1 returns to understanding
+78,76,10,6,DOWN_NOT_NEEDED,t+1 drops community
+78,77,4,8,UP_NEEDED_BY_NEXT,t+1 needs experience
+79,79,,6,ARRIVAL,
+79,72,5,0,DOWN_NOT_NEEDED,t+1 drops understanding
+79,76,6,0,DOWN_NOT_NEEDED,t+1 drops community
+79,77,8,0,DOWN_NOT_NEEDED,t+1 drops experience
+80,80,,4,ARRIVAL,
+80,78,5,0,DOWN_NOT_NEEDED,t+1 drops counseling
+80,79,6,8,UP_NEEDED_BY_NEXT,t+1 needs activities
+81,81,,5,ARRIVAL,
+81,79,8,6,DOWN_NOT_NEEDED,t+1 drops activities
+81,80,4,8,UP_NEEDED_BY_NEXT,t+1 needs creative
+82,82,,4,ARRIVAL,
+82,79,6,0,DOWN_NOT_NEEDED,t+1 drops activities
+82,80,8,0,DOWN_NOT_NEEDED,t+1 drops creative
+82,81,5,10,UP_NEEDED_BY_NEXT,t+1 needs creativity
+83,83,,4,ARRIVAL,
+83,81,10,6,DOWN_NOT_NEEDED,t+1 drops creativity
+83,82,4,8,UP_NEEDED_BY_NEXT,t+1 needs gorgeous
+84,84,,3,ARRIVAL,
+84,81,6,0,DOWN_NOT_NEEDED,t+1 drops creativity
+84,82,8,0,DOWN_NOT_NEEDED,t+1 drops gorgeous
+84,83,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+85,85,,5,ARRIVAL,
+85,79,0,5,UP_TOPIC_RETURNS,t+1 returns to activities
+85,83,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+85,84,3,5,UP_NEEDED_BY_NEXT,t+1 needs definitely
+86,86,,3,ARRIVAL,
+86,79,5,0,DOWN_NOT_NEEDED,t+1 drops activities
+86,84,5,0,DOWN_NOT_NEEDED,t+1 drops definitely
+86,85,5,8,UP_NEEDED_BY_NEXT,t+1 needs incredible
+87,87,,4,ARRIVAL,
+87,85,8,0,DOWN_NOT_NEEDED,t+1 drops incredible
+87,86,3,5,UP_NEEDED_BY_NEXT,t+1 needs yourself
+88,88,,6,ARRIVAL,
+88,86,5,0,DOWN_NOT_NEEDED,t+1 drops yourself
+88,87,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+89,89,,3,ARRIVAL,
+89,87,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+89,88,6,8,UP_NEEDED_BY_NEXT,t+1 needs transgender
+90,90,,3,ARRIVAL,
+90,88,8,5,DOWN_NOT_NEEDED,t+1 drops transgender
+90,89,3,5,UP_NEEDED_BY_NEXT,t+1 needs caroline
+91,91,,3,ARRIVAL,
+91,88,5,0,DOWN_NOT_NEEDED,t+1 drops transgender
+91,89,5,0,DOWN_NOT_NEEDED,t+1 drops caroline
+91,90,3,6,UP_NEEDED_BY_NEXT,t+1 needs thanks
+92,92,,4,ARRIVAL,
+92,90,6,0,DOWN_NOT_NEEDED,t+1 drops thanks
+92,91,3,2,DOWN_NOT_NEEDED,t+1 drops caroline
+93,93,,4,ARRIVAL,
+93,91,2,0,DOWN_NOT_NEEDED,t+1 drops caroline
+93,92,4,6,UP_NEEDED_BY_NEXT,t+1 needs going
+94,94,,6,ARRIVAL,
+94,72,0,4,UP_TOPIC_RETURNS,t+1 returns to understanding
+94,92,6,0,DOWN_NOT_NEEDED,t+1 drops going
+94,93,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+95,95,,6,ARRIVAL,
+95,72,4,0,DOWN_NOT_NEEDED,t+1 drops understanding
+95,93,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+95,94,6,5,DOWN_NOT_NEEDED,t+1 drops counseling
+96,96,,4,ARRIVAL,
+96,94,5,0,DOWN_NOT_NEEDED,t+1 drops counseling
+96,95,6,10,UP_NEEDED_BY_NEXT,t+1 needs following
+97,97,,5,ARRIVAL,
+97,95,10,6,DOWN_NOT_NEEDED,t+1 drops following
+97,96,4,8,UP_NEEDED_BY_NEXT,t+1 needs melanie
+98,98,,6,ARRIVAL,
+98,95,6,0,DOWN_NOT_NEEDED,t+1 drops following
+98,96,8,0,DOWN_NOT_NEEDED,t+1 drops melanie
+98,97,5,6,UP_NEEDED_BY_NEXT,t+1 needs dinosaur
+99,99,,4,ARRIVAL,
+99,97,6,0,DOWN_NOT_NEEDED,t+1 drops dinosaur
+99,98,6,10,UP_NEEDED_BY_NEXT,t+1 needs creating
+100,100,,5,ARRIVAL,
+100,98,10,6,DOWN_NOT_NEEDED,t+1 drops creating
+100,99,4,8,UP_NEEDED_BY_NEXT,t+1 needs library
+101,101,,5,ARRIVAL,
+101,98,6,0,DOWN_NOT_NEEDED,t+1 drops creating
+101,99,8,0,DOWN_NOT_NEEDED,t+1 drops library
+101,100,5,8,UP_NEEDED_BY_NEXT,t+1 needs educational
+102,102,,6,ARRIVAL,
+102,100,8,0,DOWN_NOT_NEEDED,t+1 drops educational
+102,101,5,6,UP_NEEDED_BY_NEXT,t+1 needs friendship
+103,103,,4,ARRIVAL,
+103,101,6,0,DOWN_NOT_NEEDED,t+1 drops friendship
+103,102,6,8,UP_NEEDED_BY_NEXT,t+1 needs friendship
+104,104,,5,ARRIVAL,
+104,102,8,6,DOWN_NOT_NEEDED,t+1 drops friendship
+104,103,4,8,UP_NEEDED_BY_NEXT,t+1 needs transition
+105,105,,3,ARRIVAL,
+105,102,6,0,DOWN_NOT_NEEDED,t+1 drops friendship
+105,103,8,0,DOWN_NOT_NEEDED,t+1 drops transition
+105,104,5,8,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+106,106,,5,ARRIVAL,
+106,104,8,6,DOWN_NOT_NEEDED,t+1 drops acceptance
+106,105,3,5,UP_NEEDED_BY_NEXT,t+1 needs caroline
 107,107,,6,ARRIVAL,
-107,2,5,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's group topic
-107,3,0,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's group question
-107,4,4,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's stories
-107,5,4,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's painting mention
-107,6,1,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's group effect
-107,7,1,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's courage talk
-107,8,1,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's education talk
-107,9,0,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's jobs question
-107,10,1,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's counseling fact
-107,11,1,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's empathy praise
-107,12,1,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's painting question
-107,13,1,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's lake painting
-107,14,1,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's color praise
-107,15,1,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's painting outlet
-107,16,1,6,UP_TOPIC_RETURNS,t+1 conference talk returns to i's relaxation talk
-107,89,7,8,UP_NEEDED_BY_NEXT,t+1 conference talk needs i's conference sendoff
-107,90,2,8,UP_NEEDED_BY_NEXT,t+1 conference talk needs i's conference goodbye
-107,91,2,8,UP_NEEDED_BY_NEXT,t+1 conference talk needs i's conference sendoff
-107,106,10,5,DOWN_SUPERSEDED,t+1 conference talk supersedes i's support answer
-108,108,,10,ARRIVAL,
-108,88,8,7,DOWN_SUPERSEDED,t+1 conference reaction supersedes i's conference plan
-108,89,8,7,DOWN_SUPERSEDED,t+1 conference reaction supersedes i's conference sendoff
-108,90,8,7,DOWN_SUPERSEDED,t+1 conference reaction supersedes i's conference goodbye
-108,91,8,7,DOWN_SUPERSEDED,t+1 conference reaction supersedes i's conference sendoff
-108,107,6,2,DOWN_SUPERSEDED,t+1 conference reaction supersedes i's camping pic
-109,109,,7,ARRIVAL,
-109,88,7,6,DOWN_SUPERSEDED,t+1 community talk supersedes i's conference plan
-109,89,7,6,DOWN_SUPERSEDED,t+1 community talk supersedes i's conference sendoff
-109,90,7,6,DOWN_SUPERSEDED,t+1 community talk supersedes i's conference goodbye
-109,91,7,6,DOWN_SUPERSEDED,t+1 community talk supersedes i's conference sendoff
-109,108,10,8,DOWN_SUPERSEDED,t+1 community talk supersedes i's conference report
-110,110,,10,ARRIVAL,
-110,108,8,4,DOWN_SUPERSEDED,t+1 help plan talk supersedes i's conference report
-110,109,7,6,DOWN_SUPERSEDED,t+1 help plan talk supersedes i's praise
-111,111,,10,ARRIVAL,
-111,68,7,10,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk needs i's career plan
-111,69,8,10,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk needs i's services question
-111,70,8,10,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk needs i's trans counseling plan
-111,71,7,10,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk needs i's motivation question
-111,72,7,10,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk needs i's journey motivation
-111,73,6,10,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk needs i's praise
-111,74,6,10,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk needs i's thanks
-111,75,6,10,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk needs i's congrats
-111,76,8,3,DOWN_SUPERSEDED,t+1 counseling talk supersedes i's parade report
-111,77,7,3,DOWN_SUPERSEDED,t+1 counseling talk supersedes i's parade question
-111,78,7,3,DOWN_SUPERSEDED,t+1 counseling talk supersedes i's counseling update
-111,92,3,5,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk lifts i's opener
-111,93,3,5,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk lifts i's question
-111,94,3,5,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk lifts i's counseling work
-111,95,3,5,UP_NEEDED_BY_NEXT,t+1 counseling jobs talk lifts i's museum trip
-111,110,10,8,DOWN_SUPERSEDED,t+1 counseling answer supersedes i's help question
-112,112,,10,ARRIVAL,
-112,68,10,8,DOWN_SUPERSEDED,t+1 counseling reaction supersedes i's career plan
-112,69,10,8,DOWN_SUPERSEDED,t+1 counseling reaction supersedes i's services question
-112,70,10,8,DOWN_SUPERSEDED,t+1 counseling reaction supersedes i's trans counseling plan
-112,71,10,8,DOWN_SUPERSEDED,t+1 counseling reaction supersedes i's motivation question
-112,72,10,8,DOWN_SUPERSEDED,t+1 counseling reaction supersedes i's journey motivation
-112,73,10,8,DOWN_SUPERSEDED,t+1 counseling reaction supersedes i's praise
-112,74,10,8,DOWN_SUPERSEDED,t+1 counseling reaction supersedes i's thanks
-112,75,10,8,DOWN_SUPERSEDED,t+1 counseling reaction supersedes i's congrats
-112,110,8,4,DOWN_SUPERSEDED,t+1 counseling answer supersedes i's help question
-112,111,10,6,DOWN_SUPERSEDED,t+1 counseling reaction supersedes i's plan answer
-113,113,,10,ARRIVAL,
-113,63,6,2,DOWN_SUPERSEDED,t+1 counseling motivation supersedes i's camping intro
-113,64,6,2,DOWN_SUPERSEDED,t+1 counseling motivation supersedes i's camping answer
-113,65,6,2,DOWN_SUPERSEDED,t+1 counseling motivation supersedes i's campfire story
-113,66,6,2,DOWN_SUPERSEDED,t+1 counseling motivation supersedes i's family moments
-113,67,6,2,DOWN_SUPERSEDED,t+1 counseling motivation supersedes i's what's up
-113,68,8,7,DOWN_SUPERSEDED,t+1 counseling story supersedes i's career plan
-113,69,8,7,DOWN_SUPERSEDED,t+1 counseling story supersedes i's services question
-113,70,8,7,DOWN_SUPERSEDED,t+1 counseling story supersedes i's trans counseling plan
-113,71,8,7,DOWN_SUPERSEDED,t+1 counseling story supersedes i's motivation question
-113,72,8,7,DOWN_SUPERSEDED,t+1 counseling story supersedes i's journey motivation
-113,73,8,7,DOWN_SUPERSEDED,t+1 counseling story supersedes i's praise
-113,74,8,7,DOWN_SUPERSEDED,t+1 counseling story supersedes i's thanks
-113,75,8,7,DOWN_SUPERSEDED,t+1 counseling story supersedes i's congrats
-113,112,10,8,DOWN_SUPERSEDED,t+1 counseling story supersedes i's counseling answer
-114,114,,10,ARRIVAL,
-114,112,8,5,DOWN_SUPERSEDED,t+1 counseling praise supersedes i's counseling answer
-114,113,10,5,DOWN_SUPERSEDED,t+1 counseling praise supersedes i's motivation answer
-115,115,,10,ARRIVAL,
-115,100,2,4,UP_NEEDED_BY_NEXT,t+1 reading talk lifts i's books question
-115,114,10,4,DOWN_SUPERSEDED,t+1 reading talk supersedes i's counseling story
-116,116,,10,ARRIVAL,
-116,100,4,3,DOWN_SUPERSEDED,t+1 book question supersedes i's books question
-116,115,10,8,DOWN_SUPERSEDED,t+1 book question supersedes i's book praise
-117,117,,10,ARRIVAL,
-117,35,7,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's event intro
-117,36,7,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's event praise
-117,37,7,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's journey talk
-117,38,7,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's inspiration talk
-117,39,7,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's sharing talk
-117,40,7,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's bond talk
-117,41,7,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's hope talk
-117,42,7,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's motivation talk
-117,43,7,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's love talk
-117,115,8,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's book praise
-117,116,10,5,DOWN_SUPERSEDED,t+1 book answer supersedes i's book question
-118,118,,10,ARRIVAL,
-118,116,5,3,DOWN_SUPERSEDED,t+1 book takeaway question supersedes i's book question
-118,117,10,5,DOWN_SUPERSEDED,t+1 book takeaway question supersedes i's book answer
-119,119,,10,ARRIVAL,
-119,48,6,5,DOWN_SUPERSEDED,t+1 book lessons talk supersedes i's family fact
-119,118,10,8,DOWN_SUPERSEDED,t+1 book lessons talk supersedes i's book answer
-120,120,,10,ARRIVAL,
-120,118,8,5,DOWN_SUPERSEDED,t+1 book lessons answer supersedes i's book answer
-120,119,10,4,DOWN_SUPERSEDED,t+1 book lessons answer supersedes i's takeaway question
-121,121,,10,ARRIVAL,
-121,118,5,2,DOWN_SUPERSEDED,t+1 pet talk supersedes i's book answer
-121,119,4,2,DOWN_SUPERSEDED,t+1 pet talk supersedes i's book lessons
-121,120,10,8,DOWN_SUPERSEDED,t+1 pet question supersedes i's lessons answer
-122,122,,8,ARRIVAL,
-122,120,8,6,DOWN_SUPERSEDED,t+1 pet answer supersedes i's pet mention
-123,123,,10,ARRIVAL,
-123,120,6,5,DOWN_SUPERSEDED,t+1 pet names question supersedes i's pet mention
-124,124,,10,ARRIVAL,
-124,122,8,4,DOWN_SUPERSEDED,t+1 pet names answer supersedes i's pet question
-125,125,,10,ARRIVAL,
-125,124,10,3,DOWN_SUPERSEDED,t+1 shoe talk supersedes i's names answer
-126,126,,10,ARRIVAL,
-126,20,1,6,UP_TOPIC_RETURNS,t+1 running talk returns to i's self-care outlet
-126,21,1,6,UP_TOPIC_RETURNS,t+1 running talk returns to i's self-care talk
-126,22,1,6,UP_TOPIC_RETURNS,t+1 running talk returns to i's me-time outlets
-126,23,0,6,UP_TOPIC_RETURNS,t+1 running talk returns to i's self-care praise
-127,127,,10,ARRIVAL,
-127,20,6,7,UP_NEEDED_BY_NEXT,t+1 running history needs i's running outlet
-127,21,6,7,UP_NEEDED_BY_NEXT,t+1 running history needs i's self-care talk
-127,22,6,7,UP_NEEDED_BY_NEXT,t+1 running history needs i's me-time outlets
-127,23,6,7,UP_NEEDED_BY_NEXT,t+1 running history needs i's self-care praise
-127,126,10,6,DOWN_SUPERSEDED,t+1 running history supersedes i's shoe answer
-128,128,,10,ARRIVAL,
-128,20,7,6,DOWN_SUPERSEDED,t+1 running answer supersedes i's running outlet
-128,21,7,6,DOWN_SUPERSEDED,t+1 running answer supersedes i's self-care talk
-128,22,7,6,DOWN_SUPERSEDED,t+1 running answer supersedes i's me-time outlets
-128,23,7,6,DOWN_SUPERSEDED,t+1 running answer supersedes i's self-care praise
-128,127,10,8,DOWN_SUPERSEDED,t+1 running answer supersedes i's running question
-129,129,,10,ARRIVAL,
-129,20,6,5,DOWN_SUPERSEDED,t+1 running boost talk supersedes i's running outlet
-129,21,6,5,DOWN_SUPERSEDED,t+1 running boost talk supersedes i's self-care talk
-129,22,6,5,DOWN_SUPERSEDED,t+1 running boost talk supersedes i's me-time outlets
-129,23,6,5,DOWN_SUPERSEDED,t+1 running boost talk supersedes i's self-care praise
-129,128,10,4,DOWN_SUPERSEDED,t+1 running boost talk supersedes i's running answer
-130,130,,10,ARRIVAL,
-130,129,10,6,DOWN_SUPERSEDED,t+1 running keep-up talk supersedes i's running answer
-131,131,,10,ARRIVAL,
-131,20,5,3,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's running outlet
-131,21,5,3,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's self-care talk
-131,22,5,3,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's me-time outlets
-131,23,5,3,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's self-care praise
-131,68,7,5,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's career plan
-131,69,7,5,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's services question
-131,70,7,5,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's trans counseling plan
-131,71,7,5,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's motivation question
-131,72,7,5,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's journey motivation
-131,73,7,5,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's praise
-131,74,7,5,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's thanks
-131,75,7,5,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's congrats
-131,130,10,6,DOWN_SUPERSEDED,t+1 mental health priority supersedes i's keep-up talk
-132,132,,10,ARRIVAL,
-132,131,10,8,DOWN_SUPERSEDED,t+1 mental health thanks supersedes i's priority talk
-133,133,,10,ARRIVAL,
-133,132,10,6,DOWN_SUPERSEDED,t+1 mental health close supersedes i's thanks
-134,134,,8,ARRIVAL,
-134,130,6,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's keep-up talk
-134,131,8,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's priority talk
-134,132,6,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's thanks
-134,133,10,4,DOWN_SUPERSEDED,t+1 greeting supersedes i's close
-135,135,,10,ARRIVAL,
-135,79,8,6,DOWN_SUPERSEDED,t+1 pottery workshop talk supersedes i's pottery signup
-135,80,7,6,DOWN_SUPERSEDED,t+1 pottery workshop talk supersedes i's piano talk
-135,81,8,6,DOWN_SUPERSEDED,t+1 pottery workshop talk supersedes i's pottery fan talk
-135,82,8,6,DOWN_SUPERSEDED,t+1 pottery workshop talk supersedes i's bowl praise
-135,84,7,6,DOWN_SUPERSEDED,t+1 pottery workshop talk supersedes i's work praise
-136,136,,10,ARRIVAL,
-136,79,6,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's pottery signup
-136,80,6,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's piano talk
-136,81,6,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's pottery fan talk
-136,82,6,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's bowl praise
-136,83,6,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's bowl question
-136,84,6,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's work praise
-136,85,6,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's emotion talk
-136,86,6,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's joy praise
-136,87,6,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's future question
-136,135,10,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's workshop report
-137,137,,10,ARRIVAL,
-137,136,10,8,DOWN_SUPERSEDED,t+1 pottery reaction supersedes i's workshop report
-138,138,,10,ARRIVAL,
-138,137,10,5,DOWN_SUPERSEDED,t+1 pottery answer supersedes i's pottery question
-139,139,,10,ARRIVAL,
-139,138,10,8,DOWN_SUPERSEDED,t+1 painting answer supersedes i's pottery answer
-140,140,,10,ARRIVAL,
-140,139,10,4,DOWN_SUPERSEDED,t+1 painting reaction supersedes i's projects question
-141,141,,10,ARRIVAL,
-141,140,10,8,DOWN_SUPERSEDED,t+1 painting question supersedes i's painting answer
-142,142,,8,ARRIVAL,
-142,24,0,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's adoption plan
-142,25,2,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's adoption praise
-142,26,2,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's agency question
-142,27,2,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's agency pic
-142,28,2,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's agency choice
-142,29,2,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's inclusivity
-142,30,2,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's excitement
-142,31,2,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's kids home
-142,32,2,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's single parent
-142,33,3,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's kids home
-142,34,2,8,UP_TOPIC_RETURNS,t+1 adoption council talk returns to i's new chapter
-142,141,10,4,DOWN_SUPERSEDED,t+1 adoption talk supersedes i's bonding question
-143,143,,10,ARRIVAL,
-143,24,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's adoption plan
-143,25,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's adoption praise
-143,26,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's agency question
-143,27,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's agency pic
-143,28,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's agency choice
-143,29,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's inclusivity
-143,30,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's excitement
-143,31,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's kids home
-143,32,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's single parent
-143,33,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's kids home
-143,34,8,7,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's new chapter
-143,142,8,3,DOWN_SUPERSEDED,t+1 adoption reaction supersedes i's nature talk
-144,144,,10,ARRIVAL,
-144,142,3,8,UP_NEEDED_BY_NEXT,t+1 flower talk needs i's nature bonding fact
-144,143,10,2,DOWN_SUPERSEDED,t+1 flower talk supersedes i's adoption report
-145,145,,10,ARRIVAL,
-145,142,8,7,DOWN_SUPERSEDED,t+1 flower meaning talk supersedes i's nature bonding
-145,144,10,5,DOWN_SUPERSEDED,t+1 flower meaning talk supersedes i's pic question
-146,146,,10,ARRIVAL,
-146,145,10,3,DOWN_SUPERSEDED,t+1 wedding talk supersedes i's flower meanings
-147,147,,10,ARRIVAL,
-147,146,10,8,DOWN_SUPERSEDED,t+1 wedding reaction supersedes i's wedding decor
-148,148,,10,ARRIVAL,
-148,147,10,5,DOWN_SUPERSEDED,t+1 wedding answer supersedes i's wedding wish
-149,149,,10,ARRIVAL,
-149,147,5,3,DOWN_SUPERSEDED,t+1 wedding question supersedes i's wedding wish
-149,148,10,8,DOWN_SUPERSEDED,t+1 wedding question supersedes i's wedding day
-150,150,,8,ARRIVAL,
-150,76,3,9,UP_TOPIC_RETURNS,t+1 parade memory returns to i's parade report
-150,77,3,9,UP_TOPIC_RETURNS,t+1 parade memory returns to i's parade question
-150,78,3,9,UP_TOPIC_RETURNS,t+1 parade memory returns to i's counseling update
-150,149,10,4,DOWN_SUPERSEDED,t+1 parade memory supersedes i's favorite part question
-151,151,,10,ARRIVAL,
-151,76,9,8,DOWN_SUPERSEDED,t+1 parade follow-up supersedes i's parade report
-151,77,9,8,DOWN_SUPERSEDED,t+1 parade follow-up supersedes i's parade question
-151,78,9,8,DOWN_SUPERSEDED,t+1 parade follow-up supersedes i's counseling update
-151,150,8,3,DOWN_SUPERSEDED,t+1 parade talk supersedes i's wedding answer
-152,152,,10,ARRIVAL,
-152,151,10,8,DOWN_SUPERSEDED,t+1 parade question supersedes i's parade memory
-153,153,,10,ARRIVAL,
-153,76,8,7,DOWN_SUPERSEDED,t+1 parade answer supersedes i's parade report
-153,77,8,7,DOWN_SUPERSEDED,t+1 parade answer supersedes i's parade question
-153,78,8,7,DOWN_SUPERSEDED,t+1 parade answer supersedes i's counseling update
-153,152,10,5,DOWN_SUPERSEDED,t+1 parade answer supersedes i's parade question
-154,154,,10,ARRIVAL,
-154,76,7,6,DOWN_SUPERSEDED,t+1 parade feelings talk supersedes i's parade report
-154,77,7,6,DOWN_SUPERSEDED,t+1 parade feelings talk supersedes i's parade question
-154,78,7,6,DOWN_SUPERSEDED,t+1 parade feelings talk supersedes i's counseling update
-154,153,10,8,DOWN_SUPERSEDED,t+1 parade feelings question supersedes i's parade answer
-155,155,,10,ARRIVAL,
-155,76,6,7,UP_NEEDED_BY_NEXT,t+1 love acceptance talk lifts i's parade report
-155,77,6,7,UP_NEEDED_BY_NEXT,t+1 love acceptance talk lifts i's parade question
-155,78,6,7,UP_NEEDED_BY_NEXT,t+1 love acceptance talk lifts i's counseling update
-155,154,10,5,DOWN_SUPERSEDED,t+1 love acceptance question supersedes i's feelings answer
-156,156,,10,ARRIVAL,
-156,155,10,7,DOWN_SUPERSEDED,t+1 parade answer supersedes i's feelings answer
-157,157,,10,ARRIVAL,
-157,156,10,5,DOWN_SUPERSEDED,t+1 parade answer supersedes i's feelings question
-158,158,,10,ARRIVAL,
-158,35,5,9,UP_NEEDED_BY_NEXT,t+1 courage transition talk needs i's event intro
-158,36,5,9,UP_NEEDED_BY_NEXT,t+1 courage transition talk needs i's event praise
-158,37,5,9,UP_NEEDED_BY_NEXT,t+1 courage transition talk needs i's journey talk
-158,38,5,9,UP_NEEDED_BY_NEXT,t+1 courage transition talk needs i's inspiration talk
-158,39,5,9,UP_NEEDED_BY_NEXT,t+1 courage transition talk needs i's sharing talk
-158,40,5,9,UP_NEEDED_BY_NEXT,t+1 courage transition talk needs i's bond talk
-158,41,5,9,UP_NEEDED_BY_NEXT,t+1 courage transition talk needs i's hope talk
-158,42,5,9,UP_NEEDED_BY_NEXT,t+1 courage transition talk needs i's motivation talk
-158,43,5,9,UP_NEEDED_BY_NEXT,t+1 courage transition talk needs i's love talk
-158,157,10,5,DOWN_SUPERSEDED,t+1 courage transition talk supersedes i's best part answer
-159,159,,10,ARRIVAL,
-159,35,9,8,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's event intro
-159,36,9,8,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's event praise
-159,37,9,8,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's journey talk
-159,38,9,8,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's inspiration talk
-159,39,9,8,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's sharing talk
-159,40,9,8,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's bond talk
-159,41,9,8,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's hope talk
-159,42,9,8,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's motivation talk
-159,43,9,8,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's love talk
-159,68,5,4,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's career plan
-159,69,5,4,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's services question
-159,70,5,4,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's trans counseling plan
-159,71,5,4,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's motivation question
-159,72,5,4,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's journey motivation
-159,73,5,4,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's praise
-159,74,5,4,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's thanks
-159,75,5,4,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's congrats
-159,158,10,5,DOWN_SUPERSEDED,t+1 courage reaction supersedes i's best part answer
-160,160,,10,ARRIVAL,
-160,35,8,7,DOWN_SUPERSEDED,t+1 peace question supersedes i's event intro
-160,36,8,7,DOWN_SUPERSEDED,t+1 peace question supersedes i's event praise
-160,37,8,7,DOWN_SUPERSEDED,t+1 peace question supersedes i's journey talk
-160,38,8,7,DOWN_SUPERSEDED,t+1 peace question supersedes i's inspiration talk
-160,39,8,7,DOWN_SUPERSEDED,t+1 peace question supersedes i's sharing talk
-160,40,8,7,DOWN_SUPERSEDED,t+1 peace question supersedes i's bond talk
-160,41,8,7,DOWN_SUPERSEDED,t+1 peace question supersedes i's hope talk
-160,42,8,7,DOWN_SUPERSEDED,t+1 peace question supersedes i's motivation talk
-160,43,8,7,DOWN_SUPERSEDED,t+1 peace question supersedes i's love talk
-160,159,10,8,DOWN_SUPERSEDED,t+1 peace question supersedes i's courage answer
-161,161,,10,ARRIVAL,
-161,68,4,3,DOWN_SUPERSEDED,t+1 peace answer supersedes i's career plan
-161,69,4,3,DOWN_SUPERSEDED,t+1 peace answer supersedes i's services question
-161,70,4,3,DOWN_SUPERSEDED,t+1 peace answer supersedes i's trans counseling plan
-161,71,4,3,DOWN_SUPERSEDED,t+1 peace answer supersedes i's motivation question
-161,72,4,3,DOWN_SUPERSEDED,t+1 peace answer supersedes i's journey motivation
-161,73,4,3,DOWN_SUPERSEDED,t+1 peace answer supersedes i's praise
-161,74,4,3,DOWN_SUPERSEDED,t+1 peace answer supersedes i's thanks
-161,75,4,3,DOWN_SUPERSEDED,t+1 peace answer supersedes i's congrats
-161,160,10,8,DOWN_SUPERSEDED,t+1 peace answer supersedes i's peace question
-162,162,,10,ARRIVAL,
-162,63,2,6,UP_NEEDED_BY_NEXT,t+1 family support question needs i's camping intro
-162,64,2,6,UP_NEEDED_BY_NEXT,t+1 family support question needs i's camping answer
-162,65,2,6,UP_NEEDED_BY_NEXT,t+1 family support question needs i's campfire story
-162,66,2,6,UP_NEEDED_BY_NEXT,t+1 family support question needs i's family moments
-162,67,2,6,UP_NEEDED_BY_NEXT,t+1 family support question needs i's what's up
-162,161,10,5,DOWN_SUPERSEDED,t+1 family support question supersedes i's peace answer
-163,163,,10,ARRIVAL,
-163,63,6,5,DOWN_SUPERSEDED,t+1 family support answer supersedes i's camping intro
-163,64,6,5,DOWN_SUPERSEDED,t+1 family support answer supersedes i's camping answer
-163,65,6,5,DOWN_SUPERSEDED,t+1 family support answer supersedes i's campfire story
-163,66,6,5,DOWN_SUPERSEDED,t+1 family support answer supersedes i's family moments
-163,67,6,5,DOWN_SUPERSEDED,t+1 family support answer supersedes i's what's up
-163,162,10,8,DOWN_SUPERSEDED,t+1 family support answer supersedes i's family question
-164,164,,10,ARRIVAL,
-164,163,10,4,DOWN_SUPERSEDED,t+1 family love talk supersedes i's family answer
-165,165,,10,ARRIVAL,
-165,63,5,8,UP_NEEDED_BY_NEXT,t+1 camping trip talk needs i's camping intro
-165,64,5,8,UP_NEEDED_BY_NEXT,t+1 camping trip talk needs i's camping answer
-165,65,5,8,UP_NEEDED_BY_NEXT,t+1 camping trip talk needs i's campfire story
-165,66,5,8,UP_NEEDED_BY_NEXT,t+1 camping trip talk needs i's family moments
-165,67,5,8,UP_NEEDED_BY_NEXT,t+1 camping trip talk needs i's what's up
-165,164,10,8,DOWN_SUPERSEDED,t+1 camping trip talk supersedes i's family love
-166,166,,10,ARRIVAL,
-166,165,10,5,DOWN_SUPERSEDED,t+1 camping what-else question supersedes i's camping trip
-167,167,,10,ARRIVAL,
-167,63,8,7,DOWN_SUPERSEDED,t+1 hiking answer supersedes i's camping intro
-167,64,8,7,DOWN_SUPERSEDED,t+1 hiking answer supersedes i's camping answer
-167,65,8,7,DOWN_SUPERSEDED,t+1 hiking answer supersedes i's campfire story
-167,66,8,7,DOWN_SUPERSEDED,t+1 hiking answer supersedes i's family moments
-167,67,8,7,DOWN_SUPERSEDED,t+1 hiking answer supersedes i's what's up
-168,168,,10,ARRIVAL,
-168,63,7,6,DOWN_SUPERSEDED,t+1 hiking reaction supersedes i's camping intro
-168,64,7,6,DOWN_SUPERSEDED,t+1 hiking reaction supersedes i's camping answer
-168,65,7,6,DOWN_SUPERSEDED,t+1 hiking reaction supersedes i's campfire story
-168,66,7,6,DOWN_SUPERSEDED,t+1 hiking reaction supersedes i's family moments
-168,67,7,6,DOWN_SUPERSEDED,t+1 hiking reaction supersedes i's what's up
-168,167,10,5,DOWN_SUPERSEDED,t+1 hiking reaction supersedes i's what-else question
-169,169,,10,ARRIVAL,
-169,168,10,7,DOWN_SUPERSEDED,t+1 nature family talk supersedes i's hiking answer
-170,170,,10,ARRIVAL,
-170,169,10,4,DOWN_SUPERSEDED,t+1 sharing talk supersedes i's nature family
-171,171,,10,ARRIVAL,
-171,170,10,8,DOWN_SUPERSEDED,t+1 friend sharing talk supersedes i's sharing talk
-172,172,,10,ARRIVAL,
-172,171,10,8,DOWN_SUPERSEDED,t+1 friendship talk supersedes i's friend sharing
-173,173,,6,ARRIVAL,
-173,63,6,7,UP_NEEDED_BY_NEXT,t+1 camping mention lifts i's camping intro
-173,64,6,7,UP_NEEDED_BY_NEXT,t+1 camping mention lifts i's camping answer
-173,65,6,7,UP_NEEDED_BY_NEXT,t+1 camping mention lifts i's campfire story
-173,66,6,7,UP_NEEDED_BY_NEXT,t+1 camping mention lifts i's family moments
-173,67,6,7,UP_NEEDED_BY_NEXT,t+1 camping mention lifts i's what's up
-173,136,8,4,DOWN_SUPERSEDED,t+1 camping mention supersedes i's pottery answer
-173,172,10,5,DOWN_SUPERSEDED,t+1 camping mention supersedes i's friendship talk
-174,174,,10,ARRIVAL,
-174,173,6,8,UP_NEEDED_BY_NEXT,t+1 greeting answer lifts i's close
-175,175,,10,ARRIVAL,
-175,174,10,5,DOWN_SUPERSEDED,t+1 mentorship talk supersedes i's greeting answer
-176,176,,10,ARRIVAL,
-176,175,10,8,DOWN_SUPERSEDED,t+1 mentorship question supersedes i's mentorship report
-177,177,,10,ARRIVAL,
-177,176,10,5,DOWN_SUPERSEDED,t+1 mentoring answer supersedes i's mentorship question
-178,178,,10,ARRIVAL,
-178,35,7,6,DOWN_SUPERSEDED,t+1 mentoring stories supersede i's event intro
-178,36,7,6,DOWN_SUPERSEDED,t+1 mentoring stories supersede i's event praise
-178,37,7,6,DOWN_SUPERSEDED,t+1 mentoring stories supersede i's journey talk
-178,38,7,6,DOWN_SUPERSEDED,t+1 mentoring stories supersede i's inspiration talk
-178,39,7,6,DOWN_SUPERSEDED,t+1 mentoring stories supersede i's sharing talk
-178,40,7,6,DOWN_SUPERSEDED,t+1 mentoring stories supersede i's bond talk
-178,41,7,6,DOWN_SUPERSEDED,t+1 mentoring stories supersede i's hope talk
-178,42,7,6,DOWN_SUPERSEDED,t+1 mentoring stories supersede i's motivation talk
-178,43,7,6,DOWN_SUPERSEDED,t+1 mentoring stories supersede i's love talk
-178,177,10,8,DOWN_SUPERSEDED,t+1 mentoring stories supersede i's mentoring answer
-179,179,,10,ARRIVAL,
-179,76,7,6,DOWN_SUPERSEDED,t+1 mentoring answer supersedes i's parade report
-179,77,7,6,DOWN_SUPERSEDED,t+1 mentoring answer supersedes i's parade question
-179,78,7,6,DOWN_SUPERSEDED,t+1 mentoring answer supersedes i's counseling update
-179,178,10,5,DOWN_SUPERSEDED,t+1 mentoring answer supersedes i's stories question
-180,180,,10,ARRIVAL,
-180,76,6,7,UP_NEEDED_BY_NEXT,t+1 pride event talk lifts i's parade report
-180,77,6,7,UP_NEEDED_BY_NEXT,t+1 pride event talk lifts i's parade question
-180,78,6,7,UP_NEEDED_BY_NEXT,t+1 pride event talk lifts i's counseling update
-180,179,10,8,DOWN_SUPERSEDED,t+1 pride event question supersedes i's mentoring answer
-181,181,,10,ARRIVAL,
-181,180,10,5,DOWN_SUPERSEDED,t+1 pride event answer supersedes i's pride question
-182,182,,10,ARRIVAL,
-182,181,10,8,DOWN_SUPERSEDED,t+1 best part question supersedes i's pride answer
-183,183,,10,ARRIVAL,
-183,182,10,5,DOWN_SUPERSEDED,t+1 best part answer supersedes i's best part question
-184,184,,10,ARRIVAL,
-184,140,8,6,DOWN_SUPERSEDED,t+1 advocacy question supersedes i's painting answer
-184,141,4,6,UP_NEEDED_BY_NEXT,t+1 advocacy question lifts i's bonding question
-184,142,7,6,DOWN_SUPERSEDED,t+1 advocacy question supersedes i's nature bonding
-184,183,10,3,DOWN_SUPERSEDED,t+1 advocacy question supersedes i's mentee answer
-185,185,,10,ARRIVAL,
-185,140,6,5,DOWN_SUPERSEDED,t+1 art show talk supersedes i's painting answer
-185,141,6,5,DOWN_SUPERSEDED,t+1 art show talk supersedes i's bonding question
-185,142,6,5,DOWN_SUPERSEDED,t+1 art show talk supersedes i's nature bonding
-185,184,10,5,DOWN_SUPERSEDED,t+1 art show answer supersedes i's advocacy question
-186,186,,10,ARRIVAL,
-186,185,10,8,DOWN_SUPERSEDED,t+1 previews question supersedes i's art show answer
-187,187,,10,ARRIVAL,
-187,186,10,5,DOWN_SUPERSEDED,t+1 painting show supersedes i's previews question
-188,188,,10,ARRIVAL,
-188,187,10,8,DOWN_SUPERSEDED,t+1 painting reaction supersedes i's painting show
-189,189,,10,ARRIVAL,
-189,188,10,5,DOWN_SUPERSEDED,t+1 inspiration question supersedes i's painting reaction
-190,190,,5,ARRIVAL,
-190,140,5,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's painting answer
-190,141,5,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's bonding question
-190,142,5,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's nature bonding
-190,189,10,4,DOWN_SUPERSEDED,t+1 greeting supersedes i's inspiration answer
-191,191,,10,ARRIVAL,
-191,190,5,3,DOWN_SUPERSEDED,t+1 greeting answer supersedes i's painting answer
-192,192,,10,ARRIVAL,
-192,2,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's group topic
-192,3,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's group question
-192,4,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's stories
-192,5,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's painting mention
-192,6,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's group effect
-192,7,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's courage talk
-192,8,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's education talk
-192,9,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's jobs question
-192,10,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's counseling fact
-192,11,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's empathy praise
-192,12,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's painting question
-192,13,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's lake painting
-192,14,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's color praise
-192,15,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's painting outlet
-192,16,6,7,UP_NEEDED_BY_NEXT,t+1 activist group talk lifts i's relaxation talk
-192,175,8,5,DOWN_SUPERSEDED,t+1 activist group talk supersedes i's mentorship report
-192,191,10,8,DOWN_SUPERSEDED,t+1 activist group answer supersedes i's greeting
-193,193,,10,ARRIVAL,
-193,192,10,5,DOWN_SUPERSEDED,t+1 group detail question supersedes i's activist answer
-194,194,,10,ARRIVAL,
-194,193,10,8,DOWN_SUPERSEDED,t+1 group detail answer supersedes i's group detail question
-195,195,,10,ARRIVAL,
-195,194,10,5,DOWN_SUPERSEDED,t+1 events question supersedes i's group detail answer
-196,196,,10,ARRIVAL,
-196,76,7,8,UP_NEEDED_BY_NEXT,t+1 parade report lifts i's parade report
-196,77,7,8,UP_NEEDED_BY_NEXT,t+1 parade report lifts i's parade question
-196,78,7,8,UP_NEEDED_BY_NEXT,t+1 parade report lifts i's counseling update
-197,197,,10,ARRIVAL,
-197,76,8,5,DOWN_SUPERSEDED,t+1 parade reaction supersedes i's parade report
-197,77,8,5,DOWN_SUPERSEDED,t+1 parade reaction supersedes i's parade question
-197,78,8,5,DOWN_SUPERSEDED,t+1 parade reaction supersedes i's counseling update
-197,196,10,5,DOWN_SUPERSEDED,t+1 parade reaction supersedes i's parade report
-198,198,,10,ARRIVAL,
-198,197,10,2,DOWN_SUPERSEDED,t+1 beach talk supersedes i's parade reaction
-199,199,,10,ARRIVAL,
-199,198,10,8,DOWN_SUPERSEDED,t+1 beach question supersedes i's beach report
-200,200,,10,ARRIVAL,
-200,199,10,8,DOWN_SUPERSEDED,t+1 beach answer supersedes i's beach question
-201,201,,10,ARRIVAL,
-201,63,7,8,UP_NEEDED_BY_NEXT,t+1 summer traditions question needs i's camping intro
-201,64,7,8,UP_NEEDED_BY_NEXT,t+1 summer traditions question needs i's camping answer
-201,65,7,8,UP_NEEDED_BY_NEXT,t+1 summer traditions question needs i's campfire story
-201,66,7,8,UP_NEEDED_BY_NEXT,t+1 summer traditions question needs i's family moments
-201,67,7,8,UP_NEEDED_BY_NEXT,t+1 summer traditions question needs i's what's up
-201,200,10,4,DOWN_SUPERSEDED,t+1 traditions question supersedes i's beach answer
-202,202,,10,ARRIVAL,
-202,201,10,5,DOWN_SUPERSEDED,t+1 camping tradition answer supersedes i's traditions question
-203,203,,10,ARRIVAL,
-203,63,8,7,DOWN_SUPERSEDED,t+1 best camping memory question supersedes i's camping intro
-203,64,8,7,DOWN_SUPERSEDED,t+1 best camping memory question supersedes i's camping answer
-203,65,8,7,DOWN_SUPERSEDED,t+1 best camping memory question supersedes i's campfire story
-203,66,8,7,DOWN_SUPERSEDED,t+1 best camping memory question supersedes i's family moments
-203,67,8,7,DOWN_SUPERSEDED,t+1 best camping memory question supersedes i's what's up
-203,202,10,8,DOWN_SUPERSEDED,t+1 best camping memory question supersedes i's traditions answer
-204,204,,10,ARRIVAL,
-204,203,10,5,DOWN_SUPERSEDED,t+1 meteor shower answer supersedes i's camping memory question
-205,205,,10,ARRIVAL,
-205,204,10,8,DOWN_SUPERSEDED,t+1 meteor shower question supersedes i's meteor shower answer
-206,206,,10,ARRIVAL,
-206,205,10,5,DOWN_SUPERSEDED,t+1 meteor shower description supersedes i's meteor shower question
-207,207,,10,ARRIVAL,
-207,206,10,7,DOWN_SUPERSEDED,t+1 breathtaking talk supersedes i's meteor description
-208,208,,10,ARRIVAL,
-208,207,10,5,DOWN_SUPERSEDED,t+1 awe talk supersedes i's breathtaking reaction
-209,209,,10,ARRIVAL,
-209,200,4,5,UP_NEEDED_BY_NEXT,t+1 other memories question lifts i's beach answer
-209,202,8,5,DOWN_SUPERSEDED,t+1 other memories question supersedes i's camping tradition
-209,204,8,5,DOWN_SUPERSEDED,t+1 other memories question supersedes i's meteor shower answer
-210,210,,10,ARRIVAL,
-210,209,10,5,DOWN_SUPERSEDED,t+1 first steps answer supersedes i's memories question
-211,211,,10,ARRIVAL,
-211,63,7,4,DOWN_SUPERSEDED,t+1 first steps reaction supersedes i's camping intro
-211,64,7,4,DOWN_SUPERSEDED,t+1 first steps reaction supersedes i's camping answer
-211,65,7,4,DOWN_SUPERSEDED,t+1 first steps reaction supersedes i's campfire story
-211,66,7,4,DOWN_SUPERSEDED,t+1 first steps reaction supersedes i's family moments
-211,67,7,4,DOWN_SUPERSEDED,t+1 first steps reaction supersedes i's what's up
-211,210,10,8,DOWN_SUPERSEDED,t+1 first steps reaction supersedes i's memories answer
-212,212,,10,ARRIVAL,
-212,211,10,5,DOWN_SUPERSEDED,t+1 milestones talk supersedes i's first steps reaction
-213,213,,10,ARRIVAL,
-213,212,10,8,DOWN_SUPERSEDED,t+1 family appreciation supersedes i's milestones talk
-214,214,,3,ARRIVAL,
-214,63,4,5,UP_NEEDED_BY_NEXT,t+1 family appreciation lifts i's camping intro
-214,64,4,5,UP_NEEDED_BY_NEXT,t+1 family appreciation lifts i's camping answer
-214,65,4,5,UP_NEEDED_BY_NEXT,t+1 family appreciation lifts i's campfire story
-214,66,4,5,UP_NEEDED_BY_NEXT,t+1 family appreciation lifts i's family moments
-214,67,4,5,UP_NEEDED_BY_NEXT,t+1 family appreciation lifts i's what's up
-214,213,10,5,DOWN_SUPERSEDED,t+1 family appreciation supersedes i's family praise
-215,215,,10,ARRIVAL,
-215,197,2,6,UP_NEEDED_BY_NEXT,t+1 birthday concert talk lifts i's beach report
-216,216,,10,ARRIVAL,
-216,215,10,8,DOWN_SUPERSEDED,t+1 concert question supersedes i's birthday concert
-217,217,,5,ARRIVAL,
-217,2,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's group topic
-217,3,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's group question
-217,4,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's stories
-217,5,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's painting mention
-217,6,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's group effect
-217,7,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's courage talk
-217,8,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's education talk
-217,9,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's jobs question
-217,10,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's counseling fact
-217,11,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's empathy praise
-217,12,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's painting question
-217,13,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's lake painting
-217,14,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's color praise
-217,15,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's painting outlet
-217,16,7,6,DOWN_SUPERSEDED,t+1 concert answer supersedes i's relaxation talk
-217,76,5,8,UP_NEEDED_BY_NEXT,t+1 parade report lifts i's parade report
-217,77,5,8,UP_NEEDED_BY_NEXT,t+1 parade report lifts i's parade question
-217,78,5,8,UP_NEEDED_BY_NEXT,t+1 parade report lifts i's counseling update
-218,218,,10,ARRIVAL,
-218,76,8,7,DOWN_SUPERSEDED,t+1 parade feelings question supersedes i's parade report
-218,77,8,7,DOWN_SUPERSEDED,t+1 parade feelings question supersedes i's parade question
-218,78,8,7,DOWN_SUPERSEDED,t+1 parade feelings question supersedes i's counseling update
-219,219,,10,ARRIVAL,
-219,2,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's group topic
-219,3,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's group question
-219,4,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's stories
-219,5,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's painting mention
-219,6,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's group effect
-219,7,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's courage talk
-219,8,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's education talk
-219,9,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's jobs question
-219,10,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's counseling fact
-219,11,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's empathy praise
-219,12,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's painting question
-219,13,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's lake painting
-219,14,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's color praise
-219,15,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's painting outlet
-219,16,6,7,UP_NEEDED_BY_NEXT,t+1 parade answer lifts i's relaxation talk
-219,218,10,8,DOWN_SUPERSEDED,t+1 parade answer supersedes i's parade report
-220,220,,10,ARRIVAL,
-220,184,5,6,UP_NEEDED_BY_NEXT,t+1 artist question lifts i's art show answer
-220,185,8,6,DOWN_SUPERSEDED,t+1 artist question supersedes i's previews question
-220,186,5,6,UP_NEEDED_BY_NEXT,t+1 artist question lifts i's painting show
-220,187,8,6,DOWN_SUPERSEDED,t+1 artist question supersedes i's painting reaction
-220,188,5,6,UP_NEEDED_BY_NEXT,t+1 artist question lifts i's inspiration answer
-220,189,4,6,UP_NEEDED_BY_NEXT,t+1 artist question lifts i's inspiration question
-220,219,10,5,DOWN_SUPERSEDED,t+1 artist question supersedes i's parade answer
-221,221,,10,ARRIVAL,
-221,2,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's group topic
-221,3,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's group question
-221,4,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's stories
-221,5,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's painting mention
-221,6,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's group effect
-221,7,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's courage talk
-221,8,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's education talk
-221,9,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's jobs question
-221,10,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's counseling fact
-221,11,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's empathy praise
-221,12,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's painting question
-221,13,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's lake painting
-221,14,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's color praise
-221,15,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's painting outlet
-221,16,7,6,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's relaxation talk
-221,184,6,8,UP_NEEDED_BY_NEXT,t+1 inclusivity answer lifts i's art show answer
-221,185,6,8,UP_NEEDED_BY_NEXT,t+1 inclusivity answer lifts i's previews question
-221,186,6,8,UP_NEEDED_BY_NEXT,t+1 inclusivity answer lifts i's painting show
-221,187,6,8,UP_NEEDED_BY_NEXT,t+1 inclusivity answer lifts i's painting reaction
-221,188,6,8,UP_NEEDED_BY_NEXT,t+1 inclusivity answer lifts i's inspiration answer
-221,189,6,8,UP_NEEDED_BY_NEXT,t+1 inclusivity answer lifts i's inspiration question
-221,220,10,5,DOWN_SUPERSEDED,t+1 inclusivity answer supersedes i's artist question
-222,222,,10,ARRIVAL,
-222,184,8,6,DOWN_SUPERSEDED,t+1 main idea question supersedes i's art show answer
-222,185,8,6,DOWN_SUPERSEDED,t+1 main idea question supersedes i's previews question
-222,186,8,6,DOWN_SUPERSEDED,t+1 main idea question supersedes i's painting show
-222,187,8,6,DOWN_SUPERSEDED,t+1 main idea question supersedes i's painting reaction
-222,188,8,6,DOWN_SUPERSEDED,t+1 main idea question supersedes i's inspiration answer
-222,189,8,6,DOWN_SUPERSEDED,t+1 main idea question supersedes i's inspiration question
-222,221,10,5,DOWN_SUPERSEDED,t+1 main idea question supersedes i's inclusivity answer
-223,223,,10,ARRIVAL,
-223,35,6,7,UP_NEEDED_BY_NEXT,t+1 trans experience answer lifts i's event intro
-223,36,6,7,UP_NEEDED_BY_NEXT,t+1 trans experience answer lifts i's event praise
-223,37,6,7,UP_NEEDED_BY_NEXT,t+1 trans experience answer lifts i's journey talk
-223,38,6,7,UP_NEEDED_BY_NEXT,t+1 trans experience answer lifts i's inspiration talk
-223,39,6,7,UP_NEEDED_BY_NEXT,t+1 trans experience answer lifts i's sharing talk
-223,40,6,7,UP_NEEDED_BY_NEXT,t+1 trans experience answer lifts i's bond talk
-223,41,6,7,UP_NEEDED_BY_NEXT,t+1 trans experience answer lifts i's hope talk
-223,42,6,7,UP_NEEDED_BY_NEXT,t+1 trans experience answer lifts i's motivation talk
-223,43,6,7,UP_NEEDED_BY_NEXT,t+1 trans experience answer lifts i's love talk
-224,224,,10,ARRIVAL,
-224,35,7,5,DOWN_SUPERSEDED,t+1 trans art reaction supersedes i's event intro
-224,36,7,5,DOWN_SUPERSEDED,t+1 trans art reaction supersedes i's event praise
-224,37,7,5,DOWN_SUPERSEDED,t+1 trans art reaction supersedes i's journey talk
-224,38,7,5,DOWN_SUPERSEDED,t+1 trans art reaction supersedes i's inspiration talk
-224,39,7,5,DOWN_SUPERSEDED,t+1 trans art reaction supersedes i's sharing talk
-224,40,7,5,DOWN_SUPERSEDED,t+1 trans art reaction supersedes i's bond talk
-224,41,7,5,DOWN_SUPERSEDED,t+1 trans art reaction supersedes i's hope talk
-224,42,7,5,DOWN_SUPERSEDED,t+1 trans art reaction supersedes i's motivation talk
-224,43,7,5,DOWN_SUPERSEDED,t+1 trans art reaction supersedes i's love talk
-224,223,10,5,DOWN_SUPERSEDED,t+1 trans art reaction supersedes i's main idea question
-225,225,,10,ARRIVAL,
-226,226,,10,ARRIVAL,
-226,35,5,6,UP_NEEDED_BY_NEXT,t+1 self-acceptance painting lifts i's event intro
-226,36,5,6,UP_NEEDED_BY_NEXT,t+1 self-acceptance painting lifts i's event praise
-226,37,5,6,UP_NEEDED_BY_NEXT,t+1 self-acceptance painting lifts i's journey talk
-226,38,5,6,UP_NEEDED_BY_NEXT,t+1 self-acceptance painting lifts i's inspiration talk
-226,39,5,6,UP_NEEDED_BY_NEXT,t+1 self-acceptance painting lifts i's sharing talk
-226,40,5,6,UP_NEEDED_BY_NEXT,t+1 self-acceptance painting lifts i's bond talk
-226,41,5,6,UP_NEEDED_BY_NEXT,t+1 self-acceptance painting lifts i's hope talk
-226,42,5,6,UP_NEEDED_BY_NEXT,t+1 self-acceptance painting lifts i's motivation talk
-226,43,5,6,UP_NEEDED_BY_NEXT,t+1 self-acceptance painting lifts i's love talk
-226,225,10,5,DOWN_SUPERSEDED,t+1 self-acceptance painting supersedes i's another painting request
-227,227,,10,ARRIVAL,
-227,35,6,7,UP_NEEDED_BY_NEXT,t+1 art help question lifts i's event intro
-227,36,6,7,UP_NEEDED_BY_NEXT,t+1 art help question lifts i's event praise
-227,37,6,7,UP_NEEDED_BY_NEXT,t+1 art help question lifts i's journey talk
-227,38,6,7,UP_NEEDED_BY_NEXT,t+1 art help question lifts i's inspiration talk
-227,39,6,7,UP_NEEDED_BY_NEXT,t+1 art help question lifts i's sharing talk
-227,40,6,7,UP_NEEDED_BY_NEXT,t+1 art help question lifts i's bond talk
-227,41,6,7,UP_NEEDED_BY_NEXT,t+1 art help question lifts i's hope talk
-227,42,6,7,UP_NEEDED_BY_NEXT,t+1 art help question lifts i's motivation talk
-227,43,6,7,UP_NEEDED_BY_NEXT,t+1 art help question lifts i's love talk
-228,228,,10,ARRIVAL,
-228,35,7,5,DOWN_SUPERSEDED,t+1 art exploration answer supersedes i's event intro
-228,36,7,5,DOWN_SUPERSEDED,t+1 art exploration answer supersedes i's event praise
-228,37,7,5,DOWN_SUPERSEDED,t+1 art exploration answer supersedes i's journey talk
-228,38,7,5,DOWN_SUPERSEDED,t+1 art exploration answer supersedes i's inspiration talk
-228,39,7,5,DOWN_SUPERSEDED,t+1 art exploration answer supersedes i's sharing talk
-228,40,7,5,DOWN_SUPERSEDED,t+1 art exploration answer supersedes i's bond talk
-228,41,7,5,DOWN_SUPERSEDED,t+1 art exploration answer supersedes i's hope talk
-228,42,7,5,DOWN_SUPERSEDED,t+1 art exploration answer supersedes i's motivation talk
-228,43,7,5,DOWN_SUPERSEDED,t+1 art exploration answer supersedes i's love talk
-228,227,10,5,DOWN_SUPERSEDED,t+1 art exploration answer supersedes i's art help question
-229,229,,10,ARRIVAL,
-229,228,10,5,DOWN_SUPERSEDED,t+1 art healing praise supersedes i's art exploration answer
-230,230,,10,ARRIVAL,
-230,229,10,5,DOWN_SUPERSEDED,t+1 sharing thanks supersedes i's art healing praise
-231,231,,8,ARRIVAL,
-231,2,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's group topic
-231,3,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's group question
-231,4,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's stories
-231,5,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's painting mention
-231,6,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's group effect
-231,7,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's courage talk
-231,8,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's education talk
-231,9,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's jobs question
-231,10,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's counseling fact
-231,11,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's empathy praise
-231,12,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's painting question
-231,13,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's lake painting
-231,14,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's color praise
-231,15,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's painting outlet
-231,16,6,7,UP_NEEDED_BY_NEXT,t+1 reach out talk lifts i's relaxation talk
-231,230,10,5,DOWN_SUPERSEDED,t+1 reach out talk supersedes i's sharing thanks
-232,232,,10,ARRIVAL,
-232,79,5,6,UP_NEEDED_BY_NEXT,t+1 pottery project mention lifts i's pottery signup
-232,80,5,6,UP_NEEDED_BY_NEXT,t+1 pottery project mention lifts i's piano talk
-232,81,5,6,UP_NEEDED_BY_NEXT,t+1 pottery project mention lifts i's pottery fan talk
-232,82,5,6,UP_NEEDED_BY_NEXT,t+1 pottery project mention lifts i's bowl praise
-232,83,5,6,UP_NEEDED_BY_NEXT,t+1 pottery project mention lifts i's bowl question
-232,84,5,6,UP_NEEDED_BY_NEXT,t+1 pottery project mention lifts i's work praise
-232,85,5,6,UP_NEEDED_BY_NEXT,t+1 pottery project mention lifts i's emotion talk
-232,86,5,6,UP_NEEDED_BY_NEXT,t+1 pottery project mention lifts i's joy praise
-232,87,5,6,UP_NEEDED_BY_NEXT,t+1 pottery project mention lifts i's future question
-232,231,8,4,DOWN_SUPERSEDED,t+1 pottery mention supersedes i's reach out
-233,233,,10,ARRIVAL,
-233,232,10,3,DOWN_SUPERSEDED,t+1 pottery show answer supersedes i's pottery mention
-234,234,,10,ARRIVAL,
-234,79,6,5,DOWN_SUPERSEDED,t+1 pottery show answer supersedes i's pottery signup
-234,80,6,5,DOWN_SUPERSEDED,t+1 pottery show answer supersedes i's piano talk
-234,81,6,5,DOWN_SUPERSEDED,t+1 pottery show answer supersedes i's pottery fan talk
-234,82,6,5,DOWN_SUPERSEDED,t+1 pottery show answer supersedes i's bowl praise
-234,83,6,5,DOWN_SUPERSEDED,t+1 pottery show answer supersedes i's bowl question
-234,84,6,5,DOWN_SUPERSEDED,t+1 pottery show answer supersedes i's work praise
-234,85,6,5,DOWN_SUPERSEDED,t+1 pottery show answer supersedes i's emotion talk
-234,86,6,5,DOWN_SUPERSEDED,t+1 pottery show answer supersedes i's joy praise
-234,87,6,5,DOWN_SUPERSEDED,t+1 pottery show answer supersedes i's future question
-235,235,,10,ARRIVAL,
-235,234,10,5,DOWN_SUPERSEDED,t+1 pottery colors question supersedes i's pottery show
-236,236,,10,ARRIVAL,
-236,79,5,6,UP_NEEDED_BY_NEXT,t+1 pottery idea answer lifts i's pottery signup
-236,80,5,6,UP_NEEDED_BY_NEXT,t+1 pottery idea answer lifts i's piano talk
-236,81,5,6,UP_NEEDED_BY_NEXT,t+1 pottery idea answer lifts i's pottery fan talk
-236,82,5,6,UP_NEEDED_BY_NEXT,t+1 pottery idea answer lifts i's bowl praise
-236,83,5,6,UP_NEEDED_BY_NEXT,t+1 pottery idea answer lifts i's bowl question
-236,84,5,6,UP_NEEDED_BY_NEXT,t+1 pottery idea answer lifts i's work praise
-236,85,5,6,UP_NEEDED_BY_NEXT,t+1 pottery idea answer lifts i's emotion talk
-236,86,5,6,UP_NEEDED_BY_NEXT,t+1 pottery idea answer lifts i's joy praise
-236,87,5,6,UP_NEEDED_BY_NEXT,t+1 pottery idea answer lifts i's future question
-236,235,10,5,DOWN_SUPERSEDED,t+1 pottery idea answer supersedes i's pottery colors question
-237,237,,10,ARRIVAL,
-237,236,10,5,DOWN_SUPERSEDED,t+1 pottery effort praise supersedes i's pottery idea answer
-238,238,,10,ARRIVAL,
-238,79,6,5,DOWN_SUPERSEDED,t+1 art connection talk supersedes i's pottery signup
-238,80,6,5,DOWN_SUPERSEDED,t+1 art connection talk supersedes i's piano talk
-238,81,6,5,DOWN_SUPERSEDED,t+1 art connection talk supersedes i's pottery fan talk
-238,82,6,5,DOWN_SUPERSEDED,t+1 art connection talk supersedes i's bowl praise
-238,83,6,5,DOWN_SUPERSEDED,t+1 art connection talk supersedes i's bowl question
-238,84,6,5,DOWN_SUPERSEDED,t+1 art connection talk supersedes i's work praise
-238,85,6,5,DOWN_SUPERSEDED,t+1 art connection talk supersedes i's emotion talk
-238,86,6,5,DOWN_SUPERSEDED,t+1 art connection talk supersedes i's joy praise
-238,87,6,5,DOWN_SUPERSEDED,t+1 art connection talk supersedes i's future question
-238,237,10,8,DOWN_SUPERSEDED,t+1 art connection talk supersedes i's pottery effort praise
-239,239,,10,ARRIVAL,
-239,238,10,5,DOWN_SUPERSEDED,t+1 art happiness answer supersedes i's art connection talk
-240,240,,10,ARRIVAL,
-240,239,10,8,DOWN_SUPERSEDED,t+1 joy importance talk supersedes i's art happiness answer
-241,241,,10,ARRIVAL,
-241,171,8,5,DOWN_SUPERSEDED,t+1 happy moments talk supersedes i's friendship talk
-241,173,8,5,DOWN_SUPERSEDED,t+1 happy moments talk supersedes i's close
-241,240,10,8,DOWN_SUPERSEDED,t+1 happy moments talk supersedes i's joy importance
-242,242,,10,ARRIVAL,
-242,241,10,8,DOWN_SUPERSEDED,t+1 clinging talk supersedes i's happy moments
-243,243,,10,ARRIVAL,
-243,242,10,4,DOWN_SUPERSEDED,t+1 struggle thanks supersedes i's clinging talk
-244,244,,10,ARRIVAL,
-244,243,10,5,DOWN_SUPERSEDED,t+1 friendship thanks supersedes i's struggle thanks
-245,245,,10,ARRIVAL,
-245,76,7,6,DOWN_SUPERSEDED,t+1 pride fest mention supersedes i's parade report
-245,77,7,6,DOWN_SUPERSEDED,t+1 pride fest mention supersedes i's parade question
-245,78,7,6,DOWN_SUPERSEDED,t+1 pride fest mention supersedes i's counseling update
-245,244,10,8,DOWN_SUPERSEDED,t+1 pride fest talk supersedes i's friendship thanks
-246,246,,10,ARRIVAL,
-246,245,10,5,DOWN_SUPERSEDED,t+1 outing question supersedes i's pride fest talk
-247,247,,10,ARRIVAL,
-247,63,5,6,UP_NEEDED_BY_NEXT,t+1 outing plan lifts i's camping intro
-247,64,5,6,UP_NEEDED_BY_NEXT,t+1 outing plan lifts i's camping answer
-247,65,5,6,UP_NEEDED_BY_NEXT,t+1 outing plan lifts i's campfire story
-247,66,5,6,UP_NEEDED_BY_NEXT,t+1 outing plan lifts i's family moments
-247,67,5,6,UP_NEEDED_BY_NEXT,t+1 outing plan lifts i's what's up
-247,246,10,5,DOWN_SUPERSEDED,t+1 outing plan supersedes i's outing question
-248,248,,10,ARRIVAL,
-249,249,,10,ARRIVAL,
-250,250,,10,ARRIVAL,
-251,251,,10,ARRIVAL,
-252,252,,3,ARRIVAL,
-252,24,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's adoption plan
-252,25,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's adoption praise
-252,26,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's agency question
-252,27,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's agency pic
-252,28,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's agency choice
-252,29,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's inclusivity
-252,30,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's excitement
-252,31,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's kids home
-252,32,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's single parent
-252,33,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's kids home
-252,34,7,9,UP_TOPIC_RETURNS,t+1 adoption agencies talk returns to i's new chapter
-252,143,2,8,UP_NEEDED_BY_NEXT,t+1 adoption agencies talk lifts i's council meeting
-252,251,10,3,DOWN_SUPERSEDED,t+1 adoption news supersedes i's planning talk
-253,253,,10,ARRIVAL,
-253,24,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's adoption plan
-253,25,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's adoption praise
-253,26,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's agency question
-253,27,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's agency pic
-253,28,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's agency choice
-253,29,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's inclusivity
-253,30,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's excitement
-253,31,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's kids home
-253,32,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's single parent
-253,33,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's kids home
-253,34,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's new chapter
-253,121,10,5,DOWN_SUPERSEDED,t+1 pets question supersedes i's pet question
-253,122,4,5,UP_NEEDED_BY_NEXT,t+1 pets question lifts i's pet answer
-253,123,10,5,DOWN_SUPERSEDED,t+1 pets question supersedes i's pet names
-253,124,3,5,UP_NEEDED_BY_NEXT,t+1 pets question lifts i's pet names answer
-253,125,10,5,DOWN_SUPERSEDED,t+1 pets question supersedes i's shoes mention
-253,252,3,2,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's adoption news
-254,254,,10,ARRIVAL,
-254,120,5,6,UP_NEEDED_BY_NEXT,t+1 pet answer needs i's pet mention
-254,121,5,6,UP_NEEDED_BY_NEXT,t+1 pet answer needs i's pet question
-254,122,5,6,UP_NEEDED_BY_NEXT,t+1 pet answer needs i's pet answer
-254,123,5,6,UP_NEEDED_BY_NEXT,t+1 pet answer needs i's pet names
-254,124,5,6,UP_NEEDED_BY_NEXT,t+1 pet answer needs i's pet names answer
-254,125,5,6,UP_NEEDED_BY_NEXT,t+1 pet answer needs i's shoes mention
-254,253,10,8,DOWN_SUPERSEDED,t+1 pet answer supersedes i's pets question
-255,255,,10,ARRIVAL,
-256,256,,10,ARRIVAL,
-256,120,6,5,DOWN_SUPERSEDED,t+1 pet pic talk supersedes i's pet mention
-256,121,6,5,DOWN_SUPERSEDED,t+1 pet pic talk supersedes i's pet question
-256,122,6,5,DOWN_SUPERSEDED,t+1 pet pic talk supersedes i's pet answer
-256,123,6,5,DOWN_SUPERSEDED,t+1 pet pic talk supersedes i's pet names
-256,124,6,5,DOWN_SUPERSEDED,t+1 pet pic talk supersedes i's pet names answer
-256,125,6,5,DOWN_SUPERSEDED,t+1 pet pic talk supersedes i's shoes mention
-256,255,10,8,DOWN_SUPERSEDED,t+1 pet pic talk supersedes i's pet answer
-257,257,,10,ARRIVAL,
-258,258,,10,ARRIVAL,
-258,257,10,5,DOWN_SUPERSEDED,t+1 horse carrot supersedes i's funny Oliver answer
-259,259,,10,ARRIVAL,
-259,140,3,6,UP_NEEDED_BY_NEXT,t+1 horseback riding lifts i's painting answer
-259,141,3,6,UP_NEEDED_BY_NEXT,t+1 horseback riding lifts i's bonding question
-259,142,3,6,UP_NEEDED_BY_NEXT,t+1 horseback riding lifts i's nature bonding
-259,258,10,8,DOWN_SUPERSEDED,t+1 horseback riding supersedes i's horse carrot
-260,260,,10,ARRIVAL,
-260,140,6,5,DOWN_SUPERSEDED,t+1 horse painting supersedes i's painting answer
-260,141,6,5,DOWN_SUPERSEDED,t+1 horse painting supersedes i's bonding question
-260,142,6,5,DOWN_SUPERSEDED,t+1 horse painting supersedes i's nature bonding
-260,259,10,4,DOWN_SUPERSEDED,t+1 horse painting supersedes i's horseback riding
-261,261,,10,ARRIVAL,
-261,260,10,8,DOWN_SUPERSEDED,t+1 painting animals question supersedes i's horse painting
-262,262,,10,ARRIVAL,
-263,263,,10,ARRIVAL,
-263,184,6,5,DOWN_SUPERSEDED,t+1 self-portrait talk supersedes i's art show answer
-263,185,6,5,DOWN_SUPERSEDED,t+1 self-portrait talk supersedes i's previews question
-263,186,6,5,DOWN_SUPERSEDED,t+1 self-portrait talk supersedes i's painting show
-263,187,6,5,DOWN_SUPERSEDED,t+1 self-portrait talk supersedes i's painting reaction
-263,188,6,5,DOWN_SUPERSEDED,t+1 self-portrait talk supersedes i's inspiration answer
-263,189,6,5,DOWN_SUPERSEDED,t+1 self-portrait talk supersedes i's inspiration question
-263,262,10,5,DOWN_SUPERSEDED,t+1 self-portrait talk supersedes i's painting animals answer
-264,264,,10,ARRIVAL,
-264,35,5,6,UP_NEEDED_BY_NEXT,t+1 painting identity talk lifts i's event intro
-264,36,5,6,UP_NEEDED_BY_NEXT,t+1 painting identity talk lifts i's event praise
-264,37,5,6,UP_NEEDED_BY_NEXT,t+1 painting identity talk lifts i's journey talk
-264,38,5,6,UP_NEEDED_BY_NEXT,t+1 painting identity talk lifts i's inspiration talk
-264,39,5,6,UP_NEEDED_BY_NEXT,t+1 painting identity talk lifts i's sharing talk
-264,40,5,6,UP_NEEDED_BY_NEXT,t+1 painting identity talk lifts i's bond talk
-264,41,5,6,UP_NEEDED_BY_NEXT,t+1 painting identity talk lifts i's hope talk
-264,42,5,6,UP_NEEDED_BY_NEXT,t+1 painting identity talk lifts i's motivation talk
-264,43,5,6,UP_NEEDED_BY_NEXT,t+1 painting identity talk lifts i's love talk
-264,263,10,8,DOWN_SUPERSEDED,t+1 painting identity talk supersedes i's self-portrait
-265,265,,10,ARRIVAL,
-265,264,10,5,DOWN_SUPERSEDED,t+1 what else question supersedes i's painting identity
-266,266,,10,ARRIVAL,
-267,267,,10,ARRIVAL,
-267,24,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's adoption plan
-267,25,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's adoption praise
-267,26,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's agency question
-267,27,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's agency pic
-267,28,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's agency choice
-267,29,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's inclusivity
-267,30,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's excitement
-267,31,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's kids home
-267,32,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's single parent
-267,33,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's kids home
-267,34,8,6,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's new chapter
-267,266,10,5,DOWN_SUPERSEDED,t+1 authenticity talk supersedes i's what else answer
-268,268,,10,ARRIVAL,
-268,267,10,6,DOWN_SUPERSEDED,t+1 adoption wish supersedes i's authenticity answer
-269,269,,10,ARRIVAL,
-269,268,10,5,DOWN_SUPERSEDED,t+1 goodbye supersedes i's adoption wish
-270,270,,8,ARRIVAL,
-270,232,3,7,UP_NEEDED_BY_NEXT,t+1 hiking story lifts i's hike incident
-270,269,10,5,DOWN_SUPERSEDED,t+1 hiking story supersedes i's goodbye
-271,271,,10,ARRIVAL,
-271,232,7,5,DOWN_SUPERSEDED,t+1 hike apology talk supersedes i's hike incident
-271,270,8,4,DOWN_SUPERSEDED,t+1 hike apology talk supersedes i's hiking story
-272,272,,10,ARRIVAL,
-272,271,10,3,DOWN_SUPERSEDED,t+1 plate talk supersedes i's hike apology
-273,273,,10,ARRIVAL,
-273,79,5,6,UP_NEEDED_BY_NEXT,t+1 pottery class talk lifts i's pottery signup
-273,80,5,6,UP_NEEDED_BY_NEXT,t+1 pottery class talk lifts i's piano talk
-273,81,5,6,UP_NEEDED_BY_NEXT,t+1 pottery class talk lifts i's pottery fan talk
-273,82,5,6,UP_NEEDED_BY_NEXT,t+1 pottery class talk lifts i's bowl praise
-273,83,5,6,UP_NEEDED_BY_NEXT,t+1 pottery class talk lifts i's bowl question
-273,84,5,6,UP_NEEDED_BY_NEXT,t+1 pottery class talk lifts i's work praise
-273,85,5,6,UP_NEEDED_BY_NEXT,t+1 pottery class talk lifts i's emotion talk
-273,86,5,6,UP_NEEDED_BY_NEXT,t+1 pottery class talk lifts i's joy praise
-273,87,5,6,UP_NEEDED_BY_NEXT,t+1 pottery class talk lifts i's future question
-274,274,,10,ARRIVAL,
-274,184,5,6,UP_NEEDED_BY_NEXT,t+1 painting mention lifts i's art show answer
-274,185,5,6,UP_NEEDED_BY_NEXT,t+1 painting mention lifts i's previews question
-274,186,5,6,UP_NEEDED_BY_NEXT,t+1 painting mention lifts i's painting show
-274,187,5,6,UP_NEEDED_BY_NEXT,t+1 painting mention lifts i's painting reaction
-274,188,5,6,UP_NEEDED_BY_NEXT,t+1 painting mention lifts i's inspiration answer
-274,189,5,6,UP_NEEDED_BY_NEXT,t+1 painting mention lifts i's inspiration question
-275,275,,10,ARRIVAL,
-275,184,6,5,DOWN_SUPERSEDED,t+1 painting mention supersedes i's art show answer
-275,185,6,5,DOWN_SUPERSEDED,t+1 painting mention supersedes i's previews question
-275,186,6,5,DOWN_SUPERSEDED,t+1 painting mention supersedes i's painting show
-275,187,6,5,DOWN_SUPERSEDED,t+1 painting mention supersedes i's painting reaction
-275,188,6,5,DOWN_SUPERSEDED,t+1 painting mention supersedes i's inspiration answer
-275,189,6,5,DOWN_SUPERSEDED,t+1 painting mention supersedes i's inspiration question
-276,276,,10,ARRIVAL,
-276,198,8,6,DOWN_SUPERSEDED,t+1 beach painting talk supersedes i's beach report
-276,199,8,6,DOWN_SUPERSEDED,t+1 beach painting talk supersedes i's beach question
-276,200,5,6,UP_NEEDED_BY_NEXT,t+1 beach painting talk lifts i's beach answer
-277,277,,10,ARRIVAL,
-277,276,10,8,DOWN_SUPERSEDED,t+1 beach inspiration talk supersedes i's painting idea
-278,278,,10,ARRIVAL,
-278,277,10,6,DOWN_SUPERSEDED,t+1 serenity praise supersedes i's beach inspiration
-279,279,,10,ARRIVAL,
-279,63,6,5,DOWN_SUPERSEDED,t+1 art connects talk supersedes i's camping intro
-279,64,6,5,DOWN_SUPERSEDED,t+1 art connects talk supersedes i's camping answer
-279,65,6,5,DOWN_SUPERSEDED,t+1 art connects talk supersedes i's campfire story
-279,66,6,5,DOWN_SUPERSEDED,t+1 art connects talk supersedes i's family moments
-279,67,6,5,DOWN_SUPERSEDED,t+1 art connects talk supersedes i's what's up
-279,278,10,8,DOWN_SUPERSEDED,t+1 art connects talk supersedes i's serenity praise
-280,280,,10,ARRIVAL,
-280,279,10,4,DOWN_SUPERSEDED,t+1 volunteering report supersedes i's art connects
-281,281,,8,ARRIVAL,
-281,35,6,8,UP_NEEDED_BY_NEXT,t+1 transition question lifts i's event intro
-281,36,6,8,UP_NEEDED_BY_NEXT,t+1 transition question lifts i's event praise
-281,37,6,8,UP_NEEDED_BY_NEXT,t+1 transition question lifts i's journey talk
-281,38,6,8,UP_NEEDED_BY_NEXT,t+1 transition question lifts i's inspiration talk
-281,39,6,8,UP_NEEDED_BY_NEXT,t+1 transition question lifts i's sharing talk
-281,40,6,8,UP_NEEDED_BY_NEXT,t+1 transition question lifts i's bond talk
-281,41,6,8,UP_NEEDED_BY_NEXT,t+1 transition question lifts i's hope talk
-281,42,6,8,UP_NEEDED_BY_NEXT,t+1 transition question lifts i's motivation talk
-281,43,6,8,UP_NEEDED_BY_NEXT,t+1 transition question lifts i's love talk
-281,280,10,4,DOWN_SUPERSEDED,t+1 transition question supersedes i's volunteering report
-282,282,,10,ARRIVAL,
-282,35,8,7,DOWN_SUPERSEDED,t+1 community answer supersedes i's event intro
-282,36,8,7,DOWN_SUPERSEDED,t+1 community answer supersedes i's event praise
-282,37,8,7,DOWN_SUPERSEDED,t+1 community answer supersedes i's journey talk
-282,38,8,7,DOWN_SUPERSEDED,t+1 community answer supersedes i's inspiration talk
-282,39,8,7,DOWN_SUPERSEDED,t+1 community answer supersedes i's sharing talk
-282,40,8,7,DOWN_SUPERSEDED,t+1 community answer supersedes i's bond talk
-282,41,8,7,DOWN_SUPERSEDED,t+1 community answer supersedes i's hope talk
-282,42,8,7,DOWN_SUPERSEDED,t+1 community answer supersedes i's motivation talk
-282,43,8,7,DOWN_SUPERSEDED,t+1 community answer supersedes i's love talk
-282,281,8,10,UP_NEEDED_BY_NEXT,t+1 community answer needs i's transition question
-283,283,,10,ARRIVAL,
-283,2,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's group topic
-283,3,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's group question
-283,4,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's stories
-283,5,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's painting mention
-283,6,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's group effect
-283,7,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's courage talk
-283,8,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's education talk
-283,9,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's jobs question
-283,10,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's counseling fact
-283,11,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's empathy praise
-283,12,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's painting question
-283,13,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's lake painting
-283,14,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's color praise
-283,15,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's painting outlet
-283,16,7,6,DOWN_SUPERSEDED,t+1 community answer supersedes i's relaxation talk
-283,282,10,5,DOWN_SUPERSEDED,t+1 community answer supersedes i's community answer
-284,284,,10,ARRIVAL,
-285,285,,10,ARRIVAL,
-285,184,5,6,UP_NEEDED_BY_NEXT,t+1 more art question lifts i's art show answer
-285,185,5,6,UP_NEEDED_BY_NEXT,t+1 more art question lifts i's previews question
-285,186,5,6,UP_NEEDED_BY_NEXT,t+1 more art question lifts i's painting show
-285,187,5,6,UP_NEEDED_BY_NEXT,t+1 more art question lifts i's painting reaction
-285,188,5,6,UP_NEEDED_BY_NEXT,t+1 more art question lifts i's inspiration answer
-285,189,5,6,UP_NEEDED_BY_NEXT,t+1 more art question lifts i's inspiration question
-285,284,10,6,DOWN_SUPERSEDED,t+1 more art question supersedes i's community answer
-286,286,,10,ARRIVAL,
-287,287,,10,ARRIVAL,
-287,286,10,5,DOWN_SUPERSEDED,t+1 stained glass answer supersedes i's more art question
-288,288,,10,ARRIVAL,
-288,35,7,6,DOWN_SUPERSEDED,t+1 stained glass inspiration supersedes i's event intro
-288,36,7,6,DOWN_SUPERSEDED,t+1 stained glass inspiration supersedes i's event praise
-288,37,7,6,DOWN_SUPERSEDED,t+1 stained glass inspiration supersedes i's journey talk
-288,38,7,6,DOWN_SUPERSEDED,t+1 stained glass inspiration supersedes i's inspiration talk
-288,39,7,6,DOWN_SUPERSEDED,t+1 stained glass inspiration supersedes i's sharing talk
-288,40,7,6,DOWN_SUPERSEDED,t+1 stained glass inspiration supersedes i's bond talk
-288,41,7,6,DOWN_SUPERSEDED,t+1 stained glass inspiration supersedes i's hope talk
-288,42,7,6,DOWN_SUPERSEDED,t+1 stained glass inspiration supersedes i's motivation talk
-288,43,7,6,DOWN_SUPERSEDED,t+1 stained glass inspiration supersedes i's love talk
-288,287,10,8,DOWN_SUPERSEDED,t+1 stained glass inspiration supersedes i's stained glass
-289,289,,10,ARRIVAL,
-289,288,10,5,DOWN_SUPERSEDED,t+1 colors praise supersedes i's stained glass inspiration
-290,290,,10,ARRIVAL,
-290,289,10,5,DOWN_SUPERSEDED,t+1 togetherness talk supersedes i's colors praise
-291,291,,10,ARRIVAL,
-291,290,10,4,DOWN_SUPERSEDED,t+1 where found question supersedes i's togetherness talk
-292,292,,10,ARRIVAL,
-293,293,,10,ARRIVAL,
-293,292,10,5,DOWN_SUPERSEDED,t+1 rainbow sidewalk answer supersedes i's where found question
-294,294,,10,ARRIVAL,
-294,293,10,8,DOWN_SUPERSEDED,t+1 unlikely places talk supersedes i's rainbow sidewalk
-295,295,,10,ARRIVAL,
-295,294,10,8,DOWN_SUPERSEDED,t+1 mood-booster talk supersedes i's unlikely places
-296,296,,10,ARRIVAL,
-296,295,10,8,DOWN_SUPERSEDED,t+1 art joy talk supersedes i's mood-booster
-297,297,,10,ARRIVAL,
-297,296,10,5,DOWN_SUPERSEDED,t+1 flowers answer supersedes i's art joy
-298,298,,10,ARRIVAL,
-298,297,10,8,DOWN_SUPERSEDED,t+1 did you make question supersedes i's flowers answer
-299,299,,10,ARRIVAL,
-299,140,5,6,UP_NEEDED_BY_NEXT,t+1 art type question lifts i's painting answer
-299,141,5,6,UP_NEEDED_BY_NEXT,t+1 art type question lifts i's bonding question
-299,142,5,6,UP_NEEDED_BY_NEXT,t+1 art type question lifts i's nature bonding
-300,300,,10,ARRIVAL,
-300,299,10,5,DOWN_SUPERSEDED,t+1 landscapes answer supersedes i's art type question
-301,301,,10,ARRIVAL,
-302,302,,10,ARRIVAL,
-302,184,6,8,UP_NEEDED_BY_NEXT,t+1 LGBTQ art show lifts i's art show answer
-302,185,6,8,UP_NEEDED_BY_NEXT,t+1 LGBTQ art show lifts i's previews question
-302,186,6,8,UP_NEEDED_BY_NEXT,t+1 LGBTQ art show lifts i's painting show
-302,187,6,8,UP_NEEDED_BY_NEXT,t+1 LGBTQ art show lifts i's painting reaction
-302,188,6,8,UP_NEEDED_BY_NEXT,t+1 LGBTQ art show lifts i's inspiration answer
-302,189,6,8,UP_NEEDED_BY_NEXT,t+1 LGBTQ art show lifts i's inspiration question
-303,303,,10,ARRIVAL,
-303,302,10,5,DOWN_SUPERSEDED,t+1 art show reaction supersedes i's art show answer
-304,304,,10,ARRIVAL,
-304,2,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's group topic
-304,3,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's group question
-304,4,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's stories
-304,5,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's painting mention
-304,6,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's group effect
-304,7,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's courage talk
-304,8,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's education talk
-304,9,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's jobs question
-304,10,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's counseling fact
-304,11,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's empathy praise
-304,12,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's painting question
-304,13,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's lake painting
-304,14,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's color praise
-304,15,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's painting outlet
-304,16,6,7,UP_NEEDED_BY_NEXT,t+1 art show spread talk lifts i's relaxation talk
-304,303,10,8,DOWN_SUPERSEDED,t+1 art show spread talk supersedes i's art show reaction
-305,305,,3,ARRIVAL,
-305,184,8,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's art show answer
-305,185,8,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's previews question
-305,186,8,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's painting show
-305,187,8,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's painting reaction
-305,188,8,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's inspiration answer
-305,189,8,3,DOWN_SUPERSEDED,t+1 greeting supersedes i's inspiration question
-305,304,10,4,DOWN_SUPERSEDED,t+1 greeting supersedes i's art show spread
-306,306,,10,ARRIVAL,
-306,305,3,10,UP_NEEDED_BY_NEXT,t+1 park report needs i's greeting
-307,307,,10,ARRIVAL,
-308,308,,10,ARRIVAL,
-308,2,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's group topic
-308,3,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's group question
-308,4,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's stories
-308,5,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's painting mention
-308,6,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's group effect
-308,7,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's courage talk
-308,8,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's education talk
-308,9,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's jobs question
-308,10,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's counseling fact
-308,11,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's empathy praise
-308,12,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's painting question
-308,13,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's lake painting
-308,14,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's color praise
-308,15,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's painting outlet
-308,16,7,6,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's relaxation talk
-308,307,10,5,DOWN_SUPERSEDED,t+1 youth center answer supersedes i's park report
-309,309,,10,ARRIVAL,
-309,308,10,8,DOWN_SUPERSEDED,t+1 volunteering question supersedes i's youth center answer
-310,310,,10,ARRIVAL,
-310,309,10,5,DOWN_SUPERSEDED,t+1 volunteering answer supersedes i's volunteering question
-311,311,,10,ARRIVAL,
-311,35,6,7,UP_NEEDED_BY_NEXT,t+1 sharing story talk lifts i's event intro
-311,36,6,7,UP_NEEDED_BY_NEXT,t+1 sharing story talk lifts i's event praise
-311,37,6,7,UP_NEEDED_BY_NEXT,t+1 sharing story talk lifts i's journey talk
-311,38,6,7,UP_NEEDED_BY_NEXT,t+1 sharing story talk lifts i's inspiration talk
-311,39,6,7,UP_NEEDED_BY_NEXT,t+1 sharing story talk lifts i's sharing talk
-311,40,6,7,UP_NEEDED_BY_NEXT,t+1 sharing story talk lifts i's bond talk
-311,41,6,7,UP_NEEDED_BY_NEXT,t+1 sharing story talk lifts i's hope talk
-311,42,6,7,UP_NEEDED_BY_NEXT,t+1 sharing story talk lifts i's motivation talk
-311,43,6,7,UP_NEEDED_BY_NEXT,t+1 sharing story talk lifts i's love talk
-311,310,10,8,DOWN_SUPERSEDED,t+1 sharing story talk supersedes i's volunteering answer
-312,312,,10,ARRIVAL,
-312,311,10,5,DOWN_SUPERSEDED,t+1 meaningful answer supersedes i's sharing story
-313,313,,10,ARRIVAL,
-314,314,,10,ARRIVAL,
-314,313,10,5,DOWN_SUPERSEDED,t+1 carrying on answer supersedes i's meaningful question
-315,315,,10,ARRIVAL,
-315,314,10,8,DOWN_SUPERSEDED,t+1 projects question supersedes i's carrying on answer
-316,316,,10,ARRIVAL,
-316,315,10,8,DOWN_SUPERSEDED,t+1 talent show answer supersedes i's projects question
-317,317,,10,ARRIVAL,
-317,316,10,5,DOWN_SUPERSEDED,t+1 talent show reaction supersedes i's talent show answer
-318,318,,10,ARRIVAL,
-319,319,,10,ARRIVAL,
-319,318,10,5,DOWN_SUPERSEDED,t+1 band answer supersedes i's band question
-320,320,,10,ARRIVAL,
-321,321,,10,ARRIVAL,
-321,320,10,5,DOWN_SUPERSEDED,t+1 band name answer supersedes i's band question
-322,322,,10,ARRIVAL,
-322,321,10,5,DOWN_SUPERSEDED,t+1 band reaction supersedes i's band name
-323,323,,10,ARRIVAL,
-324,324,,10,ARRIVAL,
-324,323,10,8,DOWN_SUPERSEDED,t+1 guitar type question supersedes i's music question
-325,325,,10,ARRIVAL,
-325,324,10,8,DOWN_SUPERSEDED,t+1 guitar answer supersedes i's guitar type question
-326,326,,10,ARRIVAL,
-326,325,10,5,DOWN_SUPERSEDED,t+1 songs question supersedes i's guitar answer
-327,327,,10,ARRIVAL,
-328,328,,10,ARRIVAL,
-328,35,7,5,DOWN_SUPERSEDED,t+1 Brave song answer supersedes i's event intro
-328,36,7,5,DOWN_SUPERSEDED,t+1 Brave song answer supersedes i's event praise
-328,37,7,5,DOWN_SUPERSEDED,t+1 Brave song answer supersedes i's journey talk
-328,38,7,5,DOWN_SUPERSEDED,t+1 Brave song answer supersedes i's inspiration talk
-328,39,7,5,DOWN_SUPERSEDED,t+1 Brave song answer supersedes i's sharing talk
-328,40,7,5,DOWN_SUPERSEDED,t+1 Brave song answer supersedes i's bond talk
-328,41,7,5,DOWN_SUPERSEDED,t+1 Brave song answer supersedes i's hope talk
-328,42,7,5,DOWN_SUPERSEDED,t+1 Brave song answer supersedes i's motivation talk
-328,43,7,5,DOWN_SUPERSEDED,t+1 Brave song answer supersedes i's love talk
-328,327,10,5,DOWN_SUPERSEDED,t+1 Brave song answer supersedes i's songs question
-329,329,,10,ARRIVAL,
-329,328,10,5,DOWN_SUPERSEDED,t+1 song praise supersedes i's Brave song answer
-330,330,,10,ARRIVAL,
-331,331,,10,ARRIVAL,
-331,330,10,5,DOWN_SUPERSEDED,t+1 instruments question supersedes i's clarinet answer
-332,332,,10,ARRIVAL,
-332,331,10,8,DOWN_SUPERSEDED,t+1 fav tunes question supersedes i's instruments question
-333,333,,3,ARRIVAL,
-333,332,10,3,DOWN_SUPERSEDED,t+1 biking opener supersedes i's fav tunes answer
-334,334,,10,ARRIVAL,
-334,63,5,6,UP_NEEDED_BY_NEXT,t+1 biking day lifts i's camping intro
-334,64,5,6,UP_NEEDED_BY_NEXT,t+1 biking day lifts i's camping answer
-334,65,5,6,UP_NEEDED_BY_NEXT,t+1 biking day lifts i's campfire story
-334,66,5,6,UP_NEEDED_BY_NEXT,t+1 biking day lifts i's family moments
-334,67,5,6,UP_NEEDED_BY_NEXT,t+1 biking day lifts i's what's up
-334,333,3,10,UP_NEEDED_BY_NEXT,t+1 biking greeting answer needs i's greeting
-335,335,,10,ARRIVAL,
-335,334,10,8,DOWN_SUPERSEDED,t+1 biking reaction supersedes i's biking day
-336,336,,10,ARRIVAL,
-336,308,8,7,DOWN_SUPERSEDED,t+1 volunteering inspiration question supersedes i's youth center answer
-336,309,5,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration question lifts i's volunteering question
-336,310,8,7,DOWN_SUPERSEDED,t+1 volunteering inspiration question supersedes i's volunteering answer
-336,311,5,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration question lifts i's sharing story
-336,312,10,7,DOWN_SUPERSEDED,t+1 volunteering inspiration question supersedes i's meaningful answer
-336,313,5,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration question lifts i's meaningful question
-336,314,8,7,DOWN_SUPERSEDED,t+1 volunteering inspiration question supersedes i's carrying on answer
-336,315,8,7,DOWN_SUPERSEDED,t+1 volunteering inspiration question supersedes i's projects question
-336,316,5,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration question lifts i's talent show answer
-336,335,10,8,DOWN_SUPERSEDED,t+1 volunteering inspiration question supersedes i's biking reaction
-337,337,,10,ARRIVAL,
-337,2,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's group topic
-337,3,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's group question
-337,4,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's stories
-337,5,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's painting mention
-337,6,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's group effect
-337,7,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's courage talk
-337,8,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's education talk
-337,9,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's jobs question
-337,10,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's counseling fact
-337,11,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's empathy praise
-337,12,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's painting question
-337,13,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's lake painting
-337,14,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's color praise
-337,15,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's painting outlet
-337,16,6,7,UP_NEEDED_BY_NEXT,t+1 volunteering inspiration lifts i's relaxation talk
-337,184,3,6,UP_NEEDED_BY_NEXT,t+1 art inspiration lifts i's art show answer
-337,185,3,6,UP_NEEDED_BY_NEXT,t+1 art inspiration lifts i's previews question
-337,186,3,6,UP_NEEDED_BY_NEXT,t+1 art inspiration lifts i's painting show
-337,187,3,6,UP_NEEDED_BY_NEXT,t+1 art inspiration lifts i's painting reaction
-337,188,3,6,UP_NEEDED_BY_NEXT,t+1 art inspiration lifts i's inspiration answer
-337,189,3,6,UP_NEEDED_BY_NEXT,t+1 art inspiration lifts i's inspiration question
-338,338,,10,ARRIVAL,
-338,184,6,7,UP_NEEDED_BY_NEXT,t+1 art length question lifts i's art show answer
-338,185,6,7,UP_NEEDED_BY_NEXT,t+1 art length question lifts i's previews question
-338,186,6,7,UP_NEEDED_BY_NEXT,t+1 art length question lifts i's painting show
-338,187,6,7,UP_NEEDED_BY_NEXT,t+1 art length question lifts i's painting reaction
-338,188,6,7,UP_NEEDED_BY_NEXT,t+1 art length question lifts i's inspiration answer
-338,189,6,7,UP_NEEDED_BY_NEXT,t+1 art length question lifts i's inspiration question
-338,337,10,4,DOWN_SUPERSEDED,t+1 art length question supersedes i's volunteering answer
-339,339,,10,ARRIVAL,
-339,184,7,6,DOWN_SUPERSEDED,t+1 art since 17 answer supersedes i's art show answer
-339,185,7,6,DOWN_SUPERSEDED,t+1 art since 17 answer supersedes i's previews question
-339,186,7,6,DOWN_SUPERSEDED,t+1 art since 17 answer supersedes i's painting show
-339,187,7,6,DOWN_SUPERSEDED,t+1 art since 17 answer supersedes i's painting reaction
-339,188,7,6,DOWN_SUPERSEDED,t+1 art since 17 answer supersedes i's inspiration answer
-339,189,7,6,DOWN_SUPERSEDED,t+1 art since 17 answer supersedes i's inspiration question
-340,340,,10,ARRIVAL,
-341,341,,10,ARRIVAL,
-341,35,5,8,UP_NEEDED_BY_NEXT,t+1 pottery art talk lifts i's event intro
-341,36,5,8,UP_NEEDED_BY_NEXT,t+1 pottery art talk lifts i's event praise
-341,37,5,8,UP_NEEDED_BY_NEXT,t+1 pottery art talk lifts i's journey talk
-341,38,5,8,UP_NEEDED_BY_NEXT,t+1 pottery art talk lifts i's inspiration talk
-341,39,5,8,UP_NEEDED_BY_NEXT,t+1 pottery art talk lifts i's sharing talk
-341,40,5,8,UP_NEEDED_BY_NEXT,t+1 pottery art talk lifts i's bond talk
-341,41,5,8,UP_NEEDED_BY_NEXT,t+1 pottery art talk lifts i's hope talk
-341,42,5,8,UP_NEEDED_BY_NEXT,t+1 pottery art talk lifts i's motivation talk
-341,43,5,8,UP_NEEDED_BY_NEXT,t+1 pottery art talk lifts i's love talk
-342,342,,10,ARRIVAL,
-342,35,8,5,DOWN_SUPERSEDED,t+1 pottery therapy talk supersedes i's event intro
-342,36,8,5,DOWN_SUPERSEDED,t+1 pottery therapy talk supersedes i's event praise
-342,37,8,5,DOWN_SUPERSEDED,t+1 pottery therapy talk supersedes i's journey talk
-342,38,8,5,DOWN_SUPERSEDED,t+1 pottery therapy talk supersedes i's inspiration talk
-342,39,8,5,DOWN_SUPERSEDED,t+1 pottery therapy talk supersedes i's sharing talk
-342,40,8,5,DOWN_SUPERSEDED,t+1 pottery therapy talk supersedes i's bond talk
-342,41,8,5,DOWN_SUPERSEDED,t+1 pottery therapy talk supersedes i's hope talk
-342,42,8,5,DOWN_SUPERSEDED,t+1 pottery therapy talk supersedes i's motivation talk
-342,43,8,5,DOWN_SUPERSEDED,t+1 pottery therapy talk supersedes i's love talk
-342,341,10,8,DOWN_SUPERSEDED,t+1 pottery therapy talk supersedes i's pottery art
-343,343,,10,ARRIVAL,
-344,344,,10,ARRIVAL,
-345,345,,10,ARRIVAL,
-345,35,5,8,UP_NEEDED_BY_NEXT,t+1 painting idea answer lifts i's event intro
-345,36,5,8,UP_NEEDED_BY_NEXT,t+1 painting idea answer lifts i's event praise
-345,37,5,8,UP_NEEDED_BY_NEXT,t+1 painting idea answer lifts i's journey talk
-345,38,5,8,UP_NEEDED_BY_NEXT,t+1 painting idea answer lifts i's inspiration talk
-345,39,5,8,UP_NEEDED_BY_NEXT,t+1 painting idea answer lifts i's sharing talk
-345,40,5,8,UP_NEEDED_BY_NEXT,t+1 painting idea answer lifts i's bond talk
-345,41,5,8,UP_NEEDED_BY_NEXT,t+1 painting idea answer lifts i's hope talk
-345,42,5,8,UP_NEEDED_BY_NEXT,t+1 painting idea answer lifts i's motivation talk
-345,43,5,8,UP_NEEDED_BY_NEXT,t+1 painting idea answer lifts i's love talk
-346,346,,10,ARRIVAL,
-346,35,8,7,DOWN_SUPERSEDED,t+1 painting inspiration answer supersedes i's event intro
-346,36,8,7,DOWN_SUPERSEDED,t+1 painting inspiration answer supersedes i's event praise
-346,37,8,7,DOWN_SUPERSEDED,t+1 painting inspiration answer supersedes i's journey talk
-346,38,8,7,DOWN_SUPERSEDED,t+1 painting inspiration answer supersedes i's inspiration talk
-346,39,8,7,DOWN_SUPERSEDED,t+1 painting inspiration answer supersedes i's sharing talk
-346,40,8,7,DOWN_SUPERSEDED,t+1 painting inspiration answer supersedes i's bond talk
-346,41,8,7,DOWN_SUPERSEDED,t+1 painting inspiration answer supersedes i's hope talk
-346,42,8,7,DOWN_SUPERSEDED,t+1 painting inspiration answer supersedes i's motivation talk
-346,43,8,7,DOWN_SUPERSEDED,t+1 painting inspiration answer supersedes i's love talk
-346,345,10,5,DOWN_SUPERSEDED,t+1 painting inspiration answer supersedes i's painting idea
-347,347,,10,ARRIVAL,
-348,348,,10,ARRIVAL,
-348,347,10,6,DOWN_SUPERSEDED,t+1 relationships answer supersedes i's painting inspiration
-349,349,,10,ARRIVAL,
-349,348,10,3,DOWN_SUPERSEDED,t+1 café sign talk supersedes i's relationships answer
-350,350,,10,ARRIVAL,
-351,351,,10,ARRIVAL,
-351,350,10,5,DOWN_SUPERSEDED,t+1 precaution answer supersedes i's sign question
-352,352,,10,ARRIVAL,
-352,351,10,8,DOWN_SUPERSEDED,t+1 worked out talk supersedes i's precaution answer
-353,353,,3,ARRIVAL,
-353,24,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's adoption plan
-353,25,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's adoption praise
-353,26,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's agency question
-353,27,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's agency pic
-353,28,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's agency choice
-353,29,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's inclusivity
-353,30,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's excitement
-353,31,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's kids home
-353,32,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's single parent
-353,33,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's kids home
-353,34,6,8,UP_TOPIC_RETURNS,t+1 adoption mentor talk returns to i's new chapter
-353,352,10,3,DOWN_SUPERSEDED,t+1 adoption mentor talk supersedes i's worked out
-354,354,,10,ARRIVAL,
-354,24,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's adoption plan
-354,25,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's adoption praise
-354,26,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's agency question
-354,27,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's agency pic
-354,28,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's agency choice
-354,29,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's inclusivity
-354,30,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's excitement
-354,31,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's kids home
-354,32,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's single parent
-354,33,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's kids home
-354,34,8,7,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's new chapter
-354,353,3,10,UP_NEEDED_BY_NEXT,t+1 adoption congrats needs i's adoption mentor
-355,355,,10,ARRIVAL,
-355,24,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's adoption plan
-355,25,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's adoption praise
-355,26,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's agency question
-355,27,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's agency pic
-355,28,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's agency choice
-355,29,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's inclusivity
-355,30,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's excitement
-355,31,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's kids home
-355,32,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's single parent
-355,33,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's kids home
-355,34,7,8,UP_NEEDED_BY_NEXT,t+1 adoption dream talk lifts i's new chapter
-355,354,10,8,DOWN_SUPERSEDED,t+1 adoption dream talk supersedes i's adoption congrats
-356,356,,10,ARRIVAL,
-357,357,,10,ARRIVAL,
-357,24,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's adoption plan
-357,25,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's adoption praise
-357,26,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's agency question
-357,27,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's agency pic
-357,28,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's agency choice
-357,29,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's inclusivity
-357,30,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's excitement
-357,31,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's kids home
-357,32,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's single parent
-357,33,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's kids home
-357,34,8,6,DOWN_SUPERSEDED,t+1 adoption experience answer supersedes i's new chapter
-358,358,,10,ARRIVAL,
-358,357,10,5,DOWN_SUPERSEDED,t+1 adoption help offer supersedes i's adoption experience
-359,359,,10,ARRIVAL,
-359,24,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's adoption plan
-359,25,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's adoption praise
-359,26,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's agency question
-359,27,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's agency pic
-359,28,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's agency choice
-359,29,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's inclusivity
-359,30,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's excitement
-359,31,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's kids home
-359,32,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's single parent
-359,33,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's kids home
-359,34,6,8,UP_NEEDED_BY_NEXT,t+1 adoption tips lift i's new chapter
-360,360,,10,ARRIVAL,
-360,79,6,7,UP_NEEDED_BY_NEXT,t+1 pottery break talk lifts i's pottery signup
-360,80,6,7,UP_NEEDED_BY_NEXT,t+1 pottery break talk lifts i's piano talk
-360,81,6,7,UP_NEEDED_BY_NEXT,t+1 pottery break talk lifts i's pottery fan talk
-360,82,6,7,UP_NEEDED_BY_NEXT,t+1 pottery break talk lifts i's bowl praise
-360,83,6,7,UP_NEEDED_BY_NEXT,t+1 pottery break talk lifts i's bowl question
-360,84,6,7,UP_NEEDED_BY_NEXT,t+1 pottery break talk lifts i's work praise
-360,85,6,7,UP_NEEDED_BY_NEXT,t+1 pottery break talk lifts i's emotion talk
-360,86,6,7,UP_NEEDED_BY_NEXT,t+1 pottery break talk lifts i's joy praise
-360,87,6,7,UP_NEEDED_BY_NEXT,t+1 pottery break talk lifts i's future question
-360,359,10,8,DOWN_SUPERSEDED,t+1 pottery break talk supersedes i's adoption tips
-361,361,,10,ARRIVAL,
-361,79,7,6,DOWN_SUPERSEDED,t+1 pottery sympathy talk supersedes i's pottery signup
-361,80,7,6,DOWN_SUPERSEDED,t+1 pottery sympathy talk supersedes i's piano talk
-361,81,7,6,DOWN_SUPERSEDED,t+1 pottery sympathy talk supersedes i's pottery fan talk
-361,82,7,6,DOWN_SUPERSEDED,t+1 pottery sympathy talk supersedes i's bowl praise
-361,83,7,6,DOWN_SUPERSEDED,t+1 pottery sympathy talk supersedes i's bowl question
-361,84,7,6,DOWN_SUPERSEDED,t+1 pottery sympathy talk supersedes i's work praise
-361,85,7,6,DOWN_SUPERSEDED,t+1 pottery sympathy talk supersedes i's emotion talk
-361,86,7,6,DOWN_SUPERSEDED,t+1 pottery sympathy talk supersedes i's joy praise
-361,87,7,6,DOWN_SUPERSEDED,t+1 pottery sympathy talk supersedes i's future question
-362,362,,10,ARRIVAL,
-362,118,2,7,UP_NEEDED_BY_NEXT,t+1 book recommendation mention lifts i's book answer
-363,363,,10,ARRIVAL,
-364,364,,10,ARRIVAL,
-365,365,,10,ARRIVAL,
-365,184,6,7,UP_NEEDED_BY_NEXT,t+1 painting outlet talk lifts i's art show answer
-365,185,6,7,UP_NEEDED_BY_NEXT,t+1 painting outlet talk lifts i's previews question
-365,186,6,7,UP_NEEDED_BY_NEXT,t+1 painting outlet talk lifts i's painting show
-365,187,6,7,UP_NEEDED_BY_NEXT,t+1 painting outlet talk lifts i's painting reaction
-365,188,6,7,UP_NEEDED_BY_NEXT,t+1 painting outlet talk lifts i's inspiration answer
-365,189,6,7,UP_NEEDED_BY_NEXT,t+1 painting outlet talk lifts i's inspiration question
-366,366,,10,ARRIVAL,
-367,367,,10,ARRIVAL,
-367,366,10,8,DOWN_SUPERSEDED,t+1 painting calm answer supersedes i's painting idea
-368,368,,10,ARRIVAL,
-369,369,,10,ARRIVAL,
-369,368,10,5,DOWN_SUPERSEDED,t+1 tranquility answer supersedes i's feelings question
-370,370,,10,ARRIVAL,
-371,371,,10,ARRIVAL,
-371,35,7,6,DOWN_SUPERSEDED,t+1 poetry reading talk supersedes i's event intro
-371,36,7,6,DOWN_SUPERSEDED,t+1 poetry reading talk supersedes i's event praise
-371,37,7,6,DOWN_SUPERSEDED,t+1 poetry reading talk supersedes i's journey talk
-371,38,7,6,DOWN_SUPERSEDED,t+1 poetry reading talk supersedes i's inspiration talk
-371,39,7,6,DOWN_SUPERSEDED,t+1 poetry reading talk supersedes i's sharing talk
-371,40,7,6,DOWN_SUPERSEDED,t+1 poetry reading talk supersedes i's bond talk
-371,41,7,6,DOWN_SUPERSEDED,t+1 poetry reading talk supersedes i's hope talk
-371,42,7,6,DOWN_SUPERSEDED,t+1 poetry reading talk supersedes i's motivation talk
-371,43,7,6,DOWN_SUPERSEDED,t+1 poetry reading talk supersedes i's love talk
-372,372,,10,ARRIVAL,
-372,371,10,5,DOWN_SUPERSEDED,t+1 poetry reading answer supersedes i's poetry reading question
-373,373,,10,ARRIVAL,
-373,184,7,6,DOWN_SUPERSEDED,t+1 event description supersedes i's art show answer
-373,185,7,6,DOWN_SUPERSEDED,t+1 event description supersedes i's previews question
-373,186,7,6,DOWN_SUPERSEDED,t+1 event description supersedes i's painting show
-373,187,7,6,DOWN_SUPERSEDED,t+1 event description supersedes i's painting reaction
-373,188,7,6,DOWN_SUPERSEDED,t+1 event description supersedes i's inspiration answer
-373,189,7,6,DOWN_SUPERSEDED,t+1 event description supersedes i's inspiration question
-374,374,,10,ARRIVAL,
-374,373,10,5,DOWN_SUPERSEDED,t+1 poster praise supersedes i's event description
-375,375,,10,ARRIVAL,
-376,376,,10,ARRIVAL,
-376,375,10,5,DOWN_SUPERSEDED,t+1 freedom drawing answer supersedes i's meaning question
-377,377,,10,ARRIVAL,
-377,376,10,8,DOWN_SUPERSEDED,t+1 true selves talk supersedes i's freedom drawing
-378,378,,10,ARRIVAL,
-378,377,10,8,DOWN_SUPERSEDED,t+1 being ourselves talk supersedes i's true selves
+107,104,6,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+107,105,5,0,DOWN_NOT_NEEDED,t+1 drops caroline
+108,108,,7,ARRIVAL,
+108,106,5,0,DOWN_NOT_NEEDED,t+1 drops encouragement
+108,107,6,2,DOWN_NOT_NEEDED,t+1 drops unconditional
+109,109,,3,ARRIVAL,
+109,107,2,0,DOWN_NOT_NEEDED,t+1 drops unconditional
+109,108,7,10,UP_NEEDED_BY_NEXT,t+1 needs environment
+110,110,,5,ARRIVAL,
+110,108,10,6,DOWN_NOT_NEEDED,t+1 drops environment
+110,109,3,5,UP_NEEDED_BY_NEXT,t+1 needs supported
+111,111,,4,ARRIVAL,
+111,108,6,0,DOWN_NOT_NEEDED,t+1 drops environment
+111,109,5,0,DOWN_NOT_NEEDED,t+1 drops supported
+111,110,5,8,UP_NEEDED_BY_NEXT,t+1 needs difference
+112,112,,6,ARRIVAL,
+112,110,8,0,DOWN_NOT_NEEDED,t+1 drops difference
+112,111,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+113,113,,4,ARRIVAL,
+113,111,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+113,112,6,10,UP_NEEDED_BY_NEXT,t+1 needs counseling
+114,114,,6,ARRIVAL,
+114,112,10,6,DOWN_NOT_NEEDED,t+1 drops counseling
+114,113,4,8,UP_NEEDED_BY_NEXT,t+1 needs inspiring
+115,115,,6,ARRIVAL,
+115,112,6,0,DOWN_NOT_NEEDED,t+1 drops counseling
+115,113,8,0,DOWN_NOT_NEEDED,t+1 drops inspiring
+115,114,6,8,UP_NEEDED_BY_NEXT,t+1 needs counseling
+116,116,,6,ARRIVAL,
+116,114,8,0,DOWN_NOT_NEEDED,t+1 drops counseling
+116,115,6,8,UP_NEEDED_BY_NEXT,t+1 needs experience
+117,117,,4,ARRIVAL,
+117,115,8,0,DOWN_NOT_NEEDED,t+1 drops experience
+117,116,6,8,UP_NEEDED_BY_NEXT,t+1 needs appreciate
+118,118,,6,ARRIVAL,
+118,116,8,5,DOWN_NOT_NEEDED,t+1 drops appreciate
+118,117,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+119,119,,4,ARRIVAL,
+119,116,5,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+119,117,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+119,118,6,10,UP_NEEDED_BY_NEXT,t+1 needs inspiring
+120,120,,6,ARRIVAL,
+120,118,10,6,DOWN_NOT_NEEDED,t+1 drops inspiring
+120,119,4,8,UP_NEEDED_BY_NEXT,t+1 needs awesome
+121,121,,3,ARRIVAL,
+121,118,6,0,DOWN_NOT_NEEDED,t+1 drops inspiring
+121,119,8,0,DOWN_NOT_NEEDED,t+1 drops awesome
+121,120,6,8,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+122,122,,4,ARRIVAL,
+122,120,8,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+122,121,3,6,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+123,123,,6,ARRIVAL,
+123,121,6,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+123,122,4,8,UP_NEEDED_BY_NEXT,t+1 needs nice
+124,124,,4,ARRIVAL,
+124,122,8,0,DOWN_NOT_NEEDED,t+1 drops nice
+124,123,6,10,UP_NEEDED_BY_NEXT,t+1 needs brighten
+125,125,,6,ARRIVAL,
+125,123,10,6,DOWN_NOT_NEEDED,t+1 drops brighten
+125,124,4,8,UP_NEEDED_BY_NEXT,t+1 needs adorable
+126,126,,4,ARRIVAL,
+126,123,6,0,DOWN_NOT_NEEDED,t+1 drops brighten
+126,124,8,0,DOWN_NOT_NEEDED,t+1 drops adorable
+126,125,6,10,UP_NEEDED_BY_NEXT,t+1 needs playful
+127,127,,6,ARRIVAL,
+127,125,10,6,DOWN_NOT_NEEDED,t+1 drops playful
+127,126,4,8,UP_NEEDED_BY_NEXT,t+1 needs walking
+128,128,,4,ARRIVAL,
+128,125,6,0,DOWN_NOT_NEEDED,t+1 drops playful
+128,126,8,0,DOWN_NOT_NEEDED,t+1 drops walking
+128,127,6,10,UP_NEEDED_BY_NEXT,t+1 needs caroline
+129,129,,5,ARRIVAL,
+129,127,10,6,DOWN_NOT_NEEDED,t+1 drops caroline
+129,128,4,8,UP_NEEDED_BY_NEXT,t+1 needs running
+130,130,,3,ARRIVAL,
+130,127,6,0,DOWN_NOT_NEEDED,t+1 drops caroline
+130,128,8,0,DOWN_NOT_NEEDED,t+1 drops running
+130,129,5,8,UP_NEEDED_BY_NEXT,t+1 needs headspace
+131,131,,4,ARRIVAL,
+131,129,8,6,DOWN_NOT_NEEDED,t+1 drops headspace
+131,130,3,5,UP_NEEDED_BY_NEXT,t+1 needs melanie
+132,132,,3,ARRIVAL,
+132,129,6,0,DOWN_NOT_NEEDED,t+1 drops headspace
+132,130,5,0,DOWN_NOT_NEEDED,t+1 drops melanie
+132,131,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+133,133,,4,ARRIVAL,
+133,131,8,5,DOWN_NOT_NEEDED,t+1 drops caroline
+133,132,3,6,UP_NEEDED_BY_NEXT,t+1 needs priority
+134,134,,3,ARRIVAL,
+134,131,5,0,DOWN_NOT_NEEDED,t+1 drops caroline
+134,132,6,0,DOWN_NOT_NEEDED,t+1 drops priority
+134,133,4,6,UP_NEEDED_BY_NEXT,t+1 needs improvement
+135,135,,4,ARRIVAL,
+135,133,6,0,DOWN_NOT_NEEDED,t+1 drops improvement
+135,134,3,2,DOWN_NOT_NEEDED,t+1 drops melanie
+136,136,,6,ARRIVAL,
+136,134,2,0,DOWN_NOT_NEEDED,t+1 drops melanie
+136,135,4,6,UP_NEEDED_BY_NEXT,t+1 needs talked
+137,137,,4,ARRIVAL,
+137,135,6,0,DOWN_NOT_NEEDED,t+1 drops talked
+137,136,6,10,UP_NEEDED_BY_NEXT,t+1 needs therapeutic
+138,138,,6,ARRIVAL,
+138,136,10,6,DOWN_NOT_NEEDED,t+1 drops therapeutic
+138,137,4,8,UP_NEEDED_BY_NEXT,t+1 needs sounds
+139,139,,4,ARRIVAL,
+139,136,6,0,DOWN_NOT_NEEDED,t+1 drops therapeutic
+139,137,8,0,DOWN_NOT_NEEDED,t+1 drops sounds
+139,138,6,10,UP_NEEDED_BY_NEXT,t+1 needs imagination
+140,140,,6,ARRIVAL,
+140,138,10,0,DOWN_NOT_NEEDED,t+1 drops imagination
+140,139,4,8,UP_NEEDED_BY_NEXT,t+1 needs personalities
+141,141,,4,ARRIVAL,
+141,139,8,0,DOWN_NOT_NEEDED,t+1 drops personalities
+141,140,6,10,UP_NEEDED_BY_NEXT,t+1 needs especially
+142,142,,5,ARRIVAL,
+142,140,10,6,DOWN_NOT_NEEDED,t+1 drops especially
+142,141,4,8,UP_NEEDED_BY_NEXT,t+1 needs highlights
+143,143,,7,ARRIVAL,
+143,140,6,0,DOWN_NOT_NEEDED,t+1 drops especially
+143,141,8,0,DOWN_NOT_NEEDED,t+1 drops highlights
+143,142,5,6,UP_NEEDED_BY_NEXT,t+1 needs appreciating
+144,144,,4,ARRIVAL,
+144,142,6,0,DOWN_NOT_NEEDED,t+1 drops appreciating
+144,143,7,8,UP_NEEDED_BY_NEXT,t+1 needs determined
+145,145,,6,ARRIVAL,
+145,143,8,0,DOWN_NOT_NEEDED,t+1 drops determined
+145,144,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+146,146,,6,ARRIVAL,
+146,144,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+146,145,6,8,UP_NEEDED_BY_NEXT,t+1 needs sunflowers
+147,147,,4,ARRIVAL,
+147,145,8,0,DOWN_NOT_NEEDED,t+1 drops sunflowers
+147,146,6,8,UP_NEEDED_BY_NEXT,t+1 needs appreciate
+148,148,,5,ARRIVAL,
+148,146,8,6,DOWN_NOT_NEEDED,t+1 drops appreciate
+148,147,4,8,UP_NEEDED_BY_NEXT,t+1 needs special
+149,149,,4,ARRIVAL,
+149,146,6,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+149,147,8,0,DOWN_NOT_NEEDED,t+1 drops special
+149,148,5,10,UP_NEEDED_BY_NEXT,t+1 needs celebrate
+150,150,,5,ARRIVAL,
+150,148,10,5,DOWN_NOT_NEEDED,t+1 drops celebrate
+150,149,4,8,UP_NEEDED_BY_NEXT,t+1 needs everyone
+151,151,,6,ARRIVAL,
+151,148,5,0,DOWN_NOT_NEEDED,t+1 drops celebrate
+151,149,8,0,DOWN_NOT_NEEDED,t+1 drops everyone
+151,150,5,6,UP_NEEDED_BY_NEXT,t+1 needs promising
+152,152,,4,ARRIVAL,
+152,150,6,0,DOWN_NOT_NEEDED,t+1 drops promising
+152,151,6,10,UP_NEEDED_BY_NEXT,t+1 needs amazing
+153,153,,6,ARRIVAL,
+153,151,10,8,DOWN_NOT_NEEDED,t+1 drops amazing
+153,152,4,8,UP_NEEDED_BY_NEXT,t+1 needs awesome
+154,154,,4,ARRIVAL,
+154,151,8,0,DOWN_NOT_NEEDED,t+1 drops amazing
+154,152,8,0,DOWN_NOT_NEEDED,t+1 drops awesome
+154,153,6,10,UP_NEEDED_BY_NEXT,t+1 needs celebrated
+155,155,,6,ARRIVAL,
+155,153,10,6,DOWN_NOT_NEEDED,t+1 drops celebrated
+155,154,4,8,UP_NEEDED_BY_NEXT,t+1 needs experience
+156,156,,4,ARRIVAL,
+156,153,6,0,DOWN_NOT_NEEDED,t+1 drops celebrated
+156,154,8,0,DOWN_NOT_NEEDED,t+1 drops experience
+156,155,6,10,UP_NEEDED_BY_NEXT,t+1 needs comforting
+157,157,,5,ARRIVAL,
+157,155,10,6,DOWN_NOT_NEEDED,t+1 drops comforting
+157,156,4,8,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+158,158,,4,ARRIVAL,
+158,155,6,0,DOWN_NOT_NEEDED,t+1 drops comforting
+158,156,8,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+158,157,5,10,UP_NEEDED_BY_NEXT,t+1 needs inspired
+159,159,,6,ARRIVAL,
+159,157,10,5,DOWN_NOT_NEEDED,t+1 drops inspired
+159,158,4,8,UP_NEEDED_BY_NEXT,t+1 needs community
+160,160,,4,ARRIVAL,
+160,157,5,0,DOWN_NOT_NEEDED,t+1 drops inspired
+160,158,8,0,DOWN_NOT_NEEDED,t+1 drops community
+160,159,6,8,UP_NEEDED_BY_NEXT,t+1 needs authentically
+161,161,,4,ARRIVAL,
+161,159,8,0,DOWN_NOT_NEEDED,t+1 drops authentically
+161,160,4,6,UP_NEEDED_BY_NEXT,t+1 needs important
+162,162,,4,ARRIVAL,
+162,160,6,0,DOWN_NOT_NEEDED,t+1 drops important
+162,161,4,8,UP_NEEDED_BY_NEXT,t+1 needs melanie
+163,163,,4,ARRIVAL,
+163,161,8,0,DOWN_NOT_NEEDED,t+1 drops melanie
+163,162,4,8,UP_NEEDED_BY_NEXT,t+1 needs creativity
+164,164,,5,ARRIVAL,
+164,162,8,5,DOWN_NOT_NEEDED,t+1 drops creativity
+164,163,4,8,UP_NEEDED_BY_NEXT,t+1 needs supportive
+165,165,,3,ARRIVAL,
+165,162,5,0,DOWN_NOT_NEEDED,t+1 drops creativity
+165,163,8,0,DOWN_NOT_NEEDED,t+1 drops supportive
+165,164,5,8,UP_NEEDED_BY_NEXT,t+1 needs awesome
+166,166,,6,ARRIVAL,
+166,164,8,6,DOWN_NOT_NEEDED,t+1 drops awesome
+166,165,3,5,UP_NEEDED_BY_NEXT,t+1 needs support
+167,167,,4,ARRIVAL,
+167,164,6,0,DOWN_NOT_NEEDED,t+1 drops awesome
+167,165,5,0,DOWN_NOT_NEEDED,t+1 drops support
+167,166,6,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+168,168,,6,ARRIVAL,
+168,166,8,5,DOWN_NOT_NEEDED,t+1 drops caroline
+168,167,4,8,UP_NEEDED_BY_NEXT,t+1 needs together
+169,169,,3,ARRIVAL,
+169,166,5,0,DOWN_NOT_NEEDED,t+1 drops caroline
+169,167,8,0,DOWN_NOT_NEEDED,t+1 drops together
+169,168,6,8,UP_NEEDED_BY_NEXT,t+1 needs mountains
+170,170,,4,ARRIVAL,
+170,168,8,5,DOWN_NOT_NEEDED,t+1 drops mountains
+170,169,3,5,UP_NEEDED_BY_NEXT,t+1 needs exploring
+171,171,,4,ARRIVAL,
+171,168,5,0,DOWN_NOT_NEEDED,t+1 drops mountains
+171,169,5,0,DOWN_NOT_NEEDED,t+1 drops exploring
+171,170,4,6,UP_NEEDED_BY_NEXT,t+1 needs happiness
+172,172,,3,ARRIVAL,
+172,170,6,0,DOWN_NOT_NEEDED,t+1 drops happiness
+172,171,4,6,UP_NEEDED_BY_NEXT,t+1 needs melanie
+173,173,,3,ARRIVAL,
+173,171,6,0,DOWN_NOT_NEEDED,t+1 drops melanie
+173,172,3,6,UP_NEEDED_BY_NEXT,t+1 needs appreciate
+174,174,,6,ARRIVAL,
+174,172,6,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+174,173,3,2,DOWN_NOT_NEEDED,t+1 drops friendship
+175,175,,7,ARRIVAL,
+175,173,2,0,DOWN_NOT_NEEDED,t+1 drops friendship
+176,176,,4,ARRIVAL,
+176,174,6,0,DOWN_NOT_NEEDED,t+1 drops caroline
+176,175,7,10,UP_NEEDED_BY_NEXT,t+1 needs mentorship
+177,177,,6,ARRIVAL,
+177,175,10,8,DOWN_NOT_NEEDED,t+1 drops mentorship
+177,176,4,8,UP_NEEDED_BY_NEXT,t+1 needs experiences
+178,178,,4,ARRIVAL,
+178,175,8,0,DOWN_NOT_NEEDED,t+1 drops mentorship
+178,176,8,0,DOWN_NOT_NEEDED,t+1 drops experiences
+178,177,6,10,UP_NEEDED_BY_NEXT,t+1 needs mentoring
+179,179,,7,ARRIVAL,
+179,177,10,6,DOWN_NOT_NEEDED,t+1 drops mentoring
+179,178,4,8,UP_NEEDED_BY_NEXT,t+1 needs resilience
+180,180,,4,ARRIVAL,
+180,177,6,0,DOWN_NOT_NEEDED,t+1 drops mentoring
+180,178,8,0,DOWN_NOT_NEEDED,t+1 drops resilience
+180,179,7,10,UP_NEEDED_BY_NEXT,t+1 needs transgender
+181,181,,6,ARRIVAL,
+181,179,10,8,DOWN_NOT_NEEDED,t+1 drops transgender
+181,180,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+182,182,,4,ARRIVAL,
+182,179,8,0,DOWN_NOT_NEEDED,t+1 drops transgender
+182,180,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+182,181,6,10,UP_NEEDED_BY_NEXT,t+1 needs encouraging
+183,183,,6,ARRIVAL,
+183,181,10,6,DOWN_NOT_NEEDED,t+1 drops encouraging
+183,182,4,8,UP_NEEDED_BY_NEXT,t+1 needs remember
+184,184,,4,ARRIVAL,
+184,181,6,0,DOWN_NOT_NEEDED,t+1 drops encouraging
+184,182,8,0,DOWN_NOT_NEEDED,t+1 drops remember
+184,183,6,8,UP_NEEDED_BY_NEXT,t+1 needs support
+185,185,,7,ARRIVAL,
+185,183,8,0,DOWN_NOT_NEEDED,t+1 drops support
+185,184,4,8,UP_NEEDED_BY_NEXT,t+1 needs appreciated
+186,186,,4,ARRIVAL,
+186,184,8,0,DOWN_NOT_NEEDED,t+1 drops appreciated
+186,185,7,10,UP_NEEDED_BY_NEXT,t+1 needs paintings
+187,187,,6,ARRIVAL,
+187,185,10,6,DOWN_NOT_NEEDED,t+1 drops paintings
+187,186,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+188,188,,4,ARRIVAL,
+188,185,6,0,DOWN_NOT_NEEDED,t+1 drops paintings
+188,186,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+188,187,6,10,UP_NEEDED_BY_NEXT,t+1 needs painting
+189,189,,6,ARRIVAL,
+189,187,10,6,DOWN_NOT_NEEDED,t+1 drops painting
+189,188,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+190,190,,6,ARRIVAL,
+190,187,6,0,DOWN_NOT_NEEDED,t+1 drops painting
+190,188,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+190,189,6,8,UP_NEEDED_BY_NEXT,t+1 needs everyone
+191,191,,3,ARRIVAL,
+191,189,8,0,DOWN_NOT_NEEDED,t+1 drops everyone
+191,190,6,2,DOWN_NOT_NEEDED,t+1 drops caroline
+192,192,,4,ARRIVAL,
+192,190,2,0,DOWN_NOT_NEEDED,t+1 drops caroline
+192,191,3,6,UP_NEEDED_BY_NEXT,t+1 needs melanie
+193,193,,7,ARRIVAL,
+193,191,6,0,DOWN_NOT_NEEDED,t+1 drops melanie
+193,192,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+194,194,,4,ARRIVAL,
+194,192,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+194,193,7,10,UP_NEEDED_BY_NEXT,t+1 needs passionate
+195,195,,6,ARRIVAL,
+195,193,10,8,DOWN_NOT_NEEDED,t+1 drops passionate
+195,194,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+196,196,,4,ARRIVAL,
+196,193,8,0,DOWN_NOT_NEEDED,t+1 drops passionate
+196,194,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+196,195,6,10,UP_NEEDED_BY_NEXT,t+1 needs ourselves
+197,197,,7,ARRIVAL,
+197,195,10,6,DOWN_NOT_NEEDED,t+1 drops ourselves
+197,196,4,8,UP_NEEDED_BY_NEXT,t+1 needs supporting
+198,198,,6,ARRIVAL,
+198,195,6,0,DOWN_NOT_NEEDED,t+1 drops ourselves
+198,196,8,0,DOWN_NOT_NEEDED,t+1 drops supporting
+198,197,7,8,UP_NEEDED_BY_NEXT,t+1 needs celebrating
+199,199,,4,ARRIVAL,
+199,197,8,0,DOWN_NOT_NEEDED,t+1 drops celebrating
+199,198,6,10,UP_NEEDED_BY_NEXT,t+1 needs atmosphere
+200,200,,6,ARRIVAL,
+200,198,10,6,DOWN_NOT_NEEDED,t+1 drops atmosphere
+200,199,4,8,UP_NEEDED_BY_NEXT,t+1 needs sounds
+201,201,,4,ARRIVAL,
+201,198,6,0,DOWN_NOT_NEEDED,t+1 drops atmosphere
+201,199,8,0,DOWN_NOT_NEEDED,t+1 drops sounds
+201,200,6,10,UP_NEEDED_BY_NEXT,t+1 needs together
+202,202,,6,ARRIVAL,
+202,200,10,5,DOWN_NOT_NEEDED,t+1 drops together
+202,201,4,8,UP_NEEDED_BY_NEXT,t+1 needs traditions
+203,203,,4,ARRIVAL,
+203,200,5,0,DOWN_NOT_NEEDED,t+1 drops together
+203,201,8,0,DOWN_NOT_NEEDED,t+1 drops traditions
+203,202,6,10,UP_NEEDED_BY_NEXT,t+1 needs marshmallows
+204,204,,7,ARRIVAL,
+204,202,10,8,DOWN_NOT_NEEDED,t+1 drops marshmallows
+204,203,4,8,UP_NEEDED_BY_NEXT,t+1 needs awesome
+205,205,,4,ARRIVAL,
+205,202,8,0,DOWN_NOT_NEEDED,t+1 drops marshmallows
+205,203,8,0,DOWN_NOT_NEEDED,t+1 drops awesome
+205,204,7,10,UP_NEEDED_BY_NEXT,t+1 needs remember
+206,206,,6,ARRIVAL,
+206,204,10,8,DOWN_NOT_NEEDED,t+1 drops remember
+206,205,4,8,UP_NEEDED_BY_NEXT,t+1 needs cool
+207,207,,3,ARRIVAL,
+207,204,8,5,DOWN_NOT_NEEDED,t+1 drops remember
+207,205,8,0,DOWN_NOT_NEEDED,t+1 drops cool
+207,206,6,8,UP_NEEDED_BY_NEXT,t+1 needs something
+208,208,,6,ARRIVAL,
+208,204,5,0,DOWN_NOT_NEEDED,t+1 drops remember
+208,206,8,6,DOWN_NOT_NEEDED,t+1 drops something
+208,207,3,6,UP_NEEDED_BY_NEXT,t+1 needs breathtaking
+209,209,,4,ARRIVAL,
+209,206,6,0,DOWN_NOT_NEEDED,t+1 drops something
+209,207,6,0,DOWN_NOT_NEEDED,t+1 drops breathtaking
+209,208,6,8,UP_NEEDED_BY_NEXT,t+1 needs universe
+210,210,,6,ARRIVAL,
+210,208,8,0,DOWN_NOT_NEEDED,t+1 drops universe
+210,209,4,8,UP_NEEDED_BY_NEXT,t+1 needs memories
+211,211,,3,ARRIVAL,
+211,209,8,0,DOWN_NOT_NEEDED,t+1 drops memories
+211,210,6,8,UP_NEEDED_BY_NEXT,t+1 needs perspective
+212,212,,5,ARRIVAL,
+212,210,8,5,DOWN_NOT_NEEDED,t+1 drops perspective
+212,211,3,5,UP_NEEDED_BY_NEXT,t+1 needs milestones
+213,213,,3,ARRIVAL,
+213,210,5,0,DOWN_NOT_NEEDED,t+1 drops perspective
+213,211,5,0,DOWN_NOT_NEEDED,t+1 drops milestones
+213,212,5,8,UP_NEEDED_BY_NEXT,t+1 needs appreciate
+214,214,,4,ARRIVAL,
+214,212,8,5,DOWN_NOT_NEEDED,t+1 drops appreciate
+214,213,3,6,UP_NEEDED_BY_NEXT,t+1 needs beautiful
+215,215,,7,ARRIVAL,
+215,212,5,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+215,213,6,0,DOWN_NOT_NEEDED,t+1 drops beautiful
+215,214,4,2,DOWN_NOT_NEEDED,t+1 drops caroline
+216,216,,6,ARRIVAL,
+216,214,2,0,DOWN_NOT_NEEDED,t+1 drops caroline
+216,215,7,10,UP_NEEDED_BY_NEXT,t+1 needs celebrated
+217,217,,4,ARRIVAL,
+217,215,10,6,DOWN_NOT_NEEDED,t+1 drops celebrated
+217,216,6,8,UP_NEEDED_BY_NEXT,t+1 needs experience
+218,218,,7,ARRIVAL,
+218,215,6,0,DOWN_NOT_NEEDED,t+1 drops celebrated
+218,216,8,0,DOWN_NOT_NEEDED,t+1 drops experience
+218,217,4,6,UP_NEEDED_BY_NEXT,t+1 needs interesting
+219,219,,4,ARRIVAL,
+219,217,6,0,DOWN_NOT_NEEDED,t+1 drops interesting
+219,218,7,10,UP_NEEDED_BY_NEXT,t+1 needs everywhere
+220,220,,6,ARRIVAL,
+220,218,10,8,DOWN_NOT_NEEDED,t+1 drops everywhere
+220,219,4,8,UP_NEEDED_BY_NEXT,t+1 needs community
+221,221,,6,ARRIVAL,
+221,218,8,0,DOWN_NOT_NEEDED,t+1 drops everywhere
+221,219,8,0,DOWN_NOT_NEEDED,t+1 drops community
+221,220,6,8,UP_NEEDED_BY_NEXT,t+1 needs celebrating
+222,222,,7,ARRIVAL,
+222,220,8,0,DOWN_NOT_NEEDED,t+1 drops celebrating
+222,221,6,8,UP_NEEDED_BY_NEXT,t+1 needs environment
+223,223,,4,ARRIVAL,
+223,221,8,0,DOWN_NOT_NEEDED,t+1 drops environment
+223,222,7,10,UP_NEEDED_BY_NEXT,t+1 needs representing
+224,224,,6,ARRIVAL,
+224,222,10,8,DOWN_NOT_NEEDED,t+1 drops representing
+224,223,4,8,UP_NEEDED_BY_NEXT,t+1 needs rocks
+225,225,,4,ARRIVAL,
+225,222,8,0,DOWN_NOT_NEEDED,t+1 drops representing
+225,223,8,0,DOWN_NOT_NEEDED,t+1 drops rocks
+225,224,6,8,UP_NEEDED_BY_NEXT,t+1 needs expressing
+226,226,,7,ARRIVAL,
+226,224,8,6,DOWN_NOT_NEEDED,t+1 drops expressing
+226,225,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+227,227,,4,ARRIVAL,
+227,224,6,0,DOWN_NOT_NEEDED,t+1 drops expressing
+227,225,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+227,226,7,10,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+228,228,,7,ARRIVAL,
+228,226,10,6,DOWN_NOT_NEEDED,t+1 drops acceptance
+228,227,4,8,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+229,229,,4,ARRIVAL,
+229,226,6,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+229,227,8,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+229,228,7,8,UP_NEEDED_BY_NEXT,t+1 needs imperfections
+230,230,,3,ARRIVAL,
+230,228,8,0,DOWN_NOT_NEEDED,t+1 drops imperfections
+230,229,4,6,UP_NEEDED_BY_NEXT,t+1 needs imperfections
+231,231,,3,ARRIVAL,
+231,229,6,0,DOWN_NOT_NEEDED,t+1 drops imperfections
+231,230,3,5,UP_NEEDED_BY_NEXT,t+1 needs melanie
+232,232,,7,ARRIVAL,
+232,230,5,0,DOWN_NOT_NEEDED,t+1 drops melanie
+232,231,3,2,DOWN_NOT_NEEDED,t+1 drops chatting
+233,233,,6,ARRIVAL,
+233,231,2,0,DOWN_NOT_NEEDED,t+1 drops chatting
+233,232,7,8,UP_NEEDED_BY_NEXT,t+1 needs conservatives
+234,234,,4,ARRIVAL,
+234,232,8,0,DOWN_NOT_NEEDED,t+1 drops conservatives
+234,233,6,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+235,235,,6,ARRIVAL,
+235,233,8,6,DOWN_NOT_NEEDED,t+1 drops caroline
+235,234,4,8,UP_NEEDED_BY_NEXT,t+1 needs something
+236,236,,4,ARRIVAL,
+236,233,6,0,DOWN_NOT_NEEDED,t+1 drops caroline
+236,234,8,0,DOWN_NOT_NEEDED,t+1 drops something
+236,235,6,10,UP_NEEDED_BY_NEXT,t+1 needs experience
+237,237,,6,ARRIVAL,
+237,235,10,6,DOWN_NOT_NEEDED,t+1 drops experience
+237,236,4,8,UP_NEEDED_BY_NEXT,t+1 needs patterns
+238,238,,4,ARRIVAL,
+238,235,6,0,DOWN_NOT_NEEDED,t+1 drops experience
+238,236,8,0,DOWN_NOT_NEEDED,t+1 drops patterns
+238,237,6,8,UP_NEEDED_BY_NEXT,t+1 needs something
+239,239,,6,ARRIVAL,
+239,237,8,6,DOWN_NOT_NEEDED,t+1 drops something
+239,238,4,5,UP_NEEDED_BY_NEXT,t+1 needs creativity
+240,240,,4,ARRIVAL,
+240,237,6,0,DOWN_NOT_NEEDED,t+1 drops something
+240,238,5,0,DOWN_NOT_NEEDED,t+1 drops creativity
+240,239,6,8,UP_NEEDED_BY_NEXT,t+1 needs fulfillment
+241,241,,3,ARRIVAL,
+241,239,8,0,DOWN_NOT_NEEDED,t+1 drops fulfillment
+241,240,4,6,UP_NEEDED_BY_NEXT,t+1 needs surrounding
+242,242,,5,ARRIVAL,
+242,240,6,5,DOWN_NOT_NEEDED,t+1 drops surrounding
+242,241,3,5,UP_NEEDED_BY_NEXT,t+1 needs caroline
+243,243,,3,ARRIVAL,
+243,240,5,0,DOWN_NOT_NEEDED,t+1 drops surrounding
+243,241,5,0,DOWN_NOT_NEEDED,t+1 drops caroline
+243,242,5,6,UP_NEEDED_BY_NEXT,t+1 needs definitely
+244,244,,4,ARRIVAL,
+244,242,6,0,DOWN_NOT_NEEDED,t+1 drops definitely
+244,243,3,6,UP_NEEDED_BY_NEXT,t+1 needs struggles
+245,245,,3,ARRIVAL,
+245,243,6,0,DOWN_NOT_NEEDED,t+1 drops struggles
+245,244,4,6,UP_NEEDED_BY_NEXT,t+1 needs appreciate
+246,246,,6,ARRIVAL,
+246,244,6,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+246,245,3,6,UP_NEEDED_BY_NEXT,t+1 needs appreciate
+247,247,,4,ARRIVAL,
+247,245,6,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+247,246,6,8,UP_NEEDED_BY_NEXT,t+1 needs supportive
+248,248,,6,ARRIVAL,
+248,246,8,5,DOWN_NOT_NEEDED,t+1 drops supportive
+248,247,4,8,UP_NEEDED_BY_NEXT,t+1 needs family
+249,249,,4,ARRIVAL,
+249,246,5,0,DOWN_NOT_NEEDED,t+1 drops supportive
+249,247,8,0,DOWN_NOT_NEEDED,t+1 drops family
+249,248,6,8,UP_NEEDED_BY_NEXT,t+1 needs something
+250,250,,3,ARRIVAL,
+250,248,8,0,DOWN_NOT_NEEDED,t+1 drops something
+250,249,4,8,UP_NEEDED_BY_NEXT,t+1 needs something
+251,251,,3,ARRIVAL,
+251,249,8,0,DOWN_NOT_NEEDED,t+1 drops something
+251,250,3,6,UP_NEEDED_BY_NEXT,t+1 needs memories
+252,252,,4,ARRIVAL,
+252,248,0,5,UP_TOPIC_RETURNS,t+1 returns to something
+252,250,6,0,DOWN_NOT_NEEDED,t+1 drops memories
+252,251,3,6,UP_NEEDED_BY_NEXT,t+1 needs caroline
+253,253,,7,ARRIVAL,
+253,248,5,0,DOWN_NOT_NEEDED,t+1 drops something
+253,251,6,0,DOWN_NOT_NEEDED,t+1 drops caroline
+253,252,4,2,DOWN_NOT_NEEDED,t+1 drops creating
+254,254,,4,ARRIVAL,
+254,252,2,0,DOWN_NOT_NEEDED,t+1 drops creating
+254,253,7,10,UP_NEEDED_BY_NEXT,t+1 needs assistance
+255,255,,6,ARRIVAL,
+255,253,10,6,DOWN_NOT_NEEDED,t+1 drops assistance
+255,254,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+256,256,,6,ARRIVAL,
+256,253,6,0,DOWN_NOT_NEEDED,t+1 drops assistance
+256,254,8,6,DOWN_NOT_NEEDED,t+1 drops caroline
+256,255,6,8,UP_NEEDED_BY_NEXT,t+1 needs responsibility
+257,257,,6,ARRIVAL,
+257,254,6,0,DOWN_NOT_NEEDED,t+1 drops caroline
+257,255,8,6,DOWN_NOT_NEEDED,t+1 drops responsibility
+257,256,6,8,UP_NEEDED_BY_NEXT,t+1 needs decision
+258,258,,6,ARRIVAL,
+258,255,6,0,DOWN_NOT_NEEDED,t+1 drops responsibility
+258,256,8,6,DOWN_NOT_NEEDED,t+1 drops decision
+258,257,6,8,UP_NEEDED_BY_NEXT,t+1 needs funniest
+259,259,,7,ARRIVAL,
+259,256,6,0,DOWN_NOT_NEEDED,t+1 drops decision
+259,257,8,5,DOWN_NOT_NEEDED,t+1 drops funniest
+259,258,6,8,UP_NEEDED_BY_NEXT,t+1 needs hilarious
+260,260,,6,ARRIVAL,
+260,257,5,0,DOWN_NOT_NEEDED,t+1 drops funniest
+260,258,8,0,DOWN_NOT_NEEDED,t+1 drops hilarious
+260,259,7,8,UP_NEEDED_BY_NEXT,t+1 needs horseback
+261,261,,4,ARRIVAL,
+261,259,8,0,DOWN_NOT_NEEDED,t+1 drops horseback
+261,260,6,10,UP_NEEDED_BY_NEXT,t+1 needs painting
+262,262,,5,ARRIVAL,
+262,260,10,6,DOWN_NOT_NEEDED,t+1 drops painting
+262,261,4,8,UP_NEEDED_BY_NEXT,t+1 needs strength
+263,263,,7,ARRIVAL,
+263,260,6,0,DOWN_NOT_NEEDED,t+1 drops painting
+263,261,8,0,DOWN_NOT_NEEDED,t+1 drops strength
+263,262,5,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+264,264,,4,ARRIVAL,
+264,262,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+264,263,7,10,UP_NEEDED_BY_NEXT,t+1 needs expressing
+265,265,,6,ARRIVAL,
+265,263,10,6,DOWN_NOT_NEEDED,t+1 drops expressing
+265,264,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+266,266,,4,ARRIVAL,
+266,263,6,0,DOWN_NOT_NEEDED,t+1 drops expressing
+266,264,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+266,265,6,8,UP_NEEDED_BY_NEXT,t+1 needs therapeutic
+267,267,,6,ARRIVAL,
+267,265,8,6,DOWN_NOT_NEEDED,t+1 drops therapeutic
+267,266,4,8,UP_NEEDED_BY_NEXT,t+1 needs ourselves
+268,268,,4,ARRIVAL,
+268,253,0,5,UP_TOPIC_RETURNS,t+1 returns to assistance
+268,265,6,0,DOWN_NOT_NEEDED,t+1 drops therapeutic
+268,266,8,0,DOWN_NOT_NEEDED,t+1 drops ourselves
+268,267,6,8,UP_NEEDED_BY_NEXT,t+1 needs authentically
+269,269,,3,ARRIVAL,
+269,253,5,0,DOWN_NOT_NEEDED,t+1 drops assistance
+269,267,8,0,DOWN_NOT_NEEDED,t+1 drops authentically
+269,268,4,6,UP_NEEDED_BY_NEXT,t+1 needs caroline
+270,270,,3,ARRIVAL,
+270,268,6,0,DOWN_NOT_NEEDED,t+1 drops caroline
+270,269,3,6,UP_NEEDED_BY_NEXT,t+1 needs appreciate
+271,271,,7,ARRIVAL,
+271,269,6,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+271,270,3,2,DOWN_NOT_NEEDED,t+1 drops caroline
+272,272,,5,ARRIVAL,
+272,270,2,0,DOWN_NOT_NEEDED,t+1 drops caroline
+272,271,7,8,UP_NEEDED_BY_NEXT,t+1 needs something
+273,273,,4,ARRIVAL,
+273,271,8,0,DOWN_NOT_NEEDED,t+1 drops something
+273,272,5,10,UP_NEEDED_BY_NEXT,t+1 needs apologized
+274,274,,6,ARRIVAL,
+274,272,10,6,DOWN_NOT_NEEDED,t+1 drops apologized
+274,273,4,8,UP_NEEDED_BY_NEXT,t+1 needs melanie
+275,275,,6,ARRIVAL,
+275,272,6,0,DOWN_NOT_NEEDED,t+1 drops apologized
+275,273,8,0,DOWN_NOT_NEEDED,t+1 drops melanie
+275,274,6,8,UP_NEEDED_BY_NEXT,t+1 needs yesterday
+276,276,,4,ARRIVAL,
+276,274,8,0,DOWN_NOT_NEEDED,t+1 drops yesterday
+276,275,6,10,UP_NEEDED_BY_NEXT,t+1 needs something
+277,277,,7,ARRIVAL,
+277,275,10,6,DOWN_NOT_NEEDED,t+1 drops something
+277,276,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+278,278,,4,ARRIVAL,
+278,275,6,5,DOWN_NOT_NEEDED,t+1 drops something
+278,276,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+278,277,7,8,UP_NEEDED_BY_NEXT,t+1 needs painting
+279,279,,4,ARRIVAL,
+279,275,5,0,DOWN_NOT_NEEDED,t+1 drops something
+279,277,8,5,DOWN_NOT_NEEDED,t+1 drops painting
+279,278,4,6,UP_NEEDED_BY_NEXT,t+1 needs perfectly
+280,280,,6,ARRIVAL,
+280,277,5,0,DOWN_NOT_NEEDED,t+1 drops painting
+280,278,6,5,DOWN_NOT_NEEDED,t+1 drops perfectly
+280,279,4,5,UP_NEEDED_BY_NEXT,t+1 needs appreciate
+281,281,,3,ARRIVAL,
+281,278,5,0,DOWN_NOT_NEEDED,t+1 drops perfectly
+281,279,5,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+281,280,6,8,UP_NEEDED_BY_NEXT,t+1 needs volunteering
+282,282,,4,ARRIVAL,
+282,280,8,0,DOWN_NOT_NEEDED,t+1 drops volunteering
+282,281,3,5,UP_NEEDED_BY_NEXT,t+1 needs volunteering
+283,283,,6,ARRIVAL,
+283,281,5,0,DOWN_NOT_NEEDED,t+1 drops volunteering
+283,282,4,8,UP_NEEDED_BY_NEXT,t+1 needs transgender
+284,284,,4,ARRIVAL,
+284,282,8,0,DOWN_NOT_NEEDED,t+1 drops transgender
+284,283,6,10,UP_NEEDED_BY_NEXT,t+1 needs difference
+285,285,,6,ARRIVAL,
+285,283,10,8,DOWN_NOT_NEEDED,t+1 drops difference
+285,284,4,8,UP_NEEDED_BY_NEXT,t+1 needs supportive
+286,286,,4,ARRIVAL,
+286,283,8,0,DOWN_NOT_NEEDED,t+1 drops difference
+286,284,8,0,DOWN_NOT_NEEDED,t+1 drops supportive
+286,285,6,8,UP_NEEDED_BY_NEXT,t+1 needs representing
+287,287,,7,ARRIVAL,
+287,285,8,6,DOWN_NOT_NEEDED,t+1 drops representing
+287,286,4,8,UP_NEEDED_BY_NEXT,t+1 needs courage
+288,288,,4,ARRIVAL,
+288,285,6,0,DOWN_NOT_NEEDED,t+1 drops representing
+288,286,8,0,DOWN_NOT_NEEDED,t+1 drops courage
+288,287,7,10,UP_NEEDED_BY_NEXT,t+1 needs discovering
+289,289,,7,ARRIVAL,
+289,287,10,6,DOWN_NOT_NEEDED,t+1 drops discovering
+289,288,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+290,290,,3,ARRIVAL,
+290,287,6,0,DOWN_NOT_NEEDED,t+1 drops discovering
+290,288,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+290,289,7,8,UP_NEEDED_BY_NEXT,t+1 needs transgender
+291,291,,5,ARRIVAL,
+291,289,8,6,DOWN_NOT_NEEDED,t+1 drops transgender
+291,290,3,5,UP_NEEDED_BY_NEXT,t+1 needs incredible
+292,292,,4,ARRIVAL,
+292,289,6,0,DOWN_NOT_NEEDED,t+1 drops transgender
+292,290,5,0,DOWN_NOT_NEEDED,t+1 drops incredible
+292,291,5,8,UP_NEEDED_BY_NEXT,t+1 needs togetherness
+293,293,,7,ARRIVAL,
+293,291,8,0,DOWN_NOT_NEEDED,t+1 drops togetherness
+293,292,4,8,UP_NEEDED_BY_NEXT,t+1 needs gorgeous
+294,294,,3,ARRIVAL,
+294,292,8,0,DOWN_NOT_NEEDED,t+1 drops gorgeous
+294,293,7,8,UP_NEEDED_BY_NEXT,t+1 needs neighborhood
+295,295,,6,ARRIVAL,
+295,293,8,5,DOWN_NOT_NEEDED,t+1 drops neighborhood
+295,294,3,5,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+296,296,,3,ARRIVAL,
+296,293,5,0,DOWN_NOT_NEEDED,t+1 drops neighborhood
+296,294,5,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+296,295,6,10,UP_NEEDED_BY_NEXT,t+1 needs creativity
+297,297,,6,ARRIVAL,
+297,295,10,6,DOWN_NOT_NEEDED,t+1 drops creativity
+297,296,3,5,UP_NEEDED_BY_NEXT,t+1 needs caroline
+298,298,,4,ARRIVAL,
+298,295,6,0,DOWN_NOT_NEEDED,t+1 drops creativity
+298,296,5,0,DOWN_NOT_NEEDED,t+1 drops caroline
+298,297,6,10,UP_NEEDED_BY_NEXT,t+1 needs feelings
+299,299,,5,ARRIVAL,
+299,297,10,6,DOWN_NOT_NEEDED,t+1 drops feelings
+299,298,4,8,UP_NEEDED_BY_NEXT,t+1 needs looks
+300,300,,6,ARRIVAL,
+300,297,6,0,DOWN_NOT_NEEDED,t+1 drops feelings
+300,298,8,0,DOWN_NOT_NEEDED,t+1 drops looks
+300,299,5,8,UP_NEEDED_BY_NEXT,t+1 needs appreciating
+301,301,,4,ARRIVAL,
+301,299,8,0,DOWN_NOT_NEEDED,t+1 drops appreciating
+301,300,6,10,UP_NEEDED_BY_NEXT,t+1 needs landscapes
+302,302,,5,ARRIVAL,
+302,300,10,6,DOWN_NOT_NEEDED,t+1 drops landscapes
+302,301,4,8,UP_NEEDED_BY_NEXT,t+1 needs paintings
+303,303,,7,ARRIVAL,
+303,300,6,0,DOWN_NOT_NEEDED,t+1 drops landscapes
+303,301,8,0,DOWN_NOT_NEEDED,t+1 drops paintings
+303,302,5,8,UP_NEEDED_BY_NEXT,t+1 needs inspired
+304,304,,4,ARRIVAL,
+304,302,8,0,DOWN_NOT_NEEDED,t+1 drops inspired
+304,303,7,10,UP_NEEDED_BY_NEXT,t+1 needs paintings
+305,305,,6,ARRIVAL,
+305,303,10,8,DOWN_NOT_NEEDED,t+1 drops paintings
+305,304,4,5,UP_NEEDED_BY_NEXT,t+1 needs community
+306,306,,4,ARRIVAL,
+306,303,8,0,DOWN_NOT_NEEDED,t+1 drops paintings
+306,304,5,0,DOWN_NOT_NEEDED,t+1 drops community
+306,305,6,2,DOWN_NOT_NEEDED,t+1 drops understanding
+307,307,,6,ARRIVAL,
+307,305,2,0,DOWN_NOT_NEEDED,t+1 drops understanding
+307,306,4,6,UP_NEEDED_BY_NEXT,t+1 needs melanie
+308,308,,7,ARRIVAL,
+308,306,6,0,DOWN_NOT_NEEDED,t+1 drops melanie
+309,309,,4,ARRIVAL,
+309,307,6,0,DOWN_NOT_NEEDED,t+1 drops yesterday
+309,308,7,10,UP_NEEDED_BY_NEXT,t+1 needs gratifying
+310,310,,6,ARRIVAL,
+310,308,10,8,DOWN_NOT_NEEDED,t+1 drops gratifying
+310,309,4,8,UP_NEEDED_BY_NEXT,t+1 needs volunteering
+311,311,,4,ARRIVAL,
+311,308,8,0,DOWN_NOT_NEEDED,t+1 drops gratifying
+311,309,8,0,DOWN_NOT_NEEDED,t+1 drops volunteering
+311,310,6,10,UP_NEEDED_BY_NEXT,t+1 needs challenges
+312,312,,6,ARRIVAL,
+312,310,10,6,DOWN_NOT_NEEDED,t+1 drops challenges
+312,311,4,8,UP_NEEDED_BY_NEXT,t+1 needs connecting
+313,313,,4,ARRIVAL,
+313,310,6,0,DOWN_NOT_NEEDED,t+1 drops challenges
+313,311,8,0,DOWN_NOT_NEEDED,t+1 drops connecting
+313,312,6,8,UP_NEEDED_BY_NEXT,t+1 needs difference
+314,314,,6,ARRIVAL,
+314,312,8,6,DOWN_NOT_NEEDED,t+1 drops difference
+314,313,4,8,UP_NEEDED_BY_NEXT,t+1 needs difference
+315,315,,4,ARRIVAL,
+315,312,6,0,DOWN_NOT_NEEDED,t+1 drops difference
+315,313,8,0,DOWN_NOT_NEEDED,t+1 drops difference
+315,314,6,10,UP_NEEDED_BY_NEXT,t+1 needs volunteering
+316,316,,7,ARRIVAL,
+316,314,10,6,DOWN_NOT_NEEDED,t+1 drops volunteering
+316,315,4,8,UP_NEEDED_BY_NEXT,t+1 needs dedication
+317,317,,4,ARRIVAL,
+317,314,6,0,DOWN_NOT_NEEDED,t+1 drops volunteering
+317,315,8,0,DOWN_NOT_NEEDED,t+1 drops dedication
+317,316,7,8,UP_NEEDED_BY_NEXT,t+1 needs together
+318,318,,4,ARRIVAL,
+318,316,8,0,DOWN_NOT_NEEDED,t+1 drops together
+318,317,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+319,319,,6,ARRIVAL,
+319,317,8,6,DOWN_NOT_NEEDED,t+1 drops caroline
+319,318,4,8,UP_NEEDED_BY_NEXT,t+1 needs band
+320,320,,4,ARRIVAL,
+320,317,6,0,DOWN_NOT_NEEDED,t+1 drops caroline
+320,318,8,0,DOWN_NOT_NEEDED,t+1 drops band
+320,319,6,10,UP_NEEDED_BY_NEXT,t+1 needs reminded
+321,321,,6,ARRIVAL,
+321,319,10,6,DOWN_NOT_NEEDED,t+1 drops reminded
+321,320,4,8,UP_NEEDED_BY_NEXT,t+1 needs moment
+322,322,,6,ARRIVAL,
+322,319,6,5,DOWN_NOT_NEEDED,t+1 drops reminded
+322,320,8,0,DOWN_NOT_NEEDED,t+1 drops moment
+322,321,6,8,UP_NEEDED_BY_NEXT,t+1 needs everyone
+323,323,,4,ARRIVAL,
+323,319,5,0,DOWN_NOT_NEEDED,t+1 drops reminded
+323,321,8,0,DOWN_NOT_NEEDED,t+1 drops everyone
+323,322,6,8,UP_NEEDED_BY_NEXT,t+1 needs cathartic
+324,324,,5,ARRIVAL,
+324,322,8,6,DOWN_NOT_NEEDED,t+1 drops cathartic
+324,323,4,8,UP_NEEDED_BY_NEXT,t+1 needs music
+325,325,,4,ARRIVAL,
+325,322,6,0,DOWN_NOT_NEEDED,t+1 drops cathartic
+325,323,8,0,DOWN_NOT_NEEDED,t+1 drops music
+325,324,5,10,UP_NEEDED_BY_NEXT,t+1 needs emotions
+326,326,,6,ARRIVAL,
+326,324,10,8,DOWN_NOT_NEEDED,t+1 drops emotions
+326,325,4,8,UP_NEEDED_BY_NEXT,t+1 needs awesome
+327,327,,4,ARRIVAL,
+327,324,8,0,DOWN_NOT_NEEDED,t+1 drops emotions
+327,325,8,0,DOWN_NOT_NEEDED,t+1 drops awesome
+327,326,6,8,UP_NEEDED_BY_NEXT,t+1 needs acoustic
+328,328,,7,ARRIVAL,
+328,326,8,6,DOWN_NOT_NEEDED,t+1 drops acoustic
+328,327,4,8,UP_NEEDED_BY_NEXT,t+1 needs amazing
+329,329,,3,ARRIVAL,
+329,326,6,0,DOWN_NOT_NEEDED,t+1 drops acoustic
+329,327,8,0,DOWN_NOT_NEEDED,t+1 drops amazing
+329,328,7,8,UP_NEEDED_BY_NEXT,t+1 needs significance
+330,330,,4,ARRIVAL,
+330,328,8,0,DOWN_NOT_NEEDED,t+1 drops significance
+330,329,3,5,UP_NEEDED_BY_NEXT,t+1 needs determination
+331,331,,6,ARRIVAL,
+331,329,5,0,DOWN_NOT_NEEDED,t+1 drops determination
+331,330,4,8,UP_NEEDED_BY_NEXT,t+1 needs instruments
+332,332,,4,ARRIVAL,
+332,330,8,0,DOWN_NOT_NEEDED,t+1 drops instruments
+332,331,6,10,UP_NEEDED_BY_NEXT,t+1 needs expression
+333,333,,6,ARRIVAL,
+333,331,10,6,DOWN_NOT_NEEDED,t+1 drops expression
+333,332,4,8,UP_NEEDED_BY_NEXT,t+1 needs tunes
+334,334,,7,ARRIVAL,
+334,331,6,0,DOWN_NOT_NEEDED,t+1 drops expression
+334,332,8,0,DOWN_NOT_NEEDED,t+1 drops tunes
+334,333,6,2,DOWN_NOT_NEEDED,t+1 drops classical
+335,335,,6,ARRIVAL,
+335,333,2,0,DOWN_NOT_NEEDED,t+1 drops classical
+335,334,7,8,UP_NEEDED_BY_NEXT,t+1 needs refreshing
+336,336,,5,ARRIVAL,
+336,334,8,5,DOWN_NOT_NEEDED,t+1 drops refreshing
+336,335,6,8,UP_NEEDED_BY_NEXT,t+1 needs refreshing
+337,337,,5,ARRIVAL,
+337,334,5,0,DOWN_NOT_NEEDED,t+1 drops refreshing
+337,335,8,6,DOWN_NOT_NEEDED,t+1 drops refreshing
+337,336,5,6,UP_NEEDED_BY_NEXT,t+1 needs contagious
+338,338,,6,ARRIVAL,
+338,308,0,4,UP_TOPIC_RETURNS,t+1 returns to gratifying
+338,335,6,0,DOWN_NOT_NEEDED,t+1 drops refreshing
+338,336,6,0,DOWN_NOT_NEEDED,t+1 drops contagious
+338,337,5,8,UP_NEEDED_BY_NEXT,t+1 needs marshmallows
+339,339,,4,ARRIVAL,
+339,308,4,0,DOWN_NOT_NEEDED,t+1 drops gratifying
+339,337,8,0,DOWN_NOT_NEEDED,t+1 drops marshmallows
+339,338,6,10,UP_NEEDED_BY_NEXT,t+1 needs difference
+340,340,,6,ARRIVAL,
+340,338,10,6,DOWN_NOT_NEEDED,t+1 drops difference
+340,339,4,8,UP_NEEDED_BY_NEXT,t+1 needs togetherness
+341,341,,7,ARRIVAL,
+341,338,6,0,DOWN_NOT_NEEDED,t+1 drops difference
+341,339,8,0,DOWN_NOT_NEEDED,t+1 drops togetherness
+341,340,6,8,UP_NEEDED_BY_NEXT,t+1 needs soempowering
+342,342,,7,ARRIVAL,
+342,340,8,5,DOWN_NOT_NEEDED,t+1 drops soempowering
+342,341,7,8,UP_NEEDED_BY_NEXT,t+1 needs satisfying
+343,343,,5,ARRIVAL,
+343,340,5,0,DOWN_NOT_NEEDED,t+1 drops soempowering
+343,341,8,6,DOWN_NOT_NEEDED,t+1 drops satisfying
+343,342,7,6,DOWN_NOT_NEEDED,t+1 drops transition
+344,344,,7,ARRIVAL,
+344,341,6,0,DOWN_NOT_NEEDED,t+1 drops satisfying
+344,342,6,0,DOWN_NOT_NEEDED,t+1 drops transition
+344,343,5,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+345,345,,4,ARRIVAL,
+345,343,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+345,344,7,10,UP_NEEDED_BY_NEXT,t+1 needs sometime
+346,346,,7,ARRIVAL,
+346,344,10,8,DOWN_NOT_NEEDED,t+1 drops sometime
+346,345,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+347,347,,4,ARRIVAL,
+347,344,8,0,DOWN_NOT_NEEDED,t+1 drops sometime
+347,345,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+347,346,7,10,UP_NEEDED_BY_NEXT,t+1 needs authentic
+348,348,,6,ARRIVAL,
+348,346,10,6,DOWN_NOT_NEEDED,t+1 drops authentic
+348,347,4,8,UP_NEEDED_BY_NEXT,t+1 needs relationships
+349,349,,6,ARRIVAL,
+349,346,6,0,DOWN_NOT_NEEDED,t+1 drops authentic
+349,347,8,5,DOWN_NOT_NEEDED,t+1 drops relationships
+350,350,,4,ARRIVAL,
+350,347,5,0,DOWN_NOT_NEEDED,t+1 drops relationships
+350,348,6,0,DOWN_NOT_NEEDED,t+1 drops relationships
+350,349,6,10,UP_NEEDED_BY_NEXT,t+1 needs thoughtful
+351,351,,4,ARRIVAL,
+351,349,10,5,DOWN_NOT_NEEDED,t+1 drops thoughtful
+351,350,4,8,UP_NEEDED_BY_NEXT,t+1 needs anything
+352,352,,3,ARRIVAL,
+352,349,5,0,DOWN_NOT_NEEDED,t+1 drops thoughtful
+352,350,8,5,DOWN_NOT_NEEDED,t+1 drops anything
+352,351,4,6,UP_NEEDED_BY_NEXT,t+1 needs precaution
+353,353,,4,ARRIVAL,
+353,350,5,0,DOWN_NOT_NEEDED,t+1 drops anything
+353,351,6,5,DOWN_NOT_NEEDED,t+1 drops precaution
+353,352,3,5,UP_NEEDED_BY_NEXT,t+1 needs worked
+354,354,,7,ARRIVAL,
+354,351,5,0,DOWN_NOT_NEEDED,t+1 drops precaution
+354,352,5,0,DOWN_NOT_NEEDED,t+1 drops worked
+354,353,4,2,DOWN_NOT_NEEDED,t+1 drops definitely
+355,355,,3,ARRIVAL,
+355,353,2,0,DOWN_NOT_NEEDED,t+1 drops definitely
+355,354,7,8,UP_NEEDED_BY_NEXT,t+1 needs contacted
+356,356,,6,ARRIVAL,
+356,355,3,5,UP_NEEDED_BY_NEXT,t+1 needs caroline
+357,357,,6,ARRIVAL,
+357,354,8,5,DOWN_NOT_NEEDED,t+1 drops contacted
+357,355,5,0,DOWN_NOT_NEEDED,t+1 drops caroline
+357,356,6,8,UP_NEEDED_BY_NEXT,t+1 needs experience
+358,358,,5,ARRIVAL,
+358,354,5,0,DOWN_NOT_NEEDED,t+1 drops contacted
+358,356,8,6,DOWN_NOT_NEEDED,t+1 drops experience
+358,357,6,8,UP_NEEDED_BY_NEXT,t+1 needs adopted
+359,359,,4,ARRIVAL,
+359,356,6,0,DOWN_NOT_NEEDED,t+1 drops experience
+359,357,8,5,DOWN_NOT_NEEDED,t+1 drops adopted
+359,358,5,8,UP_NEEDED_BY_NEXT,t+1 needs friend
+360,360,,6,ARRIVAL,
+360,357,5,0,DOWN_NOT_NEEDED,t+1 drops adopted
+360,358,8,6,DOWN_NOT_NEEDED,t+1 drops friend
+360,359,4,8,UP_NEEDED_BY_NEXT,t+1 needs appreciate
+361,361,,6,ARRIVAL,
+361,358,6,0,DOWN_NOT_NEEDED,t+1 drops friend
+361,359,8,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+361,360,6,5,DOWN_NOT_NEEDED,t+1 drops emotionally
+362,362,,4,ARRIVAL,
+362,360,5,0,DOWN_NOT_NEEDED,t+1 drops emotionally
+362,361,6,10,UP_NEEDED_BY_NEXT,t+1 needs emotionally
+363,363,,5,ARRIVAL,
+363,361,10,6,DOWN_NOT_NEEDED,t+1 drops emotionally
+363,362,4,6,UP_NEEDED_BY_NEXT,t+1 needs melanie
+364,364,,4,ARRIVAL,
+364,361,6,0,DOWN_NOT_NEEDED,t+1 drops emotionally
+364,362,6,0,DOWN_NOT_NEEDED,t+1 drops melanie
+364,363,5,8,UP_NEEDED_BY_NEXT,t+1 needs recommended
+365,365,,6,ARRIVAL,
+365,363,8,0,DOWN_NOT_NEEDED,t+1 drops recommended
+365,364,4,8,UP_NEEDED_BY_NEXT,t+1 needs paintings
+366,366,,7,ARRIVAL,
+366,364,8,0,DOWN_NOT_NEEDED,t+1 drops paintings
+366,365,6,10,UP_NEEDED_BY_NEXT,t+1 needs artistically
+367,367,,6,ARRIVAL,
+367,365,10,6,DOWN_NOT_NEEDED,t+1 drops artistically
+367,366,7,8,UP_NEEDED_BY_NEXT,t+1 needs expression
+368,368,,4,ARRIVAL,
+368,365,6,0,DOWN_NOT_NEEDED,t+1 drops artistically
+368,366,8,0,DOWN_NOT_NEEDED,t+1 drops expression
+368,367,6,10,UP_NEEDED_BY_NEXT,t+1 needs caroline
+369,369,,6,ARRIVAL,
+369,367,10,6,DOWN_NOT_NEEDED,t+1 drops caroline
+369,368,4,8,UP_NEEDED_BY_NEXT,t+1 needs feelings
+370,370,,7,ARRIVAL,
+370,367,6,0,DOWN_NOT_NEEDED,t+1 drops caroline
+370,368,8,0,DOWN_NOT_NEEDED,t+1 drops feelings
+370,369,6,5,DOWN_NOT_NEEDED,t+1 drops tranquility
+371,371,,4,ARRIVAL,
+371,369,5,0,DOWN_NOT_NEEDED,t+1 drops tranquility
+371,370,7,10,UP_NEEDED_BY_NEXT,t+1 needs emotions
+372,372,,7,ARRIVAL,
+372,370,10,8,DOWN_NOT_NEEDED,t+1 drops emotions
+372,371,4,8,UP_NEEDED_BY_NEXT,t+1 needs something
+373,373,,4,ARRIVAL,
+373,370,8,0,DOWN_NOT_NEEDED,t+1 drops emotions
+373,371,8,0,DOWN_NOT_NEEDED,t+1 drops something
+373,372,7,10,UP_NEEDED_BY_NEXT,t+1 needs transgender
+374,374,,6,ARRIVAL,
+374,372,10,6,DOWN_NOT_NEEDED,t+1 drops transgender
+374,373,4,8,UP_NEEDED_BY_NEXT,t+1 needs amazing
+375,375,,4,ARRIVAL,
+375,372,6,0,DOWN_NOT_NEEDED,t+1 drops transgender
+375,373,8,0,DOWN_NOT_NEEDED,t+1 drops amazing
+375,374,6,10,UP_NEEDED_BY_NEXT,t+1 needs electric
+376,376,,6,ARRIVAL,
+376,374,10,6,DOWN_NOT_NEEDED,t+1 drops electric
+376,375,4,8,UP_NEEDED_BY_NEXT,t+1 needs caroline
+377,377,,3,ARRIVAL,
+377,374,6,0,DOWN_NOT_NEEDED,t+1 drops electric
+377,375,8,0,DOWN_NOT_NEEDED,t+1 drops caroline
+377,376,6,8,UP_NEEDED_BY_NEXT,t+1 needs womanhood
+378,378,,5,ARRIVAL,
+378,376,8,5,DOWN_NOT_NEEDED,t+1 drops womanhood
+378,377,3,5,UP_NEEDED_BY_NEXT,t+1 needs showing
 379,379,,3,ARRIVAL,
-379,378,10,3,DOWN_SUPERSEDED,t+1 roadtrip opener supersedes i's being ourselves
-380,380,,10,ARRIVAL,
-380,379,3,5,UP_NEEDED_BY_NEXT,t+1 accident report lifts i's roadtrip opener
-381,381,,10,ARRIVAL,
-381,63,6,4,DOWN_SUPERSEDED,t+1 accident sympathy supersedes i's camping intro
-381,64,6,4,DOWN_SUPERSEDED,t+1 accident sympathy supersedes i's camping answer
-381,65,6,4,DOWN_SUPERSEDED,t+1 accident sympathy supersedes i's campfire story
-381,66,6,4,DOWN_SUPERSEDED,t+1 accident sympathy supersedes i's family moments
-381,67,6,4,DOWN_SUPERSEDED,t+1 accident sympathy supersedes i's what's up
-381,380,10,8,DOWN_SUPERSEDED,t+1 accident sympathy supersedes i's accident report
-382,382,,10,ARRIVAL,
-382,63,4,5,UP_NEEDED_BY_NEXT,t+1 accident fear talk lifts i's camping intro
-382,64,4,5,UP_NEEDED_BY_NEXT,t+1 accident fear talk lifts i's camping answer
-382,65,4,5,UP_NEEDED_BY_NEXT,t+1 accident fear talk lifts i's campfire story
-382,66,4,5,UP_NEEDED_BY_NEXT,t+1 accident fear talk lifts i's family moments
-382,67,4,5,UP_NEEDED_BY_NEXT,t+1 accident fear talk lifts i's what's up
-382,381,10,8,DOWN_SUPERSEDED,t+1 accident fear talk supersedes i's accident sympathy
-383,383,,10,ARRIVAL,
-383,63,5,6,UP_NEEDED_BY_NEXT,t+1 family everything talk lifts i's camping intro
-383,64,5,6,UP_NEEDED_BY_NEXT,t+1 family everything talk lifts i's camping answer
-383,65,5,6,UP_NEEDED_BY_NEXT,t+1 family everything talk lifts i's campfire story
-383,66,5,6,UP_NEEDED_BY_NEXT,t+1 family everything talk lifts i's family moments
-383,67,5,6,UP_NEEDED_BY_NEXT,t+1 family everything talk lifts i's what's up
-383,382,10,8,DOWN_SUPERSEDED,t+1 family everything talk supersedes i's accident fear
-384,384,,10,ARRIVAL,
-384,383,10,5,DOWN_SUPERSEDED,t+1 kids cute talk supersedes i's family everything
-385,385,,10,ARRIVAL,
-386,386,,10,ARRIVAL,
-386,385,10,5,DOWN_SUPERSEDED,t+1 kids scared answer supersedes i's kids cute
-387,387,,10,ARRIVAL,
-387,386,10,8,DOWN_SUPERSEDED,t+1 resilient talk supersedes i's kids scared
-388,388,,10,ARRIVAL,
-388,387,10,8,DOWN_SUPERSEDED,t+1 strength talk supersedes i's resilient
-389,389,,10,ARRIVAL,
-389,388,10,8,DOWN_SUPERSEDED,t+1 loved ones talk supersedes i's strength
-390,390,,10,ARRIVAL,
-390,389,10,8,DOWN_SUPERSEDED,t+1 motivation talk supersedes i's loved ones
-391,391,,10,ARRIVAL,
-391,390,10,8,DOWN_SUPERSEDED,t+1 rock talk supersedes i's motivation
-392,392,,10,ARRIVAL,
-392,391,10,8,DOWN_SUPERSEDED,t+1 support thanks supersedes i's rock
-393,393,,10,ARRIVAL,
-393,392,10,8,DOWN_SUPERSEDED,t+1 lean on talk supersedes i's support thanks
+379,376,5,0,DOWN_NOT_NEEDED,t+1 drops womanhood
+379,377,5,0,DOWN_NOT_NEEDED,t+1 drops showing
+379,378,5,6,UP_NEEDED_BY_NEXT,t+1 needs ourselves
+380,380,,7,ARRIVAL,
+380,378,6,0,DOWN_NOT_NEEDED,t+1 drops ourselves
+380,379,3,2,DOWN_NOT_NEEDED,t+1 drops exploring
+381,381,,4,ARRIVAL,
+381,379,2,0,DOWN_NOT_NEEDED,t+1 drops exploring
+381,380,7,10,UP_NEEDED_BY_NEXT,t+1 needs experience
+382,382,,6,ARRIVAL,
+382,380,10,8,DOWN_NOT_NEEDED,t+1 drops experience
+382,381,4,6,UP_NEEDED_BY_NEXT,t+1 needs traumatizing
+383,383,,4,ARRIVAL,
+383,380,8,0,DOWN_NOT_NEEDED,t+1 drops experience
+383,381,6,5,DOWN_NOT_NEEDED,t+1 drops traumatizing
+383,382,6,8,UP_NEEDED_BY_NEXT,t+1 needs thankfully
+384,384,,6,ARRIVAL,
+384,381,5,0,DOWN_NOT_NEEDED,t+1 drops traumatizing
+384,382,8,6,DOWN_NOT_NEEDED,t+1 drops thankfully
+384,383,4,6,UP_NEEDED_BY_NEXT,t+1 needs unpredictable
+385,385,,4,ARRIVAL,
+385,382,6,0,DOWN_NOT_NEEDED,t+1 drops thankfully
+385,383,6,0,DOWN_NOT_NEEDED,t+1 drops unpredictable
+385,384,6,10,UP_NEEDED_BY_NEXT,t+1 needs especially
+386,386,,5,ARRIVAL,
+386,384,10,6,DOWN_NOT_NEEDED,t+1 drops especially
+386,385,4,8,UP_NEEDED_BY_NEXT,t+1 needs accident
+387,387,,3,ARRIVAL,
+387,384,6,0,DOWN_NOT_NEEDED,t+1 drops especially
+387,385,8,0,DOWN_NOT_NEEDED,t+1 drops accident
+387,386,5,8,UP_NEEDED_BY_NEXT,t+1 needs reassured
+388,388,,5,ARRIVAL,
+388,386,8,5,DOWN_NOT_NEEDED,t+1 drops reassured
+388,387,3,5,UP_NEEDED_BY_NEXT,t+1 needs situations
+389,389,,3,ARRIVAL,
+389,386,5,0,DOWN_NOT_NEEDED,t+1 drops reassured
+389,387,5,0,DOWN_NOT_NEEDED,t+1 drops situations
+389,388,5,6,UP_NEEDED_BY_NEXT,t+1 needs resilient
+390,390,,3,ARRIVAL,
+390,388,6,0,DOWN_NOT_NEEDED,t+1 drops resilient
+390,389,3,5,UP_NEEDED_BY_NEXT,t+1 needs challenge
+391,391,,3,ARRIVAL,
+391,389,5,0,DOWN_NOT_NEEDED,t+1 drops challenge
+391,390,3,6,UP_NEEDED_BY_NEXT,t+1 needs motivation
+392,392,,3,ARRIVAL,
+392,390,6,0,DOWN_NOT_NEEDED,t+1 drops motivation
+392,391,3,6,UP_NEEDED_BY_NEXT,t+1 needs melanie
+393,393,,3,ARRIVAL,
+393,391,6,0,DOWN_NOT_NEEDED,t+1 drops melanie
+393,392,3,6,UP_NEEDED_BY_NEXT,t+1 needs appreciate
 394,394,,3,ARRIVAL,
-394,393,10,4,DOWN_SUPERSEDED,t+1 pic question supersedes i's lean on
-395,395,,10,ARRIVAL,
-395,380,8,5,DOWN_SUPERSEDED,t+1 yesterday answer supersedes i's accident report
-395,394,3,10,UP_NEEDED_BY_NEXT,t+1 yesterday answer needs i's pic question
-396,396,,10,ARRIVAL,
-396,63,6,5,DOWN_SUPERSEDED,t+1 R&R talk supersedes i's camping intro
-396,64,6,5,DOWN_SUPERSEDED,t+1 R&R talk supersedes i's camping answer
-396,65,6,5,DOWN_SUPERSEDED,t+1 R&R talk supersedes i's campfire story
-396,66,6,5,DOWN_SUPERSEDED,t+1 R&R talk supersedes i's family moments
-396,67,6,5,DOWN_SUPERSEDED,t+1 R&R talk supersedes i's what's up
-396,395,10,8,DOWN_SUPERSEDED,t+1 R&R talk supersedes i's yesterday answer
-397,397,,10,ARRIVAL,
-397,63,5,7,UP_NEEDED_BY_NEXT,t+1 nature refresh talk lifts i's camping intro
-397,64,5,7,UP_NEEDED_BY_NEXT,t+1 nature refresh talk lifts i's camping answer
-397,65,5,7,UP_NEEDED_BY_NEXT,t+1 nature refresh talk lifts i's campfire story
-397,66,5,7,UP_NEEDED_BY_NEXT,t+1 nature refresh talk lifts i's family moments
-397,67,5,7,UP_NEEDED_BY_NEXT,t+1 nature refresh talk lifts i's what's up
-397,396,10,8,DOWN_SUPERSEDED,t+1 nature refresh talk supersedes i's R&R
-398,398,,10,ARRIVAL,
-399,399,,10,ARRIVAL,
-399,63,7,6,DOWN_SUPERSEDED,t+1 camping love question supersedes i's camping intro
-399,64,7,6,DOWN_SUPERSEDED,t+1 camping love question supersedes i's camping answer
-399,65,7,6,DOWN_SUPERSEDED,t+1 camping love question supersedes i's campfire story
-399,66,7,6,DOWN_SUPERSEDED,t+1 camping love question supersedes i's family moments
-399,67,7,6,DOWN_SUPERSEDED,t+1 camping love question supersedes i's what's up
-400,400,,10,ARRIVAL,
-400,399,10,8,DOWN_SUPERSEDED,t+1 camping presence answer supersedes i's camping love
-401,401,,10,ARRIVAL,
-401,400,10,8,DOWN_SUPERSEDED,t+1 peaceful praise supersedes i's camping presence
-402,402,,10,ARRIVAL,
-402,401,10,8,DOWN_SUPERSEDED,t+1 nature quality talk supersedes i's peaceful praise
+394,392,6,0,DOWN_NOT_NEEDED,t+1 drops appreciate
+394,393,3,5,UP_NEEDED_BY_NEXT,t+1 needs melanie
+395,395,,4,ARRIVAL,
+395,393,5,0,DOWN_NOT_NEEDED,t+1 drops melanie
+395,394,3,8,UP_NEEDED_BY_NEXT,t+1 needs having
+396,396,,5,ARRIVAL,
+396,394,8,6,DOWN_NOT_NEEDED,t+1 drops having
+396,395,4,8,UP_NEEDED_BY_NEXT,t+1 needs recent
+397,397,,3,ARRIVAL,
+397,394,6,0,DOWN_NOT_NEEDED,t+1 drops having
+397,395,8,0,DOWN_NOT_NEEDED,t+1 drops recent
+397,396,5,6,UP_NEEDED_BY_NEXT,t+1 needs yesterday
+398,398,,6,ARRIVAL,
+398,396,6,0,DOWN_NOT_NEEDED,t+1 drops yesterday
+398,397,3,5,UP_NEEDED_BY_NEXT,t+1 needs refresh
+399,399,,4,ARRIVAL,
+399,397,5,0,DOWN_NOT_NEEDED,t+1 drops refresh
+399,398,6,10,UP_NEEDED_BY_NEXT,t+1 needs absolutely
+400,400,,6,ARRIVAL,
+400,398,10,8,DOWN_NOT_NEEDED,t+1 drops absolutely
+400,399,4,8,UP_NEEDED_BY_NEXT,t+1 needs awesome
+401,401,,4,ARRIVAL,
+401,398,8,0,DOWN_NOT_NEEDED,t+1 drops absolutely
+401,399,8,0,DOWN_NOT_NEEDED,t+1 drops awesome
+401,400,6,8,UP_NEEDED_BY_NEXT,t+1 needs campfires
+402,402,,3,ARRIVAL,
+402,400,8,5,DOWN_NOT_NEEDED,t+1 drops campfires
+402,401,4,6,UP_NEEDED_BY_NEXT,t+1 needs peaceful
 403,403,,3,ARRIVAL,
-403,24,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's adoption plan
-403,25,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's adoption praise
-403,26,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's agency question
-403,27,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's agency pic
-403,28,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's agency choice
-403,29,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's inclusivity
-403,30,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's excitement
-403,31,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's kids home
-403,32,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's single parent
-403,33,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's kids home
-403,34,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's new chapter
-403,253,8,9,UP_TOPIC_RETURNS,t+1 adoption interviews return to i's adoption news
-403,354,8,7,DOWN_SUPERSEDED,t+1 adoption interviews supersede i's adoption mentor
-403,402,10,3,DOWN_SUPERSEDED,t+1 adoption news supersedes i's nature quality
-404,404,,10,ARRIVAL,
-404,24,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's adoption plan
-404,25,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's adoption praise
-404,26,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's agency question
-404,27,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's agency pic
-404,28,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's agency choice
-404,29,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's inclusivity
-404,30,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's excitement
-404,31,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's kids home
-404,32,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's single parent
-404,33,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's kids home
-404,34,9,8,DOWN_SUPERSEDED,t+1 adoption congrats supersedes i's new chapter
-404,403,3,10,UP_NEEDED_BY_NEXT,t+1 adoption congrats needs i's adoption interviews
-405,405,,10,ARRIVAL,
-406,406,,10,ARRIVAL,
-406,24,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's adoption plan
-406,25,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's adoption praise
-406,26,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's agency question
-406,27,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's agency pic
-406,28,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's agency choice
-406,29,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's inclusivity
-406,30,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's excitement
-406,31,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's kids home
-406,32,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's single parent
-406,33,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's kids home
-406,34,8,7,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's new chapter
-406,405,10,5,DOWN_SUPERSEDED,t+1 family vision talk supersedes i's vision question
-407,407,,10,ARRIVAL,
-407,406,10,5,DOWN_SUPERSEDED,t+1 needy kids praise supersedes i's family vision
-408,408,,10,ARRIVAL,
-408,407,10,8,DOWN_SUPERSEDED,t+1 safe home talk supersedes i's needy kids praise
-409,409,,10,ARRIVAL,
-409,408,10,6,DOWN_SUPERSEDED,t+1 everyone deserves talk supersedes i's safe home
-410,410,,10,ARRIVAL,
-410,409,10,8,DOWN_SUPERSEDED,t+1 self-acceptance talk supersedes i's everyone deserves
-411,411,,10,ARRIVAL,
-411,2,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's group topic
-411,3,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's group question
-411,4,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's stories
-411,5,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's painting mention
-411,6,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's group effect
-411,7,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's courage talk
-411,8,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's education talk
-411,9,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's jobs question
-411,10,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's counseling fact
-411,11,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's empathy praise
-411,12,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's painting question
-411,13,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's lake painting
-411,14,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's color praise
-411,15,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's painting outlet
-411,16,7,6,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's relaxation talk
-411,35,6,9,UP_NEEDED_BY_NEXT,t+1 transition struggle talk lifts i's event intro
-411,36,6,9,UP_NEEDED_BY_NEXT,t+1 transition struggle talk lifts i's event praise
-411,37,6,9,UP_NEEDED_BY_NEXT,t+1 transition struggle talk lifts i's journey talk
-411,38,6,9,UP_NEEDED_BY_NEXT,t+1 transition struggle talk lifts i's inspiration talk
-411,39,6,9,UP_NEEDED_BY_NEXT,t+1 transition struggle talk lifts i's sharing talk
-411,40,6,9,UP_NEEDED_BY_NEXT,t+1 transition struggle talk lifts i's bond talk
-411,41,6,9,UP_NEEDED_BY_NEXT,t+1 transition struggle talk lifts i's hope talk
-411,42,6,9,UP_NEEDED_BY_NEXT,t+1 transition struggle talk lifts i's motivation talk
-411,43,6,9,UP_NEEDED_BY_NEXT,t+1 transition struggle talk lifts i's love talk
-411,410,10,5,DOWN_SUPERSEDED,t+1 transition struggle talk supersedes i's self-acceptance
-412,412,,10,ARRIVAL,
-412,35,9,7,DOWN_SUPERSEDED,t+1 transition help answer supersedes i's event intro
-412,36,9,7,DOWN_SUPERSEDED,t+1 transition help answer supersedes i's event praise
-412,37,9,7,DOWN_SUPERSEDED,t+1 transition help answer supersedes i's journey talk
-412,38,9,7,DOWN_SUPERSEDED,t+1 transition help answer supersedes i's inspiration talk
-412,39,9,7,DOWN_SUPERSEDED,t+1 transition help answer supersedes i's sharing talk
-412,40,9,7,DOWN_SUPERSEDED,t+1 transition help answer supersedes i's bond talk
-412,41,9,7,DOWN_SUPERSEDED,t+1 transition help answer supersedes i's hope talk
-412,42,9,7,DOWN_SUPERSEDED,t+1 transition help answer supersedes i's motivation talk
-412,43,9,7,DOWN_SUPERSEDED,t+1 transition help answer supersedes i's love talk
-412,411,10,5,DOWN_SUPERSEDED,t+1 transition help answer supersedes i's transition struggle
-413,413,,10,ARRIVAL,
-413,412,10,5,DOWN_SUPERSEDED,t+1 inspiring praise supersedes i's transition help
-414,414,,10,ARRIVAL,
-414,413,10,5,DOWN_SUPERSEDED,t+1 journey gift talk supersedes i's inspiring praise
-415,415,,10,ARRIVAL,
-415,414,10,8,DOWN_SUPERSEDED,t+1 there for each other supersedes i's journey gift
-416,416,,10,ARRIVAL,
-416,415,10,8,DOWN_SUPERSEDED,t+1 support appreciation supersedes i's there for each other
-417,417,,10,ARRIVAL,
-417,416,10,8,DOWN_SUPERSEDED,t+1 being yourself talk supersedes i's support appreciation
-418,418,,10,ARRIVAL,last message
+403,400,5,0,DOWN_NOT_NEEDED,t+1 drops campfires
+403,401,6,0,DOWN_NOT_NEEDED,t+1 drops peaceful
+403,402,3,6,UP_NEEDED_BY_NEXT,t+1 needs caroline
+404,404,,8,ARRIVAL,
+404,402,6,0,DOWN_NOT_NEEDED,t+1 drops caroline
+404,403,3,2,DOWN_NOT_NEEDED,t+1 drops priceless
+405,405,,6,ARRIVAL,
+405,403,2,0,DOWN_NOT_NEEDED,t+1 drops priceless
+406,406,,7,ARRIVAL,
+406,405,6,8,UP_NEEDED_BY_NEXT,t+1 needs figurines
+407,407,,4,ARRIVAL,
+407,404,8,5,DOWN_NOT_NEEDED,t+1 drops interviews
+407,405,8,0,DOWN_NOT_NEEDED,t+1 drops figurines
+407,406,7,8,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+408,408,,6,ARRIVAL,
+408,404,5,0,DOWN_NOT_NEEDED,t+1 drops interviews
+408,406,8,6,DOWN_NOT_NEEDED,t+1 drops acceptance
+408,407,4,6,UP_NEEDED_BY_NEXT,t+1 needs supported
+409,409,,3,ARRIVAL,
+409,406,6,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+409,407,6,0,DOWN_NOT_NEEDED,t+1 drops supported
+409,408,6,8,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+410,410,,6,ARRIVAL,
+410,408,8,5,DOWN_NOT_NEEDED,t+1 drops acceptance
+410,409,3,5,UP_NEEDED_BY_NEXT,t+1 needs passionate
+411,411,,3,ARRIVAL,
+411,408,5,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+411,409,5,0,DOWN_NOT_NEEDED,t+1 drops passionate
+411,410,6,8,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+412,412,,7,ARRIVAL,
+412,410,8,6,DOWN_NOT_NEEDED,t+1 drops acceptance
+412,411,3,5,UP_NEEDED_BY_NEXT,t+1 needs acceptance
+413,413,,3,ARRIVAL,
+413,410,6,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+413,411,5,0,DOWN_NOT_NEEDED,t+1 drops acceptance
+413,412,7,8,UP_NEEDED_BY_NEXT,t+1 needs transitioning
+414,414,,5,ARRIVAL,
+414,412,8,5,DOWN_NOT_NEEDED,t+1 drops transitioning
+414,413,3,6,UP_NEEDED_BY_NEXT,t+1 needs inspiring
+415,415,,3,ARRIVAL,
+415,412,5,0,DOWN_NOT_NEEDED,t+1 drops transitioning
+415,413,6,0,DOWN_NOT_NEEDED,t+1 drops inspiring
+415,414,5,6,UP_NEEDED_BY_NEXT,t+1 needs grateful
+416,416,,5,ARRIVAL,
+416,414,6,5,DOWN_NOT_NEEDED,t+1 drops grateful
+416,415,3,5,UP_NEEDED_BY_NEXT,t+1 needs absolutely
+417,417,,3,ARRIVAL,
+417,414,5,0,DOWN_NOT_NEEDED,t+1 drops grateful
+417,415,5,0,DOWN_NOT_NEEDED,t+1 drops absolutely
+417,416,5,6,UP_NEEDED_BY_NEXT,t+1 needs encouragement
+418,418,,6,ARRIVAL,last message

@@ -1,459 +1,459 @@
-# conv-26 worklog (round 8, manual judgements)
+# conv-26 worklog (round 8, manual judgements, strict discipline)
 
-Labels judged by reading message t+1 only. Per 50-step chunk: range, spread count (raised/lowered changes over the chunk), and a per-step refer/continue/drop line. 'refers/continues' = value raised because t+1 needs or builds on it; 'drops' = value lowered; 'none, greeting or new topic' = t+1 needs no earlier message beyond carry-forward.
+Labels judged by reading message t+1 only, with the strict drop discipline: a message gets a non-zero score only if t+1 uses it; everything else is 0. Per 50-step chunk: the step range, the spread count (raised/lowered changes over the chunk), and a per-step line of which messages t+1 refers to/continues/drops (or 'none, greeting or new topic').
 
 ## Chunk steps 0-49 (50 steps)
-Spread: 12 raised / 107 lowered over 50 lines. Opening greetings; Caroline mentions the LGBTQ support group.
+Spread: 49 raised / 71 lowered. Opening greetings; Caroline's LGBTQ support group; transition journey begins.
 
 - step 0: none, greeting or new topic
-- step 1: drops 0
-- step 2: drops 1
-- step 3: drops 1,2
-- step 4: drops 3
-- step 5: drops 3,4
-- step 6: drops 2,4,5
-- step 7: drops 2,4,5,6
-- step 8: drops 2,6,7
-- step 9: drops 2,7,8
-- step 10: drops 7,8,9
-- step 11: drops 8,9,10
-- step 12: drops 10,11
-- step 13: drops 11,12
-- step 14: drops 11,12,13
-- step 15: drops 13,14
-- step 16: drops 8,15
-- step 17: refers/continues 10; drops 2,8,9,11,12,13,14,15,16
-- step 18: refers/continues 10
-- step 19: refers/continues 15; drops 18
-- step 20: drops 18,19
-- step 21: drops 10,20
-- step 22: drops 20,21
-- step 23: drops 10,15,16,17,18,19,22
-- step 24: drops 10,18,19,20,21,22,23
-- step 25: drops 19,20,21,22,23,24
-- step 26: drops 25
-- step 27: drops 25,26
-- step 28: refers/continues 26; drops 25,27
-- step 29: refers/continues 27; drops 26,28
-- step 30: refers/continues 28; drops 27,29
-- step 31: refers/continues 29; drops 28,30
-- step 32: refers/continues 30; drops 29,31
-- step 33: refers/continues 31; drops 30,32
-- step 34: refers/continues 2,4,5; drops 25,26,27,28,29,30,31,32,33
-- step 35: none, greeting or new topic
-- step 36: drops 35
-- step 37: drops 36
-- step 38: drops 37
-- step 39: drops 38
-- step 40: drops 39
-- step 41: drops 40
-- step 42: drops 41
-- step 43: drops 42
-- step 44: drops 43
-- step 45: none, greeting or new topic
-- step 46: drops 45
-- step 47: none, greeting or new topic
-- step 48: none, greeting or new topic
-- step 49: none, greeting or new topic
+- step 1: refers/continues 0
+- step 2: refers/continues 1; drops 0
+- step 3: refers/continues 2; drops 1
+- step 4: refers/continues 3; drops 2
+- step 5: refers/continues 4; drops 3
+- step 6: refers/continues 5; drops 4
+- step 7: refers/continues 6; drops 2,4,5
+- step 8: refers/continues 7; drops 2,6
+- step 9: refers/continues 8; drops 6,7
+- step 10: refers/continues 9; drops 8
+- step 11: refers/continues 10; drops 8,9
+- step 12: refers/continues 11; drops 10
+- step 13: refers/continues 12; drops 11
+- step 14: refers/continues 13; drops 11,12
+- step 15: refers/continues 14; drops 13
+- step 16: refers/continues 15; drops 13,14
+- step 17: refers/continues 16; drops 15
+- step 18: drops 16,17
+- step 19: refers/continues 18; drops 17
+- step 20: refers/continues 19; drops 18
+- step 21: refers/continues 20; drops 18,19
+- step 22: refers/continues 21; drops 20
+- step 23: refers/continues 22; drops 20,21
+- step 24: refers/continues 23; drops 22
+- step 25: refers/continues 24; drops 23
+- step 26: refers/continues 25; drops 24
+- step 27: refers/continues 26; drops 25
+- step 28: refers/continues 27; drops 25,26
+- step 29: refers/continues 28; drops 27
+- step 30: refers/continues 29; drops 27,28
+- step 31: refers/continues 25,27,30; drops 29
+- step 32: refers/continues 31; drops 25,27,29,30
+- step 33: refers/continues 32; drops 31
+- step 34: refers/continues 33; drops 31,32
+- step 35: drops 33,34
+- step 36: refers/continues 35; drops 34
+- step 37: refers/continues 36; drops 35
+- step 38: refers/continues 37; drops 35,36
+- step 39: refers/continues 38; drops 35,37
+- step 40: refers/continues 39; drops 37,38
+- step 41: refers/continues 40; drops 37,39
+- step 42: refers/continues 41; drops 39,40
+- step 43: refers/continues 42; drops 41
+- step 44: refers/continues 43; drops 42
+- step 45: refers/continues 44; drops 43
+- step 46: refers/continues 45; drops 44
+- step 47: refers/continues 46; drops 45
+- step 48: refers/continues 47; drops 45,46
+- step 49: refers/continues 48; drops 47
 
 ## Chunk steps 50-99 (50 steps)
-Spread: 0 raised / 5 lowered over 50 lines. Melanie's charity race and self-care; Caroline's transition journey begins.
+Spread: 48 raised / 69 lowered. Melanie's wedding; necklace and bowl; camping; counseling career goal.
 
-- step 50: drops 49
-- step 51: drops 49,50
-- step 52: drops 51
-- step 53: drops 52
-- step 54: none, greeting or new topic
-- step 55: none, greeting or new topic
-- step 56: none, greeting or new topic
-- step 57: none, greeting or new topic
-- step 58: none, greeting or new topic
-- step 59: none, greeting or new topic
-- step 60: none, greeting or new topic
-- step 61: none, greeting or new topic
-- step 62: none, greeting or new topic
-- step 63: none, greeting or new topic
-- step 64: none, greeting or new topic
-- step 65: none, greeting or new topic
-- step 66: none, greeting or new topic
-- step 67: none, greeting or new topic
-- step 68: none, greeting or new topic
-- step 69: none, greeting or new topic
-- step 70: none, greeting or new topic
-- step 71: none, greeting or new topic
-- step 72: none, greeting or new topic
-- step 73: none, greeting or new topic
-- step 74: none, greeting or new topic
-- step 75: none, greeting or new topic
-- step 76: none, greeting or new topic
-- step 77: none, greeting or new topic
-- step 78: none, greeting or new topic
-- step 79: none, greeting or new topic
-- step 80: none, greeting or new topic
-- step 81: none, greeting or new topic
-- step 82: none, greeting or new topic
-- step 83: none, greeting or new topic
-- step 84: none, greeting or new topic
-- step 85: none, greeting or new topic
-- step 86: none, greeting or new topic
-- step 87: none, greeting or new topic
-- step 88: none, greeting or new topic
-- step 89: none, greeting or new topic
-- step 90: none, greeting or new topic
-- step 91: none, greeting or new topic
-- step 92: none, greeting or new topic
-- step 93: none, greeting or new topic
-- step 94: none, greeting or new topic
-- step 95: none, greeting or new topic
-- step 96: none, greeting or new topic
-- step 97: none, greeting or new topic
-- step 98: none, greeting or new topic
-- step 99: none, greeting or new topic
+- step 50: refers/continues 49; drops 48
+- step 51: refers/continues 50; drops 49
+- step 52: refers/continues 51; drops 50
+- step 53: refers/continues 52; drops 51
+- step 54: refers/continues 53; drops 52
+- step 55: refers/continues 54; drops 52,53
+- step 56: refers/continues 55; drops 54
+- step 57: refers/continues 56; drops 55
+- step 58: drops 56,57
+- step 59: refers/continues 58; drops 57
+- step 60: refers/continues 59; drops 58
+- step 61: refers/continues 60; drops 58,59
+- step 62: refers/continues 61; drops 60
+- step 63: refers/continues 62; drops 60,61
+- step 64: refers/continues 63; drops 62
+- step 65: refers/continues 64; drops 63
+- step 66: refers/continues 65; drops 63,64
+- step 67: refers/continues 66; drops 65
+- step 68: refers/continues 67; drops 66
+- step 69: refers/continues 68; drops 67
+- step 70: refers/continues 69; drops 68
+- step 71: refers/continues 70; drops 68,69
+- step 72: refers/continues 71; drops 70
+- step 73: refers/continues 72; drops 70,71
+- step 74: refers/continues 73; drops 72
+- step 75: refers/continues 72; drops 73,74
+- step 76: drops 72,75
+- step 77: refers/continues 76; drops 75
+- step 78: refers/continues 72,77; drops 76
+- step 79: drops 72,76,77
+- step 80: refers/continues 79; drops 78
+- step 81: refers/continues 80; drops 79
+- step 82: refers/continues 81; drops 79,80
+- step 83: refers/continues 82; drops 81
+- step 84: refers/continues 83; drops 81,82
+- step 85: refers/continues 79,84; drops 83
+- step 86: refers/continues 85; drops 79,84
+- step 87: refers/continues 86; drops 85
+- step 88: refers/continues 87; drops 86
+- step 89: refers/continues 88; drops 87
+- step 90: refers/continues 89; drops 88
+- step 91: refers/continues 90; drops 88,89
+- step 92: drops 90,91
+- step 93: refers/continues 92; drops 91
+- step 94: refers/continues 72,93; drops 92
+- step 95: drops 72,93,94
+- step 96: refers/continues 95; drops 94
+- step 97: refers/continues 96; drops 95
+- step 98: refers/continues 97; drops 95,96
+- step 99: refers/continues 98; drops 97
 
 ## Chunk steps 100-149 (50 steps)
-Spread: 71 raised / 165 lowered over 50 lines. Adoption talk; transition/medical details; motivation and support systems.
+Spread: 47 raised / 67 lowered. Kids' books; transition support; LGBTQ conference; counseling motivation; reading.
 
-- step 100: drops 99
-- step 101: refers/continues 92,99; drops 48,93,94,95,100
-- step 102: refers/continues 48; drops 92,93,94,95,99,100,101
-- step 103: refers/continues 36,37,38,39,40,41,42; drops 48,102
-- step 104: drops 102,103
-- step 105: refers/continues 35,36,37,38,39,40,41,42,43,48; drops 104
-- step 106: drops 48,63,65,104,105
-- step 107: refers/continues 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,89,90,91; drops 106
-- step 108: drops 88,89,90,91,107
-- step 109: drops 88,89,90,91,108
-- step 110: drops 108,109
-- step 111: refers/continues 68,69,70,71,72,73,74,75,92,93,94,95; drops 76,77,78,110
-- step 112: drops 68,69,70,71,72,73,74,75,110,111
-- step 113: drops 63,64,65,66,67,68,69,70,71,72,73,74,75,112
-- step 114: drops 112,113
-- step 115: refers/continues 100; drops 114
-- step 116: drops 100,115
-- step 117: drops 35,36,37,38,39,40,41,42,43,115,116
-- step 118: drops 116,117
-- step 119: drops 48,118
-- step 120: drops 118,119
-- step 121: drops 118,119,120
-- step 122: drops 120
-- step 123: drops 120
-- step 124: drops 122
-- step 125: drops 124
-- step 126: refers/continues 20,21,22,23
-- step 127: refers/continues 20,21,22,23; drops 126
-- step 128: drops 20,21,22,23,127
-- step 129: drops 20,21,22,23,128
-- step 130: drops 129
-- step 131: drops 20,21,22,23,68,69,70,71,72,73,74,75,130
-- step 132: drops 131
-- step 133: drops 132
-- step 134: drops 130,131,132,133
-- step 135: drops 79,80,81,82,84
-- step 136: drops 79,80,81,82,83,84,85,86,87,135
-- step 137: drops 136
-- step 138: drops 137
-- step 139: drops 138
-- step 140: drops 139
-- step 141: drops 140
-- step 142: refers/continues 24,25,26,27,28,29,30,31,32,33,34; drops 141
-- step 143: drops 24,25,26,27,28,29,30,31,32,33,34,142
-- step 144: refers/continues 142; drops 143
-- step 145: drops 142,144
-- step 146: drops 145
-- step 147: drops 146
-- step 148: drops 147
-- step 149: drops 147,148
+- step 100: refers/continues 99; drops 98
+- step 101: refers/continues 100; drops 98,99
+- step 102: refers/continues 101; drops 100
+- step 103: refers/continues 102; drops 101
+- step 104: refers/continues 103; drops 102
+- step 105: refers/continues 104; drops 102,103
+- step 106: refers/continues 105; drops 104
+- step 107: drops 104,105
+- step 108: drops 106,107
+- step 109: refers/continues 108; drops 107
+- step 110: refers/continues 109; drops 108
+- step 111: refers/continues 110; drops 108,109
+- step 112: refers/continues 111; drops 110
+- step 113: refers/continues 112; drops 111
+- step 114: refers/continues 113; drops 112
+- step 115: refers/continues 114; drops 112,113
+- step 116: refers/continues 115; drops 114
+- step 117: refers/continues 116; drops 115
+- step 118: refers/continues 117; drops 116
+- step 119: refers/continues 118; drops 116,117
+- step 120: refers/continues 119; drops 118
+- step 121: refers/continues 120; drops 118,119
+- step 122: refers/continues 121; drops 120
+- step 123: refers/continues 122; drops 121
+- step 124: refers/continues 123; drops 122
+- step 125: refers/continues 124; drops 123
+- step 126: refers/continues 125; drops 123,124
+- step 127: refers/continues 126; drops 125
+- step 128: refers/continues 127; drops 125,126
+- step 129: refers/continues 128; drops 127
+- step 130: refers/continues 129; drops 127,128
+- step 131: refers/continues 130; drops 129
+- step 132: refers/continues 131; drops 129,130
+- step 133: refers/continues 132; drops 131
+- step 134: refers/continues 133; drops 131,132
+- step 135: drops 133,134
+- step 136: refers/continues 135; drops 134
+- step 137: refers/continues 136; drops 135
+- step 138: refers/continues 137; drops 136
+- step 139: refers/continues 138; drops 136,137
+- step 140: refers/continues 139; drops 138
+- step 141: refers/continues 140; drops 139
+- step 142: refers/continues 141; drops 140
+- step 143: refers/continues 142; drops 140,141
+- step 144: refers/continues 143; drops 142
+- step 145: refers/continues 144; drops 143
+- step 146: refers/continues 145; drops 144
+- step 147: refers/continues 146; drops 145
+- step 148: refers/continues 147; drops 146
+- step 149: refers/continues 148; drops 146,147
 
 ## Chunk steps 150-199 (50 steps)
-Spread: 53 raised / 130 lowered over 50 lines. Marriage and commitment; necklace and pottery bowl; camping plans.
+Spread: 47 raised / 69 lowered. Wedding memory; pride parade; community and courage; family support; camping.
 
-- step 150: refers/continues 76,77,78; drops 149
-- step 151: drops 76,77,78,150
-- step 152: drops 151
-- step 153: drops 76,77,78,152
-- step 154: drops 76,77,78,153
-- step 155: refers/continues 76,77,78; drops 154
-- step 156: drops 155
-- step 157: drops 156
-- step 158: refers/continues 35,36,37,38,39,40,41,42,43; drops 157
-- step 159: drops 35,36,37,38,39,40,41,42,43,68,69,70,71,72,73,74,75,158
-- step 160: drops 35,36,37,38,39,40,41,42,43,159
-- step 161: drops 68,69,70,71,72,73,74,75,160
-- step 162: refers/continues 63,64,65,66,67; drops 161
-- step 163: drops 63,64,65,66,67,162
-- step 164: drops 163
-- step 165: refers/continues 63,64,65,66,67; drops 164
-- step 166: drops 165
-- step 167: drops 63,64,65,66,67
-- step 168: drops 63,64,65,66,67,167
-- step 169: drops 168
-- step 170: drops 169
-- step 171: drops 170
-- step 172: drops 171
-- step 173: refers/continues 63,64,65,66,67; drops 136,172
-- step 174: refers/continues 173
-- step 175: drops 174
-- step 176: drops 175
-- step 177: drops 176
-- step 178: drops 35,36,37,38,39,40,41,42,43,177
-- step 179: drops 76,77,78,178
-- step 180: refers/continues 76,77,78; drops 179
-- step 181: drops 180
-- step 182: drops 181
-- step 183: drops 182
-- step 184: refers/continues 141; drops 140,142,183
-- step 185: drops 140,141,142,184
-- step 186: drops 185
-- step 187: drops 186
-- step 188: drops 187
-- step 189: drops 188
-- step 190: drops 140,141,142,189
-- step 191: drops 190
-- step 192: refers/continues 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16; drops 175,191
-- step 193: drops 192
-- step 194: drops 193
-- step 195: drops 194
-- step 196: refers/continues 76,77,78
-- step 197: drops 76,77,78,196
-- step 198: drops 197
-- step 199: drops 198
+- step 150: refers/continues 149; drops 148
+- step 151: refers/continues 150; drops 148,149
+- step 152: refers/continues 151; drops 150
+- step 153: refers/continues 152; drops 151
+- step 154: refers/continues 153; drops 151,152
+- step 155: refers/continues 154; drops 153
+- step 156: refers/continues 155; drops 153,154
+- step 157: refers/continues 156; drops 155
+- step 158: refers/continues 157; drops 155,156
+- step 159: refers/continues 158; drops 157
+- step 160: refers/continues 159; drops 157,158
+- step 161: refers/continues 160; drops 159
+- step 162: refers/continues 161; drops 160
+- step 163: refers/continues 162; drops 161
+- step 164: refers/continues 163; drops 162
+- step 165: refers/continues 164; drops 162,163
+- step 166: refers/continues 165; drops 164
+- step 167: refers/continues 166; drops 164,165
+- step 168: refers/continues 167; drops 166
+- step 169: refers/continues 168; drops 166,167
+- step 170: refers/continues 169; drops 168
+- step 171: refers/continues 170; drops 168,169
+- step 172: refers/continues 171; drops 170
+- step 173: refers/continues 172; drops 171
+- step 174: drops 172,173
+- step 175: drops 173
+- step 176: refers/continues 175; drops 174
+- step 177: refers/continues 176; drops 175
+- step 178: refers/continues 177; drops 175,176
+- step 179: refers/continues 178; drops 177
+- step 180: refers/continues 179; drops 177,178
+- step 181: refers/continues 180; drops 179
+- step 182: refers/continues 181; drops 179,180
+- step 183: refers/continues 182; drops 181
+- step 184: refers/continues 183; drops 181,182
+- step 185: refers/continues 184; drops 183
+- step 186: refers/continues 185; drops 184
+- step 187: refers/continues 186; drops 185
+- step 188: refers/continues 187; drops 185,186
+- step 189: refers/continues 188; drops 187
+- step 190: refers/continues 189; drops 187,188
+- step 191: drops 189,190
+- step 192: refers/continues 191; drops 190
+- step 193: refers/continues 192; drops 191
+- step 194: refers/continues 193; drops 192
+- step 195: refers/continues 194; drops 193
+- step 196: refers/continues 195; drops 193,194
+- step 197: refers/continues 196; drops 195
+- step 198: refers/continues 197; drops 195,196
+- step 199: refers/continues 198; drops 197
 
 ## Chunk steps 200-249 (50 steps)
-Spread: 105 raised / 134 lowered over 50 lines. Counseling career goal; pride parade planning; pottery and trans conference.
+Spread: 48 raised / 70 lowered. Beach and camping; meteor shower; birthday concert; pride parade; inclusive art.
 
-- step 200: drops 199
-- step 201: refers/continues 63,64,65,66,67; drops 200
-- step 202: drops 201
-- step 203: drops 63,64,65,66,67,202
-- step 204: drops 203
-- step 205: drops 204
-- step 206: drops 205
-- step 207: drops 206
-- step 208: drops 207
-- step 209: refers/continues 200; drops 202,204
-- step 210: drops 209
-- step 211: drops 63,64,65,66,67,210
-- step 212: drops 211
-- step 213: drops 212
-- step 214: refers/continues 63,64,65,66,67; drops 213
-- step 215: refers/continues 197
-- step 216: drops 215
-- step 217: refers/continues 76,77,78; drops 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16
-- step 218: drops 76,77,78
-- step 219: refers/continues 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16; drops 218
-- step 220: refers/continues 184,186,188,189; drops 185,187,219
-- step 221: refers/continues 184,185,186,187,188,189; drops 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,220
-- step 222: drops 184,185,186,187,188,189,221
-- step 223: refers/continues 35,36,37,38,39,40,41,42,43
-- step 224: drops 35,36,37,38,39,40,41,42,43,223
-- step 225: none, greeting or new topic
-- step 226: refers/continues 35,36,37,38,39,40,41,42,43; drops 225
-- step 227: refers/continues 35,36,37,38,39,40,41,42,43
-- step 228: drops 35,36,37,38,39,40,41,42,43,227
-- step 229: drops 228
-- step 230: drops 229
-- step 231: refers/continues 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16; drops 230
-- step 232: refers/continues 79,80,81,82,83,84,85,86,87; drops 231
-- step 233: drops 232
-- step 234: drops 79,80,81,82,83,84,85,86,87
-- step 235: drops 234
-- step 236: refers/continues 79,80,81,82,83,84,85,86,87; drops 235
-- step 237: drops 236
-- step 238: drops 79,80,81,82,83,84,85,86,87,237
-- step 239: drops 238
-- step 240: drops 239
-- step 241: drops 171,173,240
-- step 242: drops 241
-- step 243: drops 242
-- step 244: drops 243
-- step 245: drops 76,77,78,244
-- step 246: drops 245
-- step 247: refers/continues 63,64,65,66,67; drops 246
-- step 248: none, greeting or new topic
-- step 249: none, greeting or new topic
+- step 200: refers/continues 199; drops 198
+- step 201: refers/continues 200; drops 198,199
+- step 202: refers/continues 201; drops 200
+- step 203: refers/continues 202; drops 200,201
+- step 204: refers/continues 203; drops 202
+- step 205: refers/continues 204; drops 202,203
+- step 206: refers/continues 205; drops 204
+- step 207: refers/continues 206; drops 204,205
+- step 208: refers/continues 207; drops 204,206
+- step 209: refers/continues 208; drops 206,207
+- step 210: refers/continues 209; drops 208
+- step 211: refers/continues 210; drops 209
+- step 212: refers/continues 211; drops 210
+- step 213: refers/continues 212; drops 210,211
+- step 214: refers/continues 213; drops 212
+- step 215: drops 212,213,214
+- step 216: refers/continues 215; drops 214
+- step 217: refers/continues 216; drops 215
+- step 218: refers/continues 217; drops 215,216
+- step 219: refers/continues 218; drops 217
+- step 220: refers/continues 219; drops 218
+- step 221: refers/continues 220; drops 218,219
+- step 222: refers/continues 221; drops 220
+- step 223: refers/continues 222; drops 221
+- step 224: refers/continues 223; drops 222
+- step 225: refers/continues 224; drops 222,223
+- step 226: refers/continues 225; drops 224
+- step 227: refers/continues 226; drops 224,225
+- step 228: refers/continues 227; drops 226
+- step 229: refers/continues 228; drops 226,227
+- step 230: refers/continues 229; drops 228
+- step 231: refers/continues 230; drops 229
+- step 232: drops 230,231
+- step 233: refers/continues 232; drops 231
+- step 234: refers/continues 233; drops 232
+- step 235: refers/continues 234; drops 233
+- step 236: refers/continues 235; drops 233,234
+- step 237: refers/continues 236; drops 235
+- step 238: refers/continues 237; drops 235,236
+- step 239: refers/continues 238; drops 237
+- step 240: refers/continues 239; drops 237,238
+- step 241: refers/continues 240; drops 239
+- step 242: refers/continues 241; drops 240
+- step 243: refers/continues 242; drops 240,241
+- step 244: refers/continues 243; drops 242
+- step 245: refers/continues 244; drops 243
+- step 246: refers/continues 245; drops 244
+- step 247: refers/continues 246; drops 245
+- step 248: refers/continues 247; drops 246
+- step 249: refers/continues 248; drops 246,247
 
 ## Chunk steps 250-299 (50 steps)
-Spread: 68 raised / 122 lowered over 50 lines. Kids' trips and reading; pets; running; pottery workshop; family painting.
+Spread: 50 raised / 73 lowered. Adoption applications; pets; horses; painting and identity; pottery; hiking incident.
 
-- step 250: none, greeting or new topic
-- step 251: none, greeting or new topic
-- step 252: refers/continues 24,25,26,27,28,29,30,31,32,33,34,143; drops 251
-- step 253: refers/continues 122,124; drops 24,25,26,27,28,29,30,31,32,33,34,121,123,125,252
-- step 254: refers/continues 120,121,122,123,124,125; drops 253
-- step 255: none, greeting or new topic
-- step 256: drops 120,121,122,123,124,125,255
-- step 257: none, greeting or new topic
-- step 258: drops 257
-- step 259: refers/continues 140,141,142; drops 258
-- step 260: drops 140,141,142,259
-- step 261: drops 260
-- step 262: none, greeting or new topic
-- step 263: drops 184,185,186,187,188,189,262
-- step 264: refers/continues 35,36,37,38,39,40,41,42,43; drops 263
-- step 265: drops 264
-- step 266: none, greeting or new topic
-- step 267: drops 24,25,26,27,28,29,30,31,32,33,34,266
-- step 268: drops 267
-- step 269: drops 268
-- step 270: refers/continues 232; drops 269
-- step 271: drops 232,270
-- step 272: drops 271
-- step 273: refers/continues 79,80,81,82,83,84,85,86,87
-- step 274: refers/continues 184,185,186,187,188,189
-- step 275: drops 184,185,186,187,188,189
-- step 276: refers/continues 200; drops 198,199
-- step 277: drops 276
-- step 278: drops 277
-- step 279: drops 63,64,65,66,67,278
-- step 280: drops 279
-- step 281: refers/continues 35,36,37,38,39,40,41,42,43; drops 280
-- step 282: refers/continues 281; drops 35,36,37,38,39,40,41,42,43
-- step 283: drops 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,282
-- step 284: none, greeting or new topic
-- step 285: refers/continues 184,185,186,187,188,189; drops 284
-- step 286: none, greeting or new topic
-- step 287: drops 286
-- step 288: drops 35,36,37,38,39,40,41,42,43,287
-- step 289: drops 288
-- step 290: drops 289
-- step 291: drops 290
-- step 292: none, greeting or new topic
-- step 293: drops 292
-- step 294: drops 293
-- step 295: drops 294
-- step 296: drops 295
-- step 297: drops 296
-- step 298: drops 297
-- step 299: refers/continues 140,141,142
+- step 250: refers/continues 249; drops 248
+- step 251: refers/continues 250; drops 249
+- step 252: refers/continues 248,251; drops 250
+- step 253: drops 248,251,252
+- step 254: refers/continues 253; drops 252
+- step 255: refers/continues 254; drops 253
+- step 256: refers/continues 255; drops 253,254
+- step 257: refers/continues 256; drops 254,255
+- step 258: refers/continues 257; drops 255,256
+- step 259: refers/continues 258; drops 256,257
+- step 260: refers/continues 259; drops 257,258
+- step 261: refers/continues 260; drops 259
+- step 262: refers/continues 261; drops 260
+- step 263: refers/continues 262; drops 260,261
+- step 264: refers/continues 263; drops 262
+- step 265: refers/continues 264; drops 263
+- step 266: refers/continues 265; drops 263,264
+- step 267: refers/continues 266; drops 265
+- step 268: refers/continues 253,267; drops 265,266
+- step 269: refers/continues 268; drops 253,267
+- step 270: refers/continues 269; drops 268
+- step 271: drops 269,270
+- step 272: refers/continues 271; drops 270
+- step 273: refers/continues 272; drops 271
+- step 274: refers/continues 273; drops 272
+- step 275: refers/continues 274; drops 272,273
+- step 276: refers/continues 275; drops 274
+- step 277: refers/continues 276; drops 275
+- step 278: refers/continues 277; drops 275,276
+- step 279: refers/continues 278; drops 275,277
+- step 280: refers/continues 279; drops 277,278
+- step 281: refers/continues 280; drops 278,279
+- step 282: refers/continues 281; drops 280
+- step 283: refers/continues 282; drops 281
+- step 284: refers/continues 283; drops 282
+- step 285: refers/continues 284; drops 283
+- step 286: refers/continues 285; drops 283,284
+- step 287: refers/continues 286; drops 285
+- step 288: refers/continues 287; drops 285,286
+- step 289: refers/continues 288; drops 287
+- step 290: refers/continues 289; drops 287,288
+- step 291: refers/continues 290; drops 289
+- step 292: refers/continues 291; drops 289,290
+- step 293: refers/continues 292; drops 291
+- step 294: refers/continues 293; drops 292
+- step 295: refers/continues 294; drops 293
+- step 296: refers/continues 295; drops 293,294
+- step 297: refers/continues 296; drops 295
+- step 298: refers/continues 297; drops 295,296
+- step 299: refers/continues 298; drops 297
 
 ## Chunk steps 300-349 (50 steps)
-Spread: 86 raised / 90 lowered over 50 lines. Adoption council; flower meanings; wedding; pride parade memory; gratitude.
+Spread: 46 raised / 75 lowered. Landscape painting; LGBTQ art show; youth-center volunteering; music and guitar.
 
-- step 300: drops 299
-- step 301: none, greeting or new topic
-- step 302: refers/continues 184,185,186,187,188,189
-- step 303: drops 302
-- step 304: refers/continues 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16; drops 303
-- step 305: drops 184,185,186,187,188,189,304
-- step 306: refers/continues 305
-- step 307: none, greeting or new topic
-- step 308: drops 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,307
-- step 309: drops 308
-- step 310: drops 309
-- step 311: refers/continues 35,36,37,38,39,40,41,42,43; drops 310
-- step 312: drops 311
-- step 313: none, greeting or new topic
-- step 314: drops 313
-- step 315: drops 314
-- step 316: drops 315
-- step 317: drops 316
-- step 318: none, greeting or new topic
-- step 319: drops 318
-- step 320: none, greeting or new topic
-- step 321: drops 320
-- step 322: drops 321
-- step 323: none, greeting or new topic
-- step 324: drops 323
-- step 325: drops 324
-- step 326: drops 325
-- step 327: none, greeting or new topic
-- step 328: drops 35,36,37,38,39,40,41,42,43,327
-- step 329: drops 328
-- step 330: none, greeting or new topic
-- step 331: drops 330
-- step 332: drops 331
-- step 333: drops 332
-- step 334: refers/continues 63,64,65,66,67,333
-- step 335: drops 334
-- step 336: refers/continues 309,311,313,316; drops 308,310,312,314,315,335
-- step 337: refers/continues 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,184,185,186,187,188,189
-- step 338: refers/continues 184,185,186,187,188,189; drops 337
-- step 339: drops 184,185,186,187,188,189
-- step 340: none, greeting or new topic
-- step 341: refers/continues 35,36,37,38,39,40,41,42,43
-- step 342: drops 35,36,37,38,39,40,41,42,43,341
-- step 343: none, greeting or new topic
-- step 344: none, greeting or new topic
-- step 345: refers/continues 35,36,37,38,39,40,41,42,43
-- step 346: drops 35,36,37,38,39,40,41,42,43,345
-- step 347: none, greeting or new topic
-- step 348: drops 347
-- step 349: drops 348
+- step 300: refers/continues 299; drops 297,298
+- step 301: refers/continues 300; drops 299
+- step 302: refers/continues 301; drops 300
+- step 303: refers/continues 302; drops 300,301
+- step 304: refers/continues 303; drops 302
+- step 305: refers/continues 304; drops 303
+- step 306: drops 303,304,305
+- step 307: refers/continues 306; drops 305
+- step 308: drops 306
+- step 309: refers/continues 308; drops 307
+- step 310: refers/continues 309; drops 308
+- step 311: refers/continues 310; drops 308,309
+- step 312: refers/continues 311; drops 310
+- step 313: refers/continues 312; drops 310,311
+- step 314: refers/continues 313; drops 312
+- step 315: refers/continues 314; drops 312,313
+- step 316: refers/continues 315; drops 314
+- step 317: refers/continues 316; drops 314,315
+- step 318: refers/continues 317; drops 316
+- step 319: refers/continues 318; drops 317
+- step 320: refers/continues 319; drops 317,318
+- step 321: refers/continues 320; drops 319
+- step 322: refers/continues 321; drops 319,320
+- step 323: refers/continues 322; drops 319,321
+- step 324: refers/continues 323; drops 322
+- step 325: refers/continues 324; drops 322,323
+- step 326: refers/continues 325; drops 324
+- step 327: refers/continues 326; drops 324,325
+- step 328: refers/continues 327; drops 326
+- step 329: refers/continues 328; drops 326,327
+- step 330: refers/continues 329; drops 328
+- step 331: refers/continues 330; drops 329
+- step 332: refers/continues 331; drops 330
+- step 333: refers/continues 332; drops 331
+- step 334: drops 331,332,333
+- step 335: refers/continues 334; drops 333
+- step 336: refers/continues 335; drops 334
+- step 337: refers/continues 336; drops 334,335
+- step 338: refers/continues 308,337; drops 335,336
+- step 339: refers/continues 338; drops 308,337
+- step 340: refers/continues 339; drops 338
+- step 341: refers/continues 340; drops 338,339
+- step 342: refers/continues 341; drops 340
+- step 343: drops 340,341,342
+- step 344: refers/continues 343; drops 341,342
+- step 345: refers/continues 344; drops 343
+- step 346: refers/continues 345; drops 344
+- step 347: refers/continues 346; drops 344,345
+- step 348: refers/continues 347; drops 346
+- step 349: drops 346,347
 
 ## Chunk steps 350-399 (50 steps)
-Spread: 67 raised / 91 lowered over 50 lines. LGBTQ youth mentorship and art show; missed pride parade; beach and camping; meteor shower; farewells.
+Spread: 46 raised / 75 lowered. Café signs; adoption mentor; pottery setback; poetry reading; roadtrip accident; adoption interviews.
 
-- step 350: none, greeting or new topic
-- step 351: drops 350
-- step 352: drops 351
-- step 353: refers/continues 24,25,26,27,28,29,30,31,32,33,34; drops 352
-- step 354: refers/continues 353; drops 24,25,26,27,28,29,30,31,32,33,34
-- step 355: refers/continues 24,25,26,27,28,29,30,31,32,33,34; drops 354
-- step 356: none, greeting or new topic
-- step 357: drops 24,25,26,27,28,29,30,31,32,33,34
-- step 358: drops 357
-- step 359: refers/continues 24,25,26,27,28,29,30,31,32,33,34
-- step 360: refers/continues 79,80,81,82,83,84,85,86,87; drops 359
-- step 361: drops 79,80,81,82,83,84,85,86,87
-- step 362: refers/continues 118
-- step 363: none, greeting or new topic
-- step 364: none, greeting or new topic
-- step 365: refers/continues 184,185,186,187,188,189
-- step 366: none, greeting or new topic
-- step 367: drops 366
-- step 368: none, greeting or new topic
-- step 369: drops 368
-- step 370: none, greeting or new topic
-- step 371: drops 35,36,37,38,39,40,41,42,43
-- step 372: drops 371
-- step 373: drops 184,185,186,187,188,189
-- step 374: drops 373
-- step 375: none, greeting or new topic
-- step 376: drops 375
-- step 377: drops 376
-- step 378: drops 377
-- step 379: drops 378
-- step 380: refers/continues 379
-- step 381: drops 63,64,65,66,67,380
-- step 382: refers/continues 63,64,65,66,67; drops 381
-- step 383: refers/continues 63,64,65,66,67; drops 382
-- step 384: drops 383
-- step 385: none, greeting or new topic
-- step 386: drops 385
-- step 387: drops 386
-- step 388: drops 387
-- step 389: drops 388
-- step 390: drops 389
-- step 391: drops 390
-- step 392: drops 391
-- step 393: drops 392
-- step 394: drops 393
-- step 395: refers/continues 394; drops 380
-- step 396: drops 63,64,65,66,67,395
-- step 397: refers/continues 63,64,65,66,67; drops 396
-- step 398: none, greeting or new topic
-- step 399: drops 63,64,65,66,67
+- step 350: refers/continues 349; drops 347,348
+- step 351: refers/continues 350; drops 349
+- step 352: refers/continues 351; drops 349,350
+- step 353: refers/continues 352; drops 350,351
+- step 354: drops 351,352,353
+- step 355: refers/continues 354; drops 353
+- step 356: refers/continues 355
+- step 357: refers/continues 356; drops 354,355
+- step 358: refers/continues 357; drops 354,356
+- step 359: refers/continues 358; drops 356,357
+- step 360: refers/continues 359; drops 357,358
+- step 361: drops 358,359,360
+- step 362: refers/continues 361; drops 360
+- step 363: refers/continues 362; drops 361
+- step 364: refers/continues 363; drops 361,362
+- step 365: refers/continues 364; drops 363
+- step 366: refers/continues 365; drops 364
+- step 367: refers/continues 366; drops 365
+- step 368: refers/continues 367; drops 365,366
+- step 369: refers/continues 368; drops 367
+- step 370: drops 367,368,369
+- step 371: refers/continues 370; drops 369
+- step 372: refers/continues 371; drops 370
+- step 373: refers/continues 372; drops 370,371
+- step 374: refers/continues 373; drops 372
+- step 375: refers/continues 374; drops 372,373
+- step 376: refers/continues 375; drops 374
+- step 377: refers/continues 376; drops 374,375
+- step 378: refers/continues 377; drops 376
+- step 379: refers/continues 378; drops 376,377
+- step 380: drops 378,379
+- step 381: refers/continues 380; drops 379
+- step 382: refers/continues 381; drops 380
+- step 383: refers/continues 382; drops 380,381
+- step 384: refers/continues 383; drops 381,382
+- step 385: refers/continues 384; drops 382,383
+- step 386: refers/continues 385; drops 384
+- step 387: refers/continues 386; drops 384,385
+- step 388: refers/continues 387; drops 386
+- step 389: refers/continues 388; drops 386,387
+- step 390: refers/continues 389; drops 388
+- step 391: refers/continues 390; drops 389
+- step 392: refers/continues 391; drops 390
+- step 393: refers/continues 392; drops 391
+- step 394: refers/continues 393; drops 392
+- step 395: refers/continues 394; drops 393
+- step 396: refers/continues 395; drops 394
+- step 397: refers/continues 396; drops 394,395
+- step 398: refers/continues 397; drops 396
+- step 399: refers/continues 398; drops 397
 
 ## Chunk steps 400-418 (19 steps)
-Spread: 22 raised / 63 lowered over 19 lines. 
+Spread: 16 raised / 27 lowered. 
 
-- step 400: drops 399
-- step 401: drops 400
-- step 402: drops 401
-- step 403: refers/continues 24,25,26,27,28,29,30,31,32,33,34,253; drops 354,402
-- step 404: refers/continues 403; drops 24,25,26,27,28,29,30,31,32,33,34
-- step 405: none, greeting or new topic
-- step 406: drops 24,25,26,27,28,29,30,31,32,33,34,405
-- step 407: drops 406
-- step 408: drops 407
-- step 409: drops 408
-- step 410: drops 409
-- step 411: refers/continues 35,36,37,38,39,40,41,42,43; drops 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,410
-- step 412: drops 35,36,37,38,39,40,41,42,43,411
-- step 413: drops 412
-- step 414: drops 413
-- step 415: drops 414
-- step 416: drops 415
-- step 417: drops 416
+- step 400: refers/continues 399; drops 398
+- step 401: refers/continues 400; drops 398,399
+- step 402: refers/continues 401; drops 400
+- step 403: refers/continues 402; drops 400,401
+- step 404: drops 402,403
+- step 405: drops 403
+- step 406: refers/continues 405
+- step 407: refers/continues 406; drops 404,405
+- step 408: refers/continues 407; drops 404,406
+- step 409: refers/continues 408; drops 406,407
+- step 410: refers/continues 409; drops 408
+- step 411: refers/continues 410; drops 408,409
+- step 412: refers/continues 411; drops 410
+- step 413: refers/continues 412; drops 410,411
+- step 414: refers/continues 413; drops 412
+- step 415: refers/continues 414; drops 412,413
+- step 416: refers/continues 415; drops 414
+- step 417: refers/continues 416; drops 414,415
 - step 418: none, greeting or new topic
 
