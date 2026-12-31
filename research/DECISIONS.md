@@ -433,3 +433,11 @@ Stages, each a separate function so variants can be tried and compared:
 - Model: only one model is tested; GRU removed (code updated, 117 tests pass). OPEN: architecture for the growing output (options in research/ARCH_OPTIONS_V5.md). The provisional block stays in code until decided.
 - Pass margin: 0.10 Spearman (approved; my choice of value, see spec §10).
 - Small technical choices (GRU 32 removed, Mamba block state 16 width 32, age buckets with edges 1,2,3,5,9,17,33,65,129,257) are recorded in the spec.
+
+## D61 · 2026-12-30 · VISION V4 round 7 (decisions by user, part 2)
+- Labeller lookahead: ONE future message.
+- Labeller output: one score per old message per step, with a reason for each change (format detail still to confirm, see ARCH_OPTIONS_V5 §6).
+- Labeller input: current scores of all old messages (so it can change them).
+- No graph model (option B dropped).
+- The old labelling run (v3, context rule) is superseded and is kept as history only. A new labelling run with new rules is required. Prompt to be written after the output format is confirmed.
+- Model input "previous score": open (asked for the labeller and the model separately).

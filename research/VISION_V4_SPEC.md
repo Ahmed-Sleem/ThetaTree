@@ -4,7 +4,11 @@ Plain language. If an older file disagrees with this one, this file wins.
 **Round 7 status (user decisions, see DECISIONS D60):**
 - The context rule (last 20 messages plus 10 open-topic messages) is REMOVED. It was proposed by the assistant in round 6, not given by the user. It is not in force.
 - Each step, ALL old messages get a new r. Retrieval later has every message with every r to choose from.
-- The labeller now sees one or more FUTURE messages, so its labels are ground truth for usefulness. The model never sees future messages.
+- The labeller sees ONE future message (decided round 7), so its labels are ground truth for usefulness. The model never sees future messages.
+- Labeller output: one score per old message per step, with a reason for each change (decided round 7). Carry-forward gives the value at every step. Format detail: see ARCH_OPTIONS_V5 §6 (open: the agent writes changes only, not every value).
+- Labeller input: it sees the current scores of all old messages (decided round 7).
+- No graph model (decided round 7).
+- The old labelling run (v3, context rule) is superseded. A new labelling run with the new rules is needed.
 - Test pass margin is 0.10 (approved).
 - The model architecture is UNDER DISCUSSION (research/ARCH_OPTIONS_V5.md). Sections 5 and the labeller prompt are pending the user's decision.
 - Only one model is tested. GRU was removed in round 7.
