@@ -89,6 +89,7 @@ python3 scripts/check_r_v4.py <sample> --write-gz  # after PASS: writes the traj
 | conv-50 | 568 | 404 | 619 | 0 | 568 | 100.00% |
 | conv-44 | 675 | 221 | 1067 | 0 | 675 | 99.80% |
 | conv-41 | 663 | 538 | 721 | 0 | 663 | 99.97% |
+| conv-47 | 689 | 592 | 735 | 0 | 689 | 100.00% |
 | conv-30 | 369 | 242 | 410 | 0 | 369 | 100.00% |
 
 (Rows are added as each conversation finishes; see CHANGELOG.md for the details.)
