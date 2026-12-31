@@ -9,7 +9,7 @@ Plain words. The code implements `research/VISION_V4_SPEC.md`. Modules: `thetatr
 - Age input: bucket of (t - i), 11 buckets with edges 1, 2, 3, 5, 9, 17, 33, 65, 129, 257 (a learned embedding added in the head). Spec §5 says "age bucket" but does not give edges, so these are my choice.
 - Controls: recency, length (percentile of log length among messages 0..t), constant (training mean).
 - Metrics: all of spec §7, including majority-bin accuracy next to accuracy, AUC and AP for r >= 7, per-bin and per-conversation bias, overfit gap, 5-seed SD, length partial correlation.
-- Pass rule: spec §10, as PROPOSED. Not approved yet.
+- Pass rule: spec §10, approved in round 6. Margin is 0.10 (my choice; raised from 0.05).
 
 ## Fixed in round 6 review
 - GRU hidden was 16 and Mamba state/width were not the spec's 16/32. Now GRU 32, Mamba state 16 width 32.

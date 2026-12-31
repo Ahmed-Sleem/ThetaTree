@@ -105,9 +105,9 @@ def paired_bootstrap_ci(per_conv_a, per_conv_b, B=1000, seed=0, level=0.95):
 
 
 def pass_rule(model_pooled, best_control_pooled, ci_lo, folds_model_wins, bias_by_bin,
-              overfit_gap, length_partial_ci, *, margin=0.05, min_folds=3, bias_tol=1.0,
+              overfit_gap, length_partial_ci, *, margin=0.10, min_folds=3, bias_tol=1.0,
               gap_tol=0.10):
-    """The proposed pass rule (spec §10). Returns (passed, details). The margin needs the user's yes."""
+    """The pass rule (spec §10, approved in round 6 with margin 0.10). Returns (passed, details)."""
     checks = {
         "beats_best_control_by_margin": (model_pooled - best_control_pooled) >= margin,
         "bootstrap_ci_above_0": ci_lo > 0,

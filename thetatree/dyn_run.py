@@ -6,7 +6,7 @@ Two modes:
                   Arch (GRU vs Mamba-style) chosen on inner dev, mean over seeds.
   --mode holdout  approved split: train 6, dev conv-30/44 (arch and early stopping), test conv-41/47.
 Arms: gru, mamba (5 seeds each by default), controls: recency, length, constant (train mean).
-Writes a JSON report. The pass rule is printed as PROPOSED until the user approves the margin.
+Writes a JSON report. The pass rule (spec §10, margin 0.10) is applied to the result.
 """
 import argparse
 import json
@@ -210,7 +210,7 @@ def main(argv=None):
         "bootstrap_diff_ci95": [lo, hi], "length_partial_ci95": list(len_ci),
         "folds_model_beats_best_control": wins, "mean_overfit_gap": gap,
         "pass_rule_checks": checks, "pass_rule_passed": bool(passed),
-        "pass_rule_status": "PROPOSED (margin 0.05 awaits user yes)",
+        "pass_rule_status": "APPROVED rule, margin 0.10 (spec §10, round 6)",
         "limit": "Agreement with our r labels only. Not ground truth. No citation counts.",
     })
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)

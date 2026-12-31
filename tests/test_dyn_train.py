@@ -24,7 +24,7 @@ def test_class_weights_are_inverse_frequency_on_the_training_pool():
 
 
 def test_pass_rule_requires_every_check():
-    ok = dict(model_pooled=0.50, best_control_pooled=0.40, ci_lo=0.02, folds_model_wins=4,
+    ok = dict(model_pooled=0.55, best_control_pooled=0.40, ci_lo=0.02, folds_model_wins=4,
               bias_by_bin={"0-3": 0.2, "4-6": -0.5, "7-8": 0.1, "9-10": 0.9},
               overfit_gap=0.05, length_partial_ci=(0.01, 0.2))
     passed, checks = T.pass_rule(**ok)

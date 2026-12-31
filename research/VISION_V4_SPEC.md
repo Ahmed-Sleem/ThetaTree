@@ -24,8 +24,8 @@ A chat grows one message at a time. At every moment, each message has a score r 
 - Evaluated pairs: all (i, t) with i <= t. Primary test value: the carry-forward label at each step.
 
 ## 5. The model (small, to avoid overfitting)
-- Input per message: MiniLM-L6-v2 sentence embedding (frozen in run 1), log(1 + words)/5, and the age bucket (t - i).
-- A small causal sequence layer over the message embeddings gives a state s_t after each message. Candidate layers: a small GRU (hidden 32) as the baseline and a small Mamba-style selective state-space block (state 16, width 32). The choice is made on dev conversations, not on test.
+- Input per message: MiniLM-L6-v2 sentence embedding (frozen in run 1), log(1 + words)/5, and the age bucket (t - i). Age buckets (round 6 choice): 0, 1, 2, 3-4, 5-8, 9-16, 32-63, 64-128, 129-256, 257+ (edges 1, 2, 3, 5, 9, 17, 33, 65, 129, 257; 11 buckets), learned embedding.
+- A small causal sequence layer over the message embeddings gives a state s_t after each message. Candidate layers: a small GRU (hidden 32) as the baseline and a small Mamba-style selective state-space block (state 16, width 32; simplified sequential version, round 6 choice). Both are trained and compared in every fold; the choice is made on the inner dev conversations (mean over 5 seeds), not on test. The chosen arch is the one reported as the model.
 - Head for every pair (i, t): input [embedding of i, s_t, age bucket, log length]. Output r_hat(i, t) = 10 * sigmoid(z), so the output is always 0 to 10.
 - Run 1: MiniLM all frozen. Run 2: MiniLM layer 6 unfrozen with a small learning rate (layers 1 to 5 frozen). Decision D56.
 - Size target: under about 50,000 trainable parameters for the head plus sequence layer.
@@ -56,8 +56,8 @@ A chat grows one message at a time. At every moment, each message has a score r 
 - Approved split (CONTRACT_V3 §13.2 and `datasets/thetatree-locomo-r/split.csv`): train conv-26, 42, 43, 48, 49, 50; dev conv-30, 44; test conv-41, 47.
 - Main evidence: grouped 5-fold cross-validation over the 10 conversations in the five fixed pairs (D51), with nested selection of hyperparameters inside each training pool. Test conversations are reported separately as the fixed holdout.
 
-## 10. Pass rule (PROPOSED, awaiting user yes; D18 margin)
-- The model beats the best control on pooled Spearman by at least 0.05, the paired bootstrap CI is above 0, and it does so in at least 3 of the 5 folds.
+## 10. Pass rule (APPROVED in round 6; margin raised from 0.05 to 0.10 by choice, see note)
+- The model beats the best control on pooled Spearman by at least 0.10 (round 6: raised from 0.05 for a research-grade gap, because the length control alone reaches about 0.56 on early data, so a small gap is not reliable evidence), the paired bootstrap CI is above 0, and it does so in at least 3 of the 5 folds.
 - Bias per bin within 1 point.
 - Overfit gap below 0.10.
 - Length partial correlation above 0 with the CI excluding 0.
