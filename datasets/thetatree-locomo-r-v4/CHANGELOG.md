@@ -28,4 +28,21 @@ message against it, one step at a time.
 - Files: `labels/conv-26_scores.txt`, `labels/conv-26_changes.csv`,
   `labels/conv-26_recheck.csv`, `labels/conv-26_worklog.md`.
 
+## conv-42 (N=629, round 8)
+
+- Method: manual judgements by reading message t+1 only, with the strict drop
+  discipline (a message is non-zero only if t+1 uses it; unused background is 0).
+  Steps 0-628 judged one at a time; spread check run after each 50-step chunk (no
+  chunk failed). Direction rechecked on a small blind sample after every chunk
+  (100% agreement each time).
+- Counts: steps 629; up 259; down 749; other 0; arrival rows 629.
+- `check_r_v4.py conv-42`: PASS.
+- Recheck: 10 steps sampled via `random.sample(range(629),10)` =
+  [25, 89, 104, 114, 142, 228, 250, 281, 558, 604]; blind second judgements written
+  to `/tmp/recheck_conv-42.txt` before opening the score file.
+- Recheck agreement: 2377/2405 = 98.84%.
+- Spread stops: none. Stops: none. Problems: none.
+- Files: `labels/conv-42_scores.txt`, `labels/conv-42_changes.csv`,
+  `labels/conv-42_recheck.csv`, `labels/conv-42_worklog.md`.
+
 (Entries are added as each conversation passes its final check.)

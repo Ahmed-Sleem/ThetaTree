@@ -82,6 +82,7 @@ python3 scripts/check_r_v4.py <sample> --write-gz  # after PASS: writes the traj
 | sample | steps | up | down | other | arrival rows | recheck agreement |
 |---|---|---|---|---|---|---|
 | conv-26 | 419 | 397 | 596 | 0 | 419 | 100.00% |
+| conv-42 | 629 | 259 | 749 | 0 | 629 | 98.84% |
 
 (Rows are added as each conversation finishes; see CHANGELOG.md for the details.)
 
