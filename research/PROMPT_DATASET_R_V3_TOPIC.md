@@ -1,5 +1,5 @@
 # PROMPT FOR THE DATASET AGENT: dataset v3, topic-reopen labels
-Status: CURRENT. This replaces `research/PROMPT_DATASET_R_V3.md` (superseded, do not follow it).
+SUPERSEDED (2026-12-30) by `research/PROMPT_DATASET_R_V3_DYNAMIC.md`: it used a fixed +1 rule, which the user rejected. Do not follow this file.
 Date: 2026-12-30. Read every section once before you start. Re-read sections 2 and 3 before every chunk of 40 steps.
 
 ## 0. Setup (once)
