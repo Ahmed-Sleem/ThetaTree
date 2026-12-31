@@ -6,7 +6,7 @@ Plain language. Each dataset is derived from LoCoMo (Maharana et al., ACL 2024, 
 |---|---|---|---|---|
 | `thetatree-locomo-r/` | v1.0 | One fixed label per message: citation-based score A (citation count, age-adjusted) and a hand-judged overview score B (rubric R1, levels 1 to 5). | Kept unchanged. Historical. | Round 3 scorer tests. Not used for the new model. |
 | `thetatree-locomo-r-v2/` | v2 | v1 with the age bias fixed in A and B rescaled to a percentile. | Kept unchanged. Historical. | Round 3 tests. Not used for the new model. |
-| `thetatree-locomo-r-v3/` | v3 (dynamic) | Dynamic r(i, t) from a labelling agent: a score 0 to 10 per message at arrival, then changes at later steps, with reasons. Full history as compressed files in `trajectories/`. | In progress (labelling). | The new scorer (VISION_V4_SPEC.md). |
+| `thetatree-locomo-r-v3/` | v3 (dynamic) | Dynamic r(i, t) from a labelling agent: a score 0 to 10 per message at arrival, then changes at later steps, with reasons. Full history as compressed files in `trajectories/`. | Complete: 10 conversations, 5,882 steps, 1,795,513 history values. | The new scorer (VISION_V4_SPEC.md). |
 
 Split of conversations (used by all versions): train conv-26, 42, 43, 48, 49, 50; dev conv-30, 44; test conv-41, 47 (approved by the user).
 
