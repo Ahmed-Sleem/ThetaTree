@@ -1,3 +1,5 @@
+> **SUPERSEDED (round 7).** This prompt used a context rule that was wrong (see DECISIONS D59 and the round 7 notes). Use `research/PROMPT_DATASET_V4_USEFULNESS.md` (one step ahead, all scores each step). Kept as history only.
+
 # PROMPT FOR THE LABELLING AGENT: ThetaTree dataset v3 (dynamic scores, vision v4)
 Status: CURRENT. Replaces every earlier labelling prompt (the one-score-per-message prompt, the +1 topic prompt, and the draft dynamic prompt). Do not follow those.
 
