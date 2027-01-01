@@ -1,0 +1,422 @@
+step,message_index,score,quote_next,quote_old,code,note
+0,0,7,What's up with you? Anything new?,Hey Mel! Good to see you! How have you been?,ANSWERS,answers her greeting and how have you been
+1,1,9,I went to a LGBTQ support group yesterday,What's up with you? Anything new?,ANSWERS,answers her question about anything new
+2,2,8,What happened that was so awesome?,I went to a LGBTQ support group yesterday and it was so powerful,REFERS_BACK,asks what was so awesome about the group
+3,3,9,The transgender stories were so inspiring,Did you hear any inspiring stories?,ANSWERS,answers which stories were inspiring
+4,2,8,So cool you found such a helpful group,I went to a LGBTQ support group yesterday,REFERS_BACK,calls the support group a helpful group
+4,4,8,What's it done for you?,I was so happy and thankful for all the support,CONTINUES,asks what the support did for her
+5,2,9,The support group has made me feel accepted,I went to a LGBTQ support group yesterday,NAMES_FACT,names the support group she attended
+5,5,10,The support group has made me feel accepted,What's it done for you?,ANSWERS,answers what the group did for her
+6,6,7,You've got guts. What now?,given me courage to embrace myself,CONTINUES,reacts to her courage and asks what next
+7,7,10,Gonna continue my edu and check out career options,What now?,ANSWERS,answers what she will do next
+8,8,9,What kinda jobs are you thinkin' of?,check out career options,REFERS_BACK,asks about the career options she mentioned
+9,9,10,I'm keen on counseling or working in mental health,What kinda jobs are you thinkin' of?,ANSWERS,answers which jobs she is considering
+10,10,9,You'd be a great counselor,I'm keen on counseling or working in mental health,CONTINUES,encourages her counseling career choice
+11,11,8,Is this your own painting?,"By the way, take a look at this",REFERS_BACK,asks if the shared image is her painting
+12,12,10,"Yeah, I painted that lake sunrise last year",Is this your own painting?,ANSWERS,confirms she painted the shared image
+13,13,8,The colors really blend nicely,I painted that lake sunrise last year,CONTINUES,comments on the colors of her painting
+14,14,8,Painting's a fun way to express my feelings,Painting looks like a great outlet for expressing yourself,CONTINUES,continues the topic of painting as expression
+15,15,7,Relaxing and expressing ourselves is key,It's a great way to relax after a long day,CONTINUES,agrees that relaxing and expression are key
+16,16,7,Taking care of ourselves is vital,Relaxing and expressing ourselves is key,CONTINUES,continues the self-care topic from her
+17,17,3,since we last chatted,Talk to you soon,CONTINUES,notes the gap since their last chat
+18,18,10,That charity race sounds great,I ran a charity race for mental health last Saturday,REFERS_BACK,reacts to the charity race she ran
+19,18,8,The event was really thought-provoking,I ran a charity race for mental health last Saturday,REFERS_BACK,reflects on the charity race event
+19,19,7,"Thanks, Caroline",I'm really proud of you for taking part,ANSWERS,thanks her for the praise and pride
+20,20,8,Taking care of ourselves is so important,self-care is really important,CONTINUES,agrees on the importance of self-care
+21,21,7,"Yeah, it's tough",even if it's not always easy,CONTINUES,agrees self-care is tough then shares routine
+22,22,8,Taking time for yourself is so important,carving out some me-time each day,CONTINUES,praises her daily me-time routine
+23,23,7,"Thanks, Caroline",You're doing an awesome job looking after yourself,ANSWERS,thanks her for the praise about self-care
+24,24,9,Researching adoption agencies,Any fun plans for the summer?,ANSWERS,answers her question about summer plans
+25,25,9,Taking in kids in need,give a loving home to kids who need it,CONTINUES,praises her plan to adopt kids in need
+26,25,9,one of the adoption agencies I'm looking into,Researching adoption agencies,REFERS_BACK,shares an adoption agency she researches
+26,26,7,"Thanks, Mel",Your future family is gonna be so lucky to have you,ANSWERS,thanks her for the encouraging words
+27,27,10,What made you pick it?,one of the adoption agencies I'm looking into,REFERS_BACK,asks why she chose the shared agency
+28,28,10,I chose them 'cause they help LGBTQ+ folks with adoption,What made you pick it?,ANSWERS,answers why she chose the adoption agency
+29,29,8,Loving the inclusivity and support,Their inclusivity and support really spoke to me,CONTINUES,applauds the inclusivity she mentioned
+30,30,9,I'm thrilled to make a family for kids who need one,Anything you're excited for in the adoption process?,ANSWERS,answers what excites her in the adoption
+31,31,8,Creating a family for those kids is so lovely,I'm thrilled to make a family for kids who need one,CONTINUES,praises her plan to create a family
+32,32,7,Your kind words really mean a lot,You'll be an awesome mom! Good luck!,ANSWERS,thanks her for the encouragement and luck
+33,33,8,they'll get all the love and stability they need,make sure these kids have a safe and loving home,CONTINUES,reassures her the kids will be loved
+35,35,10,getting others involved in the LGBTQ community,encouraged students to get involved in the LGBTQ community,REFERS_BACK,praises her LGBTQ community outreach at school
+36,36,7,Your backing really means a lot,I'm so proud of you for spreading awareness,ANSWERS,thanks her for the backing and pride
+37,37,8,you're so brave to speak up for the trans community,give a voice to the trans community,CONTINUES,praises her speaking up for the trans community
+38,38,7,Your kind words mean a lot,you're so brave to speak up for the trans community,ANSWERS,thanks her for the kind encouraging words
+39,39,8,It takes courage to talk about our own stories,Sharing our experiences isn't always easy,CONTINUES,continues her theme of sharing stories courageously
+40,40,8,Your words mean a lot to me,Thank you for using your voice to create love,ANSWERS,thanks her and includes her in her voice work
+41,41,8,for letting me join your journey,And you're part of that,ANSWERS,accepts being part of her journey and impact
+42,42,8,We can tackle life's challenges together,Let's keep motivating and helping each other out,CONTINUES,continues the mutual motivation and teamwork
+43,43,8,"Yes, Caroline! We can do it",We got this!,CONTINUES,agrees with her can do it attitude
+44,44,10,they motivate me and give me the strength to push on,What motivates you?,ANSWERS,answers what motivates her in life
+45,45,9,How long have you had such a great support system?,"My friends, family and mentors are my rocks",REFERS_BACK,asks how long she had her support system
+46,45,8,I've known these friends for 4 years,"My friends, family and mentors are my rocks",REFERS_BACK,these friends are from her support system
+46,46,10,I've known these friends for 4 years,How long have you had such a great support system?,ANSWERS,answers how long she has known her friends
+47,47,10,I'm lucky to have my husband and kids,"Who supports you, Mel?",ANSWERS,answers who supports and motivates her
+48,48,9,How long have you been married?,I'm lucky to have my husband and kids,REFERS_BACK,asks how long she has been married
+49,49,10,5 years already!,How long have you been married?,ANSWERS,answers how many years she has been married
+50,50,8,You both looked so great on your wedding day,feels like just yesterday I put this dress on,CONTINUES,congratulates and mentions her wedding dress
+51,51,7,Appreciate your kind words,Wishing you many happy years together,ANSWERS,thanks her for the wedding wishes
+52,51,8,Looks like you had a great day,You both looked so great on your wedding day,CONTINUES,comments on her wedding day photos
+53,53,9,It so fun! We played games,How was it?,ANSWERS,answers how the wedding day was
+54,54,8,Glad you had a great time,Family moments make life awesome,CONTINUES,reacts to her family moment description
+55,55,8,I cherish time with family,Cherish the moments - they're the best,CONTINUES,continues the cherishing moments theme
+56,56,8,Hanging with loved ones is amazing,I cherish time with family,CONTINUES,agrees family time brings happiness
+57,57,3,Long time no talk,Family is everything,CONTINUES,signals a gap since the last chat
+58,58,8,Love the necklace,Take a look at this,REFERS_BACK,refers to the shared necklace image
+59,59,10,This necklace is super special to me,any special meaning to it,ANSWERS,answers the meaning of the necklace
+59,47,7,"my home country, Sweden",I moved from my home country,NAMES_FACT,names her home country Sweden from earlier
+60,60,8,like that necklace,This necklace is super special to me,REFERS_BACK,asks for more treasured objects like it
+61,61,9,I've got some other stuff with sentimental value,Got any other objects that you treasure,ANSWERS,answers with her hand-painted bowl
+62,62,8,having stuff around that make us think of good connections,I've got some other stuff with sentimental value,CONTINUES,continues the sentimental objects topic
+63,63,8,Glad you made some new family mems,I just took my fam camping in the mountains last week,REFERS_BACK,reacts to her camping trip
+64,64,9,It was an awesome time,How was it? Anything fun?,ANSWERS,answers how the camping trip was
+65,65,8,Glad y'all had such a great time,It was an awesome time,CONTINUES,reacts to her great camping time
+66,66,8,Family time matters to me,Family moments like that are so special,CONTINUES,agrees family time is important
+67,67,10,"Lately, I've been looking into counseling and mental health",What's up with you lately?,ANSWERS,answers what she has been doing lately
+68,68,9,What kind of counseling and mental health services,looking into counseling and mental health as a career,REFERS_BACK,asks about her counseling career plan
+69,69,10,I'm thinking of working with trans people,What kind of counseling and mental health services do you want to persue,ANSWERS,answers the type of counseling she wants
+70,70,8,What motivated you to pursue counseling,I'm thinking of working with trans people,CONTINUES,asks what motivates her counseling path
+71,71,10,My own journey and the support I got made a huge difference,What motivated you to pursue counseling,ANSWERS,answers her motivation for counseling
+72,72,8,You've gained so much from your own experience,My own journey and the support I got made a huge difference,CONTINUES,praises her gained experience
+73,73,7,Your kind words mean a lot,Your passion and hard work to help others is awesome,ANSWERS,thanks her for the praise
+74,72,7,going after what you really care about,"I'm passionate about creating a safe, inviting place",CONTINUES,congratulates her counseling passion
+75,75,3,Since we last spoke,going after what you really care about,CONTINUES,signals a gap since the last chat
+76,76,9,sounds like the parade was an awesome experience,I went to an LGBTQ+ pride parade,REFERS_BACK,reacts to the pride parade she attended
+77,77,10,It really motivated me for sure,Has this experience influenced your goals at all?,ANSWERS,answers how the parade influenced her
+78,78,8,That's great! I just signed up for a pottery class,counseling and mental health is the way to go,CONTINUES,reacts and shares her pottery class
+79,79,9,What made you try pottery,I just signed up for a pottery class yesterday,REFERS_BACK,asks why she tried pottery
+80,80,9,I'm a big fan of pottery,What made you try pottery,ANSWERS,answers why she likes pottery
+81,81,8,That bowl is gorgeous,Look at this!,REFERS_BACK,comments on the shared pottery bowl
+82,82,10,"Yeah, I made this bowl in my class",Did you make it?,ANSWERS,confirms she made the bowl
+83,83,8,You really put in the work and it definitely shows,"It took some work, but I'm pretty proud of it",CONTINUES,praises the work she put into pottery
+84,84,7,Your kind words mean a lot,Your creativity looks great,ANSWERS,thanks her for the pottery praise
+85,85,9,art is helping you express yourself and bring you joy,it helps me express my emotions,CONTINUES,reacts to pottery expressing her emotions
+86,86,8,I'm excited to see where pottery takes me,I'm so stoked for you that art is helping you express yourself,CONTINUES,continues the pottery encouragement
+87,87,10,I'm going to a transgender conference this month,Anything coming up you're looking forward to?,ANSWERS,answers her upcoming plan
+88,88,8,"Sounds awesome, Caroline",I'm going to a transgender conference this month,CONTINUES,reacts to her conference plan
+89,89,8,Can't wait. I'll keep ya posted,Have a great time and learn a lot,CONTINUES,responds to the conference send-off
+90,90,8,Can't wait to hear about it,I'll keep ya posted,CONTINUES,looks forward to the conference update
+91,91,3,Long time no talk,Can't wait to hear about it,CONTINUES,signals a gap since the last chat
+92,92,8,Anything new? Spill the beans,Lots has been going on since then,CONTINUES,asks for news after the gap
+93,93,10,I've been looking into counseling or mental health work more,Anything new? Spill the beans,ANSWERS,answers what is new with her
+94,94,8,Congrats on following your dreams,looking into counseling or mental health work more,CONTINUES,praises her counseling pursuit
+95,95,9,What were they so stoked about,I took the kids to the museum,REFERS_BACK,asks what the kids enjoyed at the museum
+96,96,10,They were stoked for the dinosaur exhibit,What were they so stoked about,ANSWERS,answers what the kids were excited about
+97,97,8,Being a mom is awesome,It reminds me why I love being a mom,CONTINUES,agrees on the joys of being a mom
+98,98,9,What kind of books you got in your library,I'm creating a library for when I have kids,REFERS_BACK,asks about her kids library
+99,99,10,I've got lots of kids' books- classics,What kind of books you got in your library,ANSWERS,answers the kinds of books she has
+100,100,10,"I loved reading ""Charlotte's Web"" as a kid",What's a favorite book you remember from your childhood,ANSWERS,answers her favorite childhood book
+101,101,8,how important friendship and compassion are,how friendship and compassion can make a difference,CONTINUES,continues the friendship and compassion theme
+102,102,9,How have your friends and fam been helping you out with your transition,lucky I am to have my friends and family helping with my transition,REFERS_BACK,asks how her support helped her transition
+103,103,10,This support network has been amazing,How have your friends and fam been helping you out with your transition,ANSWERS,answers about her support network
+104,104,8,It's great you have people to support you,This support network has been amazing,CONTINUES,reacts to her support network
+105,105,8,I'm so lucky to have such a great support system,It's great you have people to support you,CONTINUES,continues the support system theme
+106,106,8,Unconditional love is so important,Their love and encouragement has really helped me,CONTINUES,continues the love and support theme
+107,107,3,since we last spoke,Here's a pic of my family camping at the beach,CONTINUES,signals a gap since the last chat
+108,108,9,So glad you felt accepted and supported,I felt totally accepted,REFERS_BACK,reacts to her feeling accepted at conference
+109,109,8,Having people who back you makes such a huge difference,So glad you felt accepted and supported,CONTINUES,continues the support and acceptance theme
+110,110,8,What's your plan to pitch in,I wanna help make a difference,CONTINUES,asks how she plans to help
+111,111,10,I'm still looking into counseling and mental health jobs,What's your plan to pitch in?,ANSWERS,answers her plan to help others
+112,112,8,What's pushing you to keep going forward with it,I'm still looking into counseling and mental health jobs,CONTINUES,asks what drives her counseling path
+113,113,10,"I struggled with mental health, and support I got was really helpful",What's pushing you to keep going forward with it,ANSWERS,answers what pushed her into counseling
+114,114,9,so glad you got the support,support I got was really helpful,ANSWERS,reacts to her support and counseling path
+115,115,8,Seeing this pic just made me appreciate my love of reading,This book I read last year reminds me to always pursue my dreams,REFERS_BACK,reacts to the shared book pic
+116,116,9,Books have such an awesome power,"Books guide me, motivate me and help me discover who I am",CONTINUES,continues the books as guides theme
+117,117,10,"I loved ""Becoming Nicole"" by Amy Ellis Nutt",Which one has been your favorite guide?,ANSWERS,answers her favorite guiding book
+118,118,8,What did you take away from it to use in your life,It's a real inspiring true story about a trans girl,REFERS_BACK,asks what she took from the book
+119,119,10,It taught me self-acceptance and how to find support,What did you take away from it to use in your life,ANSWERS,answers the lessons from the book
+120,120,8,self-acceptance and finding support are key,It taught me self-acceptance and how to find support,CONTINUES,agrees on the book lessons
+121,121,8,What pet do you have,Plus pets are awesome for joy and comfort,REFERS_BACK,asks about her pets after pets mention
+122,122,10,We've got a pup and a kitty,What pet do you have,ANSWERS,answers what pets she has
+123,123,9,What are their names,We've got a pup and a kitty,REFERS_BACK,asks the names of her pets
+124,124,10,Luna and Oliver,What are their names,ANSWERS,answers the names of her pets
+125,125,9,For walking or running,Just got some new shoes,REFERS_BACK,asks about the new shoes she shared
+126,126,10,These are for running,For walking or running,ANSWERS,answers what the shoes are for
+127,127,9,What got you into running,Been running longer since our last chat,REFERS_BACK,asks why she started running
+128,128,9,I've been running farther to de-stress,What got you into running,ANSWERS,answers why she runs
+129,129,8,Running can really boost your mood,which has been great for my headspace,CONTINUES,agrees running helps her mood
+130,130,8,This has been great for my mental health,Running can really boost your mood,CONTINUES,continues the running mental health benefit
+131,131,8,Mental health's a priority,This has been great for my mental health,CONTINUES,continues the mental health priority
+132,132,8,Mental health is important to me,Mental health's a priority,CONTINUES,agrees mental health is important
+133,133,7,Glad it helped ya,it's made such an improvement,CONTINUES,reacts to her mental health improvement
+134,134,3,since we talked,"Glad it helped ya, Melanie",CONTINUES,signals a gap since the last chat
+135,135,8,So much since we talked,Been a busy week since we talked,CONTINUES,continues the busy week since last chat
+136,136,8,How'd they like it,"We all made our own pots, it was fun and therapeutic",REFERS_BACK,asks how the kids liked pottery
+137,137,10,The kids loved it,How'd they like it,ANSWERS,answers the kids liked pottery
+138,138,8,That cup is so cute,they made this,REFERS_BACK,comments on the shared kids pot
+139,139,10,We love painting together lately,"What other creative projects do you do with them, besides pottery",ANSWERS,answers her other creative projects
+140,140,8,that painting's amazing,Here's our latest work from last weekend,REFERS_BACK,comments on the shared painting
+141,141,9,We both helped with the painting,Y'all work on it together,ANSWERS,answers they both painted together
+142,142,8,So glad you bonded over our love of nature,We found these lovely flowers,REFERS_BACK,reacts to the shared flower photo
+143,143,8,Your future fam will get a kick out of having you,It made me even more determined to adopt,CONTINUES,reacts to her adoption determination
+144,144,9,love the blue vase in the pic,What do you think of these,REFERS_BACK,reacts to the shared flower pics
+145,145,10,"Flowers bring joy. They represent growth, beauty",What do flowers mean to you,ANSWERS,answers what flowers mean to her
+146,146,9,It must have been special at your wedding,an important part of my wedding decor and always remind me of that day,REFERS_BACK,comments on her wedding flowers
+147,147,9,The day was full of love and joy,It must have been special at your wedding,ANSWERS,answers about her wedding day
+148,148,8,What was your favorite part,The day was full of love and joy,CONTINUES,asks about her wedding day
+149,149,10,Marrying my partner and promising to be together forever was the best part,What was your favorite part,ANSWERS,answers her favorite wedding part
+150,150,7,You both looked amazing,Marrying my partner and promising to be together forever was the best part,CONTINUES,reacts to the wedding pic
+151,151,9,Did you join in,this pride parade I went to a few weeks ago,REFERS_BACK,asks if she joined the parade
+152,152,10,"Yes, I did",Did you join in,ANSWERS,answers she joined the parade
+153,153,8,How did it make you feel,I felt so accepted and happy,CONTINUES,asks how the parade felt
+154,154,10,I felt so proud and grateful,How did it make you feel,ANSWERS,answers how the parade felt
+155,155,8,How did it feel to be around so much love and acceptance,I felt so proud and grateful,CONTINUES,asks more about the parade feeling
+156,156,9,Being around people who embrace and back me up is beyond words,How did it feel to be around so much love and acceptance,ANSWERS,answers the parade feeling in detail
+157,157,8,Your friends and community really have your back,Being around people who embrace and back me up,CONTINUES,continues the community support theme
+158,158,10,Realizing I can be me without fear and having the courage to transition was the best part,What's been the best part of it,ANSWERS,answers the best part of the parade
+159,159,8,You've found the courage to be yourself,having the courage to transition was the best part,CONTINUES,praises her courage to transition
+160,160,8,How're you doing finding peace,that's important for our mental health and finding peace,CONTINUES,asks back about finding peace
+161,161,10,Creativity and family keep me at peace,How're you doing finding peace,ANSWERS,answers what keeps her at peace
+162,162,8,How have your family been supportive during your move,Creativity and family keep me at peace,CONTINUES,asks about family support
+163,163,10,they helped out and showed lots of love and support,How have your family been supportive during your move,ANSWERS,answers how family supported her
+164,164,8,family love and support is the best,they helped out and showed lots of love and support,CONTINUES,reacts to the family support
+165,165,8,their love and support really helped me through tough times,family love and support is the best,CONTINUES,continues the family support theme
+166,166,8,What else do you guys like doing together,We even went on another camping trip in the forest,CONTINUES,asks about more family activities
+167,167,10,We enjoy hiking in the mountains and exploring forests,What else do you guys like doing together,ANSWERS,answers their family activities
+168,168,8,Exploring nature and family time is so special,We enjoy hiking in the mountains and exploring forests,CONTINUES,reacts to their nature activities
+169,169,8,they're some of my fave memories,Exploring nature and family time is so special,CONTINUES,continues the family nature memories
+170,170,8,Really glad to have you as a friend to share my journey,Glad you're here to share in it,CONTINUES,responds to sharing the journey together
+171,171,8,Appreciate your friendship,Really glad to have you as a friend to share my journey,CONTINUES,thanks her for the friendship
+172,172,8,Your friendship means so much to me,Appreciate your friendship,CONTINUES,values her friendship
+173,173,7,hope all's good! I had a quiet weekend,Enjoy your day,CONTINUES,picks up after her sign-off
+174,174,9,Last weekend I joined a mentorship program for LGBTQ youth,What've you been up to? Anything fun over the weekend?,ANSWERS,answers what she did over the weekend
+175,175,9,How's it going? Got any cool experiences you can share,I joined a mentorship program for LGBTQ youth,REFERS_BACK,asks about the mentorship program
+176,176,10,The mentoring is going great,How's it going?,ANSWERS,answers how the mentoring is going
+177,177,8,Care to share some stories,The mentoring is going great,CONTINUES,asks for mentoring stories
+178,178,9,I mentor a transgender teen just like me,Care to share some stories,ANSWERS,shares a mentoring story
+179,179,9,What was it like for you both,We had a great time at the LGBT pride event last month,REFERS_BACK,asks about the pride event with mentee
+180,180,10,The pride event was awesome,What was it like for you both,ANSWERS,answers what the pride event was like
+181,181,8,What's the best part you remember from it,The pride event was awesome,CONTINUES,asks the best part of the event
+182,182,10,Seeing my mentee's face light up when they saw the support was the best,What's the best part you remember from it,ANSWERS,answers the best part of the event
+183,183,8,Any other exciting LGBTQ advocacy stuff coming up,Seeing my mentee's face light up when they saw the support was the best,CONTINUES,asks for more advocacy plans
+184,184,10,Next month I'm having an LGBTQ art show with my paintings,Any other exciting LGBTQ advocacy stuff coming up,ANSWERS,answers her upcoming advocacy plan
+185,185,9,Can't wait to see your art - got any previews,Next month I'm having an LGBTQ art show with my paintings,REFERS_BACK,asks for art show previews
+186,186,9,Check out my painting for the art show,got any previews,REFERS_BACK,shares the art show painting
+187,187,9,What inspired you,Check out my painting for the art show,REFERS_BACK,asks what inspired the painting
+188,188,10,I painted this after I visited a LGBTQ center,What inspired you,ANSWERS,answers what inspired the painting
+189,189,8,It really conveys unity and strength,I wanted to capture everyone's unity and strength,CONTINUES,praises the unity in her painting
+191,191,8,Good to talk to you again. What's up? Anything new since last time,Just wanted to say hi,CONTINUES,picks up the greeting she started
+192,192,10,I just joined a new LGBTQ activist group last Tues,Anything new since last time,ANSWERS,answers what is new with her
+193,193,8,Glad to hear you found a great group where you can have an impact,I just joined a new LGBTQ activist group last Tues,REFERS_BACK,reacts to her new activist group
+194,194,10,"Our group, 'Connected LGBTQ Activists', is made of all kinds of people",Want to tell me a bit more about it,ANSWERS,answers more about the activist group
+195,195,9,Have you been part of any events or campaigns lately,"Our group, 'Connected LGBTQ Activists', is made of all kinds of people",REFERS_BACK,asks about group events
+196,196,10,Last weekend our city held a pride parade,Have you been part of any events or campaigns lately,ANSWERS,answers a recent group event
+197,197,8,we went to the beach recently,Last weekend our city held a pride parade,CONTINUES,shares her own recent outing
+198,198,9,What was the best part? Do you do it often with the kids,we went to the beach recently,REFERS_BACK,asks about the beach trip
+199,199,10,Seeing my kids' faces so happy at the beach was the best,What was the best part,ANSWERS,answers the best part of the beach
+200,200,9,Do you have any other summer traditions you all do together,Seeing my kids' faces so happy at the beach was the best,CONTINUES,asks about more summer traditions
+201,201,10,We always look forward to our family camping trip,Do you have any other summer traditions you all do together,ANSWERS,answers their summer tradition
+202,202,8,What's your best camping memory,We always look forward to our family camping trip,REFERS_BACK,asks for her best camping memory
+203,203,10,I'll always remember our camping trip last year when we saw the Perseid meteor shower,What's your best camping memory,ANSWERS,answers her best camping memory
+204,204,9,What did it look like,I'll always remember our camping trip last year when we saw the Perseid meteor shower,REFERS_BACK,asks what the meteor shower looked like
+205,205,10,The sky was so clear and filled with stars,What did it look like,ANSWERS,answers what the meteor shower looked like
+206,206,8,That must've been breathtaking,The sky was so clear and filled with stars,CONTINUES,reacts to the meteor shower description
+207,207,8,Reminds me how awesome life is,That must've been breathtaking,CONTINUES,continues the awe of the moment
+208,208,8,What other good memories do you have that make you feel thankful for life,Reminds me how awesome life is,CONTINUES,asks for more thankful memories
+209,209,10,I'll never forget the day my youngest took her first steps,What other good memories do you have that make you feel thankful for life,ANSWERS,answers another thankful memory
+210,210,8,Those milestones are great reminders of how special our bonds are,I'll never forget the day my youngest took her first steps,CONTINUES,reacts to the milestone memory
+211,211,8,It's special moments like these that make me appreciate life,Those milestones are great reminders of how special our bonds are,CONTINUES,continues the special moments theme
+212,212,8,Lucky you to have such an awesome family,It's special moments like these that make me appreciate life,CONTINUES,reacts to her family appreciation
+213,213,8,I'm really lucky to have my family; they bring so much joy and love,Lucky you to have such an awesome family,CONTINUES,agrees about her lucky family
+214,214,9,Last night was amazing! We celebrated my daughter's birthday with a concert,I'm really lucky to have my family; they bring so much joy and love,CONTINUES,shares a family celebration
+215,215,8,What concert was it,Last night was amazing! We celebrated my daughter's birthday with a concert,REFERS_BACK,asks about the birthday concert
+216,216,9,"It was Matt Patterson, he is so talented",What concert was it,ANSWERS,answers which concert it was
+217,217,9,I went to a pride parade last Friday and it was awesome,What's up with you? Anything interesting going on?,ANSWERS,answers what is new with her
+218,218,9,How did it feel being part of that community,I went to a pride parade last Friday and it was awesome,REFERS_BACK,asks how the parade felt
+219,219,10,"It was so inspiring, Mel! Check out the crowd",How did it feel being part of that community,ANSWERS,answers how the parade felt
+220,220,9,How do you stay inclusive in your work as an artist,it really pushed me to keep fighting for LGBTQ rights,REFERS_BACK,asks about her inclusive art work
+221,221,10,Representing inclusivity and diversity in my art is important to me,How do you stay inclusive in your work as an artist,ANSWERS,answers how her art stays inclusive
+222,222,9,What's the main idea of your art,Representing inclusivity and diversity in my art is important to me,REFERS_BACK,asks the main idea of her art
+223,223,10,My art is about expressing my trans experience,What's the main idea of your art,ANSWERS,answers the main idea of her art
+224,224,8,I'd love to see another painting of yours,My art is about expressing my trans experience,CONTINUES,asks to see another painting
+225,225,10,Here's one- 'Embracing Identity' is all about finding comfort and love in being yourself,I'd love to see another painting of yours,ANSWERS,shares another painting
+226,226,9,How does art help you with your self-discovery and acceptance journey,'Embracing Identity' is all about finding comfort and love in being yourself,REFERS_BACK,asks how art helps her acceptance
+227,227,10,Art's allowed me to explore my transition and my changing body,How does art help you with your self-discovery and acceptance journey,ANSWERS,answers how art helps her journey
+228,228,8,Art can be so healing and a way to really connect with who you are,Art's allowed me to explore my transition and my changing body,CONTINUES,praises art as healing
+229,229,8,It means a lot to share this with you,Art can be so healing and a way to really connect with who you are,CONTINUES,thanks her for the art appreciation
+230,230,7,Feel free to reach out any time,It means a lot to share this with you,CONTINUES,closes the warm exchange
+231,231,10,"Hey Mel! How're ya doin'? Recently, I had a not-so-great experience on a hike",Feel free to reach out any time,CONTINUES,picks up after the sign-off with news
+232,232,9,sorry about the hike. It sucks when people are so closed-minded,I ran into a group of religious conservatives who said something that really upset me,REFERS_BACK,responds to her hike experience
+233,233,9,Can't wait to see your pottery project,"FYI, I finished another pottery project - want to see a pic?",ANSWERS,accepts seeing the pottery pic
+234,234,9,Pretty proud of it! It was a great experience. Thoughts?,Can't wait to see your pottery project,REFERS_BACK,shares the pottery project pic
+236,236,9,"Thanks, Caroline! I'm obsessed with those","That bowl is awesome, Mel! What gave you the idea for all the colors and patterns",REFERS_BACK,answers Caroline's question about the bowl
+237,237,8,You put so much effort and passion into it,painting helps me express my feelings and be creative,CONTINUES,praises her creative effort
+238,238,8,Your words really mean a lot,Your creativity really shines,ANSWERS,thanks her for the creativity praise
+239,239,8,Glad you found something that makes you so happy,brings me so much happiness and fulfillment,CONTINUES,reacts to her art fulfillment
+240,240,8,Life's tough but it's worth it when we have things that make us happy,Surrounding ourselves with things that bring us joy is important,CONTINUES,agrees on finding joy in life
+241,241,8,Finding those happy moments and clinging to them is key,Life's tough but it's worth it when we have things that make us happy,CONTINUES,continues the happy moments theme
+242,242,7,You make life's struggles more bearable,I'm lucky to have people like you to remind me,CONTINUES,agrees she makes struggles bearable
+243,243,8,It means a lot having you in my corner,You make life's struggles more bearable,CONTINUES,thanks her for being in her corner
+244,244,7,"I appreciate our friendship too, Caroline",Appreciate our friendship,ANSWERS,echoes the friendship appreciation
+245,245,8,We had a blast last year at the Pride fest,You've always been there for me,CONTINUES,shares a shared Pride fest memory
+246,246,8,That was a blast! So much fun with the whole gang,We had a blast last year at the Pride fest,CONTINUES,continues the Pride fest memory
+247,247,8,"We could do a family outting, or wanna plan something special",Wanna do a family outing this summer?,ANSWERS,answers the summer outing idea
+248,248,9,"Sounds great, Caroline! Let's plan something special",What do you think?,ANSWERS,agrees to plan something special
+249,249,7,We'll make some awesome memories,Let's plan something special,CONTINUES,agrees to make memories
+250,250,7,I'll start thinking about what we can do,We'll make some awesome memories,CONTINUES,commits to planning the trip
+251,251,7,Can't wait for the trip,I'll start thinking about what we can do,CONTINUES,looks forward to the planned trip
+252,252,3,I took the first step towards becoming a mom - I applied to adoption agencies,Can't wait for the trip,CONTINUES,picks up after the trip planning
+253,253,9,congrats! So proud of you for taking this step,I applied to adoption agencies,REFERS_BACK,congratulates her adoption application
+254,254,9,Exciting but kinda nerve-wracking,How does it feel?,ANSWERS,answers how adoption feels and her pet
+255,255,8,they're good- we got another cat named Bailey too,How are your pets?,ANSWERS,answers about her pets
+256,256,9,funniest thing,pic of Oliver,REFERS_BACK,asks about the shared cat pic
+257,257,9,He hid his bone in my slipper once,funniest thing,ANSWERS,answers the funniest Oliver story
+258,258,9,I used to go horseback riding with my dad when I was a kid,Almost as silly as when I got to feed a horse a carrot,REFERS_BACK,shares her own horseback riding memory
+259,259,8,Here's a photo of my horse painting I did recently,I've always had a love for horses!,CONTINUES,shares her horse painting
+260,260,9,Love all the details and how you got the horse's grace and strength,Here's a photo of my horse painting I did recently,REFERS_BACK,comments on the horse painting
+261,261,8,"Yeah, I love to. It's peaceful and special",Do you like painting animals?,ANSWERS,answers she loves painting animals
+262,262,9,Painting's great for expressing myself. I love creating art,Do you like to paint too?,ANSWERS,answers that she loves painting
+263,263,8,"The blue's really powerful, huh? How'd you feel while painting it",Here's a recent self-portrait I made last week,REFERS_BACK,comments on the shared self-portrait
+264,264,9,I felt liberated and empowered doing it,How'd you feel while painting it,ANSWERS,answers how she felt painting
+265,265,9,Art's awesome for showing us who we really are,Painting helps me explore my identity and be true to myself,CONTINUES,praises art for self-discovery
+266,266,9,Art gives me a sense of freedom,What else helps you out?,ANSWERS,answers what else helps her
+267,267,8,You really care about being real and helping others,"Art gives me a sense of freedom, but so does having supportive people",CONTINUES,praises her authentic living
+268,268,8,I really appreciate it. Excited for the future!,Wishing you the best on your adoption journey!,ANSWERS,thanks her for the adoption wish
+269,269,7,I'm here for you. Take care of yourself,Bye!,CONTINUES,responds to her goodbye
+270,270,10,I went hiking last week and got into a bad spot with some people,Take care of yourself,CONTINUES,picks up after the sign-off with news
+271,271,9,Sorry that happened to you. It's tough when those things happen,I went hiking last week and got into a bad spot with some people,REFERS_BACK,responds to her hike incident
+272,272,9,That plate is awesome! Did you make it,What do you think of this?,REFERS_BACK,reacts to the shared pottery plate
+273,273,10,"Yeah, I made it in pottery class yesterday",Did you make it?,ANSWERS,confirms she made the plate
+274,274,8,"Nah, I haven't. I've been busy painting",Have you tried it yet?,ANSWERS,answers she hasn't tried pottery
+275,275,9,"Those colors are so vivid, it really looks like a real sunset",here's something I just finished,REFERS_BACK,comments on the shared painting
+276,276,10,I painted it after I visited the beach last week,What gave you the idea to paint it?,ANSWERS,answers what inspired the sunset painting
+277,277,9,the beach really inspired you. The art really took me to that moment,I painted it after I visited the beach last week,CONTINUES,reacts to the beach-inspired painting
+278,278,8,It means a lot to me that you can feel the sense of peace and serenity,The art really took me to that moment and I can feel the serenity,CONTINUES,thanks her for feeling the painting
+279,279,9,Art is so cool like that - it connects us and helps us understand each other,It means a lot to me that you can feel the sense of peace and serenity,CONTINUES,continues the art connection theme
+280,280,8,Volunteering and making a difference- it's so heartwarming,spending the day with my fam volunteering at a homeless shelter,REFERS_BACK,praises her volunteering
+281,281,9,What made you decide to transition and join the transgender community,You're an inspiration to us all!,REFERS_BACK,asks about her transition decision
+282,282,10,"Finding a community where I'm accepted, loved and supported has really meant a lot",What made you decide to transition and join the transgender community,ANSWERS,answers why the community matters
+283,283,8,Can you tell me more about why it's special to you,Stuff like this mural are really special to me!,REFERS_BACK,asks more about the mural
+284,284,10,The rainbow flag mural is important to me as it reflects the courage and strength,Can you tell me more about why it's special to you,ANSWERS,answers why the mural is special
+285,285,8,I'm in awe of your courage as a trans person,"The eagle symbolizes freedom and pride, representing my own resilience",CONTINUES,praises her courage and resilience
+286,286,9,I made this stained glass window to remind myself and others,Have you made any more art lately?,ANSWERS,answers with her new stained glass art
+287,287,9,What inspired it,I made this stained glass window to remind myself and others,REFERS_BACK,asks what inspired the stained glass
+288,288,10,It was made for a local church and shows time changing our lives,What inspired it,ANSWERS,answers what inspired the stained glass
+289,289,8,All those colors are incredible and the story it tells is so inspiring,shows time changing our lives. I made it to show my own journey,CONTINUES,praises the stained glass story
+290,290,8,"It's a symbol of togetherness, to celebrate differences",All those colors are incredible and the story it tells is so inspiring,CONTINUES,explains the symbolism of the art
+291,291,9,Where did you find it,I'd love to make something like this next!,REFERS_BACK,asks where she found the art
+292,292,10,I was out walking in my neighborhood when I came across this cool rainbow sidewalk,Where did you find it,ANSWERS,answers where she found the rainbow sidewalk
+293,293,8,Art can be in the most unlikely places,I was out walking in my neighborhood when I came across this cool rainbow sidewalk,CONTINUES,agrees art appears in unlikely places
+294,294,8,Art can be a real mood-booster,Art can be in the most unlikely places,CONTINUES,continues the art-in-places theme
+295,295,8,The colors are so bright and the flowers are so pretty,I saw someone drawing on the ground the other day and it made me so happy,CONTINUES,comments on the shared flower art
+296,296,8,Art gives me so much joy. It helps me show my feelings,The colors are so bright and the flowers are so pretty,CONTINUES,continues the art joy theme
+297,297,9,did you make that? It looks so real,Art gives me so much joy. It helps me show my feelings,REFERS_BACK,asks if she made the flower art
+298,298,10,"Yeah, definitely! Drawing flowers is one of my faves",did you make that? It looks so real,ANSWERS,confirms she made the flower art
+299,299,9,Painting landscapes and still life is my favorite!,"What about you, Mel? What type of art do you love?",ANSWERS,answers her favorite art type
+300,300,9,Any more paintings coming up,Painting landscapes and still life is my favorite!,REFERS_BACK,asks about more paintings
+301,301,9,I'm feeling inspired by autumn so I'm planning a few,Any more paintings coming up,ANSWERS,answers her upcoming paintings
+302,302,10,I'm putting together an LGBTQ art show next month,You got any cool art projects coming up?,ANSWERS,answers her upcoming art show
+303,303,9,"Wow, Caroline, that's awesome! Can't wait to see your show",I'm putting together an LGBTQ art show next month,REFERS_BACK,reacts to her LGBTQ art show
+304,304,9,"Yeah Mel, stoked! Gonna be a great night featuring LGBTQ artists",Can't wait to see your show - the LGBTQ community needs more platforms like this,CONTINUES,continues the LGBTQ art show plan
+305,305,3,What's been up since we talked?,let's make it happen,CONTINUES,reopens the conversation after a pause
+306,306,10,I took my kids to a park yesterday,What's been up since we talked?,ANSWERS,answers what she has been doing
+307,307,9,"Wow, your kids had so much fun at the park",I took my kids to a park yesterday,REFERS_BACK,reacts to the park outing
+308,308,10,"That sounds great, Caroline. Volunteering is a great way to meet people",A lot happened since our last chat. I've been chasing my ambitions and had the chance to volunteer at an LGBTQ+ youth center,CONTINUES,reacts to her volunteering
+309,309,9,I loved it. It was awesome to see how strong the young people were,How did you feel about your time there? Anything that sticks out to you?,ANSWERS,answers how she felt volunteering
+310,310,9,Was connecting with those young folks meaningful for you,I loved it. It was awesome to see how strong the young people were,REFERS_BACK,asks if connecting was meaningful
+311,311,10,It was so special to me. It reminded me of my own struggles in the past,Was connecting with those young folks meaningful for you,ANSWERS,answers the meaning of connecting
+312,312,9,That's great. Sharing your story and support might make a difference for a long time. What do you hope to do next time,It was so special to me. It reminded me of my own struggles in the past,REFERS_BACK,reacts and asks about next time
+313,313,10,I'm definitely carrying on volunteering at the youth center,What do you hope to do next time,ANSWERS,answers her next volunteering plan
+314,314,9,Any specific projects or activities you're looking forward to there,I'm definitely carrying on volunteering at the youth center,REFERS_BACK,asks about specific projects
+315,315,10,We're putting together a talent show for the kids next month,Any specific projects or activities you're looking forward to there,ANSWERS,answers a specific volunteering project
+316,316,8,"That's so cool, Caroline! That's a great way to show off",We're putting together a talent show for the kids next month,CONTINUES,praises the talent show plan
+317,317,9,Wow! Did you see that band?,You know I love live music. Can't wait to hear about it,REFERS_BACK,asks about the shared band pic
+318,318,9,"Yeah, that pic was from a show I went to",Did you see that band,ANSWERS,answers the pic was from a show
+319,319,9,"Wow, what a fun moment! What's the band?",that pic was from a show I went to,REFERS_BACK,asks which band it was
+320,320,9,"""Summer Sounds""- The playing an awesome pop song",What's the band,ANSWERS,answers the name of the band
+321,321,8,That sounds great! Music brings us together and brings joy,"""Summer Sounds""- The playing an awesome pop song that got everyone dancing",CONTINUES,reacts to the band description
+322,322,9,Cool! What type of music do you play?,Playing and singing let me express myself and connect with others,REFERS_BACK,asks what music she plays
+323,323,10,Guitar's mostly my thing. Playing it helps me get my emotions out,What type of music do you play,ANSWERS,answers what instrument she plays
+324,324,9,That's awesome! What type of guitar? Been playing long?,Guitar's mostly my thing,REFERS_BACK,asks about her guitar
+325,325,10,I started playing acoustic guitar about five years ago,What type of guitar? Been playing long,ANSWERS,answers how long she has played guitar
+326,326,9,"Music's amazing, isn't it? Any songs that have deep meaning for you?",it's been a great way to express myself and escape into my emotions,REFERS_BACK,asks for meaningful songs
+327,327,10,"Yeah totally! ""Brave"" by Sara Bareilles has a lot of significance for me",Any songs that have deep meaning for you,ANSWERS,answers a meaningful song
+328,328,8,"That's a gorgeous song, Caroline. It really fits with your journey and your determination to make a difference","""Brave"" by Sara Bareilles has a lot of significance for me",CONTINUES,praises the meaningful song
+329,329,8,"Thanks, Melanie! Appreciate it. You play any instruments?",Music can be so inspiring and uplifting,CONTINUES,thanks her and asks about instruments
+330,330,10,"Yeah, I play clarinet! Started when I was young",You play any instruments,ANSWERS,answers she plays clarinet
+331,331,9,Cool! Got any fav tunes?,"Yeah, I play clarinet! Started when I was young",REFERS_BACK,asks for favorite tunes
+332,332,10,I'm a fan of both classical like Bach and Mozart,Got any fav tunes,ANSWERS,answers her favorite tunes
+333,333,3,"Hey Mel, long time no chat!",I'm a fan of both classical like Bach and Mozart,CONTINUES,starts a new chat after a break
+334,334,10,"That pic is so beautiful, the colors really pop",we went biking and saw some pretty cool stuff,REFERS_BACK,reacts to the shared biking pic
+335,335,9,"Melanie, that photo's amazing! I love all the yellow leaves","We went camping with the kids a few weeks ago, had a blast exploring the forest",REFERS_BACK,reacts to the camping photo
+336,336,9,"Thanks, Caroline! It's awesome seeing the kids get excited learning something new about nature","Melanie, that photo's amazing! I love all the yellow leaves",ANSWERS,thanks Caroline for the photo praise
+337,337,10,I'm inspired seeing my work make a difference for the LGBTQ+ community,What inspires you with your volunteering,ANSWERS,answers what inspires her volunteering
+338,338,9,"Wow, Caroline, that looks awesome! I love how it shows the togetherness and power you were talking about. How long have you been creating art",I'm inspired seeing my work make a difference for the LGBTQ+ community,REFERS_BACK,reacts then asks about her art
+339,339,10,Since I was 17 or so. I find it soempowering and cathartic,How long have you been creating art,ANSWERS,answers how long she has created art
+340,340,9,"Seven years now, and I've finally found my real muses: painting and pottery",How long have you been into art,ANSWERS,answers how long she has been into art
+341,341,9,"Melanie, those bowls are amazing! They each have such cool designs",Check out my pottery creation in the pic!,REFERS_BACK,comments on the shared pottery pic
+342,342,9,"Thanks, Caroline! It has really helped me out. I love how it's both a creative outlet and a form of therapy. Have you ever thought about trying it or another art form?",Painting and drawing have helped me express my feelings and explore my gender identity,REFERS_BACK,responds then asks if she tried pottery
+343,343,9,"I haven't done pottery yet, but I'm game for trying new art",Have you ever thought about trying it or another art form,ANSWERS,answers she hasn't tried pottery yet
+344,344,9,"Wow, Caroline! This painting is awesome. Love the red and blue. What gave you the idea?",Check out this piece I made!,REFERS_BACK,comments on the shared painting
+345,345,10,"Thanks, Melanie! I made this painting to show my path as a trans woman",What gave you the idea,ANSWERS,answers what inspired the painting
+346,346,9,"Wow, Caro, that painting is amazing! You've made so much progress. I'm super proud of you for being your true self. What effect has the journey had on your relationships?","The red and blue are for the binary gender system, and the mix of colors means smashing that rigid thinking",CONTINUES,praises and asks about relationships
+347,347,10,"Thanks, Melanie. It's definitely changed them. Some close friends kept supporting me",What effect has the journey had on your relationships?,ANSWERS,answers the effect on her relationships
+348,348,8,"Caroline, it's got to be tough dealing with those changes. Glad you've found people who uplift and accept you! Here's to a good time at the café last weekend - they even had thoughtful signs like this! It brings me so much happiness","Some close friends kept supporting me, but a few weren't able to handle it",CONTINUES,responds and shares a café sign
+349,349,9,"Whoa, Mel, that sign looks serious. Did anything happen?",Here's to a good time at the café last weekend - they even had thoughtful signs like this,REFERS_BACK,reacts to the shared café sign
+350,350,9,"The sign was just a precaution, I had a great time. But thank you for your concern, you're so thoughtful!",Did anything happen,ANSWERS,answers nothing happened at the café
+351,351,8,Phew! Glad it all worked out and you had a good time at the park!,"The sign was just a precaution, I had a great time",CONTINUES,reacts to her good time
+352,352,8,"Yeah, it was so much fun! Those joyful moments definitely show us life's beauty.",Glad it all worked out and you had a good time at the park,CONTINUES,continues the joyful moments theme
+353,353,10,"Hey Mel, what's up? Long time no see! I just contacted my mentor for adoption advice",Those joyful moments definitely show us life's beauty,CONTINUES,signals a gap then shares adoption news
+354,354,9,"Hey Caroline! Great to hear from you! Wow, what an amazing journey. Congrats!",I'm ready to be a mom and share my love and family,REFERS_BACK,congratulates her adoption journey
+355,355,9,"Thanks, Melanie! I'm stoked to start this new chapter. It's been a dream to adopt","Wow, what an amazing journey. Congrats!",CONTINUES,continues the adoption excitement
+356,356,9,"Yeah, a buddy of mine adopted last year","Do you have any experience with adoption, or know anyone who's gone through the process?",ANSWERS,answers she knows someone who adopted
+357,357,9,"That's great news about your friend! It can be tough, but so worth it",a buddy of mine adopted last year. It was a long process,REFERS_BACK,reacts to her friend's adoption
+358,358,9,"Thanks, Caroline! Appreciate your help. Got any tips for getting started on it?","If you ever do it, let me know — I'd love to help in any way I can",REFERS_BACK,asks for adoption tips
+359,359,10,Yep! Do your research and find an adoption agency or lawyer,Got any tips for getting started on it,ANSWERS,answers with adoption tips
+360,360,9,"Thanks for the tip, Caroline. Doing research and readying myself emotionally makes sense. I'll do that. BTW, recently I had a setback. Last month I got hurt and had to take a break from pottery, which I use for self-expression and peace",Do your research and find an adoption agency or lawyer. They'll help with the process,CONTINUES,agrees then shares her setback
+361,361,9,"Oh man, sorry to hear that, Melanie. I hope you're okay. Pottery's a great way to relax, so it must have been tough taking a break. Need any help?",recently I had a setback. Last month I got hurt and had to take a break from pottery,REFERS_BACK,responds to her pottery setback
+362,362,9,"Thanks, Caroline. It was tough, but I'm doing ok. Been reading that book you recommended a while ago and painting to keep busy",Need any help?,ANSWERS,answers she is doing ok
+363,363,9,Cool that you have creative outlets. Got any paintings to show? I'd love to check them out,Been reading that book you recommended a while ago and painting to keep busy,REFERS_BACK,asks for paintings to show
+364,364,9,"Yeah, Here's one I did last week. It's inspired by the sunsets. The colors make me feel calm. What have you been up to lately, artistically?",Got any paintings to show? I'd love to check them out,ANSWERS,shares a painting and asks about hers
+365,365,9,"Wow Mel, that's stunning! Love the colors and the chilled-out sunset vibe. What made you paint it?",Here's one I did last week. It's inspired by the sunsets. The colors make me feel calm,REFERS_BACK,comments on the shared painting
+366,366,10,"Thanks, Caroline! I painted it because it was calming. I've done an abstract painting too, take a look! I love how art lets us get our emotions out",What made you paint it,ANSWERS,answers why she painted the sunset
+367,367,9,"Wow, that looks great! The blue adds so much to it. What feelings were you hoping to portray?","I've done an abstract painting too, take a look! I love how art lets us get our emotions out",REFERS_BACK,asks about the abstract painting feelings
+368,368,10,I wanted a peaceful blue streaks to show tranquility,What feelings were you hoping to portray,ANSWERS,answers the feelings in her painting
+369,369,9,"Yeah, it's very calming. It's awesome how art can show emotions. By the way, I went to a poetry reading last Fri - it was really powerful! Ever been to one?",I wanted a peaceful blue streaks to show tranquility,CONTINUES,agrees art shows emotions then shares poetry reading
+370,370,9,"Nope, never been to something like that. What was it about? What made it so special?",I went to a poetry reading last Fri - it was really powerful! Ever been to one?,ANSWERS,answers she has never been to one
+371,371,9,It was a transgender poetry reading where transgender people shared their stories through poetry,"Nope, never been to something like that. What was it about? What made it so special?",ANSWERS,answers what the poetry reading was about
+372,372,9,"Wow, sounds amazing! What was the event like? Those posters are great!",It was a transgender poetry reading where transgender people shared their stories through poetry,REFERS_BACK,reacts to the poetry reading
+373,373,9,The room was electric with energy and support! The posters were amazing,"Wow, sounds amazing! What was the event like? Those posters are great!",ANSWERS,describes the poetry reading event
+374,374,9,"That's awesome, Caroline! You drew it? What does it mean to you?",It inspired me to make some art,REFERS_BACK,asks about her new art
+375,375,10,"Thanks, Melanie! Yeah, I drew it. It stands for freedom and being real",What does it mean to you,ANSWERS,answers what the art means
+376,376,8,I love it. Showing off our true selves is the best thing ever,It stands for freedom and being real. It's like a nudge to always stay true to myself,CONTINUES,praises her self-expression
+377,377,9,"Yep, Melanie! Being ourselves is such a great feeling",Showing off our true selves is the best thing ever,CONTINUES,agrees about being yourself
+378,378,9,"Yep, Caroline. Life's about learning and exploring. Glad we can be on this trip together",Being ourselves is such a great feeling. It's an ongoing adventure of learning and growing,CONTINUES,agrees on life as learning
+379,379,3,"Hey Caroline, that roadtrip this past weekend was insane!",Glad we can be on this trip together,CONTINUES,signals a new topic since last chat
+380,380,10,"Oops, sorry 'bout the accident! Must have been traumatizing for you guys",We were all freaked when my son got into an accident,REFERS_BACK,responds to the son's accident
+381,381,9,"Yeah, our trip got off to a bad start. I was really scared when we got into the accident",Must have been traumatizing for you guys,ANSWERS,answers how the accident felt
+382,382,9,"Glad your son is okay, Melanie. Life's unpredictable, but moments like these remind us how important our loved ones are","I was really scared when we got into the accident. Thankfully, my son's ok",REFERS_BACK,responds to the accident scare
+383,383,9,"Yeah, you're right, Caroline. Family's super important to me",moments like these remind us how important our loved ones are. Family's everything,ANSWERS,agrees family is important
+384,384,9,"The kids look so cute, Mel! I bet they bring lots of joy. How did they handle the accident","Thankfully, they enjoyed the Grand Canyon a lot",REFERS_BACK,comments on the shared kids photo
+385,385,9,Thanks! They were scared but we reassured them and explained their brother would be OK,How did they handle the accident,ANSWERS,answers how the kids handled it
+386,386,9,Kids are amazingly resilient in tough situations,They were scared but we reassured them and explained their brother would be OK,REFERS_BACK,praises the kids' resilience
+387,387,9,They're really amazing. Wish I was that resilient too,Kids are amazingly resilient in tough situations,ANSWERS,agrees kids are resilient
+388,388,9,Our loved ones give us strength to tackle any challenge,they give me the strength to keep going,REFERS_BACK,extends the strength theme
+389,389,9,"Yeah, Caroline. Totally agree. They're my biggest motivation and support",Our loved ones give us strength to tackle any challenge,ANSWERS,agrees loved ones give strength
+390,390,9,"It's so sweet to see your love for your family, Melanie. They really are your rock",They're my biggest motivation and support,REFERS_BACK,comments on her family love
+391,391,9,"Thanks, Caroline. They're a real support. Appreciate them a lot",They really are your rock,ANSWERS,thanks her for the family praise
+392,392,9,"Glad you've got people to lean on, Melanie. It helps during tougher times",They're a real support. Appreciate them a lot,REFERS_BACK,responds to her family appreciation
+393,393,9,Yeah for sure. Having my fam around helps a lot. It makes hard times easier,It helps during tougher times,ANSWERS,agrees support helps in hard times
+394,394,9,"Wow, great pic! Is that recent? Looks like you all had fun!",Having my fam around helps a lot. It makes hard times easier,CONTINUES,shifts to a shared family pic
+395,395,9,"Thanks, Caroline! Yup, we just did it yesterday! The kids loved it and it was a nice way to relax after the road trip",Is that recent? Looks like you all had fun,ANSWERS,answers the pic is recent and fun
+396,396,9,"Glad you got some R&R after the drive. Nature sure seems to refresh us, huh?",it was a nice way to relax after the road trip,REFERS_BACK,reacts to her post-trip relaxation
+397,397,9,Absolutely! It really helps me reset and recharge,"Nature sure seems to refresh us, huh",ANSWERS,agrees nature refreshes her
+398,398,9,"Wow, that's awesome! What do you love most about camping with your fam","I love camping trips with my fam, 'cause nature brings such peace and serenity",REFERS_BACK,asks what she loves about camping
+399,399,10,"It's a chance to be present and together. We bond over stories, campfires and nature",What do you love most about camping with your fam,ANSWERS,answers what she loves about camping
+400,400,9,"That's so peaceful and calming, Melanie! I can picture waking up to nature","We bond over stories, campfires and nature. It's so peaceful waking up to the sound of birds",REFERS_BACK,reacts to her camping description
+401,401,9,"Thanks, Caroline! This is a great time. Nature and quality time, can't beat it!","It's great that you get to spend quality, tranquil time with your family",ANSWERS,thanks her for the camping praise
+402,402,8,Yeah totally! They're priceless. Lucky you!,"Nature and quality time, can't beat it",CONTINUES,agrees nature and family time are priceless
+403,403,3,Woohoo Melanie! I passed the adoption agency interviews last Friday!,They're priceless. Lucky you,CONTINUES,signals a new adoption update
+404,404,10,"Congrats, Caroline! Adoption sounds awesome. I'm so happy for you",I passed the adoption agency interviews last Friday,REFERS_BACK,congratulates her adoption interviews
+405,405,10,"Thanks so much, Melanie! It's beautiful! It really brings home how much love's in families","These figurines I bought yesterday remind me of family love. Tell me, what's your vision for the future",REFERS_BACK,responds to the family figurines
+406,406,9,"Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family",I hope to build my own family and put a roof over kids who haven't had that before,REFERS_BACK,responds to her adoption vision
+407,407,10,"Thanks, Melanie. My dream is to create a safe and loving home for these kids",Giving a home to needy kids is such a loving way to build a family,ANSWERS,answers her adoption dream
+408,408,9,"I totally agree, Caroline. Everyone deserves that. It's awesome to see how passionate you are about helping these kids",Love and acceptance should be everyone's right,ANSWERS,agrees everyone deserves a loving home
+409,409,9,"Thanks, Mel. Finding self-acceptance was a long process, but now I'm ready to offer love and support",It's awesome to see how passionate you are about helping these kids,REFERS_BACK,responds to her passion praise
+410,410,9,"That must have been tough for you, Caroline. Respect for finding acceptance and helping others with what you've been through",Finding self-acceptance was a long process,REFERS_BACK,responds to her self-acceptance journey
+411,411,10,"Thanks, Melanie. Transitioning wasn't easy and acceptance wasn't either",Respect for finding acceptance and helping others with what you've been through,ANSWERS,answers about her transition
+412,412,9,"I'm so happy for you, Caroline. You found your true self and now you're helping others","the help I got from friends, family and people I looked up to was invaluable",REFERS_BACK,praises her journey and helping others
+413,413,9,"Thanks, Melanie. Your support really means a lot. This journey has been amazing",You found your true self and now you're helping others. You're so inspiring,ANSWERS,thanks her for the support and praise
+414,414,9,Absolutely! I'm so glad we can always be there for each other,Your support really means a lot,ANSWERS,agrees they support each other
+415,415,9,"Glad you agree, Caroline. Appreciate the support of those close to me. Their encouragement made me who I am",I'm so glad we can always be there for each other,REFERS_BACK,responds to mutual support
+416,416,9,Glad you had support. Being yourself is great!,Appreciate the support of those close to me. Their encouragement made me who I am,ANSWERS,responds to her support gratitude
+417,417,9,"Yeah, that's true! It's so freeing to just be yourself and live honestly",Being yourself is great,ANSWERS,agrees being yourself is freeing
