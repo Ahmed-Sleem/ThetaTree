@@ -1,6 +1,13 @@
 # ThetaTree vision v4: the single spec (2026-12-30, revised in round 7). Supersedes all earlier label and test designs for the new model.
 Plain language. If an older file disagrees with this one, this file wins.
 
+**Round 8 status (D67, 2027-01-01): the target is the labeller typed score r(i,t) from full rescoring with a 20-step future window. The D65 formula is withdrawn.**
+- A label row = at step t, the next message t+1 depends on earlier message i, score 1 to 10. No row = 0.
+- Every step is judged. No carry-forward. The last message has no rows.
+- Labels are written by hand, with two exact quotes per row (checked by scripts/check_r_v4.py).
+- The dense trajectory r(i, t) used by the model is produced by the checker (--write-gz): every pair i <= t, 0 where there is no row.
+- Prompt: research/PROMPT_DATASET_V4_SPARSE.md. Older labels and the older method are superseded.
+
 **Round 7 status (user decisions, see DECISIONS D60):**
 - The context rule (last 20 messages plus 10 open-topic messages) is REMOVED. It was proposed by the assistant in round 6, not given by the user. It is not in force.
 - Each step, ALL old messages get a new r. Retrieval later has every message with every r to choose from.
@@ -16,25 +23,24 @@ Plain language. If an older file disagrees with this one, this file wins.
 ## 1. The idea in one paragraph
 A chat grows one message at a time. At every moment, each message has a score r from 0 to 10 saying how likely it is to be reused later, given the current context. When new messages arrive, the scores of old messages can go up, go down, or stay the same, because the context changed (for example, an old topic comes back, or fades). The model learns to predict these scores one message at a time, and the scores are tested on held-out conversations. Our labels, made by our labelling agent, are the ground truth for this project.
 
-## 2. Definitions
-- **r(i, t)**: the score of message i after message t has arrived (t >= i). Integer 0 to 10. This is "the current r" at step t.
-- **Relative**: r is relative to the conversation. Inside one conversation, 10 means the most reusable message in that conversation so far, 0 the least. Conversations do not affect each other. Nothing is normalised across conversations.
-- **Usefulness at step t (round 7, replaces the context rule)**: r(i, t) = how useful message i is for the future message(s) that come after step t, as judged by the labeller who SEES those future message(s). Whole numbers 0 to 10. Relative inside the conversation. The number of future messages the labeller sees (one, or more) is an OPEN decision (see ARCH_OPTIONS_V5 / D60).
-- **All old messages are re-scored at each step.** Nothing is frozen by topic or by position. The retrieval step later uses all messages with all their r values.
-- **Carry-forward**: r(i, t) equals the last value written for message i at or before step t. A message's value does not change unless a later step changes it.
+## 2. Definitions (LOCKED, D65)
+- **r(i, t), the target (D67, supersedes D65 and D64 for R)**: the labeller's typed score, 0 to 10, for every earlier message i <= t at every step t. At step t the labeller reads the next 20 messages (the future window) and rescores every earlier message by how useful it is for that future. Whole numbers. No formula is applied. No carry-forward is applied by a script.
+- **Dependency rows (D64)** remain available as a cross-check only.
+- **Relative**: inside one conversation. Nothing is normalised across conversations.
+- **Every step is a new value.** R(i, t) changes as t moves toward a future use (it rises as the use gets closer). The trajectory over all t is the multi-label history of each message.
 
 ## 3. Labels (dataset v3, dynamic)
 - PENDING (round 7): the labelling run must be redone with the new definition (future-aware, all old messages scored each step). The old v3 labels (context rule) are NOT the new definition. The labelling prompt will be rewritten after the user decides the lookahead length and the output format.
 - Old scheme (superseded, kept for history only): arrival score in `new_r.csv`, changes in `updates.csv` with a reason, limited to the context rule.
-- The full history r(i, t) for every pair is built by `scripts/build_r_trajectories.py` (carry-forward). The full history is stored compressed (gzip) under `datasets/thetatree-locomo-r-v3/trajectories/`, so anyone can use it. It is about 1.8 million (step, message) values in total across the 10 conversations.
+- The full history r(i, t) is the labeller typed score trajectory (D67). No script computes it from dependency rows. The full history is stored compressed (gzip) under `datasets/thetatree-locomo-r-v3/trajectories/`, so anyone can use it. It is about 1.8 million (step, message) values in total across the 10 conversations.
 - No citation counts, no questions, no evidence, no old labels are used anywhere in the new labels.
 
 ## 4. Training and testing protocol (prefix protocol)
 - Conversations are processed one at a time, in order. Inside a conversation, the input is one message at a time: message 1, then messages 1 and 2, then 1 to 3, and so on. After each new message t, the model outputs a score for EVERY message i <= t: r_hat(i, t).
-- The target at step t is the carry-forward label r(i, t) for each i <= t.
+- The target at step t is the labeller score r(i, t) for each i <= t (D67).
 - The model never sees a later message when it outputs at step t.
 - Then the next conversation starts. Training and testing use the same protocol. Nothing is shared across conversations, except the model's weights (training) and the fixed rules.
-- Evaluated pairs: all (i, t) with i <= t. Primary test value: the carry-forward label at each step.
+- Evaluated pairs: all (i, t) with i <= t. Primary test value: R(i, t) at each step.
 
 ## 5. The model (LOCKED in round 7, decision D63)
 Causal re-run attention. The user chose this design (round 7). Code: `thetatree/dyn_model.py`.
@@ -50,7 +56,7 @@ Causal re-run attention. The user chose this design (round 7). Code: `thetatree/
 
 ## 6. Imbalance and bias (techniques)
 - Bins of the target: 0 to 3, 4 to 6, 7 to 8, 9 to 10. Class weights per bin are computed on the TRAINING pool only (inverse frequency), and applied to the loss.
-- Dropout 0.2, weight decay, early stopping on dev conversations.
+- Dropout 0.2, weight decay. No dev set and no early stopping (D67): a fixed number of passes, recorded in the config before training.
 - Bias check (every result): mean of r_hat minus mean of r, per bin and per conversation. Report it.
 - Sampling: all pairs are used; weights handle imbalance. No test data is used to set weights.
 
@@ -70,15 +76,16 @@ Causal re-run attention. The user chose this design (round 7). Code: `thetatree/
 - Length: r_len(i, t) = 10 * rank of log length of message i among messages <= t.
 - Constant: predict the training mean. Shows the floor.
 
-## 9. Splits and CV
-- Approved split (CONTRACT_V3 §13.2 and `datasets/thetatree-locomo-r/split.csv`): train conv-26, 42, 43, 48, 49, 50; dev conv-30, 44; test conv-41, 47.
-- Main evidence: grouped 5-fold cross-validation over the 10 conversations in the five fixed pairs (D51), with nested selection of hyperparameters inside each training pool. Test conversations are reported separately as the fixed holdout.
+## 9. Splits (D67, three conversations)
+- TRAIN: conv-49, conv-42. TEST: conv-48 (touched once, at the end). No dev set; no early stopping; fixed number of passes set before training and recorded in the config (value still to be chosen).
+- The old ten-conversation split and five-fold CV (D51) are superseded.
+- Limits stated in every report: one test conversation, noisy results.
 
-## 10. Pass rule (APPROVED in round 6; margin raised from 0.05 to 0.10 by choice, see note)
-- The model beats the best control on pooled Spearman by at least 0.10 (round 6: raised from 0.05 for a research-grade gap, because the length control alone reaches about 0.56 on early data, so a small gap is not reliable evidence), the paired bootstrap CI is above 0, and it does so in at least 3 of the 5 folds.
-- Bias per bin within 1 point.
-- Overfit gap below 0.10.
-- Length partial correlation above 0 with the CI excluding 0.
+## 10. Pass rule (D69, three conversations)
+- The model beats the best control (recency, length, or constant) on TEST Spearman (conv-48) by at least 0.10, and the 95% paired bootstrap interval over steps is above 0.
+- Passes set before training: 100 passes over conv-49 and conv-42 (no dev set, no early stopping).
+- Bias per bin within 1 point; overfit gap below 0.10; length partial correlation above 0 with its interval excluding 0 (unchanged).
+- Limit stated in every report: one test conversation, noisy results.
 
 ## 11. Out of scope in this round
 - Retrieval (Recall at a word budget, nDCG, MRR) is a separate test after the scorer passes. The scorer alone is tested now.

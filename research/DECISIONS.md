@@ -458,3 +458,63 @@ Stages, each a separate function so variants can be tried and compared:
 - Technical choices (assistant, recorded): chunked training with per-chunk backward (memory on GPU); chunk size 32; pre-norm layers; age bucket edges as in D62 notes.
 - Code: `thetatree/dyn_model.py`. Tests: `tests/test_dyn_model.py` (causality, prefix equivalence, chunking, age buckets, size, gradients), `tests/test_dyn_train.py` (chunked gradient equals full gradient), `tests/test_dyn_gpu.py` (GPU, runs only with CUDA).
 - Smoke: dummy data, on Kaggle GPU via the workflow `kaggle-dyn-v4.yml` with input smoke=true. Numbers from dummy data are NOT results.
+
+## D64 · 2026-01-01 · v4 labels: SPARSE DEPENDENCY LABELS (user approved the recommendation: "great, do it")
+- A label row means: at step t, the next message t+1 DEPENDS on earlier message i, with score 1 to 10. No row = score 0.
+- Every step is judged (no thinning). Sparse output: only real dependencies are written, with two exact quotes (one from t+1, one from message i). The checker refuses quotes that are not exact parts of the cited messages.
+- NO carry-forward: a score is the value at step t, not inherited. Older messages return to score > 0 only when a later t+1 depends on them again.
+- Last message has no next message: no rows for step N-1. The round-7 "last message arrival score" rule is removed.
+- Block coarse-to-fine (labeller option 1) and step thinning (options 2 and 3) were NOT chosen.
+- Why: the full-line format made the labels impossible to judge by reading (about 1.8 million values). Dependency rows are what the model needs, and the quote check is the guard against formula labels.
+- The training data is unchanged in shape: scripts/check_r_v4.py --write-gz writes the dense trajectory (every pair i <= t, zeros where there is no row), so dyn_data and the model code need no change.
+- Supersedes: the round-7 carry-forward rule (D60, D62 output format), and the round-8 manual method (PROMPT_DATASET_V4_MANUAL.md). Prompt: research/PROMPT_DATASET_V4_SPARSE.md.
+- Previous v4 labels (rule table in PR #11, and the round-8 sets from PR #13) are rejected and must not be used.
+
+## D65 · 2027-01-01 · R FRAMING: LOCKED (user decisions on all parameters)
+- Locked form: R(i,t) = max over later messages j > t that depend on i (D64 row at step j-1), counting only j where j - i > W, of grade(i,j) x discount(j-t). Query-free. Computed from the D64 rows; no new labelling pass needed for the form.
+- The user's "probability that it becomes important at t+1" is the one-step special case, kept as a term, not the target (it is mostly inside the window).
+- Not chosen: surprise (input feature only), MMR (selection step under budget K, not R), query similarity (oracle leakage, arXiv 2606.12945).
+- Full write-up: `research/R_FRAMING_LOCKED.md`. Sources: `research/R_FRAMING_RESEARCH_2027-01-01.md`.
+- DECIDED by user (2027-01-01): W = 20 messages. Grade scale = graded 0 to 10. Labeller PAUSED; when labelling restarts, he must redo conv-26 with the long-range instruction (no carry-forward, all dependencies).
+- DECIDED by user (2027-01-01): discount(d) = (1 - d/20)^2 for 1 <= d <= 20, else 0, where d = j - t (steps from now until the use). The weight rises as the use gets closer: little at 10 steps ahead, much more at 9.
+- Status: FRAMING COMPLETE (form, W, grade, discount all decided). D65 is LOCKED. Next: implement the R script from D64 rows, then redo conv-26 with the labeller when the user restarts him.
+- Known risk: the current conv-26 rows are 413/421 one-step links, so they cannot test forgetting yet. Evidence ages in probes.csv are from the conversation end, not question time.
+
+## D66 · 2027-01-01 · ANNOTATION METHOD for R (OPEN, user proposed a 20-step lookahead rescoring)
+- User proposal: at each step t the agent reads the next 20 messages and rescores every message i <= t for its usefulness in that future context.
+- Assessment: the 20-step horizon is consistent with D65 (discount is zero beyond 20 steps). But rescoring every i <= t at every step is about 1.79 million judgments for the 10 conversations (sum of N(N-1)/2), the same full-line load rejected for D62 and replaced by D64. Scores would also be unverifiable by quotes.
+- Also: a per-source window (for each i, look only at the next 20 messages) would miss long-range uses, which are the forgetting cases R must capture. Uses must be found from the use side (each message j, find the earlier i it needs), as in D64.
+- Candidate options: (1) D64 rows per use, labeller reads j with context; R computed; (2) full rescoring each step with the 20-step lookahead (user proposal, about 1.79 million judgments); (3) option 1 plus a 20-step rescoring sample for agreement checking.
+- UPDATE (user, 2027-01-01): annotation = FULL RESCORING every step with the 20-step lookahead (user's proposal), on a SMALLER set of the best two conversations.
+- Selection rule (assistant, data-based, from probes.csv): rank by distinct evidence messages, then by answerable questions. Chosen: conv-49 (509 messages, 186 distinct evidence, 156 answerable, evidence share 0.365) and conv-42 (629 messages, 180 distinct evidence, 199 answerable, evidence share 0.286). Alternatives not chosen: conv-43 and conv-48 (168 each), conv-26 (133, share 0.317, already partly labelled).
+- Cost: about 327,000 judgments (509^2 + 629^2)/2, about 18% of the full 1.79 million.
+- CONFLICT, needs user decision: the approved split (spec §9) uses all ten conversations (train 26, 42, 43, 48, 49, 50; dev 30, 44; test 41, 47) and the 5-fold CV over ten conversations (D51). Two conversations cannot support that split or the pass rule in spec §10. Options to decide: new split for two conversations, or a reduced pass rule with the limit stated.
+- DECIDED by user (2027-01-01): three conversations, two for training and one for testing. Full rescoring every step with the 20-step lookahead.
+- Third conversation, same rule: conv-48 (681 messages, 168 distinct evidence, 191 answerable). It ties conv-43 on evidence and has more answerable questions, so it is chosen.
+- Split (assistant's choice, user can change): TRAIN conv-49, conv-42. TEST conv-48. Held out, not used for any choice.
+- Cost: about 558,000 judgments ((509^2 + 629^2 + 681^2)/2).
+- Limits to state in every report: one test conversation gives noisy results; the spec §10 pass rule (five folds, 0.10 margin) does not apply and must be rewritten before any pass is claimed. No claim of real-world reuse (spec §11).
+- Not done yet: the spec §9 split and §10 pass rule still describe ten conversations. Must be updated before labelling starts.
+
+## D67 · 2027-01-01 · USER DECISIONS after the audit (supersede D65 formula and D64 rule for R)
+- D65 FORMULA WITHDRAWN: R is NOT computed from dependency rows. The target is the labeller's typed score r(i,t), 0 to 10, for every earlier message i at every step t. The labeller reads the next 20 messages (the future window) and rescores every earlier message (full rescoring, D66).
+- Consequence: W = 20 and the quadratic discount are no longer applied by any script. They are not part of the target. The 20-step future window is the labeller's view. Any window or discount effect is judged by the labeller, and must be stated as such in reports.
+- Dependency rows (D64) are superseded for R. They may still be kept as an extra check, but not as the target.
+- NO DEV SET: training uses a fixed number of passes, set in advance and recorded in the config before training. No early stopping on the test conversation.
+- Still OPEN before any labelling restart or any pass claim: (a) the labeller prompt must be rewritten for full rescoring with the 20-step window (the current prompt is t+1 only); (b) the pass rule for one test conversation; (c) spec §9 split; (d) the fixed pass count value; (e) the feasibility of about 558,000 judgments, which the labeller must confirm on a first conversation before the rest.
+- Test conversation: conv-48 only, touched once at the end. Train: conv-49, conv-42.
+
+## D68 · 2027-01-01 · LABELLER PROMPT round 9 ISSUED (start over)
+- Prompt: `research/PROMPT_DATASET_V4_ROUND9.md`. Labeller must restart on `arena/8b390d53-thetatree` from origin/main, with the old v4 labels removed in one commit (no force-push).
+- Method: at each step t, score every earlier message 0 to 10 for the next 20 messages (D67). Anchors given in the prompt. One scores line per step.
+- Assistant's choice, for the user to confirm: a quote guard. Every score of 7 or higher needs one `why` row with an exact quote (<= 15 words) from the future window. Without it, scores could be formula output.
+- Order: conv-49, then conv-42 (train), then conv-48 (test). Stop after conv-49 and report, so feasibility is checked before the rest.
+- Not yet written (must be before any pass claim): the checker for the typed format (`scripts/check_r_v4.py` covers the old dependency rows only), the fixed pass count, and the pass rule for one test conversation.
+
+## D69 · 2027-01-01 · USER DECISIONS before labelling restart (checker first, quote guard, passes, pass rule)
+- Checker first: `scripts/check_r_round9.py` written and tested (tests/test_check_r_round9.py, 12 tests), before the labeller starts.
+- Quote guard kept: every score of 7 or higher needs one exact quote (15 words or fewer) from the future window.
+- Fixed number of training passes: 100, set before training on conv-49 and conv-42, recorded in the config before training.
+- Pass rule for conv-48 (test): the model must beat the best control (recency, length, or constant) on test Spearman by at least 0.10, and the 95% bootstrap interval over steps must be above 0. Replaces spec §10 for three conversations.
+- Checker choices (assistant, to confirm): copy guard counts repeats only on nonzero previous scores, threshold 0.95; single-value degeneracy threshold 0.90.
+- Still open: forgetting distance (evidence ages are measured from the end of each conversation, not from question time). Stated as a limit; not blocking labelling.

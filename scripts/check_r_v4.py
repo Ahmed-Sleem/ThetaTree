@@ -1,201 +1,243 @@
-"""Check the v4 usefulness labels for ONE conversation (dataset v4). Read-only unless --write-gz.
+"""Check the v4 dependency labels for ONE conversation (dataset v4, sparse, round 8, D64).
 
-Usage:  python3 scripts/check_r_v4.py conv-26                 (final check, all N steps)
-        python3 scripts/check_r_v4.py conv-26 --partial       (during work: steps 0..k-1 so far)
-        python3 scripts/check_r_v4.py conv-26 --write-gz      (after a PASS: writes the trajectory file)
+Read-only unless --write-gz. Needs the LoCoMo text (bash scripts/fetch_datasets.sh locomo).
 
-Files (written by the labelling agent, in datasets/thetatree-locomo-r-v4/labels/):
-  <sample>_scores.txt   one line per step t = 0..N-1:   "t<TAB>r_0 r_1 ... r_t"
-                        r_i = the score of message i at step t (whole number 0..10), for all i <= t.
-  <sample>_changes.csv  columns step,message_index,old_r,new_r,code,note
-                        one ARRIVAL row per step (message t, old_r empty) and one row per
-                        change: message i < t whose score at step t differs from step t-1.
-                        code: one of CODES below. note: at most 10 words (required for OTHER).
-  <sample>_recheck.csv  optional: step,message_index,first_r,second_r (10 random steps re-judged).
+Usage:
+  python3 scripts/check_r_v4.py conv-26                  final check, must print PASS
+  python3 scripts/check_r_v4.py conv-26 --partial        during work: rows so far
+  python3 scripts/check_r_v4.py conv-26 --write-gz       after PASS: writes the trajectory
 
-N comes from datasets/thetatree-locomo-r/messages.csv (v1 file, used only for the count).
+Meaning (D64): a row says "at step t, the next message t+1 depends on message i, with
+score s (1 to 10)". Every (t, i) with NO row has score 0. No carry-forward.
+
+Files in datasets/thetatree-locomo-r-v4/labels/:
+  <sample>_refs.csv      header exactly: step,message_index,score,quote_next,quote_old,code,note
+                         quote_next: exact text copied from message step+1
+                         quote_old:  exact text copied from message message_index
+  <sample>_recheck.csv   header exactly: step,message_index,first_score,second_score
+                         10 random steps re-judged blind; one row per (step, i) that either
+                         answer scores. Missing = 0.
+
 Output (--write-gz): datasets/thetatree-locomo-r-v4/trajectories/<sample>_r_by_step.csv.gz
-  with columns step,message_index,r_level (one row per pair i <= t), the format scorer code reads.
+  columns step,message_index,r_level, one row per pair i <= t, 0 where there is no row.
 """
 import csv
 import gzip
 import os
+import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-V1 = ROOT / "datasets" / "thetatree-locomo-r" / "messages.csv"
-BASE = ROOT / "datasets" / "thetatree-locomo-r-v4"
+sys.path.insert(0, str(ROOT))
+
+REFS_HEADER = ["step", "message_index", "score", "quote_next", "quote_old", "code", "note"]
+RECHECK_HEADER = ["step", "message_index", "first_score", "second_score"]
 CODES = {
-    "ARRIVAL": "score of the message at its own step (no old value)",
-    "UP_TOPIC_RETURNS": "an earlier topic comes back (new > old)",
-    "UP_NEEDED_BY_NEXT": "the next message needs this message (new > old)",
-    "UP_FACT_OR_DECISION": "a fact or decision of this message now matters more (new > old)",
-    "DOWN_TOPIC_CLOSED": "the topic is closed or resolved (new < old)",
-    "DOWN_SUPERSEDED": "a newer message replaces it (new < old)",
-    "DOWN_NOT_NEEDED": "the next message does not use it (new < old)",
-    "OTHER": "anything else; note required (any direction)",
+    "REFERS_BACK": "the next message refers explicitly to message i",
+    "NAMES_FACT": "the next message uses a name, fact, number or decision from message i",
+    "ANSWERS": "the next message answers a question or plan from message i",
+    "CONTINUES": "the next message continues the topic of message i",
+    "OTHER": "anything else; note required",
 }
-UP = {"UP_TOPIC_RETURNS", "UP_NEEDED_BY_NEXT", "UP_FACT_OR_DECISION"}
-DOWN = {"DOWN_TOPIC_CLOSED", "DOWN_SUPERSEDED", "DOWN_NOT_NEEDED"}
+MAX_NOTE_WORDS = 12
+MIN_ROWS_FOR_SHAPE_CHECKS = 20
+MAX_SHARE_ONE_SCORE = 0.60     # no single score may be more than 60% of the rows
+MAX_SAME_NOTE = 5              # one note text at most 5 times
+MAX_SAME_QUOTE_PAIR = 2        # one (quote_next, quote_old) pair at most 2 times
+MIN_RECHECK_AGREEMENT = 0.80
+MIN_RECHECK_STEPS = 10
 
 
-def n_messages(sample, v1=V1):
+def norm(s):
+    return " ".join(s.split())
+
+
+def load_messages(sample, locomo_path):
+    from thetatree.locomo import load_locomo_text
+    data = load_locomo_text(str(locomo_path))
+    if sample not in data:
+        raise SystemExit(f"{sample} not in {locomo_path}")
+    return [norm(m["text"]) for m in data[sample]["messages"]]
+
+
+def n_messages(sample, v1):
     with open(v1, newline="", encoding="utf-8") as fh:
         return sum(1 for r in csv.DictReader(fh) if r["sample_id"] == sample)
 
 
-def check(sample, root=ROOT, partial=False, n=None):
-    """Return (errors, stats, rows). rows = list of (step, message_index, r) for pairs i <= t."""
-    lab = Path(root) / "datasets" / "thetatree-locomo-r-v4" / "labels"
+def check(sample, root=ROOT, partial=False, locomo_path=None, messages=None):
+    """Return (errors, stats, rows). rows = {(step, i): (score, code, quote_next, quote_old)}."""
+    root = Path(root)
     errors = []
-    if n is None:
-        n = n_messages(sample, Path(root) / "datasets" / "thetatree-locomo-r" / "messages.csv")
-    scores_path = lab / f"{sample}_scores.txt"
-    changes_path = lab / f"{sample}_changes.csv"
-    if not scores_path.exists():
-        return [f"missing {scores_path.name}"], {}, []
-    lines = scores_path.read_text(encoding="utf-8").splitlines()
-    lines = [ln for ln in lines if ln.strip()]
-    steps_expected = len(lines) if partial else n
-    if not partial and len(lines) != n:
-        errors.append(f"scores: {len(lines)} lines, expected {n} (one per step 0..{n-1})")
-    prev = None
-    grid = {}  # (step) -> list of ints
-    for k, ln in enumerate(lines):
-        if "\t" not in ln:
-            errors.append(f"line {k+1}: missing TAB after step")
-            break
-        s, vals = ln.split("\t", 1)
-        try:
-            t = int(s)
-        except ValueError:
-            errors.append(f"line {k+1}: step is not an integer")
-            break
-        if t != k:
-            errors.append(f"line {k+1}: step {t} out of order (expected {k})")
-            break
-        try:
-            v = [int(x) for x in vals.split()]
-        except ValueError:
-            errors.append(f"step {t}: values must be whole numbers")
-            break
-        if len(v) != t + 1:
-            errors.append(f"step {t}: {len(v)} values, expected {t+1}")
-            break
-        if any(x < 0 or x > 10 for x in v):
-            errors.append(f"step {t}: value outside 0..10")
-            break
-        grid[t] = v
-    rows = []
-    for t, v in sorted(grid.items()):
-        for i, x in enumerate(v):
-            rows.append((t, i, x))
-    # changes file
-    expected_changes = {}
-    for t, v in sorted(grid.items()):
-        expected_changes[(t, t)] = (None, v[t], "ARRIVAL")
-        if t >= 1 and (t - 1) in grid:
-            prevv = grid[t - 1]
-            for i in range(t):
-                if v[i] != prevv[i]:
-                    expected_changes[(t, i)] = (prevv[i], v[i], None)
-    seen = {}
-    stats = {"up": 0, "down": 0, "same_steps_not_written": 0, "other": 0, "arrival": 0}
-    if not changes_path.exists():
-        errors.append(f"missing {changes_path.name}")
+    base = root / "datasets" / "thetatree-locomo-r-v4" / "labels"
+    refs_path = base / f"{sample}_refs.csv"
+    rc_path = base / f"{sample}_recheck.csv"
+    if locomo_path is None:
+        locomo_path = ROOT / "data" / "locomo" / "data" / "locomo10.json"
+    if messages is None:
+        messages = load_messages(sample, locomo_path)
+    n = len(messages)
+    expected_n = n_messages(sample, root / "datasets" / "thetatree-locomo-r" / "messages.csv")
+    if n != expected_n:
+        errors.append(f"LoCoMo has {n} messages for {sample}, messages.csv has {expected_n}")
+    if not refs_path.exists():
+        return [f"missing {refs_path.name}"], {}, {}
+
+    rows = {}
+    raw = []
+    with open(refs_path, newline="", encoding="utf-8") as fh:
+        rd = csv.DictReader(fh)
+        if rd.fieldnames != REFS_HEADER:
+            errors.append("refs.csv: header must be " + ",".join(REFS_HEADER))
+            return errors, {}, {}
+        for k, r in enumerate(rd, start=2):
+            try:
+                t, i, s = int(r["step"]), int(r["message_index"]), int(r["score"])
+            except ValueError:
+                errors.append(f"line {k}: step, message_index, score must be whole numbers")
+                continue
+            raw.append((k, t, i, s, r))
+            if not (0 <= t <= n - 2):
+                errors.append(f"line {k}: step {t} outside 0..{n-2} (the last message has no next message)")
+                continue
+            if not (0 <= i <= t):
+                errors.append(f"line {k}: message_index {i} must be between 0 and step {t}")
+                continue
+            if not (1 <= s <= 10):
+                errors.append(f"line {k}: score {s} must be 1..10 (no row means 0)")
+                continue
+            if (t, i) in rows:
+                errors.append(f"line {k}: duplicate row for step {t} message {i}")
+                continue
+            code = r["code"]
+            if code not in CODES:
+                errors.append(f"line {k}: code {code!r} not in {sorted(CODES)}")
+                continue
+            note = r["note"]
+            if code == "OTHER" and not note.strip():
+                errors.append(f"line {k}: OTHER needs a note")
+            if note and len(note.split()) > MAX_NOTE_WORDS:
+                errors.append(f"line {k}: note longer than {MAX_NOTE_WORDS} words")
+            if "," in note:
+                errors.append(f"line {k}: no commas in the note (use a semicolon)")
+            qn, qo = norm(r["quote_next"]), norm(r["quote_old"])
+            if not qn or not qo:
+                errors.append(f"line {k}: both quotes are required")
+                continue
+            if qn not in messages[t + 1]:
+                errors.append(f"line {k}: quote_next is not an exact part of message {t+1}")
+                continue
+            if qo not in messages[i]:
+                errors.append(f"line {k}: quote_old is not an exact part of message {i}")
+                continue
+            rows[(t, i)] = (s, code, qn, qo, note)
+
+    stats = {"steps": n - 1, "rows": len(rows)}
+    if rows:
+        scores = Counter(v[0] for v in rows.values())
+        top_share = max(scores.values()) / len(rows)
+        offsets = Counter(t - i for (t, i) in rows)
+        stats.update({
+            "steps_with_refs": len({t for (t, _) in rows}),
+            "score_hist": {k: scores.get(k, 0) for k in range(1, 11)},
+            "codes": dict(Counter(v[1] for v in rows.values())),
+            "offsets_distinct": len(offsets),
+            "top_score_share": round(top_share, 3),
+        })
+        if len(rows) >= MIN_ROWS_FOR_SHAPE_CHECKS:
+            if top_share > MAX_SHARE_ONE_SCORE:
+                errors.append(f"spread: one score is {top_share:.0%} of rows (limit {MAX_SHARE_ONE_SCORE:.0%})")
+            if len(offsets) <= 2:
+                errors.append(f"formula: all refs sit at only {len(offsets)} distance(s) from the step")
+            notes = Counter(v[4] for v in rows.values() if v[4])
+            if notes and notes.most_common(1)[0][1] > MAX_SAME_NOTE:
+                errors.append(f"notes: one note text is used {notes.most_common(1)[0][1]} times")
+            pairs = Counter((v[2], v[3]) for v in rows.values())
+            if pairs.most_common(1)[0][1] > MAX_SAME_QUOTE_PAIR:
+                errors.append("quotes: one quote pair is used more than "
+                              f"{MAX_SAME_QUOTE_PAIR} times")
     else:
-        with open(changes_path, newline="", encoding="utf-8") as fh:
-            rd = csv.DictReader(fh)
-            if rd.fieldnames != ["step", "message_index", "old_r", "new_r", "code", "note"]:
-                errors.append("changes.csv: header must be step,message_index,old_r,new_r,code,note")
-            for k, r in enumerate(rd, start=2):
-                try:
-                    t, i = int(r["step"]), int(r["message_index"])
-                    new = int(r["new_r"])
-                except ValueError:
-                    errors.append(f"changes line {k}: step, message_index, new_r must be integers")
-                    continue
-                code = r["code"]
-                if code not in CODES:
-                    errors.append(f"changes line {k}: unknown code {code}")
-                    continue
-                if (t, i) in seen:
-                    errors.append(f"changes line {k}: duplicate row for step {t} message {i}")
-                seen[(t, i)] = r
-                note = (r.get("note") or "").strip()
-                if code == "OTHER" and not note:
-                    errors.append(f"changes line {k}: OTHER needs a note")
-                if len(note.split()) > 10:
-                    errors.append(f"changes line {k}: note longer than 10 words")
-                if code == "ARRIVAL":
-                    if i != t:
-                        errors.append(f"changes line {k}: ARRIVAL must be the message of its own step")
-                    stats["arrival"] += 1
-                    continue
-                if i >= t:
-                    errors.append(f"changes line {k}: change must be an EARLIER message (index < step)")
-                    continue
-                old_exp = expected_changes.get((t, i), (None, None, None))
-                if (t, i) not in expected_changes or old_exp[2] is not None:
-                    errors.append(f"changes line {k}: step {t} message {i} did not change")
-                    continue
-                if r["old_r"] and int(r["old_r"]) != old_exp[0]:
-                    errors.append(f"changes line {k}: old_r {r['old_r']} != scores file {old_exp[0]}")
-                if new != old_exp[1]:
-                    errors.append(f"changes line {k}: new_r {new} != scores file {old_exp[1]}")
-                if code in UP and not new > old_exp[0]:
-                    errors.append(f"changes line {k}: code {code} but score did not go up")
-                if code in DOWN and not new < old_exp[0]:
-                    errors.append(f"changes line {k}: code {code} but score did not go down")
-                if code == "OTHER":
-                    stats["other"] += 1
-                elif code in UP:
-                    stats["up"] += 1
-                elif code in DOWN:
-                    stats["down"] += 1
-    for key, (old, new, _) in expected_changes.items():
-        if key not in seen:
-            errors.append(f"missing changes row: step {key[0]} message {key[1]} ({old} -> {new})")
-            if len([e for e in errors if e.startswith("missing changes")]) > 20:
-                errors.append("... more missing rows not listed")
-                break
-    if steps_expected and len(grid) == 0:
-        errors.append("no valid steps read")
-    return errors, stats, rows
+        stats.update({"steps_with_refs": 0, "codes": {}, "score_hist": {}})
+
+    if not partial:
+        if not rc_path.exists():
+            errors.append(f"missing {rc_path.name} (10 blind re-judged steps)")
+        else:
+            errors += check_recheck(rc_path, rows, stats)
+    return errors, stats, {k: (v[0]) for k, v in rows.items()}
 
 
-def write_gz(sample, rows, root=ROOT):
-    out = Path(root) / "datasets" / "thetatree-locomo-r-v4" / "trajectories"
-    out.mkdir(parents=True, exist_ok=True)
-    path = out / f"{sample}_r_by_step.csv.gz"
+def check_recheck(path, rows, stats):
+    errors = []
+    with open(path, newline="", encoding="utf-8") as fh:
+        rd = csv.DictReader(fh)
+        if rd.fieldnames != RECHECK_HEADER:
+            return ["recheck.csv: header must be " + ",".join(RECHECK_HEADER)]
+        items = list(rd)
+    steps = {int(r["step"]) for r in items}
+    if len(steps) < MIN_RECHECK_STEPS:
+        errors.append(f"recheck: only {len(steps)} steps, need {MIN_RECHECK_STEPS}")
+    agree = total = 0
+    for r in items:
+        try:
+            t, i = int(r["step"]), int(r["message_index"])
+            a, b = int(r["first_score"]), int(r["second_score"])
+        except ValueError:
+            errors.append("recheck: values must be whole numbers")
+            continue
+        ref = rows[(t, i)][0] if (t, i) in rows else 0
+        if a != ref:
+            errors.append(f"recheck: first_score for step {t} message {i} is {a}, refs.csv says {ref}")
+        total += 1
+        agree += (a == b)
+    if total:
+        rate = agree / total
+        stats["recheck_agreement"] = round(rate, 3)
+        if rate < MIN_RECHECK_AGREEMENT:
+            errors.append(f"recheck: agreement {rate:.0%} is below {MIN_RECHECK_AGREEMENT:.0%}")
+    return errors
+
+
+def write_gz(sample, root, rows, n):
+    out_dir = Path(root) / "datasets" / "thetatree-locomo-r-v4" / "trajectories"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    path = out_dir / f"{sample}_r_by_step.csv.gz"
     with gzip.open(path, "wt", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["step", "message_index", "r_level"])
-        w.writerows(rows)
+        for t in range(n):
+            for i in range(t + 1):
+                w.writerow([t, i, rows.get((t, i), 0)])
     return path
 
 
 def main(argv):
-    if len(argv) < 2:
+    if not argv or argv[0].startswith("-"):
         print(__doc__)
         return 2
-    sample = argv[1]
+    sample = argv[0]
     partial = "--partial" in argv
     errors, stats, rows = check(sample, partial=partial)
-    print(f"{sample}: {'PARTIAL' if partial else 'FINAL'} check. steps read: {len(set(r[0] for r in rows))}")
-    print(f"changes: up {stats.get('up', 0)}, down {stats.get('down', 0)}, other {stats.get('other', 0)}, "
-          f"arrival rows {stats.get('arrival', 0)}")
+    print(f"{sample}: {'PARTIAL' if partial else 'FINAL'} check. stats: {stats}")
+    for e in errors[:60]:
+        print("  ERROR:", e)
+    if len(errors) > 60:
+        print(f"  ... {len(errors) - 60} more errors")
     if errors:
-        print(f"FAIL: {len(errors)} problem(s)")
-        for e in errors[:50]:
-            print("  - " + e)
+        print("FAIL")
         return 1
+    if "--write-gz" in argv:
+        if partial:
+            print("--write-gz needs a final check, not --partial")
+            return 1
+        messages = load_messages(sample, ROOT / "data" / "locomo" / "data" / "locomo10.json")
+        path = write_gz(sample, ROOT, rows, len(messages))
+        print(f"wrote {path}")
     print("PASS")
-    if "--write-gz" in argv and not partial:
-        print("wrote", write_gz(sample, rows))
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv))
+    sys.exit(main(sys.argv[1:]))
