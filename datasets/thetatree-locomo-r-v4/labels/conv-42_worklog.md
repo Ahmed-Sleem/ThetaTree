@@ -1,0 +1,674 @@
+# conv-42 worklog (round 8, manual re-labelling)
+
+Conversation: conv-42 (Nate and Joanna), 629 messages, steps 0..628.
+
+Scoring: usefulness of message i for message t+1, judged by reading t+1 only. One ARRIVAL row per step; CHANGE rows for messages whose value changed.
+
+
+## Steps 0-49
+
+- step 0: spread 1/1 same (value 4); t+1 keeps msg 0
+- step 1: spread 1/2 same (value 7); t+1 continues msg 0, msg 1
+- step 2: spread 1/3 same (value 0); t+1 refers to msg 1; t+1 continues msg 2
+- step 3: spread 2/4 same (value 0); t+1 refers to msg 2; t+1 keeps msg 3
+- step 4: spread 2/5 same (value 0); t+1 refers to msg 3; t+1 continues msg 2, msg 4
+- step 5: spread 4/6 same (value 0); t+1 refers to msg 4; t+1 keeps msg 5
+- step 6: spread 4/7 same (value 0); t+1 refers to msg 5; t+1 continues msg 4, msg 6
+- step 7: spread 6/8 same (value 0); t+1 refers to msg 6; t+1 keeps msg 7
+- step 8: spread 7/9 same (value 0); t+1 continues msg 7; t+1 keeps msg 8
+- step 9: spread 8/10 same (value 0); t+1 refers to msg 8; t+1 continues msg 9
+- step 10: spread 9/11 same (value 0); t+1 refers to msg 9; t+1 continues msg 10
+- step 11: spread 10/12 same (value 0); t+1 refers to msg 10; t+1 keeps msg 11
+- step 12: spread 10/13 same (value 0); t+1 refers to msg 11; t+1 continues msg 10, msg 12
+- step 13: spread 12/14 same (value 0); t+1 refers to msg 12; t+1 continues msg 13
+- step 14: spread 13/15 same (value 0); t+1 refers to msg 13; t+1 keeps msg 14
+- step 15: spread 14/16 same (value 0); t+1 refers to msg 14; t+1 continues msg 15
+- step 16: spread 15/17 same (value 0); t+1 refers to msg 15; t+1 continues msg 16
+- step 17: spread 15/18 same (value 0); t+1 refers to msg 15; t+1 continues msg 16, msg 17
+- step 18: spread 17/19 same (value 0); t+1 refers to msg 17; t+1 keeps msg 18
+- step 19: spread 17/20 same (value 0); t+1 refers to msg 18; t+1 continues msg 17, msg 19
+- step 20: spread 19/21 same (value 0); t+1 continues msg 19; t+1 keeps msg 20
+- step 21: spread 20/22 same (value 0); t+1 continues msg 20; t+1 keeps msg 21
+- step 22: spread 21/23 same (value 0); t+1 continues msg 22; t+1 keeps msg 21
+- step 23: spread 22/24 same (value 0); t+1 refers to msg 22; t+1 keeps msg 23
+- step 24: spread 23/25 same (value 0); t+1 refers to msg 23; t+1 continues msg 24
+- step 25: spread 24/26 same (value 0); t+1 refers to msg 24; t+1 keeps msg 25
+- step 26: spread 24/27 same (value 0); t+1 refers to msg 24, msg 25; t+1 continues msg 26
+- step 27: spread 26/28 same (value 0); t+1 refers to msg 26; t+1 keeps msg 27
+- step 28: spread 26/29 same (value 0); t+1 refers to msg 27; t+1 continues msg 26, msg 28
+- step 29: spread 28/30 same (value 0); t+1 refers to msg 28; t+1 keeps msg 29
+- step 30: spread 28/31 same (value 0); t+1 continues msg 28, msg 29, msg 30
+- step 31: spread 30/32 same (value 0); t+1 continues msg 30, msg 31
+- step 32: spread 31/33 same (value 0); t+1 refers to msg 31; t+1 keeps msg 32
+- step 33: spread 31/34 same (value 0); t+1 refers to msg 31, msg 32; t+1 continues msg 33
+- step 34: spread 33/35 same (value 0); t+1 refers to msg 33; t+1 keeps msg 34
+- step 35: spread 33/36 same (value 0); t+1 refers to msg 33; t+1 continues msg 34, msg 35
+- step 36: spread 35/37 same (value 0); t+1 continues msg 35, msg 36
+- step 37: spread 36/38 same (value 0); t+1 refers to msg 36; t+1 continues msg 37
+- step 38: spread 37/39 same (value 0); t+1 refers to msg 37; t+1 keeps msg 38
+- step 39: spread 37/40 same (value 0); t+1 refers to msg 38; t+1 continues msg 37, msg 39
+- step 40: spread 39/41 same (value 0); t+1 refers to msg 39; t+1 keeps msg 40
+- step 41: spread 39/42 same (value 0); t+1 refers to msg 40; t+1 continues msg 36, msg 41
+- step 42: spread 41/43 same (value 0); t+1 refers to msg 41; t+1 continues msg 42
+- step 43: spread 42/44 same (value 0); t+1 refers to msg 42; t+1 keeps msg 43
+- step 44: spread 42/45 same (value 0); t+1 refers to msg 43; t+1 continues msg 42, msg 44
+- step 45: spread 44/46 same (value 0); t+1 refers to msg 44; t+1 keeps msg 45
+- step 46: spread 45/47 same (value 0); t+1 refers to msg 45; t+1 continues msg 46
+- step 47: spread 46/48 same (value 0); t+1 refers to msg 46; t+1 keeps msg 47
+- step 48: spread 46/49 same (value 0); t+1 refers to msg 46; t+1 continues msg 47, msg 48
+- step 49: spread 48/50 same (value 0); t+1 refers to msg 48; t+1 keeps msg 49
+
+## Steps 50-99
+
+- step 50: spread 49/51 same (value 0); t+1 continues msg 49; t+1 keeps msg 50
+- step 51: spread 50/52 same (value 0); t+1 continues msg 51; t+1 keeps msg 50
+- step 52: spread 51/53 same (value 0); t+1 refers to msg 51; t+1 continues msg 52
+- step 53: spread 51/54 same (value 0); t+1 continues msg 51, msg 52, msg 53
+- step 54: spread 53/55 same (value 0); t+1 refers to msg 53; t+1 continues msg 54
+- step 55: spread 54/56 same (value 0); t+1 refers to msg 54; t+1 keeps msg 55
+- step 56: spread 54/57 same (value 0); t+1 refers to msg 54, msg 55; t+1 continues msg 56
+- step 57: spread 56/58 same (value 0); t+1 refers to msg 56; t+1 keeps msg 57
+- step 58: spread 56/59 same (value 0); t+1 refers to msg 57; t+1 continues msg 56, msg 58
+- step 59: spread 58/60 same (value 0); t+1 refers to msg 58; t+1 keeps msg 59
+- step 60: spread 59/61 same (value 0); t+1 refers to msg 59; t+1 continues msg 60
+- step 61: spread 60/62 same (value 0); t+1 refers to msg 60; t+1 continues msg 61
+- step 62: spread 61/63 same (value 0); t+1 continues msg 61, msg 62
+- step 63: spread 62/64 same (value 0); t+1 refers to msg 62; t+1 continues msg 63
+- step 64: spread 63/65 same (value 0); t+1 continues msg 63; t+1 keeps msg 64
+- step 65: spread 64/66 same (value 0); t+1 continues msg 64; t+1 keeps msg 65
+- step 66: spread 65/67 same (value 0); t+1 refers to msg 65; t+1 keeps msg 66
+- step 67: spread 66/68 same (value 0); t+1 refers to msg 66; t+1 continues msg 67
+- step 68: spread 67/69 same (value 0); t+1 refers to msg 67; t+1 keeps msg 68
+- step 69: spread 68/70 same (value 0); t+1 continues msg 68; t+1 keeps msg 69
+- step 70: spread 69/71 same (value 0); t+1 continues msg 69; t+1 keeps msg 70
+- step 71: spread 70/72 same (value 0); t+1 continues msg 70; t+1 keeps msg 71
+- step 72: spread 71/73 same (value 0); t+1 continues msg 71; t+1 keeps msg 72
+- step 73: spread 72/74 same (value 0); t+1 continues msg 72; t+1 keeps msg 73
+- step 74: spread 73/75 same (value 0); t+1 continues msg 73; t+1 keeps msg 74
+- step 75: spread 74/76 same (value 0); t+1 continues msg 74; t+1 keeps msg 75
+- step 76: spread 75/77 same (value 0); t+1 continues msg 76; t+1 keeps msg 75
+- step 77: spread 76/78 same (value 0); t+1 refers to msg 76; t+1 keeps msg 77
+- step 78: spread 76/79 same (value 0); t+1 refers to msg 77; t+1 continues msg 76, msg 78
+- step 79: spread 78/80 same (value 0); t+1 refers to msg 78; t+1 continues msg 79
+- step 80: spread 79/81 same (value 0); t+1 refers to msg 79; t+1 keeps msg 80
+- step 81: spread 80/82 same (value 0); t+1 refers to msg 80; t+1 keeps msg 81
+- step 82: spread 81/83 same (value 0); t+1 continues msg 81; t+1 keeps msg 82
+- step 83: spread 82/84 same (value 0); t+1 continues msg 82; t+1 keeps msg 83
+- step 84: spread 83/85 same (value 0); t+1 continues msg 83; t+1 keeps msg 84
+- step 85: spread 84/86 same (value 0); t+1 continues msg 84, msg 85
+- step 86: spread 85/87 same (value 0); t+1 refers to msg 85; t+1 keeps msg 86
+- step 87: spread 85/88 same (value 0); t+1 refers to msg 85, msg 86; t+1 continues msg 87
+- step 88: spread 87/89 same (value 0); t+1 refers to msg 87; t+1 keeps msg 88
+- step 89: spread 87/90 same (value 0); t+1 refers to msg 87, msg 88; t+1 continues msg 89
+- step 90: spread 89/91 same (value 0); t+1 refers to msg 89; t+1 keeps msg 90
+- step 91: spread 89/92 same (value 0); t+1 refers to msg 90; t+1 continues msg 89, msg 91
+- step 92: spread 91/93 same (value 0); t+1 refers to msg 91; t+1 keeps msg 92
+- step 93: spread 91/94 same (value 0); t+1 continues msg 91, msg 92, msg 93
+- step 94: spread 93/95 same (value 0); t+1 continues msg 93; t+1 keeps msg 94
+- step 95: spread 94/96 same (value 0); t+1 continues msg 95; t+1 keeps msg 94
+- step 96: spread 95/97 same (value 0); t+1 refers to msg 95; t+1 continues msg 96
+- step 97: spread 95/98 same (value 0); t+1 continues msg 95, msg 96, msg 97
+- step 98: spread 97/99 same (value 0); t+1 continues msg 97, msg 98
+- step 99: spread 98/100 same (value 0); t+1 refers to msg 98; t+1 keeps msg 99
+
+## Steps 100-149
+
+- step 100: spread 99/101 same (value 0); t+1 refers to msg 99; t+1 continues msg 100
+- step 101: spread 100/102 same (value 0); t+1 refers to msg 100; t+1 keeps msg 101
+- step 102: spread 100/103 same (value 0); t+1 refers to msg 100, msg 101; t+1 continues msg 102
+- step 103: spread 102/104 same (value 0); t+1 refers to msg 102; t+1 keeps msg 103
+- step 104: spread 102/105 same (value 0); t+1 continues msg 102, msg 103, msg 104
+- step 105: spread 104/106 same (value 0); t+1 continues msg 104, msg 105
+- step 106: spread 105/107 same (value 0); t+1 continues msg 105, msg 106
+- step 107: spread 106/108 same (value 0); t+1 refers to msg 106; t+1 keeps msg 107
+- step 108: spread 107/109 same (value 0); t+1 continues msg 107, msg 108
+- step 109: spread 108/110 same (value 0); t+1 refers to msg 108; t+1 continues msg 109
+- step 110: spread 109/111 same (value 0); t+1 refers to msg 109; t+1 keeps msg 110
+- step 111: spread 109/112 same (value 0); t+1 continues msg 109, msg 110, msg 111
+- step 112: spread 111/113 same (value 0); t+1 continues msg 111; t+1 keeps msg 112
+- step 113: spread 111/114 same (value 0); t+1 continues msg 111, msg 112, msg 113
+- step 114: spread 113/115 same (value 0); t+1 continues msg 113; t+1 keeps msg 114
+- step 115: spread 114/116 same (value 0); t+1 continues msg 114; t+1 keeps msg 115
+- step 116: spread 115/117 same (value 0); t+1 continues msg 116; t+1 keeps msg 115
+- step 117: spread 116/118 same (value 0); t+1 continues msg 116, msg 117
+- step 118: spread 117/119 same (value 0); t+1 refers to msg 117; t+1 keeps msg 118
+- step 119: spread 117/120 same (value 0); t+1 refers to msg 117, msg 118; t+1 continues msg 119
+- step 120: spread 119/121 same (value 0); t+1 refers to msg 119; t+1 keeps msg 120
+- step 121: spread 120/122 same (value 0); t+1 continues msg 120, msg 121
+- step 122: spread 121/123 same (value 0); t+1 refers to msg 121; t+1 continues msg 122
+- step 123: spread 122/124 same (value 0); t+1 refers to msg 122; t+1 continues msg 123
+- step 124: spread 123/125 same (value 0); t+1 refers to msg 123; t+1 keeps msg 124
+- step 125: spread 124/126 same (value 0); t+1 refers to msg 124; t+1 continues msg 125
+- step 126: spread 125/127 same (value 0); t+1 refers to msg 125; t+1 continues msg 126
+- step 127: spread 126/128 same (value 0); t+1 continues msg 126; t+1 keeps msg 127
+- step 128: spread 127/129 same (value 0); t+1 continues msg 127; t+1 keeps msg 128
+- step 129: spread 128/130 same (value 0); t+1 continues msg 129; t+1 keeps msg 128
+- step 130: spread 129/131 same (value 0); t+1 refers to msg 129; t+1 keeps msg 130
+- step 131: spread 129/132 same (value 0); t+1 refers to msg 129, msg 130; t+1 continues msg 131
+- step 132: spread 131/133 same (value 0); t+1 refers to msg 131; t+1 keeps msg 132
+- step 133: spread 131/134 same (value 0); t+1 refers to msg 132; t+1 continues msg 131, msg 133
+- step 134: spread 133/135 same (value 0); t+1 refers to msg 133; t+1 continues msg 134
+- step 135: spread 134/136 same (value 0); t+1 refers to msg 134; t+1 keeps msg 135
+- step 136: spread 134/137 same (value 0); t+1 refers to msg 135; t+1 continues msg 134, msg 136
+- step 137: spread 136/138 same (value 0); t+1 refers to msg 136; t+1 keeps msg 137
+- step 138: spread 137/139 same (value 0); t+1 continues msg 137; t+1 keeps msg 138
+- step 139: spread 138/140 same (value 0); t+1 continues msg 138; t+1 keeps msg 139
+- step 140: spread 139/141 same (value 0); t+1 continues msg 139; t+1 keeps msg 140
+- step 141: spread 140/142 same (value 0); t+1 continues msg 140; t+1 keeps msg 141
+- step 142: spread 141/143 same (value 0); t+1 keeps msg 141, msg 142
+- step 143: spread 142/144 same (value 0); t+1 continues msg 142, msg 143
+- step 144: spread 143/145 same (value 0); t+1 refers to msg 143; t+1 continues msg 144
+- step 145: spread 144/146 same (value 0); t+1 continues msg 144, msg 145
+- step 146: spread 145/147 same (value 0); t+1 refers to msg 145; t+1 continues msg 146
+- step 147: spread 146/148 same (value 0); t+1 continues msg 146; t+1 keeps msg 147
+- step 148: spread 147/149 same (value 0); t+1 refers to msg 147; t+1 keeps msg 148
+- step 149: spread 147/150 same (value 0); t+1 continues msg 145, msg 148; t+1 keeps msg 149
+
+## Steps 150-199
+
+- step 150: spread 149/151 same (value 0); t+1 continues msg 149; t+1 keeps msg 150
+- step 151: spread 149/152 same (value 0); t+1 continues msg 149, msg 150, msg 151
+- step 152: spread 151/153 same (value 0); t+1 continues msg 151, msg 152
+- step 153: spread 152/154 same (value 0); t+1 refers to msg 152; t+1 continues msg 153
+- step 154: spread 153/155 same (value 0); t+1 continues msg 153, msg 154
+- step 155: spread 154/156 same (value 0); t+1 refers to msg 154; t+1 keeps msg 155
+- step 156: spread 154/157 same (value 0); t+1 refers to msg 154; t+1 continues msg 155, msg 156
+- step 157: spread 156/158 same (value 0); t+1 refers to msg 156; t+1 continues msg 157
+- step 158: spread 157/159 same (value 0); t+1 refers to msg 157; t+1 keeps msg 158
+- step 159: spread 158/160 same (value 0); t+1 refers to msg 158; t+1 keeps msg 159
+- step 160: spread 158/161 same (value 0); t+1 refers to msg 158, msg 159; t+1 continues msg 160
+- step 161: spread 160/162 same (value 0); t+1 refers to msg 160; t+1 continues msg 161
+- step 162: spread 161/163 same (value 0); t+1 continues msg 161; t+1 keeps msg 162
+- step 163: spread 161/164 same (value 0); t+1 continues msg 160, msg 162; t+1 keeps msg 163
+- step 164: spread 163/165 same (value 0); t+1 continues msg 164; t+1 keeps msg 163
+- step 165: spread 164/166 same (value 0); t+1 refers to msg 164; t+1 keeps msg 165
+- step 166: spread 164/167 same (value 0); t+1 refers to msg 164, msg 165; t+1 continues msg 166
+- step 167: spread 165/168 same (value 0); t+1 refers to msg 166; t+1 continues msg 165, msg 167
+- step 168: spread 167/169 same (value 0); t+1 refers to msg 167; t+1 continues msg 168
+- step 169: spread 168/170 same (value 0); t+1 refers to msg 168; t+1 continues msg 169
+- step 170: spread 168/171 same (value 0); t+1 refers to msg 169; t+1 continues msg 168, msg 170
+- step 171: spread 170/172 same (value 0); t+1 refers to msg 170; t+1 keeps msg 171
+- step 172: spread 171/173 same (value 0); t+1 refers to msg 171; t+1 continues msg 172
+- step 173: spread 172/174 same (value 0); t+1 refers to msg 172; t+1 continues msg 173
+- step 174: spread 173/175 same (value 0); t+1 refers to msg 173; t+1 keeps msg 174
+- step 175: spread 174/176 same (value 0); t+1 refers to msg 174; t+1 continues msg 175
+- step 176: spread 175/177 same (value 0); t+1 refers to msg 175; t+1 keeps msg 176
+- step 177: spread 176/178 same (value 0); t+1 refers to msg 176; t+1 continues msg 177
+- step 178: spread 177/179 same (value 0); t+1 refers to msg 177; t+1 continues msg 178
+- step 179: spread 178/180 same (value 0); t+1 continues msg 178; t+1 keeps msg 179
+- step 180: spread 179/181 same (value 0); t+1 continues msg 179; t+1 keeps msg 180
+- step 181: spread 180/182 same (value 0); t+1 continues msg 180; t+1 keeps msg 181
+- step 182: spread 181/183 same (value 0); t+1 continues msg 182; t+1 keeps msg 181
+- step 183: spread 181/184 same (value 0); t+1 refers to msg 182; t+1 continues msg 177, msg 183
+- step 184: spread 183/185 same (value 0); t+1 refers to msg 183; t+1 keeps msg 184
+- step 185: spread 183/186 same (value 0); t+1 refers to msg 184; t+1 continues msg 183, msg 185
+- step 186: spread 185/187 same (value 0); t+1 refers to msg 185; t+1 keeps msg 186
+- step 187: spread 185/188 same (value 0); t+1 refers to msg 185, msg 186; t+1 continues msg 187
+- step 188: spread 187/189 same (value 0); t+1 refers to msg 187; t+1 keeps msg 188
+- step 189: spread 187/190 same (value 0); t+1 refers to msg 188; t+1 continues msg 187, msg 189
+- step 190: spread 189/191 same (value 0); t+1 refers to msg 189; t+1 continues msg 190
+- step 191: spread 190/192 same (value 0); t+1 refers to msg 190; t+1 keeps msg 191
+- step 192: spread 190/193 same (value 0); t+1 refers to msg 190; t+1 continues msg 191, msg 192
+- step 193: spread 192/194 same (value 0); t+1 refers to msg 192; t+1 keeps msg 193
+- step 194: spread 192/195 same (value 0); t+1 continues msg 192, msg 193, msg 194
+- step 195: spread 194/196 same (value 0); t+1 refers to msg 194; t+1 keeps msg 195
+- step 196: spread 195/197 same (value 0); t+1 continues msg 195; t+1 keeps msg 196
+- step 197: spread 196/198 same (value 0); t+1 continues msg 196; t+1 keeps msg 197
+- step 198: spread 197/199 same (value 0); t+1 continues msg 198; t+1 keeps msg 197
+- step 199: spread 198/200 same (value 0); t+1 refers to msg 198; t+1 keeps msg 199
+
+## Steps 200-249
+
+- step 200: spread 199/201 same (value 0); t+1 refers to msg 199; t+1 continues msg 200
+- step 201: spread 200/202 same (value 0); t+1 refers to msg 200; t+1 keeps msg 201
+- step 202: spread 200/203 same (value 0); t+1 refers to msg 200, msg 201; t+1 continues msg 202
+- step 203: spread 202/204 same (value 0); t+1 refers to msg 202; t+1 keeps msg 203
+- step 204: spread 202/205 same (value 0); t+1 refers to msg 203; t+1 continues msg 202, msg 204
+- step 205: spread 204/206 same (value 0); t+1 refers to msg 204; t+1 keeps msg 205
+- step 206: spread 204/207 same (value 0); t+1 continues msg 204, msg 205, msg 206
+- step 207: spread 206/208 same (value 0); t+1 refers to msg 206; t+1 keeps msg 207
+- step 208: spread 206/209 same (value 0); t+1 continues msg 206, msg 207, msg 208
+- step 209: spread 208/210 same (value 0); t+1 refers to msg 208; t+1 keeps msg 209
+- step 210: spread 208/211 same (value 0); t+1 continues msg 208, msg 209, msg 210
+- step 211: spread 210/212 same (value 0); t+1 refers to msg 210; t+1 continues msg 211
+- step 212: spread 210/213 same (value 0); t+1 continues msg 210, msg 211, msg 212
+- step 213: spread 211/214 same (value 0); t+1 continues msg 211, msg 212, msg 213
+- step 214: spread 213/215 same (value 0); t+1 refers to msg 213; t+1 keeps msg 214
+- step 215: spread 214/216 same (value 0); t+1 refers to msg 214; t+1 keeps msg 215
+- step 216: spread 215/217 same (value 0); t+1 continues msg 215; t+1 keeps msg 216
+- step 217: spread 216/218 same (value 0); t+1 continues msg 216; t+1 keeps msg 217
+- step 218: spread 217/219 same (value 0); t+1 keeps msg 217, msg 218
+- step 219: spread 218/220 same (value 0); t+1 continues msg 218, msg 219
+- step 220: spread 219/221 same (value 0); t+1 continues msg 219, msg 220
+- step 221: spread 220/222 same (value 0); t+1 refers to msg 220; t+1 keeps msg 221
+- step 222: spread 220/223 same (value 0); t+1 refers to msg 220, msg 221; t+1 continues msg 222
+- step 223: spread 222/224 same (value 0); t+1 refers to msg 222; t+1 keeps msg 223
+- step 224: spread 222/225 same (value 0); t+1 continues msg 222, msg 223, msg 224
+- step 225: spread 224/226 same (value 0); t+1 refers to msg 224; t+1 continues msg 225
+- step 226: spread 225/227 same (value 0); t+1 refers to msg 225; t+1 keeps msg 226
+- step 227: spread 226/228 same (value 0); t+1 refers to msg 226; t+1 continues msg 227
+- step 228: spread 227/229 same (value 0); t+1 refers to msg 227; t+1 keeps msg 228
+- step 229: spread 227/230 same (value 0); t+1 continues msg 227, msg 228, msg 229
+- step 230: spread 229/231 same (value 0); t+1 refers to msg 229; t+1 keeps msg 230
+- step 231: spread 229/232 same (value 0); t+1 refers to msg 229, msg 230; t+1 continues msg 231
+- step 232: spread 231/233 same (value 0); t+1 refers to msg 231; t+1 keeps msg 232
+- step 233: spread 231/234 same (value 0); t+1 continues msg 231, msg 232, msg 233
+- step 234: spread 233/235 same (value 0); t+1 refers to msg 233; t+1 keeps msg 234
+- step 235: spread 233/236 same (value 0); t+1 continues msg 233, msg 234, msg 235
+- step 236: spread 235/237 same (value 0); t+1 continues msg 235; t+1 keeps msg 236
+- step 237: spread 236/238 same (value 0); t+1 continues msg 237; t+1 keeps msg 236
+- step 238: spread 237/239 same (value 0); t+1 refers to msg 237; t+1 continues msg 238
+- step 239: spread 237/240 same (value 0); t+1 refers to msg 237; t+1 continues msg 238, msg 239
+- step 240: spread 239/241 same (value 0); t+1 refers to msg 239; t+1 keeps msg 240
+- step 241: spread 239/242 same (value 0); t+1 refers to msg 240; t+1 continues msg 237, msg 241
+- step 242: spread 241/243 same (value 0); t+1 refers to msg 241; t+1 keeps msg 242
+- step 243: spread 241/244 same (value 0); t+1 continues msg 239, msg 242, msg 243
+- step 244: spread 243/245 same (value 0); t+1 refers to msg 243; t+1 keeps msg 244
+- step 245: spread 244/246 same (value 0); t+1 continues msg 244, msg 245
+- step 246: spread 245/247 same (value 0); t+1 refers to msg 245; t+1 keeps msg 246
+- step 247: spread 245/248 same (value 0); t+1 refers to msg 245; t+1 continues msg 246, msg 247
+- step 248: spread 247/249 same (value 0); t+1 refers to msg 247; t+1 keeps msg 248
+- step 249: spread 247/250 same (value 0); t+1 continues msg 247, msg 248; t+1 keeps msg 249
+
+## Steps 250-299
+
+- step 250: spread 249/251 same (value 0); t+1 continues msg 249, msg 250
+- step 251: spread 250/252 same (value 0); t+1 continues msg 250; t+1 keeps msg 251
+- step 252: spread 251/253 same (value 0); t+1 continues msg 252; t+1 keeps msg 251
+- step 253: spread 252/254 same (value 0); t+1 continues msg 252; t+1 keeps msg 253
+- step 254: spread 252/255 same (value 0); t+1 continues msg 231, msg 254; t+1 keeps msg 253
+- step 255: spread 254/256 same (value 0); t+1 continues msg 254, msg 255
+- step 256: spread 255/257 same (value 0); t+1 continues msg 255, msg 256
+- step 257: spread 256/258 same (value 0); t+1 continues msg 256, msg 257
+- step 258: spread 257/259 same (value 0); t+1 continues msg 257; t+1 keeps msg 258
+- step 259: spread 258/260 same (value 0); t+1 keeps msg 258, msg 259
+- step 260: spread 258/261 same (value 0); t+1 continues msg 231, msg 260; t+1 keeps msg 259
+- step 261: spread 260/262 same (value 0); t+1 continues msg 260, msg 261
+- step 262: spread 261/263 same (value 0); t+1 continues msg 261, msg 262
+- step 263: spread 262/264 same (value 0); t+1 continues msg 262, msg 263
+- step 264: spread 262/265 same (value 0); t+1 continues msg 260, msg 263, msg 264
+- step 265: spread 264/266 same (value 0); t+1 continues msg 264, msg 265
+- step 266: spread 265/267 same (value 0); t+1 continues msg 265, msg 266
+- step 267: spread 266/268 same (value 0); t+1 continues msg 266, msg 267
+- step 268: spread 267/269 same (value 0); t+1 continues msg 267, msg 268
+- step 269: spread 268/270 same (value 0); t+1 continues msg 267, msg 269
+- step 270: spread 268/271 same (value 0); t+1 continues msg 269, msg 270; t+1 keeps msg 267
+- step 271: spread 270/272 same (value 0); t+1 continues msg 270; t+1 keeps msg 271
+- step 272: spread 271/273 same (value 0); t+1 continues msg 272; t+1 keeps msg 271
+- step 273: spread 271/274 same (value 0); t+1 continues msg 267, msg 272, msg 273
+- step 274: spread 273/275 same (value 0); t+1 continues msg 273, msg 274
+- step 275: spread 274/276 same (value 0); t+1 continues msg 273, msg 275
+- step 276: spread 275/277 same (value 0); t+1 continues msg 275, msg 276
+- step 277: spread 276/278 same (value 0); t+1 continues msg 276, msg 277
+- step 278: spread 277/279 same (value 0); t+1 continues msg 277, msg 278
+- step 279: spread 278/280 same (value 0); t+1 continues msg 278, msg 279
+- step 280: spread 278/281 same (value 0); t+1 continues msg 279, msg 280; t+1 keeps msg 273
+- step 281: spread 280/282 same (value 0); t+1 continues msg 280, msg 281
+- step 282: spread 281/283 same (value 0); t+1 continues msg 281; t+1 keeps msg 282
+- step 283: spread 282/284 same (value 0); t+1 continues msg 283; t+1 keeps msg 282
+- step 284: spread 283/285 same (value 0); t+1 continues msg 283, msg 284
+- step 285: spread 283/286 same (value 0); t+1 continues msg 278, msg 284, msg 285
+- step 286: spread 285/287 same (value 0); t+1 continues msg 285; t+1 keeps msg 286
+- step 287: spread 286/288 same (value 0); t+1 continues msg 287; t+1 keeps msg 286
+- step 288: spread 287/289 same (value 0); t+1 continues msg 287, msg 288
+- step 289: spread 288/290 same (value 0); t+1 continues msg 288, msg 289
+- step 290: spread 289/291 same (value 0); t+1 continues msg 289, msg 290
+- step 291: spread 290/292 same (value 0); t+1 continues msg 290, msg 291
+- step 292: spread 291/293 same (value 0); t+1 continues msg 291, msg 292
+- step 293: spread 292/294 same (value 0); t+1 continues msg 292, msg 293
+- step 294: spread 293/295 same (value 0); t+1 continues msg 293, msg 294
+- step 295: spread 294/296 same (value 0); t+1 continues msg 294, msg 295
+- step 296: spread 295/297 same (value 0); t+1 continues msg 295, msg 296
+- step 297: spread 296/298 same (value 0); t+1 continues msg 295, msg 297
+- step 298: spread 297/299 same (value 0); t+1 continues msg 297, msg 298
+- step 299: spread 298/300 same (value 0); t+1 continues msg 298, msg 299
+
+## Steps 300-349
+
+- step 300: spread 298/301 same (value 0); t+1 continues msg 297, msg 299, msg 300
+- step 301: spread 300/302 same (value 0); t+1 continues msg 300, msg 301
+- step 302: spread 301/303 same (value 0); t+1 continues msg 301; t+1 keeps msg 302
+- step 303: spread 302/304 same (value 0); t+1 keeps msg 302, msg 303
+- step 304: spread 302/305 same (value 0); t+1 continues msg 231, msg 304; t+1 keeps msg 303
+- step 305: spread 303/306 same (value 0); t+1 continues msg 283, msg 304, msg 305
+- step 306: spread 304/307 same (value 0); t+1 continues msg 283, msg 305, msg 306
+- step 307: spread 306/308 same (value 0); t+1 continues msg 306, msg 307
+- step 308: spread 307/309 same (value 0); t+1 continues msg 307; t+1 keeps msg 308
+- step 309: spread 308/310 same (value 0); t+1 continues msg 309; t+1 keeps msg 308
+- step 310: spread 309/311 same (value 0); t+1 continues msg 309; t+1 keeps msg 310
+- step 311: spread 310/312 same (value 0); t+1 continues msg 311; t+1 keeps msg 310
+- step 312: spread 311/313 same (value 0); t+1 continues msg 311, msg 312
+- step 313: spread 312/314 same (value 0); t+1 continues msg 312, msg 313
+- step 314: spread 313/315 same (value 0); t+1 continues msg 313, msg 314
+- step 315: spread 314/316 same (value 0); t+1 continues msg 314, msg 315
+- step 316: spread 315/317 same (value 0); t+1 continues msg 315; t+1 keeps msg 316
+- step 317: spread 316/318 same (value 0); t+1 keeps msg 316, msg 317
+- step 318: spread 317/319 same (value 0); t+1 keeps msg 317, msg 318
+- step 319: spread 318/320 same (value 0); t+1 keeps msg 318, msg 319
+- step 320: spread 319/321 same (value 0); t+1 continues msg 320; t+1 keeps msg 319
+- step 321: spread 320/322 same (value 0); t+1 continues msg 320, msg 321
+- step 322: spread 321/323 same (value 0); t+1 continues msg 321, msg 322
+- step 323: spread 322/324 same (value 0); t+1 continues msg 322, msg 323
+- step 324: spread 323/325 same (value 0); t+1 continues msg 323, msg 324
+- step 325: spread 324/326 same (value 0); t+1 continues msg 324, msg 325
+- step 326: spread 325/327 same (value 0); t+1 continues msg 325, msg 326
+- step 327: spread 325/328 same (value 0); t+1 continues msg 325, msg 326, msg 327
+- step 328: spread 327/329 same (value 0); t+1 continues msg 327, msg 328
+- step 329: spread 328/330 same (value 0); t+1 continues msg 328, msg 329
+- step 330: spread 329/331 same (value 0); t+1 continues msg 329, msg 330
+- step 331: spread 330/332 same (value 0); t+1 continues msg 330, msg 331
+- step 332: spread 331/333 same (value 0); t+1 continues msg 331, msg 332
+- step 333: spread 332/334 same (value 0); t+1 continues msg 332, msg 333
+- step 334: spread 333/335 same (value 0); t+1 continues msg 333, msg 334
+- step 335: spread 334/336 same (value 0); t+1 continues msg 334, msg 335
+- step 336: spread 335/337 same (value 0); t+1 continues msg 335, msg 336
+- step 337: spread 336/338 same (value 0); t+1 continues msg 336, msg 337
+- step 338: spread 337/339 same (value 0); t+1 continues msg 337, msg 338
+- step 339: spread 338/340 same (value 0); t+1 continues msg 338, msg 339
+- step 340: spread 339/341 same (value 0); t+1 continues msg 339, msg 340
+- step 341: spread 340/342 same (value 0); t+1 continues msg 340, msg 341
+- step 342: spread 341/343 same (value 0); t+1 continues msg 341, msg 342
+- step 343: spread 342/344 same (value 0); t+1 continues msg 342, msg 343
+- step 344: spread 343/345 same (value 0); t+1 continues msg 343, msg 344
+- step 345: spread 344/346 same (value 0); t+1 continues msg 344, msg 345
+- step 346: spread 345/347 same (value 0); t+1 continues msg 345, msg 346
+- step 347: spread 346/348 same (value 0); t+1 continues msg 346, msg 347
+- step 348: spread 347/349 same (value 0); t+1 continues msg 347, msg 348
+- step 349: spread 347/350 same (value 0); t+1 continues msg 311, msg 348, msg 349
+
+## Steps 350-399
+
+- step 350: spread 348/351 same (value 0); t+1 continues msg 348, msg 349, msg 350
+- step 351: spread 350/352 same (value 0); t+1 continues msg 350, msg 351
+- step 352: spread 351/353 same (value 0); t+1 continues msg 351, msg 352
+- step 353: spread 352/354 same (value 0); t+1 continues msg 352, msg 353
+- step 354: spread 353/355 same (value 0); t+1 continues msg 353; t+1 keeps msg 354
+- step 355: spread 354/356 same (value 0); t+1 keeps msg 354, msg 355
+- step 356: spread 355/357 same (value 0); t+1 keeps msg 355, msg 356
+- step 357: spread 356/358 same (value 0); t+1 continues msg 357; t+1 keeps msg 356
+- step 358: spread 357/359 same (value 0); t+1 continues msg 357, msg 358
+- step 359: spread 357/360 same (value 0); t+1 continues msg 357, msg 358, msg 359
+- step 360: spread 359/361 same (value 0); t+1 continues msg 359, msg 360
+- step 361: spread 360/362 same (value 0); t+1 continues msg 360, msg 361
+- step 362: spread 361/363 same (value 0); t+1 continues msg 361, msg 362
+- step 363: spread 362/364 same (value 0); t+1 continues msg 362, msg 363
+- step 364: spread 363/365 same (value 0); t+1 continues msg 362, msg 364
+- step 365: spread 364/366 same (value 0); t+1 continues msg 364, msg 365
+- step 366: spread 365/367 same (value 0); t+1 continues msg 365, msg 366
+- step 367: spread 366/368 same (value 0); t+1 continues msg 366, msg 367
+- step 368: spread 367/369 same (value 0); t+1 continues msg 367, msg 368
+- step 369: spread 368/370 same (value 0); t+1 continues msg 368, msg 369
+- step 370: spread 369/371 same (value 0); t+1 continues msg 369, msg 370
+- step 371: spread 370/372 same (value 0); t+1 continues msg 370, msg 371
+- step 372: spread 371/373 same (value 0); t+1 continues msg 371, msg 372
+- step 373: spread 371/374 same (value 0); t+1 continues msg 370, msg 372, msg 373
+- step 374: spread 373/375 same (value 0); t+1 continues msg 373, msg 374
+- step 375: spread 373/376 same (value 0); t+1 continues msg 373, msg 374, msg 375
+- step 376: spread 375/377 same (value 0); t+1 continues msg 375, msg 376
+- step 377: spread 376/378 same (value 0); t+1 continues msg 376; t+1 keeps msg 377
+- step 378: spread 377/379 same (value 0); t+1 keeps msg 377, msg 378
+- step 379: spread 377/380 same (value 0); t+1 continues msg 359, msg 379; t+1 keeps msg 378
+- step 380: spread 378/381 same (value 0); t+1 continues msg 359, msg 379, msg 380
+- step 381: spread 380/382 same (value 0); t+1 continues msg 379, msg 381
+- step 382: spread 381/383 same (value 0); t+1 continues msg 380, msg 382
+- step 383: spread 382/384 same (value 0); t+1 continues msg 382, msg 383
+- step 384: spread 383/385 same (value 0); t+1 continues msg 383, msg 384
+- step 385: spread 384/386 same (value 0); t+1 continues msg 384, msg 385
+- step 386: spread 385/387 same (value 0); t+1 continues msg 385, msg 386
+- step 387: spread 386/388 same (value 0); t+1 continues msg 386, msg 387
+- step 388: spread 386/389 same (value 0); t+1 refers to msg 388; t+1 continues msg 386, msg 387
+- step 389: spread 388/390 same (value 0); t+1 refers to msg 388; t+1 continues msg 389
+- step 390: spread 389/391 same (value 0); t+1 continues msg 389, msg 390
+- step 391: spread 390/392 same (value 0); t+1 continues msg 390, msg 391
+- step 392: spread 391/393 same (value 0); t+1 continues msg 391, msg 392
+- step 393: spread 392/394 same (value 0); t+1 refers to msg 393; t+1 continues msg 392
+- step 394: spread 393/395 same (value 0); t+1 refers to msg 393; t+1 continues msg 394
+- step 395: spread 394/396 same (value 0); t+1 continues msg 394, msg 395
+- step 396: spread 395/397 same (value 0); t+1 continues msg 395; t+1 keeps msg 396
+- step 397: spread 396/398 same (value 0); t+1 keeps msg 396, msg 397
+- step 398: spread 397/399 same (value 0); t+1 continues msg 398; t+1 keeps msg 397
+- step 399: spread 398/400 same (value 0); t+1 continues msg 398, msg 399
+
+## Steps 400-449
+
+- step 400: spread 398/401 same (value 0); t+1 continues msg 398, msg 399, msg 400
+- step 401: spread 399/402 same (value 0); t+1 continues msg 311, msg 400, msg 401
+- step 402: spread 401/403 same (value 0); t+1 continues msg 401, msg 402
+- step 403: spread 401/404 same (value 0); t+1 continues msg 311, msg 402, msg 403
+- step 404: spread 403/405 same (value 0); t+1 continues msg 403, msg 404
+- step 405: spread 404/406 same (value 0); t+1 continues msg 404, msg 405
+- step 406: spread 405/407 same (value 0); t+1 continues msg 405, msg 406
+- step 407: spread 406/408 same (value 0); t+1 continues msg 406, msg 407
+- step 408: spread 407/409 same (value 0); t+1 refers to msg 408; t+1 continues msg 407
+- step 409: spread 408/410 same (value 0); t+1 refers to msg 408; t+1 continues msg 409
+- step 410: spread 409/411 same (value 0); t+1 continues msg 409, msg 410
+- step 411: spread 410/412 same (value 0); t+1 continues msg 410, msg 411
+- step 412: spread 411/413 same (value 0); t+1 continues msg 411, msg 412
+- step 413: spread 412/414 same (value 0); t+1 continues msg 412, msg 413
+- step 414: spread 413/415 same (value 0); t+1 continues msg 413, msg 414
+- step 415: spread 414/416 same (value 0); t+1 continues msg 414, msg 415
+- step 416: spread 415/417 same (value 0); t+1 continues msg 415; t+1 keeps msg 416
+- step 417: spread 416/418 same (value 0); t+1 keeps msg 416, msg 417
+- step 418: spread 417/419 same (value 0); t+1 continues msg 418; t+1 keeps msg 417
+- step 419: spread 418/420 same (value 0); t+1 continues msg 418, msg 419
+- step 420: spread 419/421 same (value 0); t+1 continues msg 419, msg 420
+- step 421: spread 420/422 same (value 0); t+1 continues msg 420, msg 421
+- step 422: spread 421/423 same (value 0); t+1 continues msg 421, msg 422
+- step 423: spread 422/424 same (value 0); t+1 continues msg 422, msg 423
+- step 424: spread 423/425 same (value 0); t+1 continues msg 423, msg 424
+- step 425: spread 424/426 same (value 0); t+1 continues msg 424, msg 425
+- step 426: spread 424/427 same (value 0); t+1 continues msg 424, msg 425, msg 426
+- step 427: spread 426/428 same (value 0); t+1 continues msg 426, msg 427
+- step 428: spread 426/429 same (value 0); t+1 continues msg 419, msg 427, msg 428
+- step 429: spread 428/430 same (value 0); t+1 continues msg 428, msg 429
+- step 430: spread 429/431 same (value 0); t+1 continues msg 429, msg 430
+- step 431: spread 430/432 same (value 0); t+1 continues msg 430, msg 431
+- step 432: spread 431/433 same (value 0); t+1 continues msg 431, msg 432
+- step 433: spread 431/434 same (value 0); t+1 continues msg 431, msg 432, msg 433
+- step 434: spread 433/435 same (value 0); t+1 continues msg 433, msg 434
+- step 435: spread 434/436 same (value 0); t+1 continues msg 434, msg 435
+- step 436: spread 435/437 same (value 0); t+1 continues msg 435, msg 436
+- step 437: spread 436/438 same (value 0); t+1 continues msg 436, msg 437
+- step 438: spread 437/439 same (value 0); t+1 continues msg 437, msg 438
+- step 439: spread 438/440 same (value 0); t+1 continues msg 438; t+1 keeps msg 439
+- step 440: spread 439/441 same (value 0); t+1 keeps msg 439, msg 440
+- step 441: spread 440/442 same (value 0); t+1 continues msg 441; t+1 keeps msg 440
+- step 442: spread 441/443 same (value 0); t+1 continues msg 441, msg 442
+- step 443: spread 442/444 same (value 0); t+1 continues msg 442, msg 443
+- step 444: spread 443/445 same (value 0); t+1 continues msg 443, msg 444
+- step 445: spread 444/446 same (value 0); t+1 continues msg 443, msg 445
+- step 446: spread 445/447 same (value 0); t+1 continues msg 445, msg 446
+- step 447: spread 446/448 same (value 0); t+1 continues msg 446, msg 447
+- step 448: spread 447/449 same (value 0); t+1 continues msg 447, msg 448
+- step 449: spread 448/450 same (value 0); t+1 continues msg 448, msg 449
+
+## Steps 450-499
+
+- step 450: spread 448/451 same (value 0); t+1 continues msg 447, msg 449, msg 450
+- step 451: spread 450/452 same (value 0); t+1 continues msg 450, msg 451
+- step 452: spread 451/453 same (value 0); t+1 continues msg 451, msg 452
+- step 453: spread 452/454 same (value 0); t+1 continues msg 452, msg 453
+- step 454: spread 453/455 same (value 0); t+1 continues msg 453, msg 454
+- step 455: spread 454/456 same (value 0); t+1 continues msg 454, msg 455
+- step 456: spread 455/457 same (value 0); t+1 continues msg 455, msg 456
+- step 457: spread 456/458 same (value 0); t+1 continues msg 456, msg 457
+- step 458: spread 457/459 same (value 0); t+1 continues msg 457, msg 458
+- step 459: spread 458/460 same (value 0); t+1 continues msg 458, msg 459
+- step 460: spread 458/461 same (value 0); t+1 continues msg 458, msg 459, msg 460
+- step 461: spread 460/462 same (value 0); t+1 continues msg 460, msg 461
+- step 462: spread 461/463 same (value 0); t+1 continues msg 461, msg 462
+- step 463: spread 462/464 same (value 0); t+1 continues msg 462, msg 463
+- step 464: spread 463/465 same (value 0); t+1 continues msg 463, msg 464
+- step 465: spread 464/466 same (value 0); t+1 continues msg 464, msg 465
+- step 466: spread 465/467 same (value 0); t+1 refers to msg 466; t+1 continues msg 465
+- step 467: spread 466/468 same (value 0); t+1 refers to msg 466; t+1 continues msg 467
+- step 468: spread 467/469 same (value 0); t+1 continues msg 467, msg 468
+- step 469: spread 468/470 same (value 0); t+1 continues msg 468; t+1 keeps msg 469
+- step 470: spread 469/471 same (value 0); t+1 keeps msg 469, msg 470
+- step 471: spread 470/472 same (value 0); t+1 keeps msg 470, msg 471
+- step 472: spread 470/473 same (value 0); t+1 continues msg 418, msg 472; t+1 keeps msg 471
+- step 473: spread 472/474 same (value 0); t+1 continues msg 472, msg 473
+- step 474: spread 472/475 same (value 0); t+1 continues msg 445, msg 473, msg 474
+- step 475: spread 474/476 same (value 0); t+1 continues msg 474, msg 475
+- step 476: spread 475/477 same (value 0); t+1 refers to msg 476; t+1 continues msg 475
+- step 477: spread 476/478 same (value 0); t+1 refers to msg 476; t+1 continues msg 477
+- step 478: spread 476/479 same (value 0); t+1 continues msg 474, msg 477, msg 478
+- step 479: spread 478/480 same (value 0); t+1 continues msg 478, msg 479
+- step 480: spread 479/481 same (value 0); t+1 continues msg 479, msg 480
+- step 481: spread 480/482 same (value 0); t+1 continues msg 480, msg 481
+- step 482: spread 480/483 same (value 0); t+1 continues msg 304, msg 481, msg 482
+- step 483: spread 482/484 same (value 0); t+1 continues msg 482, msg 483
+- step 484: spread 483/485 same (value 0); t+1 continues msg 483, msg 484
+- step 485: spread 484/486 same (value 0); t+1 continues msg 484, msg 485
+- step 486: spread 485/487 same (value 0); t+1 continues msg 485, msg 486
+- step 487: spread 486/488 same (value 0); t+1 continues msg 486, msg 487
+- step 488: spread 487/489 same (value 0); t+1 continues msg 487; t+1 keeps msg 488
+- step 489: spread 488/490 same (value 0); t+1 keeps msg 488, msg 489
+- step 490: spread 489/491 same (value 0); t+1 keeps msg 489, msg 490
+- step 491: spread 490/492 same (value 0); t+1 continues msg 491; t+1 keeps msg 490
+- step 492: spread 491/493 same (value 0); t+1 continues msg 491, msg 492
+- step 493: spread 491/494 same (value 0); t+1 continues msg 491, msg 492, msg 493
+- step 494: spread 493/495 same (value 0); t+1 continues msg 493, msg 494
+- step 495: spread 494/496 same (value 0); t+1 continues msg 493, msg 495
+- step 496: spread 495/497 same (value 0); t+1 continues msg 495, msg 496
+- step 497: spread 496/498 same (value 0); t+1 continues msg 496, msg 497
+- step 498: spread 497/499 same (value 0); t+1 continues msg 497, msg 498
+- step 499: spread 498/500 same (value 0); t+1 continues msg 498, msg 499
+
+## Steps 500-549
+
+- step 500: spread 498/501 same (value 0); t+1 continues msg 496, msg 499, msg 500
+- step 501: spread 500/502 same (value 0); t+1 continues msg 500, msg 501
+- step 502: spread 501/503 same (value 0); t+1 continues msg 501, msg 502
+- step 503: spread 502/504 same (value 0); t+1 continues msg 502; t+1 keeps msg 503
+- step 504: spread 502/505 same (value 0); t+1 continues msg 359, msg 504; t+1 keeps msg 503
+- step 505: spread 504/506 same (value 0); t+1 continues msg 504, msg 505
+- step 506: spread 505/507 same (value 0); t+1 continues msg 505, msg 506
+- step 507: spread 506/508 same (value 0); t+1 continues msg 506, msg 507
+- step 508: spread 507/509 same (value 0); t+1 continues msg 507, msg 508
+- step 509: spread 508/510 same (value 0); t+1 continues msg 508, msg 509
+- step 510: spread 509/511 same (value 0); t+1 continues msg 509, msg 510
+- step 511: spread 510/512 same (value 0); t+1 continues msg 510, msg 511
+- step 512: spread 511/513 same (value 0); t+1 continues msg 511, msg 512
+- step 513: spread 512/514 same (value 0); t+1 continues msg 512, msg 513
+- step 514: spread 513/515 same (value 0); t+1 continues msg 513, msg 514
+- step 515: spread 514/516 same (value 0); t+1 continues msg 514, msg 515
+- step 516: spread 515/517 same (value 0); t+1 continues msg 514, msg 516
+- step 517: spread 516/518 same (value 0); t+1 continues msg 516; t+1 keeps msg 517
+- step 518: spread 517/519 same (value 0); t+1 keeps msg 517, msg 518
+- step 519: spread 518/520 same (value 0); t+1 continues msg 519; t+1 keeps msg 518
+- step 520: spread 519/521 same (value 0); t+1 continues msg 519, msg 520
+- step 521: spread 520/522 same (value 0); t+1 continues msg 520, msg 521
+- step 522: spread 521/523 same (value 0); t+1 continues msg 521, msg 522
+- step 523: spread 522/524 same (value 0); t+1 continues msg 522, msg 523
+- step 524: spread 523/525 same (value 0); t+1 continues msg 523, msg 524
+- step 525: spread 524/526 same (value 0); t+1 continues msg 524, msg 525
+- step 526: spread 525/527 same (value 0); t+1 continues msg 525, msg 526
+- step 527: spread 526/528 same (value 0); t+1 continues msg 526, msg 527
+- step 528: spread 527/529 same (value 0); t+1 continues msg 527, msg 528
+- step 529: spread 528/530 same (value 0); t+1 continues msg 528, msg 529
+- step 530: spread 529/531 same (value 0); t+1 continues msg 529, msg 530
+- step 531: spread 530/532 same (value 0); t+1 continues msg 530, msg 531
+- step 532: spread 531/533 same (value 0); t+1 continues msg 531, msg 532
+- step 533: spread 531/534 same (value 0); t+1 continues msg 521, msg 532, msg 533
+- step 534: spread 533/535 same (value 0); t+1 continues msg 533, msg 534
+- step 535: spread 534/536 same (value 0); t+1 continues msg 534, msg 535
+- step 536: spread 535/537 same (value 0); t+1 continues msg 535, msg 536
+- step 537: spread 536/538 same (value 0); t+1 continues msg 536, msg 537
+- step 538: spread 537/539 same (value 0); t+1 continues msg 537, msg 538
+- step 539: spread 538/540 same (value 0); t+1 continues msg 538, msg 539
+- step 540: spread 538/541 same (value 0); t+1 continues msg 410, msg 539, msg 540
+- step 541: spread 540/542 same (value 0); t+1 continues msg 540; t+1 keeps msg 541
+- step 542: spread 541/543 same (value 0); t+1 keeps msg 541, msg 542
+- step 543: spread 542/544 same (value 0); t+1 continues msg 543; t+1 keeps msg 542
+- step 544: spread 543/545 same (value 0); t+1 continues msg 543, msg 544
+- step 545: spread 544/546 same (value 0); t+1 continues msg 544, msg 545
+- step 546: spread 545/547 same (value 0); t+1 continues msg 545, msg 546
+- step 547: spread 546/548 same (value 0); t+1 continues msg 546, msg 547
+- step 548: spread 547/549 same (value 0); t+1 continues msg 547, msg 548
+- step 549: spread 548/550 same (value 0); t+1 continues msg 548, msg 549
+
+## Steps 550-599
+
+- step 550: spread 548/551 same (value 0); t+1 continues msg 519, msg 549, msg 550
+- step 551: spread 549/552 same (value 0); t+1 continues msg 359, msg 550, msg 551
+- step 552: spread 551/553 same (value 0); t+1 continues msg 551, msg 552
+- step 553: spread 552/554 same (value 0); t+1 continues msg 552, msg 553
+- step 554: spread 553/555 same (value 0); t+1 continues msg 553, msg 554
+- step 555: spread 554/556 same (value 0); t+1 continues msg 554, msg 555
+- step 556: spread 555/557 same (value 0); t+1 continues msg 555, msg 556
+- step 557: spread 556/558 same (value 0); t+1 continues msg 556, msg 557
+- step 558: spread 557/559 same (value 0); t+1 continues msg 557, msg 558
+- step 559: spread 558/560 same (value 0); t+1 continues msg 558, msg 559
+- step 560: spread 559/561 same (value 0); t+1 continues msg 559, msg 560
+- step 561: spread 560/562 same (value 0); t+1 continues msg 560, msg 561
+- step 562: spread 561/563 same (value 0); t+1 continues msg 561, msg 562
+- step 563: spread 562/564 same (value 0); t+1 continues msg 562, msg 563
+- step 564: spread 563/565 same (value 0); t+1 continues msg 563, msg 564
+- step 565: spread 564/566 same (value 0); t+1 continues msg 564, msg 565
+- step 566: spread 565/567 same (value 0); t+1 continues msg 565, msg 566
+- step 567: spread 566/568 same (value 0); t+1 continues msg 566, msg 567
+- step 568: spread 567/569 same (value 0); t+1 continues msg 567, msg 568
+- step 569: spread 568/570 same (value 0); t+1 continues msg 568, msg 569
+- step 570: spread 569/571 same (value 0); t+1 continues msg 569, msg 570
+- step 571: spread 570/572 same (value 0); t+1 continues msg 570, msg 571
+- step 572: spread 571/573 same (value 0); t+1 continues msg 571, msg 572
+- step 573: spread 572/574 same (value 0); t+1 continues msg 572, msg 573
+- step 574: spread 573/575 same (value 0); t+1 continues msg 573, msg 574
+- step 575: spread 574/576 same (value 0); t+1 continues msg 574, msg 575
+- step 576: spread 575/577 same (value 0); t+1 continues msg 575, msg 576
+- step 577: spread 576/578 same (value 0); t+1 continues msg 576, msg 577
+- step 578: spread 577/579 same (value 0); t+1 continues msg 577, msg 578
+- step 579: spread 578/580 same (value 0); t+1 continues msg 578, msg 579
+- step 580: spread 579/581 same (value 0); t+1 continues msg 579, msg 580
+- step 581: spread 580/582 same (value 0); t+1 continues msg 580, msg 581
+- step 582: spread 581/583 same (value 0); t+1 continues msg 581, msg 582
+- step 583: spread 582/584 same (value 0); t+1 continues msg 582, msg 583
+- step 584: spread 583/585 same (value 0); t+1 continues msg 583, msg 584
+- step 585: spread 584/586 same (value 0); t+1 continues msg 584, msg 585
+- step 586: spread 585/587 same (value 0); t+1 continues msg 585, msg 586
+- step 587: spread 586/588 same (value 0); t+1 continues msg 586, msg 587
+- step 588: spread 587/589 same (value 0); t+1 continues msg 587, msg 588
+- step 589: spread 588/590 same (value 0); t+1 continues msg 588, msg 589
+- step 590: spread 589/591 same (value 0); t+1 continues msg 589, msg 590
+- step 591: spread 590/592 same (value 0); t+1 continues msg 590, msg 591
+- step 592: spread 591/593 same (value 0); t+1 continues msg 591, msg 592
+- step 593: spread 592/594 same (value 0); t+1 continues msg 592, msg 593
+- step 594: spread 593/595 same (value 0); t+1 continues msg 593, msg 594
+- step 595: spread 594/596 same (value 0); t+1 continues msg 594, msg 595
+- step 596: spread 595/597 same (value 0); t+1 continues msg 595, msg 596
+- step 597: spread 596/598 same (value 0); t+1 continues msg 596, msg 597
+- step 598: spread 597/599 same (value 0); t+1 continues msg 597, msg 598
+- step 599: spread 598/600 same (value 0); t+1 continues msg 598; t+1 keeps msg 599
+
+## Steps 600-628
+
+- step 600: spread 599/601 same (value 0); t+1 continues msg 600; t+1 keeps msg 599
+- step 601: spread 600/602 same (value 0); t+1 continues msg 600, msg 601
+- step 602: spread 601/603 same (value 0); t+1 continues msg 601, msg 602
+- step 603: spread 602/604 same (value 0); t+1 continues msg 602, msg 603
+- step 604: spread 603/605 same (value 0); t+1 continues msg 603, msg 604
+- step 605: spread 603/606 same (value 0); t+1 continues msg 603, msg 604, msg 605
+- step 606: spread 605/607 same (value 0); t+1 continues msg 605, msg 606
+- step 607: spread 606/608 same (value 0); t+1 continues msg 606, msg 607
+- step 608: spread 607/609 same (value 0); t+1 continues msg 607, msg 608
+- step 609: spread 608/610 same (value 0); t+1 continues msg 608, msg 609
+- step 610: spread 609/611 same (value 0); t+1 continues msg 609; t+1 keeps msg 610
+- step 611: spread 609/612 same (value 0); t+1 continues msg 609, msg 611; t+1 keeps msg 610
+- step 612: spread 611/613 same (value 0); t+1 continues msg 611; t+1 keeps msg 612
+- step 613: spread 612/614 same (value 0); t+1 keeps msg 612, msg 613
+- step 614: spread 613/615 same (value 0); t+1 continues msg 614; t+1 keeps msg 613
+- step 615: spread 614/616 same (value 0); t+1 continues msg 614, msg 615
+- step 616: spread 615/617 same (value 0); t+1 continues msg 615, msg 616
+- step 617: spread 616/618 same (value 0); t+1 continues msg 616, msg 617
+- step 618: spread 617/619 same (value 0); t+1 continues msg 617, msg 618
+- step 619: spread 618/620 same (value 0); t+1 continues msg 618, msg 619
+- step 620: spread 619/621 same (value 0); t+1 continues msg 619, msg 620
+- step 621: spread 620/622 same (value 0); t+1 continues msg 620, msg 621
+- step 622: spread 621/623 same (value 0); t+1 continues msg 621, msg 622
+- step 623: spread 622/624 same (value 0); t+1 continues msg 621, msg 623
+- step 624: spread 623/625 same (value 0); t+1 continues msg 623, msg 624
+- step 625: spread 624/626 same (value 0); t+1 continues msg 624, msg 625
+- step 626: spread 625/627 same (value 0); t+1 continues msg 625, msg 626
+- step 627: spread 626/628 same (value 0); t+1 continues msg 626, msg 627
+- step 628: spread 626/629 same (value 0); t+1 continues msg 626, msg 627, msg 628
