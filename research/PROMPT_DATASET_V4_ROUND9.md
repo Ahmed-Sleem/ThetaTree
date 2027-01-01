@@ -58,14 +58,20 @@ For every score of 7 or higher, also write one row in `datasets/thetatree-locomo
 `step,message_index,score,future_index,quote`
 - `future_index` is the message number in the future window that shows the need.
 - `quote` is an EXACT copy of at most 15 words from that future message. Copy it from the dump. Do not retype or paraphrase.
-Every score of 7 or higher needs exactly one row. No other rows.
+Every score of 7 or higher needs exactly one row. No other rows. The checker enforces this.
 
 ## 5. Self-checks before you push (run each time)
-- Each scores line has exactly t+1 numbers, all whole numbers 0 to 10.
-- The number of lines equals the number of steps (N−1).
-- No scores line is identical to the previous line.
-- Every `why` row has a score of 7 or higher and a quote that appears exactly in the dump at the given future_index.
-- Write `datasets/thetatree-locomo-r-v4/CHANGELOG.md` with: rows per conversation, count of score values 0 to 10, number of `why` rows, minutes spent, and any decision you made.
+Run the checker after you write the files for a conversation, and fix every error it prints before you push:
+```bash
+python3 scripts/check_r_round9.py conv-49
+```
+It prints PASS or FAIL. It checks:
+- line count = N−1, each line "t s0 ... st" with exactly t+1 whole numbers 0 to 10;
+- copy guard: most nonzero scores must change when the future window changes. If more than 95% of the nonzero scores repeat the previous step's values, the file is treated as copied or formula-made;
+- no single score value above 90% of all scores;
+- every score of 7 or higher has exactly one `why` row, with an exact quote (15 words or fewer) from the given future message, inside the window.
+
+Also write `datasets/thetatree-locomo-r-v4/CHANGELOG.md` with: messages, steps done, score counts 0 to 10, number of `why` rows, minutes spent, and any decision you made.
 
 ## 6. Hard limits
 - Score 0 for all messages is not acceptable without reading the window. If a step's window really shows no use, score 0 for each i, but do it by reading, not by default.

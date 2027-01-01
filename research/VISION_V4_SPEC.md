@@ -81,11 +81,11 @@ Causal re-run attention. The user chose this design (round 7). Code: `thetatree/
 - The old ten-conversation split and five-fold CV (D51) are superseded.
 - Limits stated in every report: one test conversation, noisy results.
 
-## 10. Pass rule (SUPERSEDED for three conversations; NEW RULE PENDING user approval, see D67)
-- The model beats the best control on pooled Spearman by at least 0.10 (round 6: raised from 0.05 for a research-grade gap, because the length control alone reaches about 0.56 on early data, so a small gap is not reliable evidence), the paired bootstrap CI is above 0, and it does so in at least 3 of the 5 folds.
-- Bias per bin within 1 point.
-- Overfit gap below 0.10.
-- Length partial correlation above 0 with the CI excluding 0.
+## 10. Pass rule (D69, three conversations)
+- The model beats the best control (recency, length, or constant) on TEST Spearman (conv-48) by at least 0.10, and the 95% paired bootstrap interval over steps is above 0.
+- Passes set before training: 100 passes over conv-49 and conv-42 (no dev set, no early stopping).
+- Bias per bin within 1 point; overfit gap below 0.10; length partial correlation above 0 with its interval excluding 0 (unchanged).
+- Limit stated in every report: one test conversation, noisy results.
 
 ## 11. Out of scope in this round
 - Retrieval (Recall at a word budget, nDCG, MRR) is a separate test after the scorer passes. The scorer alone is tested now.
