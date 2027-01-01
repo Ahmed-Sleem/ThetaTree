@@ -518,3 +518,13 @@ Stages, each a separate function so variants can be tried and compared:
 - Pass rule for conv-48 (test): the model must beat the best control (recency, length, or constant) on test Spearman by at least 0.10, and the 95% bootstrap interval over steps must be above 0. Replaces spec §10 for three conversations.
 - Checker choices (assistant, to confirm): copy guard counts repeats only on nonzero previous scores, threshold 0.95; single-value degeneracy threshold 0.90.
 - Still open: forgetting distance (evidence ages are measured from the end of each conversation, not from question time). Stated as a limit; not blocking labelling.
+
+## D70 · 2027-01-01 · ITEM SERVER for round 10 (user decision: build it; archive and revert the labeller's branch)
+- Why: the round 9 run (conv-49) was produced by scripts and copied quotes (research/REJECTED_LABELLER_RUN_2027-01-01.md). Large manual batches cannot be read honestly. The user chose a system that gives one small item at a time, in random order, with each answer checked.
+- Item = one later message j of one conversation, with candidate earlier messages (lexical candidates from the search tool, plus random earlier messages). The labeller decides the references; the server only chooses what is shown.
+- Answer = `datasets/thetatree-locomo-r-v4/answers/<item_id>.json`: refs with i, score 1-10, and two exact quotes (<= 15 words each). Checked by `scripts/item_server.py check`. Bad answers are refused.
+- Canaries: items with answers the assistant reads by hand, kept in `data/private/canary_keys.json` (never committed, never shown). Status reports mean recall and precision on them.
+- Item texts live in `data/items/` (git-ignored). Message text is not stored in the repo.
+- Cleanup done 2027-01-01: the labeller's branch `arena/8b390d53-thetatree` has the v4 folder restored to the main version in a new commit. History is kept (the rejected run is in commit a4aeb1e).
+- Tests: tests/test_item_server.py (12). Full suite: 72 passed, 6 skipped, 1 known failure (test_locomo_data probe counts, pre-existing).
+- OPEN, before the labeller starts: (1) canary keys, written by the assistant by reading; (2) the reference-row answer format and the R formula (W=20, quadratic discount), which needs the user's approval again (D65 was withdrawn in D67); (3) the user starts the new labeller agent.
