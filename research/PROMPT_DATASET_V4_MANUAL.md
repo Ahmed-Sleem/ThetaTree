@@ -1,3 +1,5 @@
+> **SUPERSEDED (D64).** Replaced by `research/PROMPT_DATASET_V4_SPARSE.md`. Do not follow this file.
+
 # PROMPT FOR THE LABELLING AGENT: ThetaTree dataset v4, MANUAL judgements (round 8, replaces the method in PROMPT_DATASET_V4_USEFULNESS.md)
 
 Status: CURRENT. Read all of this before you start. It replaces the method of `research/PROMPT_DATASET_V4_USEFULNESS.md` (sections 2 to 5). The format, the codes and the checker in that file still apply.

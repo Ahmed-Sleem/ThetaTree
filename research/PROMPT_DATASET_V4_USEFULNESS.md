@@ -1,3 +1,5 @@
+> **SUPERSEDED (D64).** The per-step full-line method and the carry-forward rule are replaced by `research/PROMPT_DATASET_V4_SPARSE.md`. Do not follow this file. Kept for history.
+
 # PROMPT FOR THE LABELLING AGENT: ThetaTree dataset v4 (usefulness of messages for the next message)
 
 Status: CURRENT (round 7, decisions D60 and D61 and D62). It replaces every earlier labelling prompt, including the v3 prompt (dynamic, context rule), which is superseded. Do not follow the old prompts, the old rubric, or the old labels.
