@@ -20,12 +20,12 @@ If any old instruction conflicts with this section, this section wins.
 
 ## 1. Setup (once)
 
-Your branch is `arena/0b5a4ffa-thetatree`. Use only that branch. Never push to any other branch. Never force-push. Do not change any file under `datasets/thetatree-locomo-r-v3/` (old, removed from the repo; do not recreate it).
+Your branch is `arena/8b390d53-thetatree`. Use only that branch. Never push to any other branch. Never force-push. Do not change any file under `datasets/thetatree-locomo-r-v3/` (old, removed from the repo; do not recreate it).
 
 From `/home/user/ThetaTree`:
 ```bash
 git fetch origin
-git branch --show-current                  # must print arena/0b5a4ffa-thetatree
+git branch --show-current                  # must print arena/8b390d53-thetatree
 git merge --no-edit origin/main
 git merge --no-edit origin/arena/56d9b377-thetatree   # brings the v4 prompt, checker and spec
 ls research/VISION_V4_SPEC.md research/PROMPT_DATASET_V4_USEFULNESS.md scripts/check_r_v4.py datasets/thetatree-locomo-r/messages.csv
@@ -157,7 +157,7 @@ Git, per conversation after its final PASS:
 ```bash
 git add datasets/thetatree-locomo-r-v4/labels/<sample>_scores.txt datasets/thetatree-locomo-r-v4/labels/<sample>_changes.csv datasets/thetatree-locomo-r-v4/labels/<sample>_recheck.csv datasets/thetatree-locomo-r-v4/trajectories/<sample>_r_by_step.csv.gz
 git commit -m "v4 labels <sample>: N steps, PASS"
-git push origin HEAD:arena/0b5a4ffa-thetatree
+git push origin HEAD:arena/8b390d53-thetatree
 ```
 Commit the README and CHANGELOG with the first conversation. Do not commit the LoCoMo data (`data/` is ignored). Never push to another branch. Never force-push.
 

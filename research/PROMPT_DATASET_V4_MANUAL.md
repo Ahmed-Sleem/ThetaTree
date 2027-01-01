@@ -14,7 +14,7 @@ Things that count as failure, and that the user will check:
 3. Notes that repeat the same text for many rows, or that do not say what the next message does.
 4. A recheck that is a copy of the first answer.
 5. Changing a conversation's labels after a PASS without rerunning the checker.
-6. Working on any branch other than `arena/0b5a4ffa-thetatree`, or force-pushing.
+6. Working on any branch other than `arena/8b390d53-thetatree`, or force-pushing.
 
 If you cannot judge a whole conversation by reading, STOP and report. Do not finish it with rules. A partial, honest result is better than a complete fake one.
 
@@ -22,9 +22,9 @@ If you cannot judge a whole conversation by reading, STOP and report. Do not fin
 
 ```bash
 git fetch origin
-git checkout arena/0b5a4ffa-thetatree          # the only branch you use
+git checkout arena/8b390d53-thetatree          # the only branch you use
 git merge --no-edit origin/arena/56d9b377-thetatree   # brings the checker, the spec and the clean repo
-git branch --show-current                      # must print arena/0b5a4ffa-thetatree
+git branch --show-current                      # must print arena/8b390d53-thetatree
 bash scripts/fetch_datasets.sh locomo          # LoCoMo text into data/locomo/
 ```
 
@@ -114,7 +114,7 @@ Do not write the trajectory file by hand.
 
 After each conversation's PASS: update `datasets/thetatree-locomo-r-v4/CHANGELOG.md` (steps, up, down, other, arrival rows, recheck agreement, spread stops, PASS) and commit with a clear message. Push ONLY with:
 ```bash
-git push origin HEAD:arena/0b5a4ffa-thetatree
+git push origin HEAD:arena/8b390d53-thetatree
 ```
 Never force-push. Never push to another branch. Do not edit `scripts/check_r_v4.py`, `research/*.md` (except your own worklog), or any file outside `datasets/thetatree-locomo-r-v4/`.
 

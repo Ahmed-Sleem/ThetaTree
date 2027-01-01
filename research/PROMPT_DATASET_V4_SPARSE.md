@@ -11,7 +11,7 @@ For each step t, read the next message t+1, find the earlier messages it depends
 - No formulas, tables, default values, copied lines, or scripts that write rows. Scripts are allowed only to print text, search text, count, and run the checker.
 - No row you cannot back with two exact quotes. The checker refuses any quote that is not an exact part of the message it cites.
 - No filler rows to make a step look busy. A step with no dependency has no rows. That is normal, for example after a greeting.
-- Never work on another branch. Never force-push.
+- Use only `arena/8b390d53-thetatree`. Never work on another branch. Never force-push.
 
 If you cannot judge a step by reading, stop and report the step number and why.
 
@@ -19,9 +19,9 @@ If you cannot judge a step by reading, stop and report the step number and why.
 
 ```bash
 git fetch origin
-git checkout arena/0b5a4ffa-thetatree
+git checkout arena/8b390d53-thetatree 2>/dev/null || git checkout -b arena/8b390d53-thetatree   # create it once, from this state
 git merge --no-edit origin/arena/56d9b377-thetatree     # brings the checker, this prompt, the spec
-git branch --show-current                               # must print arena/0b5a4ffa-thetatree
+git branch --show-current                               # must print arena/8b390d53-thetatree
 bash scripts/fetch_datasets.sh locomo                   # LoCoMo text into data/locomo/
 ```
 
@@ -106,7 +106,7 @@ Do not write the trajectory by hand.
 
 After each PASS: update `datasets/thetatree-locomo-r-v4/CHANGELOG.md` (rows, steps with refs, codes, score counts, recheck agreement, PASS) and commit with a clear message. Push only with:
 ```bash
-git push origin HEAD:arena/0b5a4ffa-thetatree
+git push origin HEAD:arena/8b390d53-thetatree
 ```
 
 ## 7. Stop rules
