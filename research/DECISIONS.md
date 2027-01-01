@@ -510,3 +510,11 @@ Stages, each a separate function so variants can be tried and compared:
 - Assistant's choice, for the user to confirm: a quote guard. Every score of 7 or higher needs one `why` row with an exact quote (<= 15 words) from the future window. Without it, scores could be formula output.
 - Order: conv-49, then conv-42 (train), then conv-48 (test). Stop after conv-49 and report, so feasibility is checked before the rest.
 - Not yet written (must be before any pass claim): the checker for the typed format (`scripts/check_r_v4.py` covers the old dependency rows only), the fixed pass count, and the pass rule for one test conversation.
+
+## D69 · 2027-01-01 · USER DECISIONS before labelling restart (checker first, quote guard, passes, pass rule)
+- Checker first: `scripts/check_r_round9.py` written and tested (tests/test_check_r_round9.py, 12 tests), before the labeller starts.
+- Quote guard kept: every score of 7 or higher needs one exact quote (15 words or fewer) from the future window.
+- Fixed number of training passes: 100, set before training on conv-49 and conv-42, recorded in the config before training.
+- Pass rule for conv-48 (test): the model must beat the best control (recency, length, or constant) on test Spearman by at least 0.10, and the 95% bootstrap interval over steps must be above 0. Replaces spec §10 for three conversations.
+- Checker choices (assistant, to confirm): copy guard counts repeats only on nonzero previous scores, threshold 0.95; single-value degeneracy threshold 0.90.
+- Still open: forgetting distance (evidence ages are measured from the end of each conversation, not from question time). Stated as a limit; not blocking labelling.
