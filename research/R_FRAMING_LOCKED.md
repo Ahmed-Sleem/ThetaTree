@@ -1,3 +1,5 @@
+> **SUPERSEDED by D67 (2027-01-01):** the formula in this note is withdrawn. The target is the labeller typed score from full rescoring (D66/D67). This file is kept as history.
+
 # R framing (v4): LOCKED FORM, parameters still open
 
 Date: 2027-01-01. Status: LOCKED. The form and all four parameters are decided by the user (see §6). Nothing here changes the approved model (D63) or the sparse labelling method (D64). Background and sources: `research/R_FRAMING_RESEARCH_2027-01-01.md`.

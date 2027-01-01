@@ -495,3 +495,11 @@ Stages, each a separate function so variants can be tried and compared:
 - Cost: about 558,000 judgments ((509^2 + 629^2 + 681^2)/2).
 - Limits to state in every report: one test conversation gives noisy results; the spec §10 pass rule (five folds, 0.10 margin) does not apply and must be rewritten before any pass is claimed. No claim of real-world reuse (spec §11).
 - Not done yet: the spec §9 split and §10 pass rule still describe ten conversations. Must be updated before labelling starts.
+
+## D67 · 2027-01-01 · USER DECISIONS after the audit (supersede D65 formula and D64 rule for R)
+- D65 FORMULA WITHDRAWN: R is NOT computed from dependency rows. The target is the labeller's typed score r(i,t), 0 to 10, for every earlier message i at every step t. The labeller reads the next 20 messages (the future window) and rescores every earlier message (full rescoring, D66).
+- Consequence: W = 20 and the quadratic discount are no longer applied by any script. They are not part of the target. The 20-step future window is the labeller's view. Any window or discount effect is judged by the labeller, and must be stated as such in reports.
+- Dependency rows (D64) are superseded for R. They may still be kept as an extra check, but not as the target.
+- NO DEV SET: training uses a fixed number of passes, set in advance and recorded in the config before training. No early stopping on the test conversation.
+- Still OPEN before any labelling restart or any pass claim: (a) the labeller prompt must be rewritten for full rescoring with the 20-step window (the current prompt is t+1 only); (b) the pass rule for one test conversation; (c) spec §9 split; (d) the fixed pass count value; (e) the feasibility of about 558,000 judgments, which the labeller must confirm on a first conversation before the rest.
+- Test conversation: conv-48 only, touched once at the end. Train: conv-49, conv-42.
