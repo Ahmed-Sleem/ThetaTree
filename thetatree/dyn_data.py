@@ -3,7 +3,7 @@
 Inputs (all from the repo, nothing from citations or questions):
   datasets/thetatree-locomo-r-v4/trajectories/<sample>_r_by_step.csv.gz
       columns step,message_index,r_level : the carry-forward r(i, t) for every i <= t (0..10).
-  datasets/thetatree-locomo-r-v4/labels/<sample>_scores.txt   (used only for the checks)
+  datasets/thetatree-locomo-r-v4/labels/<sample>_refs.csv   (used only for the checks; the trajectory is the input)
   datasets/thetatree-locomo-r/split.csv                       (approved split)
   The message text comes from the LoCoMo file (fetched, not stored in the repo).
 
