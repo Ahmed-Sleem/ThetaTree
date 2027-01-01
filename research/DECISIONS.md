@@ -503,3 +503,10 @@ Stages, each a separate function so variants can be tried and compared:
 - NO DEV SET: training uses a fixed number of passes, set in advance and recorded in the config before training. No early stopping on the test conversation.
 - Still OPEN before any labelling restart or any pass claim: (a) the labeller prompt must be rewritten for full rescoring with the 20-step window (the current prompt is t+1 only); (b) the pass rule for one test conversation; (c) spec §9 split; (d) the fixed pass count value; (e) the feasibility of about 558,000 judgments, which the labeller must confirm on a first conversation before the rest.
 - Test conversation: conv-48 only, touched once at the end. Train: conv-49, conv-42.
+
+## D68 · 2027-01-01 · LABELLER PROMPT round 9 ISSUED (start over)
+- Prompt: `research/PROMPT_DATASET_V4_ROUND9.md`. Labeller must restart on `arena/8b390d53-thetatree` from origin/main, with the old v4 labels removed in one commit (no force-push).
+- Method: at each step t, score every earlier message 0 to 10 for the next 20 messages (D67). Anchors given in the prompt. One scores line per step.
+- Assistant's choice, for the user to confirm: a quote guard. Every score of 7 or higher needs one `why` row with an exact quote (<= 15 words) from the future window. Without it, scores could be formula output.
+- Order: conv-49, then conv-42 (train), then conv-48 (test). Stop after conv-49 and report, so feasibility is checked before the rest.
+- Not yet written (must be before any pass claim): the checker for the typed format (`scripts/check_r_v4.py` covers the old dependency rows only), the fixed pass count, and the pass rule for one test conversation.

@@ -76,11 +76,12 @@ Causal re-run attention. The user chose this design (round 7). Code: `thetatree/
 - Length: r_len(i, t) = 10 * rank of log length of message i among messages <= t.
 - Constant: predict the training mean. Shows the floor.
 
-## 9. Splits and CV
-- Approved split (CONTRACT_V3 §13.2 and `datasets/thetatree-locomo-r/split.csv`): train conv-26, 42, 43, 48, 49, 50; dev conv-30, 44; test conv-41, 47.
-- Main evidence: grouped 5-fold cross-validation over the 10 conversations in the five fixed pairs (D51), with nested selection of hyperparameters inside each training pool. Test conversations are reported separately as the fixed holdout.
+## 9. Splits (D67, three conversations)
+- TRAIN: conv-49, conv-42. TEST: conv-48 (touched once, at the end). No dev set; no early stopping; fixed number of passes set before training and recorded in the config (value still to be chosen).
+- The old ten-conversation split and five-fold CV (D51) are superseded.
+- Limits stated in every report: one test conversation, noisy results.
 
-## 10. Pass rule (APPROVED in round 6; margin raised from 0.05 to 0.10 by choice, see note)
+## 10. Pass rule (SUPERSEDED for three conversations; NEW RULE PENDING user approval, see D67)
 - The model beats the best control on pooled Spearman by at least 0.10 (round 6: raised from 0.05 for a research-grade gap, because the length control alone reaches about 0.56 on early data, so a small gap is not reliable evidence), the paired bootstrap CI is above 0, and it does so in at least 3 of the 5 folds.
 - Bias per bin within 1 point.
 - Overfit gap below 0.10.
