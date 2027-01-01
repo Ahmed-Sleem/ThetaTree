@@ -458,3 +458,14 @@ Stages, each a separate function so variants can be tried and compared:
 - Technical choices (assistant, recorded): chunked training with per-chunk backward (memory on GPU); chunk size 32; pre-norm layers; age bucket edges as in D62 notes.
 - Code: `thetatree/dyn_model.py`. Tests: `tests/test_dyn_model.py` (causality, prefix equivalence, chunking, age buckets, size, gradients), `tests/test_dyn_train.py` (chunked gradient equals full gradient), `tests/test_dyn_gpu.py` (GPU, runs only with CUDA).
 - Smoke: dummy data, on Kaggle GPU via the workflow `kaggle-dyn-v4.yml` with input smoke=true. Numbers from dummy data are NOT results.
+
+## D64 · 2026-01-01 · v4 labels: SPARSE DEPENDENCY LABELS (user approved the recommendation: "great, do it")
+- A label row means: at step t, the next message t+1 DEPENDS on earlier message i, with score 1 to 10. No row = score 0.
+- Every step is judged (no thinning). Sparse output: only real dependencies are written, with two exact quotes (one from t+1, one from message i). The checker refuses quotes that are not exact parts of the cited messages.
+- NO carry-forward: a score is the value at step t, not inherited. Older messages return to score > 0 only when a later t+1 depends on them again.
+- Last message has no next message: no rows for step N-1. The round-7 "last message arrival score" rule is removed.
+- Block coarse-to-fine (labeller option 1) and step thinning (options 2 and 3) were NOT chosen.
+- Why: the full-line format made the labels impossible to judge by reading (about 1.8 million values). Dependency rows are what the model needs, and the quote check is the guard against formula labels.
+- The training data is unchanged in shape: scripts/check_r_v4.py --write-gz writes the dense trajectory (every pair i <= t, zeros where there is no row), so dyn_data and the model code need no change.
+- Supersedes: the round-7 carry-forward rule (D60, D62 output format), and the round-8 manual method (PROMPT_DATASET_V4_MANUAL.md). Prompt: research/PROMPT_DATASET_V4_SPARSE.md.
+- Previous v4 labels (rule table in PR #11, and the round-8 sets from PR #13) are rejected and must not be used.

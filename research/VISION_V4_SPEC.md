@@ -1,6 +1,13 @@
 # ThetaTree vision v4: the single spec (2026-12-30, revised in round 7). Supersedes all earlier label and test designs for the new model.
 Plain language. If an older file disagrees with this one, this file wins.
 
+**Round 8 status (D64, user approved): SPARSE DEPENDENCY LABELS.**
+- A label row = at step t, the next message t+1 depends on earlier message i, score 1 to 10. No row = 0.
+- Every step is judged. No carry-forward. The last message has no rows.
+- Labels are written by hand, with two exact quotes per row (checked by scripts/check_r_v4.py).
+- The dense trajectory r(i, t) used by the model is produced by the checker (--write-gz): every pair i <= t, 0 where there is no row.
+- Prompt: research/PROMPT_DATASET_V4_SPARSE.md. Older labels and the older method are superseded.
+
 **Round 7 status (user decisions, see DECISIONS D60):**
 - The context rule (last 20 messages plus 10 open-topic messages) is REMOVED. It was proposed by the assistant in round 6, not given by the user. It is not in force.
 - Each step, ALL old messages get a new r. Retrieval later has every message with every r to choose from.
@@ -21,7 +28,7 @@ A chat grows one message at a time. At every moment, each message has a score r 
 - **Relative**: r is relative to the conversation. Inside one conversation, 10 means the most reusable message in that conversation so far, 0 the least. Conversations do not affect each other. Nothing is normalised across conversations.
 - **Usefulness at step t (round 7, replaces the context rule)**: r(i, t) = how useful message i is for the future message(s) that come after step t, as judged by the labeller who SEES those future message(s). Whole numbers 0 to 10. Relative inside the conversation. The number of future messages the labeller sees (one, or more) is an OPEN decision (see ARCH_OPTIONS_V5 / D60).
 - **All old messages are re-scored at each step.** Nothing is frozen by topic or by position. The retrieval step later uses all messages with all their r values.
-- **Carry-forward**: r(i, t) equals the last value written for message i at or before step t. A message's value does not change unless a later step changes it.
+- **No carry-forward (round 8, D64)**: r(i, t) is the value at step t only. A row exists when the next message depends on message i; otherwise r(i, t) = 0.
 
 ## 3. Labels (dataset v3, dynamic)
 - PENDING (round 7): the labelling run must be redone with the new definition (future-aware, all old messages scored each step). The old v3 labels (context rule) are NOT the new definition. The labelling prompt will be rewritten after the user decides the lookahead length and the output format.
