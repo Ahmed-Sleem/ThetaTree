@@ -528,3 +528,8 @@ Stages, each a separate function so variants can be tried and compared:
 - Cleanup done 2027-01-01: the labeller's branch `arena/8b390d53-thetatree` has the v4 folder restored to the main version in a new commit. History is kept (the rejected run is in commit a4aeb1e).
 - Tests: tests/test_item_server.py (12). Full suite: 72 passed, 6 skipped, 1 known failure (test_locomo_data probe counts, pre-existing).
 - OPEN, before the labeller starts: (1) canary keys, written by the assistant by reading; (2) the reference-row answer format and the R formula (W=20, quadratic discount), which needs the user's approval again (D65 was withdrawn in D67); (3) the user starts the new labeller agent.
+
+## D71 · 2027-01-01 · LABELLER BRANCH and START GATE (user decision: his branch is the session branch)
+- The labeller's branch is `arena/bdeec5c5-thetatree` (his session branch). `arena/8b390d53-thetatree` is archived (D70 cleanup) and is not used. Prompt `PROMPT_ITEMS_ROUND10.md` updated to this branch.
+- The labeller does setup only (merge origin/main, fetch the dump, build the queue with seed 10: 1816 items). He writes no answer until the user sends the go-ahead.
+- Start gate: canary keys must exist (`data/private/canary_keys.json`, written by the assistant by reading, never committed) before the go-ahead. Status then scores answers against them.

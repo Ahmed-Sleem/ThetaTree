@@ -1,6 +1,12 @@
 # Labeller prompt, round 10 (D70): one item at a time, from the item server
 
-Status: DRAFT until the canary keys exist and the user approves the start. Replaces every round 9 prompt (`PROMPT_DATASET_V4_ROUND9.md` is rejected).
+Status: NOT STARTED. Start only after the user sends the go-ahead message (canary keys ready, D71). Replaces every round 9 prompt (`PROMPT_DATASET_V4_ROUND9.md` is rejected).
+
+## -1. Setup (mechanical only; no labels)
+1. `git fetch origin`, `git merge --no-edit origin/main`, confirm `git branch --show-current` prints `arena/bdeec5c5-thetatree`.
+2. `bash scripts/fetch_datasets.sh locomo` (the dump is git-ignored).
+3. `python3 scripts/item_server.py build --seed 10 --samples conv-49,conv-42,conv-48`. Expected: 1816 items. Record the first 5 item ids in your report, so the queue can be compared.
+4. Stop. Do not write any answer until the user sends the go-ahead.
 
 ## 0. Goal (restate before you start)
 For each item (one later message j and its candidate earlier messages), say which earlier messages j refers to, with a score 1 to 10 and two exact quotes. Each item is independent. You do not remember other items, and you do not use formulas.
@@ -12,7 +18,7 @@ For each item (one later message j and its candidate earlier messages), say whic
 4. **Quotes are copied, never typed.** Copy quotes from the text. If you cannot find an exact quote, the reference is not valid; drop it.
 5. **Never read canary answers.** The item server has a hidden key for some items. You must not look for it, guess it, or read any file under `data/private/`.
 6. **Stop, do not fake.** If you cannot do an item, write nothing for it and say so in the batch report. Never invent a score or a quote.
-7. **Branch.** Work only on `arena/8b390d53-thetatree`. Never force-push.
+7. **Branch.** Work only on your session branch `arena/bdeec5c5-thetatree` (D71). Never force-push.
 
 ## 2. The answer (one file per item)
 Write `datasets/thetatree-locomo-r-v4/answers/<item_id>.json`:
